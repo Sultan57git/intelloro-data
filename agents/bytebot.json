@@ -65,7 +65,6 @@
     "DOCUMENTATION"
   ],
   "mcpServerType": "SSE",
-  "supportsBYOModel": true,
   "hasDemo": true,
   "demoUrl": "https://www.bytebot.ai/#live-demos",
   "worksOffline": true,

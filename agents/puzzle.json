@@ -21,7 +21,6 @@
   "agent_type": "ASSISTANT",
   "website_url": "https://puzzle.io",
   "documentationUrl": "https://puzzle.io/api-mcp",
-  "status_page_url": "https://status.puzzle.io",
   "companyName": "Puzzle Financial Inc.",
   "country": "United States",
   "founding_year": 2019,
@@ -53,7 +52,6 @@
     "HELP_CENTER"
   ],
   "mcpServerType": "STREAMABLE_HTTP",
-  "supportsBYOModel": true,
   "hasTeamFeatures": true,
   "requiresParentApp": false,
   "developerAccess": {

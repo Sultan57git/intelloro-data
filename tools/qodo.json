@@ -21,7 +21,6 @@
   "website_url": "https://www.qodo.ai",
   "documentationUrl": "https://docs.qodo.ai/qodo-documentation",
   "changelogUrl": "https://docs.qodo.ai/whats-new",
-  "status_page_url": "https://status.qodo.ai",
   "githubUrl": "https://github.com/qodo-ai/qodo-cover",
   "githubStars": 5658,
   "license": [
@@ -51,7 +50,6 @@
     "SUPPORT_TICKET"
   ],
   "mcpServerType": "STREAMABLE_HTTP",
-  "supportsBYOModel": true,
   "hasTeamFeatures": true,
   "maxTeamMembers": 30,
   "noSignupRequired": false,

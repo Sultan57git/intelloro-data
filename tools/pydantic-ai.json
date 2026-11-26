@@ -64,7 +64,6 @@
   "mcp_compatible": true,
   "mcpServerType": "STREAMABLE_HTTP",
   "functionCallingSupport": true,
-  "supportsBYOModel": true,
   "noSignupRequired": true,
   "worksOffline": true,
   "auditLogs": true,

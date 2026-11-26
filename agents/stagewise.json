@@ -22,7 +22,6 @@
   "website_url": "https://stagewise.io",
   "documentationUrl": "https://docs.stagewise.io",
   "changelogUrl": "https://stagewise.io/news",
-  "status_page_url": "https://status.stagewise.io/",
   "githubUrl": "https://github.com/stagewise-io/stagewise",
   "githubStars": 6828,
   "openSource": true,
@@ -54,7 +53,6 @@
     "EMAIL",
     "DISCORD"
   ],
-  "supportsBYOModel": true,
   "hasTeamFeatures": true,
   "noSignupRequired": true,
   "worksOffline": true,

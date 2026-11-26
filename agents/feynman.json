@@ -59,7 +59,6 @@
     "GITHUB"
   ],
   "mcp_compatible": true,
-  "supportsBYOModel": true,
   "noSignupRequired": false,
   "worksOffline": true,
   "requiresParentApp": false,

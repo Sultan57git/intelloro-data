@@ -60,7 +60,6 @@
     "DISCORD"
   ],
   "functionCallingSupport": true,
-  "supportsBYOModel": true,
   "noSignupRequired": true,
   "worksOffline": true,
   "requiresParentApp": false

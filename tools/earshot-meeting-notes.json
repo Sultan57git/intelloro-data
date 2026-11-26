@@ -51,7 +51,6 @@
     "GITHUB",
     "EMAIL"
   ],
-  "supportsBYOModel": true,
   "worksOffline": true,
   "requiresParentApp": false,
   "developerAccess": {

@@ -46,7 +46,6 @@
   "support_channels": [
     "DOCUMENTATION"
   ],
-  "supportsBYOModel": true,
   "noSignupRequired": true,
   "requiresParentApp": true,
   "parentPlatform": "Chrome",

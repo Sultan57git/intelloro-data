@@ -62,7 +62,6 @@
   ],
   "mcp_compatible": true,
   "functionCallingSupport": true,
-  "supportsBYOModel": true,
   "hasTeamFeatures": true,
   "noSignupRequired": false,
   "auditLogs": true,

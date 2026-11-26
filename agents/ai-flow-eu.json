@@ -64,7 +64,6 @@
     "ACCOUNT_MANAGER"
   ],
   "mcp_compatible": true,
-  "supportsBYOModel": true,
   "hasTeamFeatures": true,
   "hasDemo": true,
   "demoUrl": "https://ai-flow.eu/p/tvoed-hr-expert",

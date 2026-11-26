@@ -77,7 +77,6 @@
     "GITHUB"
   ],
   "mcp_compatible": true,
-  "supportsBYOModel": true,
   "noSignupRequired": true,
   "worksOffline": true,
   "auditLogs": true,

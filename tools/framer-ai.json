@@ -23,7 +23,6 @@
   "website_url": "https://framer.com",
   "documentationUrl": "https://www.framer.com/developers/",
   "changelogUrl": "https://www.framer.com/updates",
-  "status_page_url": "https://www.framerstatus.com/",
   "companyName": "Framer B.V.",
   "country": "Netherlands",
   "founding_year": 2014,
@@ -64,7 +63,6 @@
     "SUPPORT_TICKET",
     "HELP_CENTER"
   ],
-  "supportsBYOModel": true,
   "hasTeamFeatures": true,
   "noSignupRequired": false,
   "auditLogs": true,

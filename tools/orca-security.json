@@ -22,7 +22,6 @@
   ],
   "productType": "STANDALONE",
   "website_url": "https://orca.security",
-  "status_page_url": "https://status.orcasecurity.io/",
   "githubUrl": "https://github.com/orcasecurity/shiftleft-iac-action",
   "githubStars": 17,
   "license": [

@@ -85,7 +85,6 @@
   "mcp_compatible": true,
   "mcpServerType": "STREAMABLE_HTTP",
   "functionCallingSupport": true,
-  "supportsBYOModel": true,
   "worksOffline": true,
   "auditLogs": true,
   "requiresParentApp": false,

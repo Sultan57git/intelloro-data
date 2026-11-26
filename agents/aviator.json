@@ -23,7 +23,6 @@
   "website_url": "https://aviator.co",
   "documentationUrl": "https://docs.aviator.co",
   "changelogUrl": "https://www.aviator.co/releases",
-  "status_page_url": "https://status.aviator.co/",
   "githubUrl": "https://github.com/aviator-co",
   "openSource": true,
   "companyName": "Aviator Inc.",
@@ -56,7 +55,6 @@
     "SLACK"
   ],
   "mcp_compatible": true,
-  "supportsBYOModel": true,
   "hasTeamFeatures": true,
   "noSignupRequired": false,
   "worksOffline": true,

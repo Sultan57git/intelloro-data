@@ -40,7 +40,6 @@
   "support_channels": [
     "EMAIL"
   ],
-  "supportsBYOModel": true,
   "noSignupRequired": true,
   "worksOffline": true,
   "auditLogs": true,

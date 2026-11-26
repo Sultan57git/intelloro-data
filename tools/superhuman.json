@@ -38,7 +38,6 @@
   "website_url": "https://superhuman.com",
   "documentationUrl": "https://docs.superhuman.com/",
   "changelogUrl": "https://superhuman.com/products/whats-new",
-  "status_page_url": "https://status.superhuman.com/",
   "companyName": "Superhuman",
   "country": "United States",
   "founding_year": 2015,
@@ -79,7 +78,6 @@
     "CHAT"
   ],
   "mcp_compatible": true,
-  "supportsBYOModel": true,
   "hasTeamFeatures": true,
   "noSignupRequired": false,
   "worksOffline": true,

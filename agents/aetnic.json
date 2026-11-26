@@ -41,7 +41,6 @@
     "ZIP"
   ],
   "mcp_compatible": true,
-  "supportsBYOModel": true,
   "worksOffline": true,
   "requiresParentApp": false
 }

@@ -66,7 +66,6 @@
     "SLACK"
   ],
   "mcpServerType": "STREAMABLE_HTTP",
-  "supportsBYOModel": true,
   "hasTeamFeatures": true,
   "maxTeamMembers": 200,
   "noSignupRequired": true,

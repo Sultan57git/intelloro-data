@@ -20,7 +20,6 @@
   "website_url": "https://www.deepseek.com/en",
   "documentationUrl": "https://api-docs.deepseek.com/",
   "changelogUrl": "https://api-docs.deepseek.com/updates",
-  "status_page_url": "https://status.deepseek.com/",
   "githubUrl": "https://github.com/deepseek-ai/DeepSeek-V3",
   "githubStars": 104502,
   "openSource": true,

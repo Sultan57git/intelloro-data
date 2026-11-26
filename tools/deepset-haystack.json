@@ -27,7 +27,6 @@
   "website_url": "https://haystack.deepset.ai",
   "documentationUrl": "https://docs.haystack.deepset.ai/docs",
   "changelogUrl": "https://haystack.deepset.ai/release-notes",
-  "status_page_url": "https://status.deepset.ai/",
   "githubUrl": "https://github.com/deepset-ai/haystack",
   "githubStars": 26259,
   "openSource": true,

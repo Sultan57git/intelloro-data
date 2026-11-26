@@ -38,7 +38,6 @@
   "website_url": "https://xtm.ai",
   "documentationUrl": "https://xtm.ai/help-centre",
   "changelogUrl": "https://xtm.ai/blog/xtm-cloud-26.4-more-flexibility-in-your-quality-checks",
-  "status_page_url": "https://cloud.statuspal.eu",
   "companyName": "XTM International",
   "country": "United Kingdom",
   "founding_year": 2002,
@@ -78,7 +77,6 @@
     "DOCUMENTATION"
   ],
   "mcpServerType": "STREAMABLE_HTTP",
-  "supportsBYOModel": true,
   "hasTeamFeatures": true,
   "auditLogs": true,
   "requiresParentApp": false,

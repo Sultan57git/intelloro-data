@@ -73,7 +73,6 @@
     "HELP_CENTER"
   ],
   "mcp_compatible": true,
-  "supportsBYOModel": true,
   "hasTeamFeatures": true,
   "noSignupRequired": true,
   "worksOffline": true,

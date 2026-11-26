@@ -57,7 +57,6 @@
     "GITHUB"
   ],
   "mcpServerType": "STREAMABLE_HTTP",
-  "supportsBYOModel": true,
   "hasDemo": true,
   "demoUrl": "https://www.openvideokit.com/templates",
   "noSignupRequired": true,

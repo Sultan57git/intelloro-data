@@ -29,7 +29,6 @@
   "productType": "STANDALONE",
   "website_url": "https://www.observe.ai",
   "documentationUrl": "https://help.observe.ai/hc/en-us",
-  "status_page_url": "https://status.observe.ai",
   "companyName": "Observe.AI",
   "country": "United States",
   "founding_year": 2017,
@@ -59,7 +58,6 @@
     "EMAIL"
   ],
   "mcp_compatible": true,
-  "supportsBYOModel": true,
   "hasTeamFeatures": true,
   "noSignupRequired": false,
   "auditLogs": true,

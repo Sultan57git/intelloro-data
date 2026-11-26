@@ -26,7 +26,6 @@
   "website_url": "https://zed.dev",
   "documentationUrl": "https://zed.dev/docs",
   "changelogUrl": "https://zed.dev/releases/stable",
-  "status_page_url": "https://status.zed.dev",
   "githubUrl": "https://github.com/zed-industries/zed",
   "githubStars": 91512,
   "openSource": true,
@@ -66,7 +65,6 @@
     "DOCUMENTATION"
   ],
   "mcp_compatible": true,
-  "supportsBYOModel": true,
   "hasTeamFeatures": true,
   "noSignupRequired": true,
   "worksOffline": true,

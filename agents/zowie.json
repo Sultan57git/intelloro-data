@@ -25,7 +25,6 @@
   "website_url": "https://zowie.ai",
   "documentationUrl": "https://getzowie.com/docs",
   "changelogUrl": "https://getzowie.com/updates",
-  "status_page_url": "https://eu1.status.getzowie.com",
   "companyName": "Zowie, Inc.",
   "country": "United States",
   "founding_year": 2019,
@@ -57,7 +56,6 @@
     "DOCUMENTATION"
   ],
   "mcpServerType": "STREAMABLE_HTTP",
-  "supportsBYOModel": true,
   "hasTeamFeatures": true,
   "noSignupRequired": false,
   "worksOffline": true,

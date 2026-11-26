@@ -79,7 +79,6 @@
     "IN_APP_CHAT"
   ],
   "mcp_compatible": true,
-  "supportsBYOModel": true,
   "hasTeamFeatures": true,
   "noSignupRequired": false,
   "worksOffline": true,

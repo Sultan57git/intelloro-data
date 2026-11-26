@@ -25,7 +25,6 @@
   "website_url": "https://huggingface.co/docs/smolagents",
   "documentationUrl": "https://huggingface.co/docs",
   "changelogUrl": "https://huggingface.co/changelog",
-  "status_page_url": "https://status.huggingface.co/",
   "githubUrl": "https://github.com/huggingface/smolagents",
   "githubStars": 29696,
   "openSource": true,

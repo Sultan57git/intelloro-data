@@ -75,7 +75,6 @@
     "DOCUMENTATION"
   ],
   "mcpServerType": "STREAMABLE_HTTP",
-  "supportsBYOModel": true,
   "hasDemo": true,
   "demoUrl": "https://app.ai4paper.pro/",
   "noSignupRequired": false,

@@ -56,7 +56,6 @@
     "EMAIL"
   ],
   "mcp_compatible": true,
-  "supportsBYOModel": true,
   "hasTeamFeatures": true,
   "hasDemo": true,
   "demoUrl": "https://app.khoj.dev",

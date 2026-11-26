@@ -26,7 +26,6 @@
   "productType": "STANDALONE",
   "website_url": "https://postiz.com",
   "documentationUrl": "https://docs.postiz.com",
-  "status_page_url": "https://uptime.postiz.com/status/default",
   "githubUrl": "https://github.com/gitroomhq/postiz-app",
   "githubStars": 37263,
   "openSource": true,
@@ -65,7 +64,6 @@
     "COMMUNITY_FORUM"
   ],
   "mcpServerType": "STREAMABLE_HTTP",
-  "supportsBYOModel": true,
   "hasTeamFeatures": true,
   "noSignupRequired": false,
   "auditLogs": true,

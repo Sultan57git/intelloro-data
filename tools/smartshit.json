@@ -60,7 +60,6 @@
   "support_channels": [
     "EMAIL"
   ],
-  "supportsBYOModel": true,
   "hasDemo": true,
   "demoUrl": "https://smartsht.com/app",
   "noSignupRequired": true,

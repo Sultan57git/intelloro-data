@@ -22,7 +22,6 @@
   "website_url": "https://snyk.io/product/snyk-code",
   "documentationUrl": "https://docs.snyk.io/",
   "changelogUrl": "https://updates.snyk.io/",
-  "status_page_url": "https://status.snyk.io/",
   "githubUrl": "https://github.com/snyk/vscode-extension",
   "githubStars": 112,
   "license": [

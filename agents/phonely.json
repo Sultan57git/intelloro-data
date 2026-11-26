@@ -27,7 +27,6 @@
   "website_url": "https://phonely.ai",
   "documentationUrl": "https://docs.phonely.ai",
   "changelogUrl": "https://www.phonely.ai/changelog",
-  "status_page_url": "https://status.phonely.ai/",
   "companyName": "Phonely, Inc.",
   "country": "United States",
   "founding_year": 2023,
@@ -71,7 +70,6 @@
     "PHONE",
     "HELP_CENTER"
   ],
-  "supportsBYOModel": true,
   "hasTeamFeatures": true,
   "noSignupRequired": false,
   "requiresParentApp": false,

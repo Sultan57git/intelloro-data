@@ -19,7 +19,6 @@
   "website_url": "https://sisense.com",
   "documentationUrl": "https://docs.sisense.com/",
   "changelogUrl": "https://docs.sisense.com/main/SisenseLinux/release-notes.md",
-  "status_page_url": "https://status.sisense.com/",
   "githubUrl": "https://github.com/sisense/",
   "companyName": "Sisense Ltd.",
   "country": "United States",
@@ -63,7 +62,6 @@
     "ACCOUNT_MANAGER"
   ],
   "mcpServerType": "STREAMABLE_HTTP",
-  "supportsBYOModel": true,
   "hasTeamFeatures": true,
   "hasDemo": true,
   "demoUrl": "https://www.sisense.com/developers/playground/",

@@ -51,7 +51,6 @@
     "COMMUNITY_FORUM"
   ],
   "mcp_compatible": true,
-  "supportsBYOModel": true,
   "worksOffline": false,
   "requiresParentApp": false,
   "developerAccess": {

@@ -56,7 +56,6 @@
     "GITHUB"
   ],
   "mcp_compatible": true,
-  "supportsBYOModel": true,
   "noSignupRequired": false,
   "requiresParentApp": false,
   "vscodeMarketplaceUrl": "https://marketplace.visualstudio.com/items?itemName=ForgeCode.forge-vscode"

@@ -64,7 +64,6 @@
     "DOCUMENTATION"
   ],
   "mcpServerType": "STDIO",
-  "supportsBYOModel": true,
   "hasTeamFeatures": true,
   "worksOffline": true,
   "requiresParentApp": false,

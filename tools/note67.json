@@ -46,7 +46,6 @@
     "MD",
     "PDF"
   ],
-  "supportsBYOModel": true,
   "noSignupRequired": true,
   "worksOffline": true,
   "requiresParentApp": false

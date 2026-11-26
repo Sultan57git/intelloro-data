@@ -20,7 +20,6 @@
   "website_url": "https://ask.orkg.org",
   "documentationUrl": "https://api.ask.orkg.org/docs",
   "changelogUrl": "https://ask.orkg.org/whats-new",
-  "status_page_url": "https://status.ask.orkg.org/status/ask",
   "openSource": true,
   "license": [
     "MIT"

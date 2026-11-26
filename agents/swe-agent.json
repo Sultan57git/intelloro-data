@@ -56,7 +56,6 @@
     "DOCUMENTATION"
   ],
   "functionCallingSupport": true,
-  "supportsBYOModel": true,
   "noSignupRequired": true,
   "requiresParentApp": false,
   "developerAccess": {

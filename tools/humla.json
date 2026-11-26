@@ -60,7 +60,6 @@
     "GITHUB"
   ],
   "mcpServerType": "STDIO",
-  "supportsBYOModel": true,
   "hasTeamFeatures": true,
   "noSignupRequired": true,
   "worksOffline": true,

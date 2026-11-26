@@ -19,7 +19,6 @@
   "agent_type": "AUTONOMOUS",
   "website_url": "https://autospec.dev",
   "documentationUrl": "https://github.com/zachblume/autospec#readme-ov-file",
-  "status_page_url": "https://www.githubstatus.com/",
   "githubUrl": "https://github.com/zachblume/autospec",
   "githubStars": 65,
   "openSource": true,
@@ -52,6 +51,5 @@
     "HELP_CENTER"
   ],
   "functionCallingSupport": true,
-  "supportsBYOModel": true,
   "requiresParentApp": false
 }

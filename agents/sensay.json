@@ -58,7 +58,6 @@
     "CHAT"
   ],
   "functionCallingSupport": true,
-  "supportsBYOModel": true,
   "hasTeamFeatures": true,
   "noSignupRequired": false,
   "auditLogs": true,

@@ -39,7 +39,6 @@
   "website_url": "https://n8n.io",
   "documentationUrl": "https://docs.n8n.io/",
   "changelogUrl": "https://docs.n8n.io/changelog/",
-  "status_page_url": "https://status.n8n.cloud/",
   "githubUrl": "https://github.com/n8n-io/n8n",
   "githubStars": 206876,
   "license": [
@@ -92,7 +91,6 @@
   ],
   "mcp_compatible": true,
   "mcpServerType": "STREAMABLE_HTTP",
-  "supportsBYOModel": true,
   "hasTeamFeatures": true,
   "noSignupRequired": false,
   "worksOffline": true,

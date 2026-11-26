@@ -23,7 +23,6 @@
   "agent_type": "AUTONOMOUS",
   "website_url": "https://www.splunk.com",
   "documentationUrl": "https://help.splunk.com/en",
-  "status_page_url": "https://status.us1.observability.splunkcloud.com/",
   "companyName": "Splunk Inc.",
   "country": "United States",
   "founding_year": 2003,

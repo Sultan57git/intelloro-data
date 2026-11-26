@@ -23,7 +23,6 @@
   "website_url": "https://v7labs.com",
   "documentationUrl": "https://docs.go.v7labs.com/",
   "changelogUrl": "https://www.v7labs.com/changelog",
-  "status_page_url": "https://v7gostatus.com/",
   "githubUrl": "https://github.com/v7labs/covid-19-xray-dataset",
   "githubStars": 86,
   "companyName": "V7 Labs",
@@ -75,7 +74,6 @@
     "DOCUMENTATION"
   ],
   "mcp_compatible": true,
-  "supportsBYOModel": true,
   "hasTeamFeatures": true,
   "auditLogs": true,
   "requiresParentApp": false,

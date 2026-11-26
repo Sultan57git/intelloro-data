@@ -50,7 +50,6 @@
     "DOCUMENTATION"
   ],
   "mcpServerType": "STDIO",
-  "supportsBYOModel": true,
   "hasDemo": true,
   "demoUrl": "https://k8sgpt.ai/docs/tutorials/playground",
   "worksOffline": true,

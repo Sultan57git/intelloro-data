@@ -20,7 +20,6 @@
   "agent_type": "AUTONOMOUS",
   "website_url": "https://www.envzero.com",
   "changelogUrl": "https://www.envzero.com/resources?40845917_category_equal=New+Features",
-  "status_page_url": "https://status.env0.com/",
   "githubUrl": "https://github.com/env0/terraform-provider-env0",
   "githubStars": 39,
   "openSource": true,

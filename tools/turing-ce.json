@@ -67,7 +67,6 @@
   "mcp_compatible": true,
   "mcpServerType": "STREAMABLE_HTTP",
   "functionCallingSupport": true,
-  "supportsBYOModel": true,
   "hasTeamFeatures": true,
   "hasDemo": true,
   "demoUrl": "https://turing.viglet.org/#playground",

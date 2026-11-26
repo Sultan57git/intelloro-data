@@ -23,7 +23,6 @@
   "website_url": "https://tray.ai",
   "documentationUrl": "https://tray.ai/documentation",
   "changelogUrl": "https://tray.ai/documentation/releases",
-  "status_page_url": "https://status.tray.ai",
   "companyName": "Tray.ai, Inc.",
   "country": "United States",
   "founding_year": 2012,
@@ -53,7 +52,6 @@
     "KNOWLEDGE_BASE"
   ],
   "mcpServerType": "STREAMABLE_HTTP",
-  "supportsBYOModel": true,
   "hasTeamFeatures": true,
   "noSignupRequired": false,
   "auditLogs": true,

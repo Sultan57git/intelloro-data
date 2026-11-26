@@ -47,7 +47,6 @@
     "EMAIL",
     "GITHUB"
   ],
-  "supportsBYOModel": true,
   "hasDemo": true,
   "demoUrl": "https://cognifity.ai/demo",
   "worksOffline": true,

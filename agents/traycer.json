@@ -22,7 +22,6 @@
   "website_url": "https://traycer.ai",
   "documentationUrl": "https://docs.traycer.ai/",
   "changelogUrl": "https://docs.traycer.ai/changelog",
-  "status_page_url": "https://traycer.ai/status",
   "githubUrl": "https://github.com/traycerai",
   "openSource": true,
   "companyName": "Traycer AI, Inc.",
@@ -57,7 +56,6 @@
     "EMAIL"
   ],
   "mcp_compatible": true,
-  "supportsBYOModel": true,
   "hasTeamFeatures": true,
   "noSignupRequired": false,
   "worksOffline": true,

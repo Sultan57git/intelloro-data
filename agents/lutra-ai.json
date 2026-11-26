@@ -62,7 +62,6 @@
     "SLACK"
   ],
   "mcp_compatible": true,
-  "supportsBYOModel": true,
   "hasTeamFeatures": true,
   "noSignupRequired": false,
   "requiresParentApp": false,

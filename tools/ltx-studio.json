@@ -23,7 +23,6 @@
   "website_url": "https://ltx.io/studio",
   "documentationUrl": "https://docs.ltx.io/welcome",
   "changelogUrl": "https://ltx.io/release-notes",
-  "status_page_url": "https://status.ltx.io/",
   "githubUrl": "https://github.com/Lightricks/LTX-Video",
   "githubStars": 11060,
   "openSource": true,
@@ -62,7 +61,6 @@
   "support_channels": [
     "HELP_CENTER"
   ],
-  "supportsBYOModel": true,
   "hasTeamFeatures": true,
   "noSignupRequired": false,
   "auditLogs": true,

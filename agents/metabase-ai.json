@@ -20,7 +20,6 @@
   "website_url": "https://www.metabase.com/features/metabase-ai",
   "documentationUrl": "https://www.metabase.com/docs/latest/",
   "changelogUrl": "https://www.metabase.com/releases",
-  "status_page_url": "https://status.metabase.com/",
   "githubUrl": "https://github.com/metabase/metabase",
   "openSource": true,
   "license": [
@@ -91,7 +90,6 @@
     "DOCUMENTATION"
   ],
   "mcpServerType": "STREAMABLE_HTTP",
-  "supportsBYOModel": true,
   "hasTeamFeatures": true,
   "hasDemo": true,
   "demoUrl": "https://www.metabase.com/embedding-demo",

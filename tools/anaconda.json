@@ -28,7 +28,6 @@
   "website_url": "https://www.anaconda.com",
   "documentationUrl": "https://www.anaconda.com/docs",
   "changelogUrl": "https://www.anaconda.com/products/launch/2026-october",
-  "status_page_url": "https://anaconda.statuspage.io/",
   "companyName": "Anaconda Inc.",
   "country": "United States",
   "founding_year": 2012,
@@ -66,7 +65,6 @@
     "DOCUMENTATION",
     "HELP_CENTER"
   ],
-  "supportsBYOModel": true,
   "hasTeamFeatures": true,
   "noSignupRequired": false,
   "worksOffline": true,

@@ -57,7 +57,6 @@
     "KNOWLEDGE_BASE",
     "DOCUMENTATION"
   ],
-  "supportsBYOModel": true,
   "hasTeamFeatures": true,
   "hasDemo": true,
   "demoUrl": "https://go.scoopanalytics.com/demo-chat/housing",

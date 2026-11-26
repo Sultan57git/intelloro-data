@@ -46,7 +46,6 @@
   "support_channels": [
     "HELP_CENTER"
   ],
-  "supportsBYOModel": true,
   "hasDemo": true,
   "demoUrl": "http://aimarkmap.990660.xyz",
   "worksOffline": false,

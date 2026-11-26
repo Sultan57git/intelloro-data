@@ -22,7 +22,6 @@
   "website_url": "https://kodus.io",
   "documentationUrl": "https://docs.kodus.io/changelog",
   "changelogUrl": "https://docs.kodus.io/changelog",
-  "status_page_url": "https://status.kodus.io/",
   "githubUrl": "https://github.com/kodustech",
   "openSource": true,
   "companyName": "Kodus LLC",
@@ -58,7 +57,6 @@
     "EMAIL"
   ],
   "mcp_compatible": true,
-  "supportsBYOModel": true,
   "hasTeamFeatures": true,
   "hasDemo": true,
   "demoUrl": "https://app.kodus.io/sign-up",

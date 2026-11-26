@@ -23,7 +23,6 @@
   "website_url": "https://omni.co/",
   "documentationUrl": "https://docs.omni.co",
   "changelogUrl": "https://docs.omni.co/changelog",
-  "status_page_url": "https://status.omniapp.co",
   "githubUrl": "https://github.com/exploreomni",
   "companyName": "Omni Analytics Inc.",
   "country": "United States",
@@ -77,7 +76,6 @@
     "DOCUMENTATION"
   ],
   "mcpServerType": "STREAMABLE_HTTP",
-  "supportsBYOModel": true,
   "hasTeamFeatures": true,
   "noSignupRequired": false,
   "auditLogs": true,

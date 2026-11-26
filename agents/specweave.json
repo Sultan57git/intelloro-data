@@ -61,7 +61,6 @@
     "DOCUMENTATION"
   ],
   "mcp_compatible": true,
-  "supportsBYOModel": true,
   "noSignupRequired": true,
   "worksOffline": false,
   "auditLogs": true,

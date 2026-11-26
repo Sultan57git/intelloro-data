@@ -29,7 +29,6 @@
   "website_url": "https://www.coveo.com",
   "documentationUrl": "https://docs.coveo.com/",
   "changelogUrl": "https://www.coveo.com/en/platform/whats-new",
-  "status_page_url": "https://status.cloud.coveo.com/",
   "companyName": "Coveo Solutions Inc.",
   "country": "Canada",
   "founding_year": 2025,
@@ -62,7 +61,6 @@
     "HELP_CENTER",
     "DOCUMENTATION"
   ],
-  "supportsBYOModel": true,
   "hasTeamFeatures": true,
   "noSignupRequired": false,
   "auditLogs": true,

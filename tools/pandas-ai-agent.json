@@ -54,7 +54,6 @@
   "support_channels": [
     "DISCORD"
   ],
-  "supportsBYOModel": true,
   "hasTeamFeatures": true,
   "auditLogs": true,
   "requiresParentApp": false,

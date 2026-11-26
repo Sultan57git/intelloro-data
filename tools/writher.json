@@ -49,7 +49,6 @@
   "support_channels": [
     "GITHUB"
   ],
-  "supportsBYOModel": true,
   "hasDemo": true,
   "demoUrl": "https://getwrither.com/#video",
   "noSignupRequired": true,

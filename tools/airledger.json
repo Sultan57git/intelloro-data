@@ -44,7 +44,6 @@
   "support_channels": [
     "COMMUNITY_FORUM"
   ],
-  "supportsBYOModel": true,
   "noSignupRequired": false,
   "requiresParentApp": false
 }

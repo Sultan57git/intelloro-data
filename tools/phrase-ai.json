@@ -28,7 +28,6 @@
   "website_url": "https://phrase.com",
   "documentationUrl": "https://developers.phrase.com/en/home",
   "changelogUrl": "https://phrase.com/news/",
-  "status_page_url": "https://status.phrase.com",
   "companyName": "Phrase",
   "country": "Czech Republic",
   "founding_year": 2010,
@@ -70,7 +69,6 @@
     "PHONE"
   ],
   "mcpServerType": "STREAMABLE_HTTP",
-  "supportsBYOModel": true,
   "hasTeamFeatures": true,
   "noSignupRequired": false,
   "worksOffline": true,

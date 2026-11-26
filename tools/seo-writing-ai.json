@@ -45,7 +45,6 @@
   "support_channels": [
     "EMAIL"
   ],
-  "supportsBYOModel": true,
   "hasDemo": true,
   "demoUrl": "https://seowriting.ai/signup/try-it-free",
   "noSignupRequired": false,

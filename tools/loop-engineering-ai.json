@@ -44,7 +44,6 @@
   "support_channels": [
     "EMAIL"
   ],
-  "supportsBYOModel": true,
   "worksOffline": true,
   "requiresParentApp": false,
   "app_store_url": "https://apps.apple.com/pk/app/loop-engineering-ai/id6785467171",

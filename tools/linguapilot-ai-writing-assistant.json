@@ -46,7 +46,6 @@
   "support_channels": [
     "EMAIL"
   ],
-  "supportsBYOModel": true,
   "hasDemo": true,
   "demoUrl": "https://getlinguapilot.com/demo/",
   "noSignupRequired": true,

@@ -62,7 +62,6 @@
     "EMAIL"
   ],
   "mcpServerType": "STREAMABLE_HTTP",
-  "supportsBYOModel": true,
   "hasTeamFeatures": true,
   "hasDemo": true,
   "demoUrl": "https://www.draxlr.com/databases/postgres-live-demo/",

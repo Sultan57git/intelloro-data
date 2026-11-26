@@ -20,7 +20,6 @@
   "productType": "STANDALONE",
   "agent_type": "AUTONOMOUS",
   "website_url": "https://finster.ai",
-  "status_page_url": "https://status.finster.ai/",
   "companyName": "Finster AI, Inc.",
   "country": "United Kingdom",
   "founding_year": 2023,
@@ -51,7 +50,6 @@
   "support_channels": [
     "EMAIL"
   ],
-  "supportsBYOModel": true,
   "hasTeamFeatures": true,
   "auditLogs": true,
   "requiresParentApp": false,

@@ -61,7 +61,6 @@
   "support_channels": [
     "GITHUB"
   ],
-  "supportsBYOModel": true,
   "worksOffline": false,
   "requiresParentApp": false,
   "developerAccess": {

@@ -22,7 +22,6 @@
   "website_url": "https://www.novelcrafter.com",
   "documentationUrl": "https://www.novelcrafter.com/help/docs",
   "changelogUrl": "https://www.novelcrafter.com/changelog",
-  "status_page_url": "https://status.novelcrafter.com",
   "companyName": "novelcrafter UG (haftungsbeschränkt)",
   "country": "Germany",
   "founding_year": 2023,
@@ -52,7 +51,6 @@
     "EMAIL",
     "DISCORD"
   ],
-  "supportsBYOModel": true,
   "hasTeamFeatures": true,
   "noSignupRequired": false,
   "worksOffline": false,

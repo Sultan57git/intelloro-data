@@ -50,7 +50,6 @@
     "SLACK"
   ],
   "functionCallingSupport": true,
-  "supportsBYOModel": true,
   "requiresParentApp": false,
   "developerAccess": {
     "api": {

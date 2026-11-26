@@ -54,7 +54,6 @@
     "ACCOUNT_MANAGER"
   ],
   "mcp_compatible": true,
-  "supportsBYOModel": true,
   "hasTeamFeatures": true,
   "noSignupRequired": false,
   "worksOffline": true,

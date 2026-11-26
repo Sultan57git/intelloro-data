@@ -44,7 +44,6 @@
   "support_channels": [
     "GITHUB"
   ],
-  "supportsBYOModel": true,
   "hasDemo": true,
   "demoUrl": "https://localizer.fayhe.com",
   "noSignupRequired": true,

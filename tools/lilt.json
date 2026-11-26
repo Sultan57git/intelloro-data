@@ -23,7 +23,6 @@
   "website_url": "https://lilt.com",
   "documentationUrl": "https://lilt.com/developers",
   "changelogUrl": "https://lilt.com/blog/september-2026-monthly-product-release",
-  "status_page_url": "https://status.lilt.com",
   "githubUrl": "https://github.com/lilt",
   "companyName": "LILT, Inc.",
   "country": "United States",
@@ -52,7 +51,6 @@
     "HELP_CENTER"
   ],
   "mcpServerType": "STREAMABLE_HTTP",
-  "supportsBYOModel": true,
   "hasTeamFeatures": true,
   "noSignupRequired": false,
   "worksOffline": true,

@@ -93,7 +93,6 @@
   ],
   "mcp_compatible": true,
   "functionCallingSupport": true,
-  "supportsBYOModel": true,
   "noSignupRequired": true,
   "worksOffline": true,
   "requiresParentApp": false,

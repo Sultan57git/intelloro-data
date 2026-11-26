@@ -21,7 +21,6 @@
   "website_url": "https://www.askyourdatabase.com",
   "documentationUrl": "https://www.askyourdatabase.com/docs",
   "changelogUrl": "https://www.askyourdatabase.com/docs/v1.1.13",
-  "status_page_url": "https://status.askyourdatabase.com/",
   "companyName": "ChatWithData Inc.",
   "country": "United States",
   "founding_year": 2023,
@@ -55,7 +54,6 @@
     "DOCUMENTATION",
     "DISCORD"
   ],
-  "supportsBYOModel": true,
   "hasTeamFeatures": true,
   "noSignupRequired": false,
   "worksOffline": false,

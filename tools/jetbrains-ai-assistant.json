@@ -10,7 +10,6 @@
   "website_url": "https://www.jetbrains.com/ai-assistant",
   "documentationUrl": "https://www.jetbrains.com/help/ai-assistant/about-ai-assistant.html",
   "changelogUrl": "https://lp.jetbrains.com/ai-assistant-whatsnew/",
-  "status_page_url": "https://status.jetbrains.cloud",
   "companyName": "JetBrains",
   "country": "Netherlands",
   "founding_year": 2000,
@@ -36,7 +35,6 @@
     "SUPPORT_TICKET"
   ],
   "mcp_compatible": true,
-  "supportsBYOModel": true,
   "hasTeamFeatures": true,
   "noSignupRequired": false,
   "worksOffline": true,

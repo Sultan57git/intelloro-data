@@ -59,7 +59,6 @@
     "EMAIL"
   ],
   "mcp_compatible": true,
-  "supportsBYOModel": true,
   "hasTeamFeatures": true,
   "hasDemo": true,
   "demoUrl": "https://brandwell.ai/interview-aimee/",

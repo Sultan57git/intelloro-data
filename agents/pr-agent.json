@@ -47,7 +47,6 @@
     "GITHUB",
     "DOCUMENTATION"
   ],
-  "supportsBYOModel": true,
   "worksOffline": true,
   "requiresParentApp": false,
   "developerAccess": {

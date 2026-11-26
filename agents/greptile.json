@@ -23,7 +23,6 @@
   "website_url": "https://greptile.com",
   "documentationUrl": "https://www.greptile.com/docs/introduction",
   "changelogUrl": "https://www.greptile.com/changelog",
-  "status_page_url": "https://status.greptile.com/",
   "githubUrl": "https://github.com/greptileai",
   "companyName": "Tabnam, Inc.",
   "country": "United States",
@@ -51,7 +50,6 @@
     "SLACK"
   ],
   "mcpServerType": "STREAMABLE_HTTP",
-  "supportsBYOModel": true,
   "hasTeamFeatures": true,
   "noSignupRequired": false,
   "worksOffline": true,

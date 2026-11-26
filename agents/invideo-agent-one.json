@@ -30,7 +30,6 @@
   "productType": "STANDALONE",
   "website_url": "https://www.invideo.io/ai/",
   "documentationUrl": "https://docs.invideo.io/",
-  "status_page_url": "https://status.invideo.io/",
   "companyName": "InVideo",
   "country": "India",
   "founding_year": 2017,
@@ -72,7 +71,6 @@
     "ACCOUNT_MANAGER"
   ],
   "mcpServerType": "STREAMABLE_HTTP",
-  "supportsBYOModel": true,
   "hasTeamFeatures": true,
   "maxTeamMembers": 20,
   "noSignupRequired": false,

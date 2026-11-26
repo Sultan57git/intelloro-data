@@ -23,7 +23,6 @@
   "website_url": "https://www.inworld.ai",
   "documentationUrl": "https://docs.inworld.ai/docs/tts/tts",
   "changelogUrl": "https://inworld.ai/productlog",
-  "status_page_url": "https://status.inworld.ai",
   "githubUrl": "https://github.com/inworld-ai",
   "companyName": "Inworld AI",
   "country": "United States",
@@ -67,7 +66,6 @@
   ],
   "mcpServerType": "STDIO",
   "functionCallingSupport": true,
-  "supportsBYOModel": true,
   "hasTeamFeatures": true,
   "requiresParentApp": false,
   "developerAccess": {

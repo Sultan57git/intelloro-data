@@ -70,7 +70,6 @@
     "GITHUB",
     "HELP_CENTER"
   ],
-  "supportsBYOModel": true,
   "noSignupRequired": true,
   "worksOffline": true,
   "requiresParentApp": false,

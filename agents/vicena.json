@@ -67,7 +67,6 @@
     "EMAIL"
   ],
   "functionCallingSupport": true,
-  "supportsBYOModel": true,
   "hasTeamFeatures": true,
   "hasDemo": true,
   "demoUrl": "https://vicena.ai/agent",

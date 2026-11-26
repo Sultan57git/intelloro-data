@@ -27,7 +27,6 @@
   "website_url": "https://eesel.ai",
   "documentationUrl": "https://docs.eesel.ai/",
   "changelogUrl": "https://www.eesel.ai/changelog",
-  "status_page_url": "https://status.eesel.ai",
   "companyName": "eesel, Inc.",
   "country": "United States",
   "founding_year": 2020,
@@ -76,7 +75,6 @@
     "DOCUMENTATION"
   ],
   "mcpServerType": "STREAMABLE_HTTP",
-  "supportsBYOModel": true,
   "hasTeamFeatures": true,
   "noSignupRequired": true,
   "auditLogs": true,

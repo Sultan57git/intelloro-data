@@ -28,7 +28,6 @@
   "website_url": "https://thoughtly.com",
   "documentationUrl": "https://docs.thoughtly.com/",
   "changelogUrl": "https://docs.thoughtly.com/support/changelog",
-  "status_page_url": "https://status.thoughtly.com",
   "companyName": "Thoughtly, Inc.",
   "country": "United States",
   "founding_year": 2023,
@@ -62,7 +61,6 @@
     "ACCOUNT_MANAGER"
   ],
   "mcpServerType": "STREAMABLE_HTTP",
-  "supportsBYOModel": true,
   "hasTeamFeatures": true,
   "noSignupRequired": false,
   "auditLogs": true,

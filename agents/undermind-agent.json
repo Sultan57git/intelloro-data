@@ -54,7 +54,6 @@
   ],
   "mcpServerType": "STREAMABLE_HTTP",
   "functionCallingSupport": false,
-  "supportsBYOModel": true,
   "hasTeamFeatures": true,
   "noSignupRequired": false,
   "worksOffline": false,

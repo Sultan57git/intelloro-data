@@ -27,7 +27,6 @@
   "agent_type": "COPILOT",
   "website_url": "https://www.deepdesk.com",
   "changelogUrl": "https://trust.deepdesk.com/updates",
-  "status_page_url": "https://trust.deepdesk.com/",
   "companyName": "Deepdesk B.V.",
   "country": "Netherlands",
   "founding_year": 2019,
@@ -52,7 +51,6 @@
     "EMAIL",
     "PHONE"
   ],
-  "supportsBYOModel": true,
   "noSignupRequired": false,
   "worksOffline": false,
   "auditLogs": true,

@@ -21,7 +21,6 @@
   "productType": "STANDALONE",
   "website_url": "https://workable.com",
   "documentationUrl": "https://www.workable.com/developers",
-  "status_page_url": "https://workable.statuspage.io/",
   "companyName": "Workable",
   "country": "United States",
   "founding_year": 2012,
@@ -61,7 +60,6 @@
     "HELP_CENTER"
   ],
   "mcpServerType": "STREAMABLE_HTTP",
-  "supportsBYOModel": true,
   "hasTeamFeatures": true,
   "noSignupRequired": false,
   "auditLogs": true,

@@ -22,7 +22,6 @@
   "agent_type": "WORKFLOW",
   "website_url": "https://nanonets.com",
   "documentationUrl": "https://docs.nanonets.com/docs/nanonets-overview",
-  "status_page_url": "https://status.nanonets.com/",
   "githubUrl": "https://github.com/NanoNets",
   "companyName": "Nano Net Technologies Inc.",
   "country": "United States",
@@ -67,7 +66,6 @@
   "support_channels": [
     "EMAIL"
   ],
-  "supportsBYOModel": true,
   "hasTeamFeatures": true,
   "noSignupRequired": false,
   "worksOffline": true,

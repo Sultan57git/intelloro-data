@@ -23,7 +23,6 @@
   "website_url": "https://mastheads.app",
   "documentationUrl": "https://mastheads.app/docs",
   "changelogUrl": "https://mastheads.app/changelog",
-  "status_page_url": "https://mastheads.app/status",
   "companyName": "Mastheads",
   "country": "India",
   "founding_year": 2026,
@@ -66,7 +65,6 @@
     "PHONE"
   ],
   "mcpServerType": "STREAMABLE_HTTP",
-  "supportsBYOModel": true,
   "hasTeamFeatures": true,
   "maxTeamMembers": 20,
   "hasDemo": true,

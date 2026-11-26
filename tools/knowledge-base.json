@@ -61,7 +61,6 @@
   ],
   "mcp_compatible": true,
   "mcpServerType": "STREAMABLE_HTTP",
-  "supportsBYOModel": true,
   "noSignupRequired": true,
   "worksOffline": true,
   "requiresParentApp": false

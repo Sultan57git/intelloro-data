@@ -67,7 +67,6 @@
     "DOCUMENTATION"
   ],
   "mcp_compatible": true,
-  "supportsBYOModel": true,
   "hasTeamFeatures": true,
   "worksOffline": true,
   "auditLogs": true,

@@ -24,7 +24,6 @@
   "agent_type": "ASSISTANT",
   "website_url": "https://www.userintuition.ai",
   "documentationUrl": "https://docs.userintuition.ai/",
-  "status_page_url": "https://status.userintuition.ai/",
   "companyName": "User Intuition",
   "country": "United States",
   "founding_year": 2024,
@@ -62,7 +61,6 @@
     "SLACK"
   ],
   "mcpServerType": "STREAMABLE_HTTP",
-  "supportsBYOModel": true,
   "hasTeamFeatures": true,
   "hasDemo": true,
   "demoUrl": "https://www.userintuition.ai/demo/",

@@ -27,7 +27,6 @@
   "website_url": "https://platform.claude.com/docs/en/docs/claude-code",
   "documentationUrl": "https://code.claude.com/docs/en/overview",
   "changelogUrl": "https://code.claude.com/docs/en/changelog",
-  "status_page_url": "https://status.anthropic.com",
   "githubUrl": "https://github.com/anthropics/claude-code",
   "githubStars": 151109,
   "companyName": "Anthropic",

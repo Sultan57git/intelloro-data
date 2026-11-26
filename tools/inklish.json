@@ -37,7 +37,6 @@
   "output_types": [
     "Text"
   ],
-  "supportsBYOModel": true,
   "hasDemo": true,
   "demoUrl": "https://fahrezi.fyi/inklish",
   "noSignupRequired": false,

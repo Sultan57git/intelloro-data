@@ -48,7 +48,6 @@
     "GITHUB",
     "EMAIL"
   ],
-  "supportsBYOModel": true,
   "noSignupRequired": true,
   "requiresParentApp": true,
   "parentPlatform": "VSCode",

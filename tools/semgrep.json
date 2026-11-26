@@ -22,7 +22,6 @@
   "website_url": "https://semgrep.dev",
   "documentationUrl": "https://docs.semgrep.dev",
   "changelogUrl": "https://semgrep.dev/products/product-updates",
-  "status_page_url": "https://status.semgrep.dev",
   "githubUrl": "https://github.com/semgrep/semgrep",
   "githubStars": 17110,
   "openSource": true,

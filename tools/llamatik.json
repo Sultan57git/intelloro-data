@@ -91,7 +91,6 @@
   ],
   "mcp_compatible": true,
   "functionCallingSupport": true,
-  "supportsBYOModel": true,
   "hasDemo": true,
   "demoUrl": "https://www.llamatik.com/prompt/",
   "noSignupRequired": true,

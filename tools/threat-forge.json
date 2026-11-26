@@ -46,7 +46,6 @@
     "EMAIL",
     "GITHUB"
   ],
-  "supportsBYOModel": true,
   "hasDemo": true,
   "demoUrl": "https://www.threatforge.dev/app",
   "noSignupRequired": true,

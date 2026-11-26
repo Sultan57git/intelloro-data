@@ -21,7 +21,6 @@
   "productType": "STANDALONE",
   "website_url": "https://smartling.com",
   "documentationUrl": "https://help.smartling.com/hc/en-us",
-  "status_page_url": "https://status.smartling.com/",
   "companyName": "Smartling, Inc.",
   "country": "United States",
   "founding_year": 2009,
@@ -78,7 +77,6 @@
     "HELP_CENTER"
   ],
   "mcpServerType": "STREAMABLE_HTTP",
-  "supportsBYOModel": true,
   "hasTeamFeatures": true,
   "auditLogs": true,
   "requiresParentApp": false,

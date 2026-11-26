@@ -64,7 +64,6 @@
     "EMAIL",
     "DISCORD"
   ],
-  "supportsBYOModel": true,
   "worksOffline": true,
   "requiresParentApp": false
 }

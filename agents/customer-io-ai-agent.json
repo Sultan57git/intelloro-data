@@ -23,7 +23,6 @@
   "website_url": "https://customer.io",
   "documentationUrl": "https://docs.customer.io",
   "changelogUrl": "https://docs.customer.io/release-notes/",
-  "status_page_url": "https://status.customerio.com",
   "companyName": "Customer.io",
   "country": "United States",
   "founding_year": 2012,
@@ -56,7 +55,6 @@
     "DOCUMENTATION"
   ],
   "mcpServerType": "STREAMABLE_HTTP",
-  "supportsBYOModel": true,
   "hasTeamFeatures": true,
   "hasDemo": true,
   "demoUrl": "https://customer.io/demo",

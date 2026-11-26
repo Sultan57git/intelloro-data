@@ -38,7 +38,6 @@
   "support_channels": [
     "EMAIL"
   ],
-  "supportsBYOModel": true,
   "requiresParentApp": false,
   "authCapabilities": {
     "oauth": {

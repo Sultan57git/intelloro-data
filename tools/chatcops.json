@@ -48,7 +48,6 @@
     "DOCUMENTATION"
   ],
   "functionCallingSupport": true,
-  "supportsBYOModel": true,
   "hasDemo": true,
   "demoUrl": "https://chat.codercops.com/",
   "noSignupRequired": true,

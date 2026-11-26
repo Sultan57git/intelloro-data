@@ -55,7 +55,6 @@
     "HELP_CENTER",
     "DOCUMENTATION"
   ],
-  "supportsBYOModel": true,
   "hasDemo": true,
   "demoUrl": "https://www.animator.dev/examples/whiteboard-product-demo",
   "noSignupRequired": true,

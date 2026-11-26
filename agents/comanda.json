@@ -73,7 +73,6 @@
   ],
   "mcpServerType": "STDIO",
   "functionCallingSupport": true,
-  "supportsBYOModel": true,
   "worksOffline": true,
   "requiresParentApp": false,
   "developerAccess": {

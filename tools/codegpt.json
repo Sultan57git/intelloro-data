@@ -26,7 +26,6 @@
   "productType": "STANDALONE",
   "website_url": "https://codegpt.co",
   "documentationUrl": "https://docs.codegpt.co/docs/intro",
-  "status_page_url": "https://status.codegpt.co",
   "companyName": "CodeGPT LLC",
   "country": "United States",
   "founding_year": 2023,
@@ -52,7 +51,6 @@
     "EMAIL"
   ],
   "mcp_compatible": true,
-  "supportsBYOModel": true,
   "hasTeamFeatures": true,
   "noSignupRequired": true,
   "worksOffline": true,

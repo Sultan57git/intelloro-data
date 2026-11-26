@@ -86,7 +86,6 @@
     "DOCUMENTATION"
   ],
   "functionCallingSupport": true,
-  "supportsBYOModel": true,
   "hasDemo": true,
   "demoUrl": "https://demo.millis.ai",
   "noSignupRequired": true,

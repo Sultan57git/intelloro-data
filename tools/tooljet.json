@@ -27,7 +27,6 @@
   "website_url": "https://tooljet.com",
   "documentationUrl": "https://docs.tooljet.com/",
   "changelogUrl": "https://app.tooljet.ai/applications/release-notes",
-  "status_page_url": "https://status.tooljet.com/",
   "githubUrl": "https://github.com/ToolJet/ToolJet",
   "githubStars": 41055,
   "openSource": true,
@@ -64,7 +63,6 @@
     "CHAT"
   ],
   "mcpServerType": "STDIO",
-  "supportsBYOModel": true,
   "hasTeamFeatures": true,
   "noSignupRequired": false,
   "worksOffline": true,

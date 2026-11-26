@@ -56,7 +56,6 @@
     "EMAIL",
     "SUPPORT_TICKET"
   ],
-  "supportsBYOModel": true,
   "hasTeamFeatures": true,
   "maxTeamMembers": 100,
   "hasDemo": true,

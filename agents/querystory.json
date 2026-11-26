@@ -18,7 +18,6 @@
   "productType": "STANDALONE",
   "agent_type": "AUTONOMOUS",
   "website_url": "https://querystory.ai",
-  "status_page_url": "https://status.querystory.ai/",
   "companyName": "QueryStory, Inc.",
   "country": "United States",
   "founding_year": 2025,
@@ -44,7 +43,6 @@
   "support_channels": [
     "EMAIL"
   ],
-  "supportsBYOModel": true,
   "hasTeamFeatures": true,
   "noSignupRequired": false,
   "auditLogs": true,

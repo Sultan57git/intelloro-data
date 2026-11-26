@@ -10,7 +10,6 @@
   "website_url": "https://www.cursor.com",
   "documentationUrl": "https://cursor.com/docs",
   "changelogUrl": "https://cursor.com/changelog",
-  "status_page_url": "https://status.cursor.com/",
   "companyName": "Anysphere, Inc.",
   "country": "United States",
   "founding_year": 2022,
@@ -41,7 +40,6 @@
     "COMMUNITY_FORUM"
   ],
   "mcp_compatible": true,
-  "supportsBYOModel": true,
   "hasTeamFeatures": true,
   "auditLogs": true,
   "requiresParentApp": false,

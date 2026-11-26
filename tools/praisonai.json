@@ -82,7 +82,6 @@
   "mcp_compatible": true,
   "mcpServerType": "STDIO",
   "functionCallingSupport": true,
-  "supportsBYOModel": true,
   "hasTeamFeatures": true,
   "hasDemo": true,
   "demoUrl": "https://praison.ai/docs/playground",

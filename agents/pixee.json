@@ -62,7 +62,6 @@
     "SUPPORT_TICKET",
     "HELP_CENTER"
   ],
-  "supportsBYOModel": true,
   "hasTeamFeatures": true,
   "noSignupRequired": false,
   "worksOffline": false,

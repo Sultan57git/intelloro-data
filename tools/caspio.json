@@ -27,7 +27,6 @@
   "website_url": "https://www.caspio.com",
   "documentationUrl": "https://howto.caspio.com/",
   "changelogUrl": "https://howto.caspio.com/release-notes/",
-  "status_page_url": "https://status.caspio.com/",
   "companyName": "Caspio, Inc.",
   "country": "United States",
   "founding_year": 2000,
@@ -60,7 +59,6 @@
     "HELP_CENTER"
   ],
   "mcpServerType": "STREAMABLE_HTTP",
-  "supportsBYOModel": true,
   "hasTeamFeatures": true,
   "worksOffline": false,
   "auditLogs": true,

@@ -29,7 +29,6 @@
   "website_url": "https://www.liveperson.com/products/ai-agents/",
   "documentationUrl": "https://developers.liveperson.com/",
   "changelogUrl": "https://developers.liveperson.com/headless-sdk-changelog.html",
-  "status_page_url": "https://status.liveperson.com/",
   "companyName": "LivePerson",
   "country": "United States",
   "founding_year": 1995,
@@ -61,7 +60,6 @@
     "KNOWLEDGE_BASE",
     "DOCUMENTATION"
   ],
-  "supportsBYOModel": true,
   "hasTeamFeatures": true,
   "noSignupRequired": false,
   "auditLogs": true,

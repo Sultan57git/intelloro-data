@@ -61,7 +61,6 @@
   "support_channels": [
     "EMAIL"
   ],
-  "supportsBYOModel": true,
   "noSignupRequired": false,
   "worksOffline": false,
   "auditLogs": true,

@@ -21,7 +21,6 @@
   "agent_type": "AUTONOMOUS",
   "website_url": "https://aws.amazon.com/bedrock/agents",
   "documentationUrl": "https://docs.aws.amazon.com/bedrock/latest/userguide/agents.html",
-  "status_page_url": "https://status.aws.amazon.com/",
   "license": [
     "MIT-0"
   ],
