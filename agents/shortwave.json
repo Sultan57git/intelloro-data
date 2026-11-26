@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "shortwave",
+  "name": "Shortwave",
+  "url": "https://intelloro.com/agents/shortwave",
+  "tagline": "Automate your email with AI",
+  "category_id": "assistant",
+  "taskCategories": [
+    "email-communication",
+    "productivity",
+    "automation-agents",
+    "customer-support"
+  ],
+  "capabilities": [
+    "automation",
+    "writing",
+    "summarization",
+    "search",
+    "browsing",
+    "memory",
+    "file-upload",
+    "data-analysis",
+    "scheduling"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "ASSISTANT",
+  "website_url": "https://www.shortwave.com",
+  "documentationUrl": "https://www.shortwave.com/docs/guides/method/",
+  "changelogUrl": "https://www.shortwave.com/changelog/",
+  "githubUrl": "https://github.com/shortwave/watchable",
+  "companyName": "Shortwave Communications, Inc.",
+  "country": "United States",
+  "founding_year": 2020,
+  "launch_date": "2022-01-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "DESKTOP",
+    "MOBILE"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "PDF",
+    "Code"
+  ],
+  "output_types": [
+    "Text",
+    "Code"
+  ],
+  "data_export_formats": [
+    "EML"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL"
+  ],
+  "mcp_compatible": true,
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "auditLogs": true,
+  "requiresParentApp": true,
+  "parentPlatform": "GoogleWorkspace",
+  "app_store_url": "https://apps.apple.com/us/app/shortwave-email/id1559784681",
+  "play_store_url": "https://play.google.com/store/apps/details?id=com.shortwave.android",
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google"
+      ]
+    }
+  }
+}

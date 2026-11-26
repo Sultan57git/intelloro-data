@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "featurebase",
+  "name": "Featurebase",
+  "url": "https://intelloro.com/agents/featurebase",
+  "tagline": "Modern customer support & feedback platform",
+  "category_id": "customer-support",
+  "taskCategories": [
+    "customer-support",
+    "project-management",
+    "search-discovery",
+    "automation-agents",
+    "data-analytics"
+  ],
+  "capabilities": [
+    "chat",
+    "data-analysis",
+    "automation",
+    "rag",
+    "writing",
+    "search",
+    "summarization",
+    "extraction"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "ASSISTANT",
+  "website_url": "https://www.featurebase.app",
+  "documentationUrl": "https://help.featurebase.app/api-reference",
+  "changelogUrl": "https://feedback.featurebase.app/changelog",
+  "status_page_url": "https://status.featurebase.app/",
+  "companyName": "CORDNET OÜ",
+  "country": "Estonia",
+  "founding_year": 2022,
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "MOBILE",
+    "API",
+    "SLACK",
+    "DISCORD"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "URL",
+    "API"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "data_export_formats": [
+    "CSV"
+  ],
+  "support_channels": [
+    "EMAIL",
+    "CHAT",
+    "SUPPORT_TICKET",
+    "HELP_CENTER",
+    "KNOWLEDGE_BASE",
+    "DOCUMENTATION"
+  ],
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://www.featurebase.app/demo",
+  "noSignupRequired": true,
+  "requiresParentApp": false,
+  "app_store_url": "https://apps.apple.com/us/app/featurebase-mobile/id6749693286",
+  "play_store_url": "https://play.google.com/store/apps/details?id=app.featurebase.mobile",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "docsUrl": "https://help.featurebase.app/api-reference"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "JavaScript"
+      ],
+      "name": "featurebase-js",
+      "url": "https://www.npmjs.com/package/featurebase-js"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta",
+        "Microsoft Entra ID",
+        "Google Workspace",
+        "OneLogin",
+        "Ping Identity",
+        "JumpCloud",
+        "Auth0",
+        "Duo",
+        "Keycloak",
+        "Salesforce"
+      ],
+      "protocol": "SAML",
+      "scim": true
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "GitHub",
+        "Discord"
+      ]
+    }
+  }
+}

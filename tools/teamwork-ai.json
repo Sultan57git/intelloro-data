@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "teamwork-ai",
+  "name": "Teamwork AI",
+  "url": "https://intelloro.com/tools/teamwork-ai",
+  "tagline": "AI-Powered PSA Software Built for Profitability",
+  "category_id": "project-management",
+  "taskCategories": [
+    "project-management",
+    "data-analytics",
+    "finance-accounting",
+    "automation-agents"
+  ],
+  "capabilities": [
+    "chat",
+    "summarization",
+    "automation",
+    "agent",
+    "data-analysis",
+    "forecasting",
+    "extraction"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://teamwork.com",
+  "documentationUrl": "https://developer.teamwork.com/",
+  "status_page_url": "https://status.teamwork.com/",
+  "companyName": "Teamwork.com",
+  "country": "Ireland",
+  "founding_year": 2007,
+  "launch_date": "2007-01-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "MOBILE",
+    "DESKTOP",
+    "API"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "URL",
+    "Document"
+  ],
+  "output_types": [
+    "Text",
+    "Document",
+    "Spreadsheet"
+  ],
+  "support_channels": [
+    "EMAIL",
+    "SUPPORT_TICKET",
+    "SUPPORT_PORTAL"
+  ],
+  "mcpServerType": "STREAMABLE_HTTP",
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://www.teamwork.com/product-tour/",
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "app_store_url": "https://apps.apple.com/us/app/teamwork/id1478913344",
+  "play_store_url": "https://play.google.com/store/apps/details?id=com.teamwork.mobile.projects",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://apidocs.teamwork.com/docs/teamwork"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta",
+        "Google Workspace",
+        "Microsoft Entra ID",
+        "Duo",
+        "OneLogin"
+      ],
+      "protocol": "SAML"
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google"
+      ]
+    }
+  }
+}

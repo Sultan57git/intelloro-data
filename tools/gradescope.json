@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "gradescope",
+  "name": "Gradescope",
+  "url": "https://intelloro.com/tools/gradescope",
+  "tagline": "Deliver and Grade Your Assessments Anywhere",
+  "category_id": "education",
+  "taskCategories": [
+    "education-learning",
+    "data-analytics",
+    "code-assistant"
+  ],
+  "capabilities": [
+    "data-analysis",
+    "automation"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://gradescope.com",
+  "documentationUrl": "https://guides.gradescope.com/hc/en-us",
+  "status_page_url": "https://gradescope.statuspage.io",
+  "companyName": "Turnitin, LLC",
+  "country": "United States",
+  "founding_year": 2014,
+  "launch_date": "2014-01-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "MOBILE"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "German",
+    "Spanish",
+    "French",
+    "Portuguese",
+    "Turkish"
+  ],
+  "input_types": [
+    "PDF",
+    "Image",
+    "Code"
+  ],
+  "output_types": [
+    "Text",
+    "PDF",
+    "CSV"
+  ],
+  "data_export_formats": [
+    "CSV"
+  ],
+  "support_channels": [
+    "HELP_CENTER"
+  ],
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "app_store_url": "https://apps.apple.com/us/app/gradescope/id1563280912",
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Microsoft Entra ID"
+      ],
+      "protocol": "SAML"
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google"
+      ]
+    }
+  }
+}

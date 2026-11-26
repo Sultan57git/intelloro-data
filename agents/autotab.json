@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "autotab",
+  "name": "Autotab",
+  "url": "https://intelloro.com/agents/autotab",
+  "tagline": "Get work done well",
+  "category_id": "browser-agents",
+  "taskCategories": [
+    "automation-agents"
+  ],
+  "capabilities": [
+    "automation",
+    "data-analysis",
+    "extraction",
+    "browsing",
+    "memory",
+    "file-upload"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "AUTONOMOUS",
+  "website_url": "https://autotab.com",
+  "documentationUrl": "https://docs.autotab.com/introduction",
+  "companyName": "Planetary Computers Inc.",
+  "country": "United States",
+  "founding_year": 2023,
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB",
+    "DESKTOP",
+    "API"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Video",
+    "Document",
+    "Spreadsheet",
+    "URL"
+  ],
+  "output_types": [
+    "Text",
+    "Document",
+    "Spreadsheet"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "EMAIL"
+  ],
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://docs.autotab.com/api-reference/quickstart"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "TypeScript",
+        "Python"
+      ],
+      "name": "autotab",
+      "url": "https://www.npmjs.com/package/autotab"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta"
+      ]
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google"
+      ]
+    }
+  }
+}

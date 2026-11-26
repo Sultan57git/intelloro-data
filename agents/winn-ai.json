@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "winn-ai",
+  "name": "Winn.ai",
+  "url": "https://intelloro.com/agents/winn-ai",
+  "tagline": "Real-time AI guidance that knows your deal better than anyone in the room, on every sales call.",
+  "category_id": "sales",
+  "taskCategories": [
+    "sales-crm",
+    "automation-agents",
+    "productivity",
+    "data-analytics"
+  ],
+  "capabilities": [
+    "automation",
+    "data-analysis",
+    "writing",
+    "summarization",
+    "search"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://winn.ai/",
+  "companyName": "Winn.ai Ltd.",
+  "country": "Israel",
+  "founding_year": 2022,
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Video",
+    "Audio",
+    "API"
+  ],
+  "output_types": [
+    "Text",
+    "JSON"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "ACCOUNT_MANAGER"
+  ],
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "worksOffline": false,
+  "developerAccess": {
+    "api": {
+      "access": "ENTERPRISE"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta"
+      ],
+      "protocol": "SAML",
+      "scim": true
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "Microsoft"
+      ]
+    }
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "mistermorph",
+  "name": "mistermorph",
+  "url": "https://intelloro.com/agents/mistermorph",
+  "tagline": "Reusable / Secure / Adorable AI Agent",
+  "category_id": "autonomous",
+  "taskCategories": [
+    "automation-agents",
+    "code-assistant"
+  ],
+  "capabilities": [
+    "automation",
+    "code",
+    "search",
+    "data-analysis"
+  ],
+  "productType": "FRAMEWORK",
+  "website_url": "https://mistermorph.com",
+  "documentationUrl": "https://docs.mistermorph.com/",
+  "changelogUrl": "https://mistermorph.com/releases/",
+  "githubUrl": "https://github.com/quailyquaily/mistermorph",
+  "githubStars": 81,
+  "openSource": true,
+  "license": [
+    "Apache-2.0"
+  ],
+  "companyName": "ARCH Inc.",
+  "country": "Japan",
+  "founding_year": 2023,
+  "pricing_type": "OPEN_SOURCE",
+  "platforms": [
+    "CLI",
+    "DESKTOP"
+  ],
+  "deployment_type": "SELF_HOSTED",
+  "languages_supported": [
+    "English",
+    "Japanese",
+    "Chinese"
+  ],
+  "input_types": [
+    "Text",
+    "Code",
+    "URL"
+  ],
+  "output_types": [
+    "Text",
+    "Code",
+    "API"
+  ],
+  "support_channels": [
+    "GITHUB"
+  ],
+  "mcp_compatible": true,
+  "supportsBYOModel": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://github.com/quailyquaily/mistermorph/blob/master/docs/runtime-api.md"
+    },
+    "sdk": {
+      "available": false
+    }
+  }
+}

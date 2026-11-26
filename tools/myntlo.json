@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "myntlo",
+  "name": "myntlo",
+  "url": "https://intelloro.com/tools/myntlo",
+  "tagline": "Turning meetings into momentum",
+  "category_id": "meeting-assistants",
+  "taskCategories": [
+    "productivity",
+    "text-processing",
+    "voice-speech"
+  ],
+  "capabilities": [
+    "summarization",
+    "speech-to-text",
+    "extraction",
+    "data-analysis",
+    "writing"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://myntlo.com/",
+  "githubUrl": "https://github.com/Myntlo",
+  "companyName": "Myntlo",
+  "country": "United States",
+  "founding_year": 2026,
+  "launch_date": "2026-01-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Audio",
+    "Video"
+  ],
+  "output_types": [
+    "Text",
+    "JSON"
+  ],
+  "data_export_formats": [
+    "JSON",
+    "ZIP"
+  ],
+  "maxFileUploadSize": "500 MB",
+  "support_channels": [
+    "EMAIL"
+  ],
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "worksOffline": false,
+  "auditLogs": true,
+  "requiresParentApp": false
+}

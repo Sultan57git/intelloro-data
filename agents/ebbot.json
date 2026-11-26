@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "ebbot",
+  "name": "Ebbot",
+  "url": "https://intelloro.com/agents/ebbot",
+  "tagline": "Agentic AI for customer service automation",
+  "category_id": "customer-support",
+  "taskCategories": [
+    "customer-support",
+    "ai-chatbot",
+    "email-communication",
+    "automation-agents"
+  ],
+  "capabilities": [
+    "chat",
+    "automation",
+    "data-analysis",
+    "extraction",
+    "search",
+    "rag"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "ASSISTANT",
+  "website_url": "https://www.ebbot.com",
+  "changelogUrl": "https://www.ebbot.com/resources/blog",
+  "status_page_url": "https://status.ebbot.ai/",
+  "companyName": "Hello Ebbot AB",
+  "country": "Sweden",
+  "founding_year": 2018,
+  "launch_date": "2018-01-01",
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "Swedish",
+    "Dutch"
+  ],
+  "input_types": [
+    "Text"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "support_channels": [
+    "EMAIL",
+    "SUPPORT_TICKET",
+    "HELP_CENTER",
+    "KNOWLEDGE_BASE",
+    "DOCUMENTATION"
+  ],
+  "mcp_compatible": true,
+  "functionCallingSupport": true,
+  "hasTeamFeatures": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "ENTERPRISE",
+      "docsUrl": "https://docs.ebbot.ai/ebbot-docs/developer-resources/api-and-technical-references"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "Python"
+      ],
+      "name": "Ebbot Integrations SDK",
+      "url": "https://docs.ebbot.ai/ebbot-docs/developer-resources/ebbot-automations/integrations-sdk"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta",
+        "Auth0",
+        "Microsoft Entra ID",
+        "Google Workspace"
+      ],
+      "protocol": "SAML"
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "Microsoft"
+      ]
+    }
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "willdesk",
+  "name": "Willdesk",
+  "url": "https://intelloro.com/agents/willdesk",
+  "tagline": "All-in-one customer service tool for Ecommerce",
+  "category_id": "customer-support",
+  "taskCategories": [
+    "customer-support",
+    "ai-chatbot",
+    "automation-agents"
+  ],
+  "capabilities": [
+    "automation",
+    "chat",
+    "data-analysis",
+    "search",
+    "writing"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "ASSISTANT",
+  "website_url": "https://www.willdesk.com",
+  "documentationUrl": "https://faq.willdesk.com/",
+  "status_page_url": "https://statuspage.incident.io/willdesk",
+  "companyName": "Willdesk",
+  "country": "China",
+  "founding_year": 2014,
+  "launch_date": "2022-01-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "MOBILE"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "Chinese",
+    "French",
+    "German",
+    "Portuguese",
+    "Italian",
+    "Spanish",
+    "Japanese",
+    "Polish",
+    "Danish",
+    "Norwegian",
+    "Dutch",
+    "Turkish",
+    "Finnish",
+    "Korean",
+    "Swedish",
+    "Czech",
+    "Thai"
+  ],
+  "input_types": [
+    "Text"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "support_channels": [
+    "CHAT",
+    "EMAIL"
+  ],
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "app_store_url": "https://apps.apple.com/us/app/willdesk-live-chat-helpdesk/id6443578268",
+  "play_store_url": "https://play.google.com/store/apps/details?id=io.willdesk.app"
+}

@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "skillward",
+  "name": "SkillWard",
+  "url": "https://intelloro.com/tools/skillward",
+  "tagline": "Unified Skill & MCP Security Scanner",
+  "category_id": "cybersecurity",
+  "taskCategories": [
+    "cybersecurity",
+    "code-assistant"
+  ],
+  "capabilities": [
+    "code-review"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://skillward.fangcunleap.com/",
+  "documentationUrl": "https://skillward.fangcunleap.com/docs",
+  "changelogUrl": "https://github.com/Fangcun-AI/SkillWard/blob/main/README.md#changelog",
+  "githubUrl": "https://github.com/Fangcun-AI/SkillWard",
+  "githubStars": 146,
+  "openSource": true,
+  "license": [
+    "Apache-2.0"
+  ],
+  "companyName": "Fangcun AI",
+  "country": "China",
+  "pricing_type": "OPEN_SOURCE",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "Chinese",
+    "English"
+  ],
+  "input_types": [
+    "Code"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "responseTime": "SLOW",
+  "hasDemo": true,
+  "demoUrl": "https://skillward.fangcunleap.com/",
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://skillward.fangcunleap.com/docs"
+    }
+  }
+}

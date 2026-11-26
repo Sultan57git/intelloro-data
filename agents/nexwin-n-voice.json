@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "nexwin-n-voice",
+  "name": "Nexwin AI Receptionist",
+  "url": "https://intelloro.com/agents/nexwin-n-voice",
+  "tagline": "AI Phone Receptionist for Australian Businesses",
+  "category_id": "voice-agents",
+  "taskCategories": [
+    "voice-agents",
+    "customer-support",
+    "automation-agents",
+    "ai-chatbot",
+    "personal-assistant"
+  ],
+  "capabilities": [
+    "chat",
+    "voice",
+    "memory",
+    "automation",
+    "scheduling",
+    "summarization",
+    "extraction",
+    "data-analysis"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "ASSISTANT",
+  "website_url": "https://nexwin.com.au",
+  "documentationUrl": "https://nexwin.com.au/help/",
+  "companyName": "Nexwin Technologies",
+  "country": "Australia",
+  "founding_year": 2022,
+  "launch_date": "2022-01-01",
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB",
+    "MOBILE"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Audio",
+    "URL",
+    "Document"
+  ],
+  "output_types": [
+    "Text",
+    "Audio"
+  ],
+  "data_export_formats": [
+    "CSV"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "HELP_CENTER",
+    "EMAIL",
+    "PHONE"
+  ],
+  "mcpServerType": "STREAMABLE_HTTP",
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://nexwin.com.au/ai-phone-receptionist-australia.html",
+  "noSignupRequired": true,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "app_store_url": "https://apps.apple.com/au/app/nexwin-ai/id6770190968",
+  "play_store_url": "https://play.google.com/store/apps/details?id=com.nexwin.aireceptionist",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC"
+    }
+  },
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "Apple"
+      ]
+    }
+  }
+}

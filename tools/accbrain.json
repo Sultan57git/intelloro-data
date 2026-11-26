@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "accbrain",
+  "name": "AccBrain",
+  "url": "https://intelloro.com/tools/accbrain",
+  "tagline": "AI accounting app & bill scanning for Tally books",
+  "category_id": "finance",
+  "taskCategories": [
+    "finance-accounting",
+    "data-analytics"
+  ],
+  "capabilities": [
+    "chat",
+    "writing",
+    "data-analysis",
+    "ocr",
+    "extraction"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://accbrain.com/",
+  "documentationUrl": "https://accbrain.com/get-started",
+  "companyName": "Beth Technologies",
+  "country": "India",
+  "launch_date": "2026-01-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "DESKTOP",
+    "MOBILE"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English",
+    "Hindi",
+    "Bangla",
+    "Spanish",
+    "Portuguese",
+    "Arabic",
+    "Urdu",
+    "Indonesian"
+  ],
+  "input_types": [
+    "Text",
+    "Image"
+  ],
+  "output_types": [
+    "Text",
+    "PDF",
+    "Spreadsheet"
+  ],
+  "data_export_formats": [
+    "PDF",
+    "XLSX"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL",
+    "PHONE"
+  ],
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "worksOffline": true,
+  "requiresParentApp": true,
+  "app_store_url": "https://apps.apple.com/app/id6800624807",
+  "play_store_url": "https://play.google.com/store/apps/details?id=com.beth.accbrain",
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google"
+      ]
+    }
+  }
+}

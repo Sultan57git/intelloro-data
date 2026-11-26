@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "subvela",
+  "name": "subvela",
+  "url": "https://intelloro.com/tools/subvela",
+  "tagline": "Generate, translate, style, and export subtitles locally with AI on Windows.",
+  "category_id": "video-editing",
+  "taskCategories": [
+    "video-editing",
+    "voice-speech",
+    "text-processing"
+  ],
+  "capabilities": [
+    "speech-to-text",
+    "translation",
+    "video-edit"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://www.subvela.app/",
+  "githubUrl": "https://github.com/zeta-loop/subvela",
+  "githubStars": 11,
+  "openSource": true,
+  "license": [
+    "MIT"
+  ],
+  "companyName": "SubVela",
+  "country": "Global",
+  "launch_date": "2026-03-12",
+  "pricing_type": "OPEN_SOURCE",
+  "deployment_type": "SELF_HOSTED",
+  "input_types": [
+    "Video"
+  ],
+  "output_types": [
+    "Text",
+    "Video"
+  ],
+  "data_export_formats": [
+    "SRT",
+    "ASS"
+  ],
+  "runtimeType": [
+    "cpu"
+  ],
+  "support_channels": [
+    "GITHUB"
+  ],
+  "hasDemo": true,
+  "demoUrl": "https://www.subvela.app/#",
+  "worksOffline": true,
+  "requiresParentApp": false
+}

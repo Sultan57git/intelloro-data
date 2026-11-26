@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "deep-dream-generator",
+  "name": "Deep Dream Generator",
+  "url": "https://intelloro.com/tools/deep-dream-generator",
+  "tagline": "Create Stunning AI Art in Seconds",
+  "category_id": "image-generation",
+  "taskCategories": [
+    "image-generation",
+    "video-generation",
+    "music-audio",
+    "image-editing"
+  ],
+  "capabilities": [
+    "image-gen",
+    "video-gen",
+    "music-gen",
+    "image-edit",
+    "chat",
+    "ocr"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://deepdreamgenerator.com",
+  "documentationUrl": "https://deepdreamgenerator.com/support",
+  "changelogUrl": "https://deepdreamgenerator.com/updates",
+  "companyName": "Aifnet Ltd.",
+  "country": "Bulgaria",
+  "founding_year": 2015,
+  "launch_date": "2015-01-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Image",
+    "Video",
+    "Audio"
+  ],
+  "output_types": [
+    "Image",
+    "Video",
+    "Audio",
+    "Text"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "EMAIL",
+    "DISCORD"
+  ],
+  "hasDemo": true,
+  "demoUrl": "https://deepdreamgenerator.com/generate",
+  "noSignupRequired": true,
+  "requiresParentApp": false,
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google"
+      ]
+    }
+  }
+}

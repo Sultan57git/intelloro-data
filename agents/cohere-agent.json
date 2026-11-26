@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "cohere-agent",
+  "name": "North",
+  "url": "https://intelloro.com/agents/cohere-agent",
+  "tagline": "Own your AI — enterprise AI platform (North & Command)",
+  "category_id": "orchestration-agents",
+  "taskCategories": [
+    "multi-agent-systems",
+    "automation-agents",
+    "data-analytics",
+    "productivity",
+    "search-discovery"
+  ],
+  "capabilities": [
+    "automation",
+    "data-analysis",
+    "agent"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "AUTONOMOUS",
+  "website_url": "https://cohere.com/north",
+  "documentationUrl": "https://docs.cohere.com",
+  "changelogUrl": "https://cohere.com/blog",
+  "status_page_url": "https://status.cohere.com",
+  "companyName": "Cohere Inc.",
+  "country": "Canada",
+  "founding_year": 2019,
+  "launch_date": "2025-08-06",
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English",
+    "Japanese",
+    "Korean",
+    "French",
+    "German"
+  ],
+  "input_types": [
+    "Text",
+    "PDF",
+    "Spreadsheet",
+    "Document"
+  ],
+  "output_types": [
+    "Text",
+    "Document",
+    "Spreadsheet"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "EMAIL",
+    "DISCORD",
+    "DOCUMENTATION"
+  ],
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://cohere.com/north-demo",
+  "noSignupRequired": false,
+  "worksOffline": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "sdk": {
+      "available": false
+    }
+  }
+}

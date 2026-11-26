@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "mailchimp-ai",
+  "name": "Mailchimp",
+  "url": "https://intelloro.com/tools/mailchimp-ai",
+  "tagline": "Email & SMS Marketing Platform",
+  "category_id": "marketing",
+  "taskCategories": [
+    "email-communication",
+    "marketing-general",
+    "general-writing",
+    "social-media",
+    "sales-crm"
+  ],
+  "capabilities": [
+    "writing",
+    "summarization",
+    "automation",
+    "data-analysis",
+    "prompt-opt",
+    "seo-opt"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://mailchimp.com",
+  "documentationUrl": "https://mailchimp.com/developer/marketing/api/",
+  "changelogUrl": "https://mailchimp.com/whats-new/",
+  "status_page_url": "https://status.mailchimp.com/",
+  "companyName": "Intuit Mailchimp",
+  "country": "United States",
+  "founding_year": 2001,
+  "launch_date": "2001-01-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "MOBILE",
+    "API",
+    "CLI"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "Spanish",
+    "French",
+    "Portuguese",
+    "German",
+    "Italian"
+  ],
+  "input_types": [
+    "Text",
+    "Image",
+    "URL",
+    "CSV"
+  ],
+  "output_types": [
+    "Text",
+    "Image",
+    "URL",
+    "Document",
+    "Spreadsheet",
+    "API"
+  ],
+  "data_export_formats": [
+    "CSV"
+  ],
+  "support_channels": [
+    "HELP_CENTER",
+    "EMAIL",
+    "CHAT",
+    "PHONE",
+    "ACCOUNT_MANAGER"
+  ],
+  "mcpServerType": "STREAMABLE_HTTP",
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://mailchimp.com/#27z6xqlHUtc0UOnHUOieNR",
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "app_store_url": "https://apps.apple.com/us/app/mailchimp-email-marketing/id366794783",
+  "play_store_url": "https://play.google.com/store/apps/details?id=com.mailchimp.mailchimp",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://mailchimp.com/developer/marketing/api/"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "TypeScript",
+        "Python",
+        "Go",
+        "Java",
+        "C#",
+        "PHP",
+        "Ruby",
+        "Swift",
+        "Rust"
+      ],
+      "name": "Mailchimp Marketing API client libraries",
+      "url": "https://mailchimp.com/developer/tools/"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Microsoft Entra ID",
+        "Okta"
+      ],
+      "protocol": "OIDC"
+    }
+  }
+}

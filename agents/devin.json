@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "devin",
+  "name": "Devin",
+  "url": "https://intelloro.com/agents/devin",
+  "tagline": "The AI software engineer",
+  "category_id": "coding",
+  "taskCategories": [
+    "code-assistant",
+    "developer-platform",
+    "automation-agents"
+  ],
+  "capabilities": [
+    "code",
+    "code-review",
+    "automation",
+    "search",
+    "browsing",
+    "memory",
+    "data-analysis"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "AUTONOMOUS",
+  "website_url": "https://devin.ai",
+  "documentationUrl": "https://docs.devin.ai/",
+  "changelogUrl": "https://docs.devin.ai/release-notes/overview",
+  "status_page_url": "https://www.devinstatus.com/",
+  "companyName": "Cognition Labs",
+  "country": "United States",
+  "founding_year": 2024,
+  "launch_date": "2024-03-01",
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB",
+    "SLACK",
+    "CLI",
+    "API"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Code",
+    "Text",
+    "URL",
+    "API"
+  ],
+  "output_types": [
+    "Code",
+    "Text",
+    "API"
+  ],
+  "maxFileUploadSize": "75MB",
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "DOCUMENTATION",
+    "SLACK",
+    "ACCOUNT_MANAGER"
+  ],
+  "mcp_compatible": true,
+  "mcpServerType": "STREAMABLE_HTTP",
+  "hasTeamFeatures": true,
+  "maxTeamMembers": 200,
+  "noSignupRequired": false,
+  "worksOffline": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://docs.devin.ai/api-reference/overview"
+    },
+    "sdk": {
+      "available": false
+    },
+    "webhook": {
+      "enabled": false
+    },
+    "sandbox": {
+      "access": "NONE"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta",
+        "Microsoft Entra ID"
+      ],
+      "protocol": "SAML",
+      "scim": true
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "GitHub",
+        "Google"
+      ]
+    }
+  }
+}

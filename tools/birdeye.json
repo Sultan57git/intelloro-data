@@ -1,0 +1,101 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "birdeye",
+  "name": "Birdeye",
+  "url": "https://intelloro.com/tools/birdeye",
+  "tagline": "AI Coworkers for Multi-location Brands",
+  "category_id": "marketing",
+  "taskCategories": [
+    "marketing-general",
+    "customer-support",
+    "social-media",
+    "chatbot-builder",
+    "data-analytics"
+  ],
+  "capabilities": [
+    "search",
+    "writing",
+    "summarization",
+    "chat",
+    "data-analysis",
+    "automation",
+    "agent",
+    "file-upload"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://birdeye.com",
+  "documentationUrl": "https://docs.birdeye.com/mcp/introduction",
+  "changelogUrl": "https://birdeye.com/updates/",
+  "status_page_url": "https://status.birdeye.com",
+  "companyName": "Birdeye Inc",
+  "country": "United States",
+  "founding_year": 2012,
+  "launch_date": "2012-01-01",
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB",
+    "MOBILE",
+    "API",
+    "BROWSER_EXTENSION"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "URL",
+    "Image",
+    "Audio"
+  ],
+  "output_types": [
+    "Text",
+    "Image",
+    "URL",
+    "Audio",
+    "Video",
+    "Document",
+    "JSON"
+  ],
+  "support_channels": [
+    "EMAIL",
+    "PHONE",
+    "SUPPORT_TICKET",
+    "HELP_CENTER",
+    "KNOWLEDGE_BASE",
+    "DOCUMENTATION"
+  ],
+  "mcpServerType": "STREAMABLE_HTTP",
+  "hasTeamFeatures": true,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "chromeStoreUrl": "https://chromewebstore.google.com/detail/birdeye/glbdijnpmjgjgdgbmcnkohahinhkjmgd",
+  "app_store_url": "https://apps.apple.com/us/app/birdeye/id1000915473",
+  "play_store_url": "https://play.google.com/store/apps/details?id=com.birdeye.blip",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://docs.birdeye.com/api/introduction"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta",
+        "Microsoft Entra ID",
+        "Google Workspace",
+        "Auth0",
+        "Ping Identity",
+        "JumpCloud"
+      ],
+      "protocol": "SAML",
+      "scim": true
+    }
+  }
+}

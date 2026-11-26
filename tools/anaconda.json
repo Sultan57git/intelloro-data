@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "anaconda",
+  "name": "Anaconda",
+  "url": "https://intelloro.com/tools/anaconda",
+  "tagline": "Build AI on your terms, at scale.",
+  "category_id": "data-analytics",
+  "taskCategories": [
+    "developer-platform",
+    "mlops-training",
+    "data-analytics",
+    "code-assistant",
+    "cybersecurity"
+  ],
+  "capabilities": [
+    "code",
+    "data-analysis",
+    "model-eval",
+    "automation",
+    "agent",
+    "rag",
+    "fine-tuning",
+    "code-review",
+    "writing"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://www.anaconda.com",
+  "documentationUrl": "https://www.anaconda.com/docs",
+  "changelogUrl": "https://www.anaconda.com/products/launch/2026-october",
+  "status_page_url": "https://anaconda.statuspage.io/",
+  "companyName": "Anaconda Inc.",
+  "country": "United States",
+  "founding_year": 2012,
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "DESKTOP",
+    "CLI",
+    "API"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Code",
+    "Text",
+    "API"
+  ],
+  "output_types": [
+    "Code",
+    "Text"
+  ],
+  "data_export_formats": [
+    "JSON"
+  ],
+  "runtimeType": [
+    "cpu",
+    "metal"
+  ],
+  "support_channels": [
+    "EMAIL",
+    "SUPPORT_TICKET",
+    "COMMUNITY_FORUM",
+    "DOCUMENTATION",
+    "HELP_CENTER"
+  ],
+  "supportsBYOModel": true,
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "worksOffline": true,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta"
+      ],
+      "protocol": "OIDC",
+      "scim": true
+    }
+  }
+}

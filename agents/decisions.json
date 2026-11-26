@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "decisions",
+  "name": "Decisions",
+  "url": "https://intelloro.com/agents/decisions",
+  "tagline": "Orchestrate instantly. Innovate endlessly.",
+  "category_id": "workflow",
+  "taskCategories": [
+    "automation-agents",
+    "ai-governance"
+  ],
+  "capabilities": [
+    "automation",
+    "agent",
+    "data-analysis"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "WORKFLOW",
+  "website_url": "https://decisions.com/",
+  "documentationUrl": "https://documentation.decisions.com/docs/search",
+  "status_page_url": "https://status.processmaker.com/?__hstc=51647990.6097bce0e40cf61e94f6dbb0f20e3f4b.1781202833332.1781202833332.1781202833332.1&__hssc=51647990.6.1781202833332&__hsfp=b89ceb4242a503d46ba7e9bfe8120daf",
+  "companyName": "Decisions LLC",
+  "country": "United States",
+  "founding_year": 2010,
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Document",
+    "API"
+  ],
+  "output_types": [
+    "Text",
+    "Document"
+  ],
+  "support_channels": [
+    "EMAIL",
+    "SUPPORT_TICKET",
+    "COMMUNITY_FORUM",
+    "HELP_CENTER",
+    "KNOWLEDGE_BASE",
+    "DOCUMENTATION"
+  ],
+  "mcp_compatible": true,
+  "mcpServerType": "STREAMABLE_HTTP",
+  "functionCallingSupport": true,
+  "hasTeamFeatures": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://documentation.decisions.com/docs/rest-handling-services"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta",
+        "Microsoft Entra ID"
+      ],
+      "protocol": "SAML"
+    }
+  }
+}

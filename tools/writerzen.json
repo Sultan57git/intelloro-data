@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "writerzen",
+  "name": "WriterZen",
+  "url": "https://intelloro.com/tools/writerzen",
+  "category_id": "writing",
+  "website_url": "https://writerzen.net",
+  "documentationUrl": "https://writerzen.freshdesk.com/support/home",
+  "companyName": "Resonance Technology Pte Ltd",
+  "country": "Singapore",
+  "founding_year": 2021,
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "support_channels": [
+    "EMAIL",
+    "PHONE",
+    "LIVE_CHAT"
+  ],
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "requiresParentApp": false
+}

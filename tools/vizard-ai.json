@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "vizard-ai",
+  "name": "Vizard AI",
+  "url": "https://intelloro.com/tools/vizard-ai",
+  "tagline": "Turn long videos into viral clips with AI",
+  "category_id": "video-generation",
+  "taskCategories": [
+    "video-editing",
+    "video-generation",
+    "social-media",
+    "general-writing",
+    "voice-speech"
+  ],
+  "capabilities": [
+    "video-gen",
+    "video-edit",
+    "summarization",
+    "translation",
+    "speech-to-text",
+    "automation",
+    "image-edit",
+    "text-to-speech"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://vizard.ai",
+  "documentationUrl": "https://help.vizard.ai/en/",
+  "companyName": "Vizard",
+  "country": "United States",
+  "founding_year": 2021,
+  "launch_date": "2022-01-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "MOBILE"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Video",
+    "URL"
+  ],
+  "output_types": [
+    "Video",
+    "Text",
+    "API"
+  ],
+  "data_export_formats": [
+    "MP4"
+  ],
+  "maxFileUploadSize": "1GB",
+  "support_channels": [
+    "EMAIL",
+    "HELP_CENTER",
+    "DISCORD",
+    "KNOWLEDGE_BASE",
+    "DOCUMENTATION",
+    "COMMUNITY_FORUM"
+  ],
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://vizard.ai/upload?from=home_upload",
+  "noSignupRequired": true,
+  "requiresParentApp": false,
+  "app_store_url": "https://apps.apple.com/us/app/vizard-ai-video-clip-maker/id6748490660",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://docs.vizard.ai/"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  },
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google"
+      ]
+    }
+  }
+}

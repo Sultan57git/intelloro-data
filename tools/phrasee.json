@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "phrasee",
+  "name": "Jacquard",
+  "url": "https://intelloro.com/tools/phrasee",
+  "tagline": "Brand Messaging at Scale — the agentic enterprise platform",
+  "category_id": "marketing",
+  "taskCategories": [
+    "marketing-general",
+    "general-writing",
+    "copywriting-marketing",
+    "email-communication",
+    "social-media"
+  ],
+  "capabilities": [
+    "writing",
+    "summarization",
+    "data-analysis",
+    "automation",
+    "agent",
+    "rag",
+    "prompt-opt",
+    "seo-opt"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://jacquard.com",
+  "companyName": "Jacquard Group Ltd.",
+  "country": "United Kingdom",
+  "founding_year": 2015,
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "German"
+  ],
+  "input_types": [
+    "URL"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "support_channels": [
+    "EMAIL"
+  ],
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://www.jacquard.com/demo/",
+  "worksOffline": false,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "ENTERPRISE",
+      "type": "REST",
+      "docsUrl": "https://support.jacquard.com/apidocs/introduction"
+    },
+    "webhook": {
+      "enabled": false
+    }
+  }
+}

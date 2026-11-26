@@ -1,0 +1,136 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "tts-android",
+  "name": "tts-android",
+  "url": "https://intelloro.com/tools/tts-android",
+  "tagline": "Free AI Text to Speech, Voice Cloning & Speech to Text.",
+  "category_id": "voice-speech",
+  "taskCategories": [
+    "voice-speech",
+    "music-audio"
+  ],
+  "capabilities": [
+    "text-to-speech",
+    "speech-to-text",
+    "voice-cloning",
+    "audio-edit",
+    "music-gen",
+    "voice",
+    "audio-gen",
+    "agent",
+    "translation"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://tts.ai",
+  "documentationUrl": "https://tts.ai/api/",
+  "githubUrl": "https://github.com/ttsaigit/tts-android",
+  "githubStars": 1,
+  "openSource": true,
+  "license": [
+    "MIT"
+  ],
+  "companyName": "Muddy Holdings LLC",
+  "country": "United States",
+  "founding_year": 2026,
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "MOBILE",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "Japanese",
+    "Chinese",
+    "Korean",
+    "Spanish",
+    "French",
+    "Vietnamese",
+    "Arabic",
+    "German",
+    "Italian",
+    "Russian",
+    "Hindi",
+    "Urdu",
+    "Persian",
+    "Indonesian",
+    "Thai",
+    "Turkish",
+    "Danish",
+    "Bangla",
+    "Portuguese",
+    "Slovak",
+    "Finnish",
+    "Greek",
+    "Hungarian",
+    "Polish",
+    "Dutch",
+    "Czech",
+    "Albanian",
+    "Basque",
+    "Kurdish",
+    "Luxembourgish",
+    "Georgian",
+    "Nepali",
+    "Welsh"
+  ],
+  "input_types": [
+    "Text",
+    "Audio",
+    "PDF",
+    "Document",
+    "CSV",
+    "URL"
+  ],
+  "output_types": [
+    "Audio",
+    "Text",
+    "CSV",
+    "JSON"
+  ],
+  "data_export_formats": [
+    "WAV",
+    "MP3",
+    "SRT",
+    "VTT"
+  ],
+  "maxFileUploadSize": "100MB",
+  "responseTime": "INSTANT",
+  "support_channels": [
+    "EMAIL",
+    "SUPPORT_TICKET",
+    "HELP_CENTER",
+    "DOCUMENTATION"
+  ],
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://tts.ai/playground/",
+  "noSignupRequired": true,
+  "worksOffline": true,
+  "requiresParentApp": false,
+  "play_store_url": "https://play.google.com/store/apps/details?id=tts.ai",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://tts.ai/api/"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "Python",
+        "JavaScript"
+      ],
+      "name": "ttsai",
+      "url": "https://github.com/ttsaigit/tts-python"
+    },
+    "webhook": {
+      "enabled": true
+    },
+    "sandbox": {
+      "access": "LOGIN_REQUIRED"
+    }
+  }
+}

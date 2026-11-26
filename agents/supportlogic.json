@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "supportlogic",
+  "name": "SupportLogic",
+  "url": "https://intelloro.com/agents/supportlogic",
+  "tagline": "The AI Infrastructure for Customer Experience.",
+  "category_id": "customer-support",
+  "taskCategories": [
+    "customer-support",
+    "multi-agent-systems",
+    "text-processing",
+    "search-discovery",
+    "automation-agents"
+  ],
+  "capabilities": [
+    "automation",
+    "data-analysis",
+    "extraction",
+    "summarization",
+    "translation",
+    "voice",
+    "chat",
+    "rag",
+    "classification",
+    "forecasting"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "AUTONOMOUS",
+  "website_url": "https://www.supportlogic.com",
+  "changelogUrl": "https://support.supportlogic.com/support/solutions/articles/73000593694-release-notes-overview",
+  "companyName": "SupportLogic",
+  "country": "United States",
+  "founding_year": 2018,
+  "launch_date": "2016-01-01",
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB",
+    "API",
+    "MICROSOFT_TEAMS"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Audio",
+    "API"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "SUPPORT_PORTAL",
+    "KNOWLEDGE_BASE",
+    "EMAIL",
+    "PHONE"
+  ],
+  "mcpServerType": "STREAMABLE_HTTP",
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://www.supportlogic.com/request-a-demo/",
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta"
+      ],
+      "protocol": "SAML"
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Slack"
+      ]
+    }
+  }
+}

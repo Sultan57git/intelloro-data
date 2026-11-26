@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "phyagentos",
+  "name": "PhyAgentOS",
+  "url": "https://intelloro.com/agents/phyagentos",
+  "tagline": "Self-Evolving Physical Agent Operating System",
+  "category_id": "physical-agents",
+  "taskCategories": [
+    "physical-agents",
+    "multi-agent-systems",
+    "automation-agents"
+  ],
+  "capabilities": [
+    "automation",
+    "robotics",
+    "agent",
+    "memory"
+  ],
+  "productType": "FRAMEWORK",
+  "agent_type": "AUTONOMOUS",
+  "website_url": "https://phy-agent-os.net",
+  "githubUrl": "https://github.com/PhyAgentOS/PhyAgentOS-core",
+  "githubStars": 3002,
+  "openSource": true,
+  "license": [
+    "MIT"
+  ],
+  "companyName": "PhyAgentOS",
+  "country": "China",
+  "founding_year": 2026,
+  "launch_date": "2026-08-30",
+  "pricing_type": "OPEN_SOURCE",
+  "platforms": [
+    "CLI"
+  ],
+  "deployment_type": "SELF_HOSTED",
+  "languages_supported": [
+    "Chinese",
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Code"
+  ],
+  "output_types": [
+    "Code",
+    "Text"
+  ],
+  "support_channels": [
+    "EMAIL",
+    "GITHUB"
+  ],
+  "mcp_compatible": true,
+  "functionCallingSupport": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://github.com/PhyAgentOS/PhyAgentOS-core/blob/main/docs/forge/README.md"
+    },
+    "sdk": {
+      "available": false
+    }
+  }
+}

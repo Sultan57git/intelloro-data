@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "magical",
+  "name": "Magical",
+  "url": "https://intelloro.com/agents/magical",
+  "tagline": "AI agents ready to run your healthcare operations",
+  "category_id": "workflow",
+  "taskCategories": [
+    "automation-agents",
+    "healthcare",
+    "multi-agent-systems",
+    "customer-support"
+  ],
+  "capabilities": [
+    "automation",
+    "data-analysis"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "WORKFLOW",
+  "website_url": "https://getmagical.com",
+  "companyName": "HeyAutofill, Inc.",
+  "country": "United States",
+  "founding_year": 2020,
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB",
+    "DESKTOP"
+  ],
+  "deployment_type": "CLOUD",
+  "input_types": [
+    "Text",
+    "Document",
+    "Spreadsheet",
+    "URL"
+  ],
+  "output_types": [
+    "Text",
+    "Document",
+    "Spreadsheet"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "EMAIL"
+  ],
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "auditLogs": true,
+  "chromeStoreUrl": "https://chromewebstore.google.com/detail/magical-ai-agent-for-auto/iibninhmiggehlcdolcilmhacighjamp",
+  "edgeStoreUrl": "https://microsoftedge.microsoft.com/addons/detail/magical-ai-agent-for-aut/mnclkclehoclnklignljjpkkkimlpemi",
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "protocol": "SAML",
+      "scim": true
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "Microsoft"
+      ]
+    }
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "free-ai-voice-tts-srt",
+  "name": "free-ai-voice-tts-srt",
+  "url": "https://intelloro.com/tools/free-ai-voice-tts-srt",
+  "tagline": "An all-in-one voice processing platform for creators and office workflows.",
+  "category_id": "audio-generation",
+  "taskCategories": [
+    "music-audio",
+    "voice-speech",
+    "video-editing",
+    "text-processing"
+  ],
+  "capabilities": [
+    "text-to-speech",
+    "speech-to-text",
+    "summarization",
+    "translation",
+    "audio-edit"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://voiceflow.ccwu.cc/",
+  "documentationUrl": "https://voiceflow.ccwu.cc/blog/",
+  "githubUrl": "https://github.com/greedred/free-ai-voice-tts-srt",
+  "githubStars": 1,
+  "companyName": "VoiceIndex AI",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "Chinese",
+    "English",
+    "Japanese"
+  ],
+  "input_types": [
+    "Audio",
+    "Video",
+    "Text"
+  ],
+  "output_types": [
+    "Audio",
+    "Text",
+    "CSV",
+    "JSON",
+    "PDF"
+  ],
+  "data_export_formats": [
+    "TXT",
+    "SRT",
+    "VTT",
+    "MP3"
+  ],
+  "support_channels": [
+    "EMAIL"
+  ],
+  "hasDemo": true,
+  "demoUrl": "https://voiceflow.ccwu.cc/",
+  "noSignupRequired": true,
+  "worksOffline": false,
+  "requiresParentApp": false
+}

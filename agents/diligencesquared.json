@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "diligencesquared",
+  "name": "DiligenceSquared",
+  "url": "https://intelloro.com/agents/diligencesquared",
+  "tagline": "The AI-native consulting firm for investment-grade market research.",
+  "category_id": "research",
+  "taskCategories": [
+    "research-science",
+    "marketing-general",
+    "data-analytics",
+    "legal-compliance"
+  ],
+  "capabilities": [
+    "data-analysis",
+    "summarization",
+    "extraction",
+    "automation"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "ASSISTANT",
+  "website_url": "https://www.diligencesquared.com",
+  "companyName": "DiligenceSquared Inc.",
+  "country": "United States",
+  "founding_year": 2025,
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Document"
+  ],
+  "output_types": [
+    "Text",
+    "Document",
+    "PDF"
+  ],
+  "data_export_formats": [
+    "PDF",
+    "PPTX",
+    "CSV"
+  ],
+  "support_channels": [
+    "EMAIL"
+  ],
+  "mcpServerType": "STREAMABLE_HTTP",
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "authCapabilities": {
+    "sso": {
+      "enabled": true
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Microsoft"
+      ]
+    }
+  }
+}

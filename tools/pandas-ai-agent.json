@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "pandas-ai-agent",
+  "name": "Pandas AI Agent",
+  "url": "https://intelloro.com/tools/pandas-ai-agent",
+  "tagline": "The Best AI Dashboard for Business Intelligence",
+  "category_id": "data-analytics",
+  "taskCategories": [
+    "data-analytics"
+  ],
+  "capabilities": [
+    "chat",
+    "data-analysis",
+    "rag",
+    "agent"
+  ],
+  "productType": "FRAMEWORK",
+  "website_url": "https://pandas-ai.com",
+  "documentationUrl": "https://docs.pandas-ai.com",
+  "githubUrl": "https://github.com/Sinaptik-AI/pandas-ai",
+  "githubStars": 23855,
+  "openSource": true,
+  "license": [
+    "MIT"
+  ],
+  "companyName": "Sinaptik GmbH",
+  "country": "Germany",
+  "founding_year": 2023,
+  "launch_date": "2023-01-01",
+  "pricing_type": "OPEN_SOURCE",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "CSV",
+    "Spreadsheet"
+  ],
+  "output_types": [
+    "Text",
+    "Spreadsheet",
+    "PDF"
+  ],
+  "data_export_formats": [
+    "PDF"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "DISCORD"
+  ],
+  "supportsBYOModel": true,
+  "hasTeamFeatures": true,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "protocol": "SAML"
+    }
+  }
+}

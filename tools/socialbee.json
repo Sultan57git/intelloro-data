@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "socialbee",
+  "name": "SocialBee",
+  "url": "https://intelloro.com/tools/socialbee",
+  "tagline": "AI-Powered Social Media Management Tool",
+  "category_id": "social-media-management",
+  "taskCategories": [
+    "social-media",
+    "general-writing",
+    "data-analytics"
+  ],
+  "capabilities": [
+    "chat",
+    "writing",
+    "image-gen",
+    "summarization",
+    "automation",
+    "data-analysis"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://socialbee.com",
+  "documentationUrl": "https://help.socialbee.com/",
+  "changelogUrl": "https://changelog.socialbee.com/",
+  "status_page_url": "https://status.socialbee.com/",
+  "companyName": "SocialBee LABS SRL",
+  "country": "Romania",
+  "founding_year": 2016,
+  "launch_date": "2016-06-01",
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB",
+    "MOBILE"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Image",
+    "URL"
+  ],
+  "output_types": [
+    "Text",
+    "Image",
+    "Video",
+    "URL"
+  ],
+  "data_export_formats": [
+    "PDF"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "DOCUMENTATION",
+    "KNOWLEDGE_BASE",
+    "CHAT",
+    "EMAIL"
+  ],
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://socialbee.com/overview/",
+  "noSignupRequired": true,
+  "requiresParentApp": false,
+  "firefoxUrl": "https://addons.mozilla.org/en-US/firefox/addon/socialbee/",
+  "app_store_url": "https://apps.apple.com/us/app/socialbee-com/id1441418838",
+  "play_store_url": "https://play.google.com/store/apps/details?id=io.socialbee",
+  "developerAccess": {
+    "api": {
+      "access": "NONE"
+    }
+  }
+}

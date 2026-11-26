@@ -1,0 +1,100 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "assembled",
+  "name": "Assembled",
+  "url": "https://intelloro.com/tools/assembled",
+  "tagline": "Workforce management built for the AI era",
+  "category_id": "customer-support",
+  "taskCategories": [
+    "customer-support",
+    "automation-agents"
+  ],
+  "capabilities": [
+    "scheduling",
+    "forecasting",
+    "data-analysis",
+    "automation",
+    "agent",
+    "chat",
+    "voice",
+    "translation",
+    "summarization",
+    "writing",
+    "search"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://www.assembled.com",
+  "documentationUrl": "https://docs.assembled.com/",
+  "changelogUrl": "https://www.assembled.com/whats-new",
+  "status_page_url": "https://status.assembled.com/",
+  "companyName": "Assembled",
+  "country": "United States",
+  "founding_year": 2018,
+  "launch_date": "2020-03-01",
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB",
+    "API",
+    "SLACK"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Audio",
+    "API"
+  ],
+  "output_types": [
+    "Text",
+    "Audio",
+    "API"
+  ],
+  "data_export_formats": [
+    "CSV"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "SUPPORT_PORTAL",
+    "EMAIL",
+    "HELP_CENTER"
+  ],
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "worksOffline": false,
+  "requiresParentApp": false,
+  "chromeStoreUrl": "https://chromewebstore.google.com/detail/assembled-browser-compani/lckfpepchkbcccmiboehipmjeejcaaih",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://docs.assembled.com/#introduction"
+    },
+    "sdk": {
+      "available": false
+    },
+    "webhook": {
+      "enabled": false
+    },
+    "sandbox": {
+      "access": "NONE"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta",
+        "Microsoft Entra ID",
+        "OneLogin"
+      ],
+      "protocol": "SAML",
+      "scim": true
+    },
+    "oauth": {
+      "enabled": false
+    }
+  }
+}

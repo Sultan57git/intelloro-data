@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "studyflow",
+  "name": "StudyFlow",
+  "url": "https://intelloro.com/tools/studyflow",
+  "tagline": "Study smarter, together.",
+  "category_id": "education",
+  "taskCategories": [
+    "education-learning",
+    "productivity",
+    "text-processing"
+  ],
+  "capabilities": [
+    "writing",
+    "summarization"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://studyflow.biz",
+  "documentationUrl": "https://studyflow.biz/faq",
+  "githubUrl": "https://github.com/KuanKongy/StudyFlow",
+  "githubStars": 137,
+  "openSource": true,
+  "license": [
+    "MIT"
+  ],
+  "companyName": "StudyFlow",
+  "country": "Canada",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "support_channels": [
+    "GITHUB"
+  ],
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "auditLogs": true,
+  "requiresParentApp": false
+}

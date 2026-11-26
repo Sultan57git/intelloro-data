@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "navos",
+  "name": "Navos",
+  "url": "https://intelloro.com/agents/navos",
+  "tagline": "Your AI Assistant for Smart Ads",
+  "category_id": "marketing",
+  "taskCategories": [
+    "marketing-general",
+    "data-analytics",
+    "social-media"
+  ],
+  "capabilities": [
+    "chat",
+    "data-analysis",
+    "automation",
+    "search",
+    "browsing",
+    "image-gen",
+    "video-gen",
+    "writing",
+    "summarization",
+    "forecasting",
+    "extraction",
+    "recommendation",
+    "prompt-opt",
+    "seo-opt"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "AUTONOMOUS",
+  "website_url": "https://navosagent.ai",
+  "documentationUrl": "https://www.navosagent.ai/en/guides/data-analysis-report",
+  "changelogUrl": "https://www.navosagent.ai/en/changelog",
+  "companyName": "Navos Agent",
+  "country": "China",
+  "founding_year": 2017,
+  "launch_date": "2025-01-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English",
+    "Chinese",
+    "Spanish",
+    "Japanese",
+    "Korean",
+    "Portuguese",
+    "German",
+    "French",
+    "Vietnamese",
+    "Thai",
+    "Italian",
+    "Indonesian",
+    "Russian",
+    "Malay"
+  ],
+  "input_types": [
+    "Text",
+    "URL",
+    "CSV",
+    "Spreadsheet"
+  ],
+  "output_types": [
+    "Text",
+    "Image",
+    "Video",
+    "CSV",
+    "Spreadsheet",
+    "Document",
+    "API",
+    "JSON",
+    "URL"
+  ],
+  "data_export_formats": [
+    "MP4",
+    "MP3",
+    "CSV",
+    "XLSX"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "EMAIL"
+  ],
+  "mcp_compatible": true,
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "edgeStoreUrl": "https://microsoftedge.microsoft.com/addons/detail/navos-browser-assistant/nffjpeojfkjigoppcelpkpepcejcacmf"
+}

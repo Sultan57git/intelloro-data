@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "later",
+  "name": "Later",
+  "url": "https://intelloro.com/tools/later",
+  "tagline": "Influencer Marketing and Social Media Management",
+  "category_id": "social-media-management",
+  "taskCategories": [
+    "social-media",
+    "general-writing",
+    "data-analytics",
+    "marketing-general"
+  ],
+  "capabilities": [
+    "writing",
+    "data-analysis"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://later.com",
+  "documentationUrl": "https://help.later.com/hc/en-us/",
+  "status_page_url": "https://status.later.com/",
+  "companyName": "Later",
+  "country": "Canada",
+  "founding_year": 2014,
+  "launch_date": "2014-01-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "MOBILE",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "Spanish",
+    "French",
+    "German"
+  ],
+  "input_types": [
+    "Text",
+    "Image",
+    "Video",
+    "URL"
+  ],
+  "output_types": [
+    "Text",
+    "Image",
+    "Video",
+    "URL"
+  ],
+  "data_export_formats": [
+    "CSV"
+  ],
+  "maxFileUploadSize": "512MB",
+  "support_channels": [
+    "HELP_CENTER"
+  ],
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "app_store_url": "https://apps.apple.com/us/app/later-social-media-scheduler/id784907999",
+  "play_store_url": "https://play.google.com/store/apps/details?id=me.latergram.latergramme",
+  "developerAccess": {
+    "api": {
+      "access": "ENTERPRISE",
+      "type": "REST",
+      "docsUrl": "https://docs.reporting.api.later.com/api-reference"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta",
+        "Microsoft Entra ID",
+        "Google Workspace",
+        "AWS Cognito",
+        "Auth0",
+        "OneLogin",
+        "Ping Identity",
+        "JumpCloud",
+        "Duo"
+      ],
+      "protocol": "SAML",
+      "scim": false
+    }
+  }
+}

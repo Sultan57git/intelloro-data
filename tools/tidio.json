@@ -1,0 +1,94 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "tidio",
+  "name": "Tidio",
+  "url": "https://intelloro.com/tools/tidio",
+  "tagline": "AI Customer Service That Turns Chats Into Revenue",
+  "category_id": "customer-support",
+  "taskCategories": [
+    "customer-support",
+    "ai-chatbot",
+    "automation-agents",
+    "sales-crm"
+  ],
+  "capabilities": [
+    "chat",
+    "writing",
+    "summarization",
+    "translation",
+    "data-analysis",
+    "automation",
+    "agent",
+    "rag",
+    "file-upload",
+    "prompt-opt"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://www.tidio.com",
+  "documentationUrl": "https://developers.tidio.com",
+  "changelogUrl": "https://updates.tidio.com/en",
+  "status_page_url": "https://status.tidio.com/",
+  "companyName": "Tidio",
+  "country": "United States",
+  "founding_year": 2013,
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "MOBILE",
+    "DESKTOP"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English",
+    "Spanish",
+    "French",
+    "Portuguese",
+    "German",
+    "Italian",
+    "Polish"
+  ],
+  "input_types": [
+    "Text",
+    "URL",
+    "PDF",
+    "CSV",
+    "Document",
+    "API"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "maxFileUploadSize": "100mb",
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL",
+    "CHAT",
+    "HELP_CENTER"
+  ],
+  "mcpServerType": "STREAMABLE_HTTP",
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://www.tidio.com/ai-agent/playground/",
+  "noSignupRequired": true,
+  "requiresParentApp": false,
+  "chromeStoreUrl": "https://chromewebstore.google.com/detail/tidio-ai-copilot-for-zend/gceddchegnlgfhmaolidpjbjgdifalba",
+  "app_store_url": "https://apps.apple.com/us/app/tidio/id916822567",
+  "play_store_url": "https://play.google.com/store/apps/details?id=com.tidiochat.app",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://developers.tidio.com/reference"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "protocol": "SAML"
+    }
+  }
+}

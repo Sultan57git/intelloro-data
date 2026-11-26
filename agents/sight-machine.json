@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "sight-machine",
+  "name": "Sight Machine",
+  "url": "https://intelloro.com/agents/sight-machine",
+  "tagline": "Agentic manufacturing platform for the plant floor",
+  "category_id": "manufacturing-agents",
+  "taskCategories": [
+    "data-analytics",
+    "automation-agents",
+    "multi-agent-systems"
+  ],
+  "capabilities": [
+    "automation",
+    "data-analysis",
+    "extraction",
+    "forecasting",
+    "observability",
+    "scheduling"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "AUTONOMOUS",
+  "website_url": "https://www.sightmachine.com",
+  "documentationUrl": "https://docs.sightmachine.com/docs/overview.md",
+  "changelogUrl": "https://docs.sightmachine.com/docs/release-notes.md",
+  "companyName": "Sight Machine, Inc.",
+  "country": "United States",
+  "founding_year": 2011,
+  "launch_date": "2011-01-01",
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "API",
+    "CSV",
+    "JSON"
+  ],
+  "output_types": [
+    "Text",
+    "JSON"
+  ],
+  "data_export_formats": [
+    "CSV"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "EMAIL"
+  ],
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "Python"
+      ],
+      "name": "smsdk",
+      "url": "https://github.com/sightmachine/sightmachine-sdk"
+    }
+  }
+}

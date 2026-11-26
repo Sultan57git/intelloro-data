@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "vizcom",
+  "name": "Vizcom",
+  "url": "https://intelloro.com/tools/vizcom",
+  "tagline": "AI design platform — turn sketches into 3D renders instantly",
+  "category_id": "design",
+  "taskCategories": [
+    "design-graphics",
+    "3d-spatial",
+    "image-generation",
+    "video-generation"
+  ],
+  "capabilities": [
+    "image-gen",
+    "image-edit",
+    "3d-gen",
+    "video-gen"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://vizcom.com",
+  "documentationUrl": "https://docs.vizcom.ai/",
+  "status_page_url": "https://status.vizcom.com",
+  "companyName": "Vizcom",
+  "country": "United States",
+  "founding_year": 2021,
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "DESKTOP"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Image",
+    "Text",
+    "3D"
+  ],
+  "output_types": [
+    "Image",
+    "3D",
+    "Video"
+  ],
+  "data_export_formats": [
+    "PNG",
+    "JPEG",
+    "SVG",
+    "PSD",
+    "MP4",
+    "GIF",
+    "GLB",
+    "STL",
+    "USDZ",
+    "OBJ",
+    "FBX"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "EMAIL",
+    "COMMUNITY_FORUM",
+    "HELP_CENTER",
+    "KNOWLEDGE_BASE",
+    "DOCUMENTATION"
+  ],
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta"
+      ]
+    }
+  }
+}

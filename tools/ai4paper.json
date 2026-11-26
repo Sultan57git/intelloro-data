@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "ai4paper",
+  "name": "ai4paper",
+  "url": "https://intelloro.com/tools/ai4paper",
+  "tagline": "Turn complexity into clarity, making papers readable and research easy.",
+  "category_id": "research",
+  "taskCategories": [
+    "research-science",
+    "general-writing",
+    "text-processing",
+    "search-discovery"
+  ],
+  "capabilities": [
+    "chat",
+    "writing",
+    "summarization",
+    "translation",
+    "search",
+    "browsing",
+    "file-upload",
+    "data-analysis",
+    "agent",
+    "rag",
+    "fine-tuning",
+    "ocr",
+    "embedding",
+    "classification",
+    "extraction",
+    "prompt-opt"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://ai4paper.pro",
+  "documentationUrl": "https://ai4paper.pro/docs/",
+  "changelogUrl": "https://ai4paper.pro/changelog/",
+  "githubUrl": "https://github.com/wdcpclover/ai4paper",
+  "githubStars": 5240,
+  "companyName": "Henan Aiwei Technology Co., Ltd",
+  "country": "China",
+  "launch_date": "2026-03-16",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "DESKTOP",
+    "BROWSER_EXTENSION"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English",
+    "Chinese"
+  ],
+  "input_types": [
+    "PDF",
+    "Text",
+    "URL",
+    "Document",
+    "Code"
+  ],
+  "output_types": [
+    "Text",
+    "PDF",
+    "Document",
+    "Code"
+  ],
+  "data_export_formats": [
+    "MD",
+    "DOCX",
+    "PDF",
+    "BIBTEX"
+  ],
+  "support_channels": [
+    "EMAIL",
+    "CHAT",
+    "DOCUMENTATION"
+  ],
+  "mcpServerType": "STREAMABLE_HTTP",
+  "supportsBYOModel": true,
+  "hasDemo": true,
+  "demoUrl": "https://app.ai4paper.pro/",
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "chromeStoreUrl": "https://chromewebstore.google.com/detail/ai4paper/emggpnhbiiogpfiofpfjdofppifididk",
+  "firefoxUrl": "https://addons.mozilla.org/en-US/firefox/addon/ai4paper/",
+  "edgeStoreUrl": "https://microsoftedge.microsoft.com/addons/detail/ai4paper/poeeobeiibkgaimmlkfmfamohamdiemn"
+}

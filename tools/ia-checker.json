@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "ia-checker",
+  "name": "IA Checker",
+  "url": "https://intelloro.com/tools/ia-checker",
+  "tagline": "The complete AI checker for text, images and video.",
+  "category_id": "ai-detection",
+  "taskCategories": [
+    "ai-detection",
+    "general-writing",
+    "text-processing"
+  ],
+  "capabilities": [
+    "writing",
+    "summarization",
+    "translation",
+    "plagiarism-detection",
+    "ocr"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://iachecker.com/",
+  "documentationUrl": "https://iachecker.com/docs",
+  "companyName": "IA Checker",
+  "country": "France",
+  "founding_year": 2026,
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "French",
+    "German",
+    "Spanish",
+    "Italian",
+    "Portuguese",
+    "Turkish",
+    "Polish",
+    "Vietnamese",
+    "Japanese",
+    "Chinese"
+  ],
+  "input_types": [
+    "Text",
+    "URL",
+    "PDF",
+    "Document",
+    "Image"
+  ],
+  "output_types": [
+    "Text",
+    "Image"
+  ],
+  "data_export_formats": [
+    "TXT"
+  ],
+  "maxFileUploadSize": "30 MB",
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL",
+    "HELP_CENTER"
+  ],
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://iachecker.com/ai-detector",
+  "noSignupRequired": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "ENTERPRISE"
+    }
+  },
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google"
+      ]
+    }
+  }
+}

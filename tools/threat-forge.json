@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "threat-forge",
+  "name": "threat-forge",
+  "url": "https://intelloro.com/tools/threat-forge",
+  "tagline": "Open-source AI threat modeling for developers who hate traditional tools.",
+  "category_id": "cybersecurity",
+  "taskCategories": [
+    "cybersecurity"
+  ],
+  "capabilities": [
+    "writing",
+    "code-review",
+    "threat-detection"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://www.threatforge.dev",
+  "githubUrl": "https://github.com/exit-zero-labs/threat-forge",
+  "githubStars": 17,
+  "openSource": true,
+  "license": [
+    "Apache-2.0"
+  ],
+  "companyName": "Exit Zero Labs LLC",
+  "country": "United States",
+  "pricing_type": "OPEN_SOURCE",
+  "platforms": [
+    "WEB",
+    "DESKTOP"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "data_export_formats": [
+    "YAML"
+  ],
+  "support_channels": [
+    "EMAIL",
+    "GITHUB"
+  ],
+  "supportsBYOModel": true,
+  "hasDemo": true,
+  "demoUrl": "https://www.threatforge.dev/app",
+  "noSignupRequired": true,
+  "worksOffline": true,
+  "requiresParentApp": false
+}

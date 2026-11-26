@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "xpander-ai",
+  "name": "xpander.ai",
+  "url": "https://intelloro.com/agents/xpander-ai",
+  "tagline": "One secure platform for every AI agent in your company",
+  "category_id": "orchestration-agents",
+  "taskCategories": [
+    "multi-agent-systems",
+    "automation-agents",
+    "developer-platform",
+    "cybersecurity",
+    "ai-governance"
+  ],
+  "capabilities": [
+    "automation",
+    "agent",
+    "memory",
+    "data-analysis",
+    "code",
+    "observability"
+  ],
+  "productType": "FRAMEWORK",
+  "agent_type": "AUTONOMOUS",
+  "website_url": "https://xpander.ai",
+  "documentationUrl": "https://docs.xpander.ai/",
+  "changelogUrl": "https://docs.xpander.ai/changelog/product-updates",
+  "status_page_url": "https://status.xpander.ai/",
+  "companyName": "xpander.ai",
+  "country": "Israel",
+  "founding_year": 2024,
+  "launch_date": "2026-08-17",
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB",
+    "API",
+    "SLACK"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Code",
+    "API"
+  ],
+  "output_types": [
+    "Text",
+    "Code",
+    "API"
+  ],
+  "support_channels": [
+    "EMAIL",
+    "DISCORD",
+    "DOCUMENTATION"
+  ],
+  "mcp_compatible": true,
+  "mcpServerType": "STREAMABLE_HTTP",
+  "functionCallingSupport": true,
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "worksOffline": true,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://docs.xpander.ai/api-reference"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "Python"
+      ],
+      "name": "xpander-sdk",
+      "url": "https://pypi.org/project/xpander-sdk/"
+    },
+    "webhook": {
+      "enabled": false
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Keycloak",
+        "Okta",
+        "Microsoft Entra ID"
+      ],
+      "protocol": "OIDC"
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "GitHub"
+      ]
+    }
+  }
+}

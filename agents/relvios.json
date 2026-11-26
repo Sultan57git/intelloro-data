@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "relvios",
+  "name": "Relvios",
+  "url": "https://intelloro.com/agents/relvios",
+  "tagline": "Unified Business Inbox for AI Agents",
+  "category_id": "customer-support",
+  "taskCategories": [
+    "customer-support",
+    "ai-chatbot",
+    "automation-agents",
+    "email-communication"
+  ],
+  "capabilities": [
+    "automation",
+    "chat",
+    "data-analysis",
+    "extraction",
+    "rag",
+    "writing"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "AUTONOMOUS",
+  "website_url": "https://relvios.com",
+  "documentationUrl": "https://relvios.com/api",
+  "companyName": "Nzoni App LLC",
+  "country": "United States",
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "URL",
+    "PDF",
+    "Document",
+    "API"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL"
+  ],
+  "mcpServerType": "STDIO",
+  "hasTeamFeatures": true,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://relvios.com/api"
+    }
+  },
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google"
+      ]
+    }
+  }
+}

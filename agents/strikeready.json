@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "strikeready",
+  "name": "StrikeReady",
+  "url": "https://intelloro.com/agents/strikeready",
+  "tagline": "One Platform. Every SOC Function. The Right AI for Every Task.",
+  "category_id": "security",
+  "taskCategories": [
+    "cybersecurity"
+  ],
+  "capabilities": [
+    "automation",
+    "threat-detection",
+    "anomaly-detection",
+    "data-analysis",
+    "memory",
+    "search"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://strikeready.com",
+  "companyName": "StrikeReady, Inc.",
+  "country": "United States",
+  "founding_year": 2019,
+  "launch_date": "2019-01-01",
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "input_types": [
+    "Text",
+    "API"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "support_channels": [
+    "EMAIL"
+  ],
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "worksOffline": true,
+  "requiresParentApp": false,
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "protocol": "SAML"
+    }
+  }
+}

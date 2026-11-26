@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "fairlx",
+  "name": "Fairlx",
+  "url": "https://intelloro.com/tools/fairlx",
+  "tagline": "AI project management software for agile teams.",
+  "category_id": "project-management",
+  "taskCategories": [
+    "project-management",
+    "automation-agents",
+    "data-analytics"
+  ],
+  "capabilities": [
+    "chat",
+    "code",
+    "writing",
+    "summarization",
+    "automation",
+    "agent",
+    "rag",
+    "file-upload",
+    "data-analysis",
+    "code-review"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://fairlx.com",
+  "documentationUrl": "https://fairlx.com/docs",
+  "companyName": "Stemlen Pvt Ltd.",
+  "country": "India",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "API",
+    "SLACK",
+    "DISCORD"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Code",
+    "URL",
+    "Document"
+  ],
+  "output_types": [
+    "Text",
+    "Code",
+    "Document"
+  ],
+  "maxFileUploadSize": "20MB",
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL"
+  ],
+  "mcp_compatible": true,
+  "mcpServerType": "STREAMABLE_HTTP",
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "worksOffline": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "JSON-RPC",
+      "docsUrl": "https://fairlx.com/docs/apis/rest"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": false
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "GitHub"
+      ]
+    }
+  }
+}

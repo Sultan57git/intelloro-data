@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "appzen",
+  "name": "AppZen",
+  "url": "https://intelloro.com/agents/appzen",
+  "tagline": "Agentic AI for Accounts Payable and Expense Management",
+  "category_id": "finance-agents",
+  "taskCategories": [
+    "finance-accounting",
+    "automation-agents",
+    "data-analytics",
+    "legal-compliance"
+  ],
+  "capabilities": [
+    "automation",
+    "data-analysis",
+    "extraction",
+    "classification",
+    "writing"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "AUTONOMOUS",
+  "website_url": "https://appzen.com",
+  "documentationUrl": "https://support.appzen.com/hc/en-us/categories/13996913056659",
+  "status_page_url": "https://status.appzen.com",
+  "companyName": "AppZen, Inc.",
+  "country": "United States",
+  "founding_year": 2012,
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Document",
+    "CSV",
+    "Spreadsheet"
+  ],
+  "output_types": [
+    "Text",
+    "Document",
+    "Spreadsheet"
+  ],
+  "support_channels": [
+    "EMAIL",
+    "SUPPORT_TICKET",
+    "HELP_CENTER",
+    "KNOWLEDGE_BASE",
+    "DOCUMENTATION"
+  ],
+  "hasTeamFeatures": true,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "ENTERPRISE"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta"
+      ]
+    }
+  }
+}

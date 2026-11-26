@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "meticulous",
+  "name": "Meticulous",
+  "url": "https://intelloro.com/agents/meticulous",
+  "tagline": "Automated Frontend Testing Without Writing Tests",
+  "category_id": "coding",
+  "taskCategories": [
+    "code-assistant",
+    "developer-platform",
+    "automation-agents"
+  ],
+  "capabilities": [
+    "automation",
+    "code-review",
+    "data-analysis"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "WORKFLOW",
+  "website_url": "https://meticulous.ai",
+  "documentationUrl": "https://app.meticulous.ai/docs",
+  "status_page_url": "https://status.meticulous.ai/",
+  "companyName": "Meticulous AI Ltd",
+  "country": "United Kingdom",
+  "founding_year": 2021,
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB",
+    "API",
+    "CLI"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Code",
+    "URL"
+  ],
+  "output_types": [
+    "Text",
+    "Code",
+    "Image"
+  ],
+  "responseTime": "SLOW",
+  "support_channels": [
+    "EMAIL",
+    "CHAT"
+  ],
+  "mcpServerType": "STREAMABLE_HTTP",
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta"
+      ],
+      "protocol": "OIDC"
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "GitHub",
+        "Microsoft"
+      ]
+    }
+  }
+}

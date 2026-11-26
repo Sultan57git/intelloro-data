@@ -1,0 +1,112 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "runway-ml",
+  "name": "Runway",
+  "url": "https://intelloro.com/tools/runway-ml",
+  "tagline": "Building Real-World Intelligence",
+  "category_id": "video-generation",
+  "taskCategories": [
+    "video-generation",
+    "image-generation",
+    "music-audio",
+    "video-editing"
+  ],
+  "capabilities": [
+    "video-gen",
+    "image-gen",
+    "audio-gen",
+    "video-edit",
+    "image-edit",
+    "text-to-speech",
+    "speech-to-text",
+    "automation",
+    "agent",
+    "rag"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://runway.com",
+  "documentationUrl": "https://docs.dev.runwayml.com/",
+  "changelogUrl": "https://runway.com/changelog",
+  "status_page_url": "https://status.runwayml.com/",
+  "companyName": "Runway AI, Inc.",
+  "country": "United States",
+  "founding_year": 2018,
+  "launch_date": "2019-01-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "MOBILE",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "Japanese",
+    "Korean",
+    "French",
+    "Portuguese"
+  ],
+  "input_types": [
+    "Text",
+    "Image",
+    "Video",
+    "Audio",
+    "URL",
+    "PDF"
+  ],
+  "output_types": [
+    "Video",
+    "Image",
+    "Audio",
+    "Text"
+  ],
+  "data_export_formats": [
+    "MP4",
+    "PNG"
+  ],
+  "support_channels": [
+    "EMAIL",
+    "HELP_CENTER"
+  ],
+  "mcpServerType": "STREAMABLE_HTTP",
+  "functionCallingSupport": true,
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "app_store_url": "https://apps.apple.com/us/app/runwayml/id1665024375",
+  "play_store_url": "https://play.google.com/store/apps/details?id=com.runwayml.prod",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://docs.dev.runwayml.com/api/"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "JavaScript",
+        "Python"
+      ],
+      "name": "@runwayml/sdk",
+      "url": "https://www.npmjs.com/package/@runwayml/sdk"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta",
+        "Microsoft Entra ID"
+      ],
+      "protocol": "OIDC"
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "Apple"
+      ]
+    }
+  }
+}

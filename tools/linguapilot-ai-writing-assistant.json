@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "linguapilot-ai-writing-assistant",
+  "name": "LinguaPilot-AI-Writing-Assistant",
+  "url": "https://intelloro.com/tools/linguapilot-ai-writing-assistant",
+  "tagline": "AI Writing Coach for Windows that helps you learn as you write.",
+  "category_id": "writing",
+  "taskCategories": [
+    "general-writing",
+    "text-processing",
+    "copywriting-marketing",
+    "education-learning"
+  ],
+  "capabilities": [
+    "writing",
+    "summarization",
+    "translation"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://getlinguapilot.com/",
+  "documentationUrl": "https://getlinguapilot.com/guides/",
+  "changelogUrl": "https://github.com/dany8383/LinguaPilot-AI-Writing-Assistant/releases",
+  "githubUrl": "https://github.com/dany8383/LinguaPilot-AI-Writing-Assistant",
+  "githubStars": 2,
+  "companyName": "LinguaPilot AI",
+  "country": "United States",
+  "founding_year": 2026,
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "DESKTOP"
+  ],
+  "deployment_type": "SELF_HOSTED",
+  "languages_supported": [
+    "English",
+    "French",
+    "Arabic",
+    "Spanish"
+  ],
+  "input_types": [
+    "Text"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "support_channels": [
+    "EMAIL"
+  ],
+  "supportsBYOModel": true,
+  "hasDemo": true,
+  "demoUrl": "https://getlinguapilot.com/demo/",
+  "noSignupRequired": true,
+  "worksOffline": true,
+  "requiresParentApp": false
+}

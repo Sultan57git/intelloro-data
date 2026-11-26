@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "wordly",
+  "name": "Wordly",
+  "url": "https://intelloro.com/tools/wordly",
+  "tagline": "AI translation & captions for meetings and events",
+  "category_id": "translation",
+  "taskCategories": [
+    "text-processing",
+    "voice-speech",
+    "productivity"
+  ],
+  "capabilities": [
+    "chat",
+    "translation",
+    "summarization",
+    "speech-to-text",
+    "text-to-speech",
+    "audio-gen",
+    "video-edit",
+    "file-upload"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://wordly.ai",
+  "documentationUrl": "https://www.wordly.ai/wordly-support",
+  "changelogUrl": "https://www.wordly.ai/wordly-updates",
+  "status_page_url": "https://wordly.statuspage.io/",
+  "companyName": "Wordly",
+  "country": "United States",
+  "founding_year": 2017,
+  "launch_date": "2019-01-01",
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB",
+    "MOBILE",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "German",
+    "Spanish",
+    "French",
+    "Portuguese",
+    "Japanese"
+  ],
+  "input_types": [
+    "Audio"
+  ],
+  "output_types": [
+    "Text",
+    "Audio",
+    "Video",
+    "Document"
+  ],
+  "data_export_formats": [
+    "MP3"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL",
+    "PHONE",
+    "HELP_CENTER",
+    "KNOWLEDGE_BASE",
+    "DOCUMENTATION"
+  ],
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "worksOffline": false,
+  "requiresParentApp": false,
+  "app_store_url": "https://apps.apple.com/us/app/wordly-inc/id1507412881",
+  "play_store_url": "https://play.google.com/store/apps/details?id=tech.wordly.android.present",
+  "authCapabilities": {
+    "sso": {
+      "enabled": true
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "Apple",
+        "Zoom"
+      ]
+    }
+  }
+}

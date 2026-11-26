@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "thesify",
+  "name": "Thesify",
+  "url": "https://intelloro.com/agents/thesify",
+  "tagline": "Submit faster, get published sooner.",
+  "category_id": "research",
+  "taskCategories": [
+    "research-science",
+    "general-writing",
+    "text-processing"
+  ],
+  "capabilities": [
+    "writing",
+    "summarization",
+    "search",
+    "chat",
+    "data-analysis"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "ASSISTANT",
+  "website_url": "https://www.thesify.ai",
+  "companyName": "thesify SA",
+  "country": "Switzerland",
+  "founding_year": 2024,
+  "launch_date": "2024-01-01",
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "input_types": [
+    "PDF",
+    "Document",
+    "Text"
+  ],
+  "output_types": [
+    "Text",
+    "Document"
+  ],
+  "data_export_formats": [
+    "PDF"
+  ],
+  "maxFileUploadSize": "10MB",
+  "responseTime": "SLOW",
+  "support_channels": [
+    "EMAIL",
+    "HELP_CENTER",
+    "KNOWLEDGE_BASE",
+    "DOCUMENTATION"
+  ],
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "worksOffline": false,
+  "requiresParentApp": false,
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google"
+      ]
+    }
+  }
+}

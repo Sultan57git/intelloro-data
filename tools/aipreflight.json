@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "aipreflight",
+  "name": "aipreflight",
+  "url": "https://intelloro.com/tools/aipreflight",
+  "tagline": "A CI/CD readiness gate for AI applications and LLM endpoints.",
+  "category_id": "ai-evaluation",
+  "taskCategories": [
+    "ai-evaluation",
+    "ai-observability",
+    "developer-platform"
+  ],
+  "capabilities": [
+    "code-review",
+    "observability",
+    "rag"
+  ],
+  "productType": "FRAMEWORK",
+  "website_url": "https://jonathanwrede.de/en/blog/the-missing-deployment-gate-for-ai-applications/",
+  "documentationUrl": "https://jonathanwrede.de/en/blog/the-missing-deployment-gate-for-ai-applications/",
+  "githubUrl": "https://github.com/Jwrede/aipreflight",
+  "githubStars": 1,
+  "openSource": true,
+  "license": [
+    "MIT"
+  ],
+  "companyName": "Jonathan Wrede",
+  "country": "Germany",
+  "launch_date": "2026-05-27",
+  "pricing_type": "OPEN_SOURCE",
+  "deployment_type": "SELF_HOSTED",
+  "languages_supported": [
+    "English",
+    "German"
+  ],
+  "input_types": [
+    "Code"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "data_export_formats": [
+    "JSON",
+    "MD"
+  ],
+  "support_channels": [
+    "EMAIL",
+    "GITHUB"
+  ],
+  "hasDemo": true,
+  "demoUrl": "https://github.com/Jwrede/aipreflight#60-second-demo",
+  "worksOffline": true,
+  "requiresParentApp": false
+}

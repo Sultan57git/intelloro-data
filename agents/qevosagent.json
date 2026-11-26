@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "qevosagent",
+  "name": "QevosAgent",
+  "url": "https://intelloro.com/agents/qevosagent",
+  "tagline": "Your Local AI Agent, Ready Out of the Box",
+  "category_id": "autonomous",
+  "taskCategories": [
+    "automation-agents",
+    "code-assistant",
+    "research-science",
+    "data-analytics"
+  ],
+  "capabilities": [
+    "automation",
+    "code",
+    "data-analysis",
+    "memory",
+    "search",
+    "writing"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://qevos.ai",
+  "documentationUrl": "https://github.com/HongyunQiu/QevosAgent",
+  "changelogUrl": "https://github.com/HongyunQiu/QevosAgent/releases",
+  "githubUrl": "https://github.com/HongyunQiu/QevosAgent",
+  "openSource": true,
+  "license": [
+    "MIT"
+  ],
+  "companyName": "QevosAgent",
+  "country": "China",
+  "founding_year": 2025,
+  "launch_date": "2025-04-30",
+  "pricing_type": "OPEN_SOURCE",
+  "platforms": [
+    "DESKTOP",
+    "WEB",
+    "MOBILE"
+  ],
+  "deployment_type": "SELF_HOSTED",
+  "languages_supported": [
+    "English",
+    "Chinese"
+  ],
+  "input_types": [
+    "Text",
+    "Code",
+    "URL"
+  ],
+  "output_types": [
+    "Text",
+    "Code",
+    "Document",
+    "Spreadsheet"
+  ],
+  "support_channels": [
+    "GITHUB",
+    "DISCORD"
+  ],
+  "functionCallingSupport": true,
+  "supportsBYOModel": true,
+  "noSignupRequired": true,
+  "worksOffline": true,
+  "requiresParentApp": false
+}

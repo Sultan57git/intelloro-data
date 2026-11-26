@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "descript",
+  "name": "Descript",
+  "url": "https://intelloro.com/tools/descript",
+  "tagline": "AI Video & Podcast Editor",
+  "category_id": "video-editing",
+  "taskCategories": [
+    "video-editing",
+    "music-audio",
+    "voice-speech",
+    "text-processing",
+    "general-writing"
+  ],
+  "capabilities": [
+    "video-edit",
+    "audio-edit",
+    "speech-to-text",
+    "text-to-speech",
+    "voice-cloning",
+    "image-gen",
+    "video-gen",
+    "summarization",
+    "translation",
+    "chat",
+    "file-upload",
+    "automation",
+    "agent"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://www.descript.com",
+  "documentationUrl": "https://www.descript.com/api",
+  "changelogUrl": "https://feedback.descript.com/changelog",
+  "status_page_url": "https://status.descript.com",
+  "companyName": "Descript",
+  "country": "United States",
+  "founding_year": 2017,
+  "launch_date": "2017-01-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "DESKTOP"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Image",
+    "Audio",
+    "Video",
+    "URL"
+  ],
+  "output_types": [
+    "Text",
+    "Image",
+    "Audio",
+    "Video"
+  ],
+  "data_export_formats": [
+    "MP4",
+    "MP3"
+  ],
+  "maxFileUploadSize": "50 GB",
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "EMAIL",
+    "IN_APP_CHAT",
+    "HELP_CENTER",
+    "KNOWLEDGE_BASE"
+  ],
+  "mcpServerType": "STREAMABLE_HTTP",
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://docs.descriptapi.com/"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta",
+        "Microsoft Entra ID",
+        "Google Workspace",
+        "OneLogin",
+        "Ping Identity"
+      ],
+      "protocol": "SAML",
+      "scim": true
+    }
+  }
+}

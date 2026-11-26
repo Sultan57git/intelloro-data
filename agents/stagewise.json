@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "stagewise",
+  "name": "stagewise",
+  "url": "https://intelloro.com/agents/stagewise",
+  "tagline": "The Agentic IDE for Open-Source Models",
+  "category_id": "coding",
+  "taskCategories": [
+    "code-assistant",
+    "multi-agent-systems",
+    "automation-agents"
+  ],
+  "capabilities": [
+    "code",
+    "automation",
+    "memory",
+    "browsing",
+    "file-upload"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://stagewise.io",
+  "documentationUrl": "https://docs.stagewise.io",
+  "changelogUrl": "https://stagewise.io/news",
+  "status_page_url": "https://status.stagewise.io/",
+  "githubUrl": "https://github.com/stagewise-io/stagewise",
+  "githubStars": 6828,
+  "openSource": true,
+  "license": [
+    "AGPL-3.0"
+  ],
+  "companyName": "stagewise GmbH",
+  "country": "Germany",
+  "founding_year": 2024,
+  "pricing_type": "OPEN_SOURCE",
+  "platforms": [
+    "DESKTOP"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Code",
+    "Text",
+    "Image",
+    "URL"
+  ],
+  "output_types": [
+    "Code",
+    "Text"
+  ],
+  "support_channels": [
+    "EMAIL",
+    "DISCORD"
+  ],
+  "supportsBYOModel": true,
+  "hasTeamFeatures": true,
+  "noSignupRequired": true,
+  "worksOffline": true,
+  "requiresParentApp": false,
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "protocol": "OIDC",
+      "scim": true
+    }
+  }
+}

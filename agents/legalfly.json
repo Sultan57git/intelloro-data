@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "legalfly",
+  "name": "Legalfly",
+  "url": "https://intelloro.com/agents/legalfly",
+  "tagline": "Legal AI software for the whole business",
+  "category_id": "legal-agents",
+  "taskCategories": [
+    "legal-compliance",
+    "automation-agents",
+    "multi-agent-systems",
+    "document drafting",
+    "contract review"
+  ],
+  "capabilities": [
+    "automation"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "WORKFLOW",
+  "website_url": "https://legalfly.com",
+  "status_page_url": "https://status.legalfly.com/",
+  "companyName": "Legalfly BV",
+  "country": "Belgium",
+  "founding_year": 2023,
+  "launch_date": "2026-01-01",
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB",
+    "MICROSOFT_TEAMS"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "German",
+    "Dutch",
+    "French",
+    "Arabic"
+  ],
+  "input_types": [
+    "Document",
+    "Text",
+    "URL",
+    "PDF"
+  ],
+  "output_types": [
+    "Document",
+    "Text",
+    "Spreadsheet",
+    "API"
+  ],
+  "data_export_formats": [
+    "DOCX",
+    "XLSX",
+    "PPTX"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "EMAIL"
+  ],
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta",
+        "Microsoft Entra ID",
+        "Google Workspace"
+      ],
+      "protocol": "SAML"
+    },
+    "oauth": {
+      "enabled": true
+    }
+  }
+}

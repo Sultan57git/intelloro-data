@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "cogram",
+  "name": "Cogram",
+  "url": "https://intelloro.com/agents/cogram",
+  "tagline": "AI-native tools for architects and engineers to deliver projects.",
+  "category_id": "workflow",
+  "taskCategories": [
+    "automation-agents",
+    "productivity",
+    "project-management",
+    "legal-compliance",
+    "email-communication"
+  ],
+  "capabilities": [
+    "chat",
+    "data-analysis",
+    "automation",
+    "rag",
+    "summarization",
+    "extraction",
+    "writing",
+    "search",
+    "browsing"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "WORKFLOW",
+  "website_url": "https://cogram.com",
+  "documentationUrl": "https://docs.cogram.com",
+  "changelogUrl": "https://cogram.com/changelog",
+  "companyName": "Cogram Inc.",
+  "country": "United States",
+  "founding_year": 2021,
+  "launch_date": "2021-01-01",
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB",
+    "MOBILE",
+    "API",
+    "MICROSOFT_TEAMS"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Audio",
+    "Image",
+    "URL"
+  ],
+  "output_types": [
+    "Text",
+    "Document",
+    "PDF",
+    "CSV",
+    "JSON",
+    "Code",
+    "Image",
+    "API"
+  ],
+  "data_export_formats": [
+    "ZIP",
+    "CSV",
+    "JSON",
+    "EML",
+    "DOCX"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "ACCOUNT_MANAGER"
+  ],
+  "mcpServerType": "STREAMABLE_HTTP",
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "worksOffline": true,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "chromeStoreUrl": "https://chromewebstore.google.com/detail/cogram-for-gmail/mnpdnaoonpinlppmekcadibpfegfikcd",
+  "app_store_url": "https://apps.apple.com/us/app/cogram/id6634152136",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://docs.cogram.com/integrations/cogram-api"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Microsoft Entra ID"
+      ],
+      "protocol": "SAML"
+    }
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "unvent",
+  "name": "Unvent",
+  "url": "https://intelloro.com/tools/unvent",
+  "tagline": "One-keystroke tone rewriter for Chrome.",
+  "category_id": "writing",
+  "taskCategories": [
+    "general-writing",
+    "copywriting-marketing",
+    "text-processing"
+  ],
+  "capabilities": [
+    "writing",
+    "speech-to-text"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://unvent.app/",
+  "changelogUrl": "https://blog.unvent.app/",
+  "companyName": "Unvent",
+  "country": "Singapore",
+  "founding_year": 2026,
+  "launch_date": "2026-01-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "BROWSER_EXTENSION"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Audio"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL"
+  ],
+  "hasDemo": true,
+  "demoUrl": "https://unvent.app/#demo",
+  "noSignupRequired": false,
+  "worksOffline": false,
+  "requiresParentApp": true,
+  "parentPlatform": "Chrome",
+  "chromeStoreUrl": "https://chromewebstore.google.com/detail/unvent/dhonpmgedingifdgnjjajhmbcgjfddbn",
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google"
+      ]
+    }
+  }
+}

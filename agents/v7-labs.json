@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "v7-labs",
+  "name": "V7 Labs",
+  "url": "https://intelloro.com/agents/v7-labs",
+  "tagline": "AI workflows for complex enterprise operations.",
+  "category_id": "workflow",
+  "taskCategories": [
+    "automation-agents",
+    "data-analytics",
+    "finance-accounting",
+    "legal-compliance"
+  ],
+  "capabilities": [
+    "automation",
+    "data-analysis",
+    "extraction",
+    "search"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "WORKFLOW",
+  "website_url": "https://v7labs.com",
+  "documentationUrl": "https://docs.go.v7labs.com/",
+  "changelogUrl": "https://www.v7labs.com/changelog",
+  "status_page_url": "https://v7gostatus.com/",
+  "githubUrl": "https://github.com/v7labs/covid-19-xray-dataset",
+  "githubStars": 86,
+  "companyName": "V7 Labs",
+  "country": "United Kingdom",
+  "founding_year": 2018,
+  "launch_date": "2024-01-01",
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Document",
+    "Text",
+    "Image",
+    "Video",
+    "URL",
+    "Spreadsheet",
+    "API"
+  ],
+  "output_types": [
+    "Document",
+    "Text",
+    "Spreadsheet",
+    "JSON",
+    "PDF",
+    "Image",
+    "Video",
+    "Code",
+    "URL",
+    "CSV",
+    "Audio",
+    "3D"
+  ],
+  "data_export_formats": [
+    "CSV"
+  ],
+  "support_channels": [
+    "EMAIL",
+    "CHAT",
+    "SUPPORT_TICKET",
+    "ACCOUNT_MANAGER",
+    "HELP_CENTER",
+    "KNOWLEDGE_BASE",
+    "DOCUMENTATION"
+  ],
+  "mcp_compatible": true,
+  "supportsBYOModel": true,
+  "hasTeamFeatures": true,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://docs.go.v7labs.com/reference"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta"
+      ],
+      "protocol": "OIDC",
+      "scim": true
+    }
+  }
+}

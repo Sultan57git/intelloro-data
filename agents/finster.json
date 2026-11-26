@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "finster",
+  "name": "Finster",
+  "url": "https://intelloro.com/agents/finster",
+  "tagline": "Enterprise-grade AI for Finance Professionals.",
+  "category_id": "finance-agents",
+  "taskCategories": [
+    "finance-accounting",
+    "automation-agents",
+    "data-analytics"
+  ],
+  "capabilities": [
+    "automation",
+    "data-analysis",
+    "search",
+    "writing"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "AUTONOMOUS",
+  "website_url": "https://finster.ai",
+  "status_page_url": "https://status.finster.ai/",
+  "companyName": "Finster AI, Inc.",
+  "country": "United Kingdom",
+  "founding_year": 2023,
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Document",
+    "API"
+  ],
+  "output_types": [
+    "Text",
+    "Document",
+    "Spreadsheet"
+  ],
+  "data_export_formats": [
+    "PPTX",
+    "XLSX"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "EMAIL"
+  ],
+  "supportsBYOModel": true,
+  "hasTeamFeatures": true,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "ENTERPRISE"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Microsoft Entra ID",
+        "Google Workspace"
+      ],
+      "protocol": "SAML",
+      "scim": true
+    }
+  }
+}

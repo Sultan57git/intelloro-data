@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "vfunction",
+  "name": "vFunction",
+  "url": "https://intelloro.com/agents/vfunction",
+  "tagline": "AI-driven modernization for large Java and .NET applications",
+  "category_id": "coding",
+  "taskCategories": [
+    "code-assistant",
+    "developer-platform",
+    "automation-agents"
+  ],
+  "capabilities": [
+    "code",
+    "code-review",
+    "automation",
+    "data-analysis",
+    "extraction"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://vfunction.com",
+  "changelogUrl": "https://vfunction.com/whats-new-vfunction-5-0/",
+  "companyName": "VFunction, Inc.",
+  "country": "United States",
+  "founding_year": 2017,
+  "launch_date": "2021-02-02",
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB",
+    "CLI"
+  ],
+  "deployment_type": "ON_PREMISE",
+  "input_types": [
+    "Code"
+  ],
+  "output_types": [
+    "Code",
+    "Document"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "EMAIL",
+    "SUPPORT_TICKET",
+    "HELP_CENTER",
+    "KNOWLEDGE_BASE",
+    "DOCUMENTATION"
+  ],
+  "mcpServerType": "STREAMABLE_HTTP",
+  "hasTeamFeatures": true,
+  "worksOffline": true,
+  "requiresParentApp": false,
+  "vscodeMarketplaceUrl": "https://marketplace.visualstudio.com/items?itemName=vFunction.vfunction"
+}

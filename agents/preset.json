@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "preset",
+  "name": "Preset",
+  "url": "https://intelloro.com/agents/preset",
+  "tagline": "AI-Native BI Built on Apache Superset™",
+  "category_id": "agentic-analytics",
+  "taskCategories": [
+    "data-analytics",
+    "ai-chatbot"
+  ],
+  "capabilities": [
+    "chat",
+    "data-analysis",
+    "automation",
+    "rag"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "ASSISTANT",
+  "website_url": "https://www.preset.io",
+  "documentationUrl": "https://docs.preset.io/",
+  "changelogUrl": "https://docs.preset.io/docs/update.md",
+  "status_page_url": "https://status.preset.io/",
+  "githubUrl": "https://github.com/preset-io",
+  "companyName": "Preset, Inc.",
+  "country": "United States",
+  "founding_year": 2019,
+  "launch_date": "2021-08-18",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "API",
+    "CLI"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "API"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "data_export_formats": [
+    "YAML",
+    "JSON"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "SLACK",
+    "KNOWLEDGE_BASE"
+  ],
+  "mcpServerType": "STREAMABLE_HTTP",
+  "supportsBYOModel": true,
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "worksOffline": true,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "ENTERPRISE",
+      "type": "REST",
+      "docsUrl": "https://api-docs.preset.io/"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "JavaScript"
+      ],
+      "name": "Preset Embedded SDK",
+      "url": "https://www.npmjs.com/package/@preset-sdk/embedded"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta",
+        "Microsoft Entra ID",
+        "Google Workspace"
+      ],
+      "protocol": "SAML",
+      "scim": true
+    }
+  }
+}

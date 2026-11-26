@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "skillflaw",
+  "name": "SkillFlaw",
+  "url": "https://intelloro.com/agents/skillflaw",
+  "tagline": "Embrace the era of digital employees",
+  "category_id": "workflow",
+  "taskCategories": [
+    "automation-agents",
+    "search-discovery",
+    "data-analytics"
+  ],
+  "capabilities": [
+    "automation"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://www.skillflaw.com",
+  "documentationUrl": "https://docs.skillflaw.com/zh-CN/",
+  "githubUrl": "https://github.com/cwinux/skillflaw",
+  "license": [
+    "BSL-1.1"
+  ],
+  "companyName": "北京思凯孚智慧科技有限责任公司",
+  "country": "China",
+  "founding_year": 2026,
+  "launch_date": "2026-05-06",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "CLI"
+  ],
+  "deployment_type": "SELF_HOSTED",
+  "languages_supported": [
+    "English",
+    "Chinese"
+  ],
+  "input_types": [
+    "Text",
+    "Code",
+    "Document",
+    "API"
+  ],
+  "output_types": [
+    "Text",
+    "Code"
+  ],
+  "support_channels": [
+    "EMAIL"
+  ],
+  "mcp_compatible": true,
+  "mcpServerType": "STREAMABLE_HTTP",
+  "hasTeamFeatures": true,
+  "worksOffline": true,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://docs.skillflaw.com/api-reference-api-examples"
+    },
+    "sdk": {
+      "available": false
+    },
+    "webhook": {
+      "enabled": false
+    },
+    "sandbox": {
+      "access": "LOGIN_REQUIRED"
+    }
+  }
+}

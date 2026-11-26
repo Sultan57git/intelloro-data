@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "sdr-flow",
+  "name": "Sdrflow.ai",
+  "url": "https://intelloro.com/agents/sdr-flow",
+  "tagline": "Automated Lead Generation and Cold Email Outreach",
+  "category_id": "sales",
+  "taskCategories": [
+    "sales-crm",
+    "email-communication"
+  ],
+  "capabilities": [
+    "automation",
+    "data-analysis",
+    "scheduling"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://sdrflow.ai",
+  "companyName": "Sdrflow.ai",
+  "country": "United States",
+  "founding_year": 2025,
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text"
+  ],
+  "output_types": [
+    "Text",
+    "API"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "EMAIL",
+    "SUPPORT_TICKET"
+  ],
+  "noSignupRequired": false,
+  "requiresParentApp": false
+}

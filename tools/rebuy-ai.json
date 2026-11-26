@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "rebuy-ai",
+  "name": "Rebuy AI",
+  "url": "https://intelloro.com/tools/rebuy-ai",
+  "tagline": "Ecommerce Personalization Platform for Shopify",
+  "category_id": "e-commerce",
+  "taskCategories": [
+    "ecommerce",
+    "marketing-general",
+    "data-analytics"
+  ],
+  "capabilities": [
+    "data-analysis",
+    "automation",
+    "recommendation"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://rebuyengine.com",
+  "documentationUrl": "https://developers.rebuyengine.com/",
+  "changelogUrl": "https://www.rebuyengine.com/product/new",
+  "status_page_url": "https://status.rebuyengine.com/",
+  "companyName": "Rebuy",
+  "country": "United States",
+  "founding_year": 2017,
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "API"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "support_channels": [
+    "HELP_CENTER"
+  ],
+  "noSignupRequired": false,
+  "worksOffline": false,
+  "requiresParentApp": true,
+  "parentPlatform": "Shopify",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://developers.rebuyengine.com/reference/recommended"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "JavaScript"
+      ],
+      "name": "@rebuy/core-sdk",
+      "url": "https://developers.rebuyengine.com/reference/core-sdk-getting-started/"
+    },
+    "sandbox": {
+      "access": "PUBLIC"
+    }
+  }
+}

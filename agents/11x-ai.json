@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "11x-ai",
+  "name": "11x AI",
+  "url": "https://intelloro.com/agents/11x-ai",
+  "tagline": "Digital workers for sales — AI SDR (Alice & Julian)",
+  "category_id": "sales",
+  "taskCategories": [
+    "sales-crm",
+    "customer-support",
+    "marketing-general",
+    "automation-agents"
+  ],
+  "capabilities": [
+    "automation",
+    "search",
+    "browsing",
+    "memory",
+    "data-analysis",
+    "writing",
+    "chat"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "AUTONOMOUS",
+  "website_url": "https://www.11x.ai",
+  "status_page_url": "https://status.11x.ai/",
+  "companyName": "11x AI Inc.",
+  "country": "United States",
+  "founding_year": 2022,
+  "launch_date": "2022-01-01",
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "API"
+  ],
+  "output_types": [
+    "Text",
+    "API"
+  ],
+  "responseTime": "FAST",
+  "noSignupRequired": false,
+  "worksOffline": false,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC"
+    },
+    "sdk": {
+      "available": false
+    },
+    "webhook": {
+      "enabled": true
+    },
+    "sandbox": {
+      "access": "LOGIN_REQUIRED"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "scim": false
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "Microsoft"
+      ]
+    }
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "pixlr",
+  "name": "Pixlr",
+  "url": "https://intelloro.com/tools/pixlr",
+  "tagline": "Free AI Photo Editor & Image Generator",
+  "category_id": "image-editing",
+  "taskCategories": [
+    "image-editing",
+    "image-generation",
+    "video-generation",
+    "music-audio",
+    "design-graphics"
+  ],
+  "capabilities": [
+    "image-gen",
+    "video-gen",
+    "audio-gen",
+    "image-edit",
+    "text-to-speech",
+    "speech-to-text",
+    "music-gen"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://pixlr.com",
+  "companyName": "Pixlr Pte Ltd",
+  "country": "Singapore",
+  "founding_year": 2008,
+  "launch_date": "2008-01-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "MOBILE"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "Czech",
+    "German",
+    "Spanish",
+    "French",
+    "Indonesian",
+    "Italian",
+    "Japanese",
+    "Korean",
+    "Malay",
+    "Polish",
+    "Portuguese",
+    "Russian",
+    "Thai",
+    "Turkish",
+    "Vietnamese"
+  ],
+  "input_types": [
+    "Image",
+    "Text",
+    "Audio",
+    "Video"
+  ],
+  "output_types": [
+    "Image",
+    "Video",
+    "Audio",
+    "Text"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "EMAIL",
+    "DISCORD",
+    "COMMUNITY_FORUM"
+  ],
+  "hasDemo": true,
+  "demoUrl": "https://pixlr.com/image-generator/",
+  "noSignupRequired": true,
+  "worksOffline": true,
+  "requiresParentApp": false,
+  "app_store_url": "https://apps.apple.com/us/app/pixlr-ai-photo-video-editor/id526783584",
+  "play_store_url": "https://play.google.com/store/apps/details?id=com.pixlr.express"
+}

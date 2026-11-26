@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "madeai",
+  "name": "MadeAi",
+  "url": "https://intelloro.com/agents/madeai",
+  "tagline": "Accelerate Evidence Synthesis with a Trusted AI Platform for Life Sciences and Expert Services",
+  "category_id": "research",
+  "taskCategories": [
+    "research-science",
+    "data-analytics",
+    "healthcare"
+  ],
+  "capabilities": [
+    "search",
+    "summarization",
+    "data-analysis",
+    "writing",
+    "automation"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "ASSISTANT",
+  "website_url": "https://madeai.com",
+  "companyName": "MadeAi, Inc.",
+  "country": "United States",
+  "founding_year": 2025,
+  "launch_date": "2024-11-18",
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Document"
+  ],
+  "output_types": [
+    "Text",
+    "Document"
+  ],
+  "responseTime": "SLOW",
+  "support_channels": [
+    "EMAIL",
+    "PHONE"
+  ],
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "requiresParentApp": false
+}

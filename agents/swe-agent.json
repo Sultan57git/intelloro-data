@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "swe-agent",
+  "name": "SWE-agent",
+  "url": "https://intelloro.com/agents/swe-agent",
+  "tagline": "Open-source autonomous agent for GitHub issues & coding challenges",
+  "category_id": "coding",
+  "taskCategories": [
+    "code-assistant",
+    "cybersecurity"
+  ],
+  "capabilities": [
+    "code",
+    "code-review",
+    "automation",
+    "vision"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "AUTONOMOUS",
+  "website_url": "https://swe-agent.com",
+  "documentationUrl": "https://swe-agent.com/latest/",
+  "changelogUrl": "https://swe-agent.com/latest/installation/changelog/",
+  "githubUrl": "https://github.com/SWE-agent/SWE-agent",
+  "githubStars": 20079,
+  "openSource": true,
+  "license": [
+    "MIT"
+  ],
+  "companyName": "Princeton University",
+  "country": "United States",
+  "launch_date": "2024-04-02",
+  "pricing_type": "OPEN_SOURCE",
+  "platforms": [
+    "CLI",
+    "API"
+  ],
+  "deployment_type": "SELF_HOSTED",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Image",
+    "Code",
+    "URL"
+  ],
+  "output_types": [
+    "Code",
+    "Text"
+  ],
+  "maxFileUploadSize": "10MB",
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "GITHUB",
+    "DOCUMENTATION"
+  ],
+  "functionCallingSupport": true,
+  "supportsBYOModel": true,
+  "noSignupRequired": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "docsUrl": "https://swe-agent.com/latest/reference/"
+    },
+    "sdk": {
+      "available": false
+    },
+    "sandbox": {
+      "access": "NONE"
+    }
+  }
+}

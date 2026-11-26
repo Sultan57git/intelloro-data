@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "haptik",
+  "name": "Haptik",
+  "url": "https://intelloro.com/tools/haptik",
+  "tagline": "Build Enterprise-Grade Customer Experience AI Agents",
+  "category_id": "customer-support",
+  "taskCategories": [
+    "customer-support",
+    "chatbot-builder",
+    "sales-crm",
+    "automation-agents",
+    "data-analytics"
+  ],
+  "capabilities": [
+    "chat",
+    "voice",
+    "data-analysis",
+    "automation",
+    "agent",
+    "rag",
+    "fine-tuning",
+    "browsing"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://haptik.ai",
+  "documentationUrl": "https://docs.haptik.ai/",
+  "changelogUrl": "https://docs.haptik.ai/release-notes",
+  "companyName": "Jio Haptik Technologies Limited",
+  "country": "India",
+  "founding_year": 2013,
+  "launch_date": "2013-01-01",
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Audio",
+    "PDF",
+    "Document",
+    "CSV",
+    "URL",
+    "Image",
+    "Spreadsheet",
+    "Video"
+  ],
+  "output_types": [
+    "Text",
+    "Audio",
+    "Document",
+    "URL"
+  ],
+  "data_export_formats": [
+    "PDF",
+    "DOCX",
+    "PPTX",
+    "CSV"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL"
+  ],
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "worksOffline": false,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "ENTERPRISE",
+      "type": "REST",
+      "docsUrl": "https://docs.haptik.ai/bot-as-an-api/how-to-send-message-to-haptik-using-api"
+    },
+    "sdk": {
+      "available": false
+    },
+    "webhook": {
+      "enabled": true
+    },
+    "sandbox": {
+      "access": "NONE"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta"
+      ]
+    }
+  }
+}

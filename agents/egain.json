@@ -1,0 +1,84 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "egain",
+  "name": "eGain",
+  "url": "https://intelloro.com/agents/egain",
+  "tagline": "AI Knowledge Platform for CX and Customer Service Automation",
+  "category_id": "customer-support",
+  "taskCategories": [
+    "customer-support",
+    "search-discovery",
+    "automation-agents",
+    "ai-chatbot"
+  ],
+  "capabilities": [
+    "automation",
+    "chat"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "ASSISTANT",
+  "website_url": "https://www.egain.com",
+  "companyName": "eGain Corporation",
+  "country": "United States",
+  "founding_year": 1997,
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB",
+    "MOBILE"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "URL"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "support_channels": [
+    "EMAIL",
+    "PHONE",
+    "SUPPORT_TICKET",
+    "COMMUNITY_FORUM",
+    "HELP_CENTER",
+    "KNOWLEDGE_BASE"
+  ],
+  "mcp_compatible": true,
+  "mcpServerType": "STDIO",
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "chromeStoreUrl": "https://chromewebstore.google.com/detail/egain-ai-knowledge-hub-fo/fmjflcfnenincbhbojpdfabjncebbjfk",
+  "edgeStoreUrl": "https://microsoftedge.microsoft.com/addons/detail/ecjlbcjpghmpbjphcoeacbhnoemeglgm",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://apidev.egain.com/developer-portal/api-overview"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "TypeScript",
+        "Python"
+      ],
+      "name": "egain-api-typescript",
+      "url": "https://www.npmjs.com/package/@egain/egain-api-typescript"
+    },
+    "sandbox": {
+      "access": "PUBLIC"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta"
+      ],
+      "protocol": "SAML"
+    }
+  }
+}

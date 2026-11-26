@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "motives",
+  "name": "Motives",
+  "url": "https://intelloro.com/agents/motives",
+  "tagline": "Real qual, really fast for consumer-obsessed brands",
+  "category_id": "research",
+  "taskCategories": [
+    "research-science",
+    "marketing-general"
+  ],
+  "capabilities": [
+    "data-analysis",
+    "automation",
+    "chat",
+    "voice"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "ASSISTANT",
+  "website_url": "https://www.motives.ai",
+  "companyName": "Motives",
+  "country": "United Kingdom",
+  "founding_year": 2023,
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Video"
+  ],
+  "output_types": [
+    "Text",
+    "Video",
+    "Document",
+    "Spreadsheet",
+    "JSON"
+  ],
+  "data_export_formats": [
+    "PPTX"
+  ],
+  "support_channels": [
+    "EMAIL",
+    "PHONE"
+  ],
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "worksOffline": false,
+  "requiresParentApp": false,
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google"
+      ]
+    }
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "flux",
+  "name": "FLUX",
+  "url": "https://intelloro.com/tools/flux",
+  "tagline": "Creations are truer to life in every kind of style.",
+  "category_id": "image-generation",
+  "capabilities": [
+    "image-gen",
+    "automation"
+  ],
+  "productType": "INFERENCE_API",
+  "website_url": "https://bfl.ai",
+  "documentationUrl": "https://docs.bfl.ai",
+  "status_page_url": "https://status.bfl.ai",
+  "githubUrl": "https://github.com/black-forest-labs/flux",
+  "githubStars": 26008,
+  "openSource": true,
+  "license": [
+    "Apache-2.0"
+  ],
+  "companyName": "Black Forest Labs",
+  "country": "Germany",
+  "founding_year": 2024,
+  "launch_date": "2024-08-01",
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "HELP_CENTER",
+    "DOCUMENTATION"
+  ],
+  "mcpServerType": "STREAMABLE_HTTP",
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "worksOffline": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://docs.bfl.ai"
+    },
+    "webhook": {
+      "enabled": true
+    },
+    "sandbox": {
+      "access": "LOGIN_REQUIRED"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta",
+        "Microsoft Entra ID",
+        "Google Workspace"
+      ]
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "GitHub"
+      ]
+    }
+  }
+}

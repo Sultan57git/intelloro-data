@@ -1,0 +1,110 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "buildship",
+  "name": "BuildShip",
+  "url": "https://intelloro.com/tools/buildship",
+  "tagline": "AI-powered workflow builder — prompt to flow, full code access",
+  "category_id": "agent-builders",
+  "taskCategories": [
+    "orchestration-agents",
+    "automation-agents",
+    "data-analytics",
+    "developer-platform",
+    "productivity"
+  ],
+  "capabilities": [
+    "agent",
+    "automation",
+    "code",
+    "data-analysis",
+    "image-gen",
+    "video-gen",
+    "audio-gen",
+    "embedding",
+    "search",
+    "text-to-speech",
+    "speech-to-text",
+    "rag",
+    "fine-tuning",
+    "model-eval",
+    "synthetic-data-gen",
+    "prompt-opt"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://buildship.com",
+  "documentationUrl": "https://docs.buildship.com/",
+  "changelogUrl": "https://buildship.com/changelog",
+  "companyName": "Rowy Inc.",
+  "country": "United States",
+  "founding_year": 2021,
+  "launch_date": "2023-01-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Image",
+    "Video",
+    "Audio",
+    "Code",
+    "URL",
+    "JSON",
+    "Spreadsheet",
+    "Document",
+    "API"
+  ],
+  "output_types": [
+    "Text",
+    "Image",
+    "Video",
+    "Audio",
+    "Code",
+    "JSON",
+    "Spreadsheet",
+    "Document",
+    "API"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "SUPPORT_TICKET",
+    "DISCORD",
+    "DOCUMENTATION"
+  ],
+  "mcp_compatible": true,
+  "functionCallingSupport": true,
+  "hasTeamFeatures": true,
+  "maxTeamMembers": 25,
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC"
+    },
+    "sdk": {
+      "available": false
+    },
+    "webhook": {
+      "enabled": true
+    },
+    "sandbox": {
+      "access": "LOGIN_REQUIRED"
+    }
+  },
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "GitHub",
+        "Microsoft"
+      ]
+    }
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "leaping-ai",
+  "name": "Leaping AI",
+  "url": "https://intelloro.com/agents/leaping-ai",
+  "tagline": "Better call center with voice AI",
+  "category_id": "voice-agents",
+  "taskCategories": [
+    "voice-agents",
+    "customer-support",
+    "automation-agents",
+    "sales-crm"
+  ],
+  "capabilities": [
+    "voice",
+    "automation",
+    "chat",
+    "scheduling",
+    "data-analysis"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://leapingai.com",
+  "companyName": "Leaping AI Inc.",
+  "country": "United States",
+  "founding_year": 2023,
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "German"
+  ],
+  "input_types": [
+    "Audio",
+    "Text"
+  ],
+  "output_types": [
+    "Audio",
+    "Text"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL"
+  ],
+  "functionCallingSupport": true,
+  "hasTeamFeatures": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "webhook": {
+      "enabled": true
+    }
+  }
+}

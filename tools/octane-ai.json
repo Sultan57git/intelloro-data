@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "octane-ai",
+  "name": "Octane AI",
+  "url": "https://intelloro.com/tools/octane-ai",
+  "tagline": "AI-powered product quiz platform for Shopify",
+  "category_id": "e-commerce",
+  "taskCategories": [
+    "ecommerce",
+    "data-analytics",
+    "marketing-general"
+  ],
+  "capabilities": [
+    "chat",
+    "image-gen",
+    "writing",
+    "summarization",
+    "vision",
+    "search",
+    "file-upload",
+    "data-analysis",
+    "automation",
+    "agent",
+    "rag",
+    "prompt-opt"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://octaneai.com",
+  "documentationUrl": "https://developers.octaneai.com",
+  "companyName": "Octane AI",
+  "country": "United States",
+  "founding_year": 2016,
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Image",
+    "PDF",
+    "CSV",
+    "Spreadsheet",
+    "Document"
+  ],
+  "output_types": [
+    "Text",
+    "Image",
+    "JSON",
+    "Document"
+  ],
+  "data_export_formats": [
+    "CSV",
+    "JSON"
+  ],
+  "support_channels": [
+    "EMAIL",
+    "SLACK",
+    "PHONE"
+  ],
+  "mcpServerType": "STREAMABLE_HTTP",
+  "noSignupRequired": false,
+  "requiresParentApp": true,
+  "parentPlatform": "Shopify",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://developers.octaneai.com"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  }
+}

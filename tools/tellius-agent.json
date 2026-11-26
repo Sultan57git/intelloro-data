@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "tellius-agent",
+  "name": "Tellius",
+  "url": "https://intelloro.com/tools/tellius-agent",
+  "tagline": "The Agentic Analytics Platform for Enterprise Data",
+  "category_id": "data-analytics",
+  "taskCategories": [
+    "data-analytics",
+    "automation-agents",
+    "multi-agent-systems",
+    "finance-accounting",
+    "marketing-general"
+  ],
+  "capabilities": [
+    "data-analysis",
+    "automation",
+    "agent",
+    "rag",
+    "forecasting",
+    "classification",
+    "extraction",
+    "data-labeling",
+    "observability"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://tellius.com",
+  "changelogUrl": "https://www.tellius.com/resources/whats-new/tellius-6-4",
+  "companyName": "Tellius, Inc.",
+  "country": "United States",
+  "founding_year": 2015,
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB",
+    "API",
+    "SLACK"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "PDF",
+    "Spreadsheet",
+    "Document"
+  ],
+  "output_types": [
+    "Text",
+    "PDF",
+    "Spreadsheet",
+    "Document"
+  ],
+  "data_export_formats": [
+    "PDF",
+    "XLSX"
+  ],
+  "support_channels": [
+    "EMAIL",
+    "HELP_CENTER"
+  ],
+  "mcp_compatible": true,
+  "mcpServerType": "STREAMABLE_HTTP",
+  "supportsBYOModel": true,
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "ENTERPRISE",
+      "type": "REST",
+      "docsUrl": "https://help.tellius.com/api"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta",
+        "Microsoft Entra ID",
+        "Ping Identity",
+        "OneLogin"
+      ],
+      "protocol": "SAML",
+      "scim": true
+    }
+  }
+}

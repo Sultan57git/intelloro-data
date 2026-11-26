@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "tembo",
+  "name": "Tembo",
+  "url": "https://intelloro.com/agents/tembo",
+  "tagline": "Run any coding agent in the cloud.",
+  "category_id": "coding",
+  "taskCategories": [
+    "code-assistant",
+    "automation-agents",
+    "developer-platform"
+  ],
+  "capabilities": [
+    "code",
+    "code-review",
+    "automation",
+    "memory",
+    "data-analysis",
+    "observability"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "AUTONOMOUS",
+  "website_url": "https://tembo.io",
+  "documentationUrl": "https://docs.tembo.io",
+  "changelogUrl": "https://www.tembo.io/changelog",
+  "status_page_url": "https://status.tembo.io/",
+  "githubUrl": "https://github.com/tembo",
+  "companyName": "Tembo",
+  "country": "United States",
+  "founding_year": 2024,
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB",
+    "DESKTOP",
+    "API",
+    "SLACK",
+    "MICROSOFT_TEAMS"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Code",
+    "URL"
+  ],
+  "output_types": [
+    "Code",
+    "Text"
+  ],
+  "support_channels": [
+    "EMAIL"
+  ],
+  "mcp_compatible": true,
+  "mcpServerType": "STREAMABLE_HTTP",
+  "supportsBYOModel": true,
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "worksOffline": true,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "chromeStoreUrl": "https://chromewebstore.google.com/detail/tembo/ndddjkpleekhdmmnnlpoofojjhapekbi",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://docs.tembo.io/api"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "TypeScript",
+        "Rust"
+      ],
+      "name": "@tembo-io/sdk",
+      "url": "https://www.npmjs.com/package/@tembo-io/sdk"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta",
+        "Microsoft Entra ID",
+        "Google Workspace"
+      ],
+      "protocol": "SAML"
+    }
+  }
+}

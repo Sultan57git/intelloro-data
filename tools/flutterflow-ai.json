@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "flutterflow-ai",
+  "name": "FlutterFlow AI",
+  "url": "https://intelloro.com/tools/flutterflow-ai",
+  "tagline": "Build Better. Launch Faster.",
+  "category_id": "no-code",
+  "taskCategories": [
+    "nocode-builder",
+    "code-assistant",
+    "design-graphics"
+  ],
+  "capabilities": [
+    "code",
+    "writing",
+    "image-gen",
+    "data-analysis",
+    "automation",
+    "agent",
+    "rag",
+    "fine-tuning"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://flutterflow.io",
+  "documentationUrl": "https://docs.flutterflow.io/",
+  "changelogUrl": "https://flutterflow.io/flutterflow-changelog",
+  "status_page_url": "https://status.flutterflow.io/",
+  "companyName": "FlutterFlow",
+  "country": "United States",
+  "founding_year": 2020,
+  "launch_date": "2020-01-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "MOBILE"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Code",
+    "API"
+  ],
+  "output_types": [
+    "Code",
+    "API"
+  ],
+  "maxFileUploadSize": "15MB-50MB",
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL",
+    "COMMUNITY_FORUM"
+  ],
+  "mcpServerType": "STDIO",
+  "hasTeamFeatures": true,
+  "maxTeamMembers": 10,
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "vscodeMarketplaceUrl": "https://marketplace.visualstudio.com/items?itemName=FlutterFlow.flutterflow-custom-code-editor",
+  "app_store_url": "https://apps.apple.com/us/app/flutterflow-build-different/id6457995947",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://docs.flutterflow.io/integrations/"
+    },
+    "sdk": {
+      "available": false
+    },
+    "webhook": {
+      "enabled": false
+    },
+    "sandbox": {
+      "access": "NONE"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": false,
+      "scim": false
+    },
+    "oauth": {
+      "enabled": false
+    }
+  }
+}

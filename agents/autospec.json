@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "autospec",
+  "name": "autospec",
+  "url": "https://intelloro.com/agents/autospec",
+  "tagline": "Autonomously QA web apps and generate Playwright E2E test code with AI agents.",
+  "category_id": "coding",
+  "taskCategories": [
+    "code-assistant",
+    "developer-platform"
+  ],
+  "capabilities": [
+    "automation",
+    "code",
+    "browsing"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "AUTONOMOUS",
+  "website_url": "https://autospec.dev",
+  "documentationUrl": "https://github.com/zachblume/autospec#readme-ov-file",
+  "status_page_url": "https://www.githubstatus.com/",
+  "githubUrl": "https://github.com/zachblume/autospec",
+  "githubStars": 65,
+  "openSource": true,
+  "license": [
+    "MIT"
+  ],
+  "companyName": "autospec",
+  "country": "United States",
+  "launch_date": "2024-05-24",
+  "pricing_type": "OPEN_SOURCE",
+  "platforms": [
+    "CLI"
+  ],
+  "deployment_type": "SELF_HOSTED",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "URL"
+  ],
+  "output_types": [
+    "Code",
+    "Text"
+  ],
+  "data_export_formats": [
+    "JS"
+  ],
+  "support_channels": [
+    "COMMUNITY_FORUM",
+    "HELP_CENTER"
+  ],
+  "functionCallingSupport": true,
+  "supportsBYOModel": true,
+  "requiresParentApp": false
+}

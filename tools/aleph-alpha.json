@@ -1,0 +1,82 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "aleph-alpha",
+  "name": "Aleph Alpha",
+  "url": "https://intelloro.com/tools/aleph-alpha",
+  "tagline": "Sovereign, specialized language models for enterprise Europe",
+  "category_id": "large-language-models",
+  "taskCategories": [
+    "foundation-models",
+    "developer-platform",
+    "legal-compliance",
+    "search-discovery"
+  ],
+  "capabilities": [
+    "chat",
+    "agent",
+    "rag"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://aleph-alpha.com",
+  "documentationUrl": "https://docs.aleph-alpha.com/",
+  "changelogUrl": "https://docs.aleph-alpha.com/phariaai-home/latest/release-notes/index.html",
+  "githubUrl": "https://github.com/Aleph-Alpha",
+  "companyName": "Aleph Alpha GmbH",
+  "country": "Germany",
+  "founding_year": 2019,
+  "launch_date": "2022-04-14",
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "API",
+    "WEB"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "German",
+    "English"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "runtimeType": [
+    "cuda"
+  ],
+  "support_channels": [
+    "SUPPORT_PORTAL"
+  ],
+  "mcp_compatible": true,
+  "mcpServerType": "STREAMABLE_HTTP",
+  "functionCallingSupport": true,
+  "hasTeamFeatures": true,
+  "worksOffline": true,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://docs.aleph-alpha.com/phariaai-dev-guide/latest/pharia-openapi/index.html"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "Python"
+      ],
+      "name": "pharia-inference-sdk",
+      "url": "https://pypi.org/project/pharia-inference-sdk/"
+    },
+    "sandbox": {
+      "access": "LOGIN_REQUIRED"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta"
+      ],
+      "protocol": "OIDC"
+    }
+  }
+}

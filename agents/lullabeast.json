@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "lullabeast",
+  "name": "lullabeast",
+  "url": "https://intelloro.com/agents/lullabeast",
+  "tagline": "Bring an idea, leave with a working MVP",
+  "category_id": "coding",
+  "taskCategories": [
+    "code-assistant",
+    "multi-agent-systems",
+    "developer-platform"
+  ],
+  "capabilities": [
+    "code",
+    "automation",
+    "chat"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "AUTONOMOUS",
+  "website_url": "https://lullabeast.ai",
+  "documentationUrl": "https://github.com/bigbraingoldfish/lullabeast/blob/main/SETUP.md",
+  "changelogUrl": "https://github.com/bigbraingoldfish/lullabeast/blob/main/CHANGELOG.md",
+  "githubUrl": "https://github.com/bigbraingoldfish/lullabeast",
+  "githubStars": 16,
+  "openSource": true,
+  "license": [
+    "MIT"
+  ],
+  "companyName": "lullabeast",
+  "country": "Global",
+  "pricing_type": "OPEN_SOURCE",
+  "platforms": [
+    "WEB",
+    "CLI"
+  ],
+  "deployment_type": "SELF_HOSTED",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text"
+  ],
+  "output_types": [
+    "Code",
+    "Text"
+  ],
+  "responseTime": "SLOW",
+  "support_channels": [
+    "GITHUB"
+  ],
+  "mcp_compatible": true,
+  "mcpServerType": "STDIO",
+  "supportsBYOModel": true,
+  "hasDemo": true,
+  "demoUrl": "https://lullabeast.ai/walkthrough.html",
+  "noSignupRequired": true,
+  "worksOffline": true,
+  "requiresParentApp": false
+}

@@ -1,0 +1,96 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "qiscus",
+  "name": "Qiscus",
+  "url": "https://intelloro.com/agents/qiscus",
+  "tagline": "Agentic Customer Engagement Platform to Transform Your Customer Experience into a Sustainable Growth Engine",
+  "category_id": "customer-support",
+  "taskCategories": [
+    "customer-support",
+    "sales-crm",
+    "ai-chatbot",
+    "automation-agents",
+    "marketing-general"
+  ],
+  "capabilities": [
+    "chat",
+    "automation",
+    "data-analysis"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "AUTONOMOUS",
+  "website_url": "https://www.qiscus.com",
+  "documentationUrl": "https://documentation.qiscus.com",
+  "status_page_url": "https://status.qiscus.com",
+  "companyName": "Qiscus",
+  "country": "Indonesia",
+  "founding_year": 2013,
+  "launch_date": "2013-01-01",
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB",
+    "API",
+    "MOBILE"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "Indonesian"
+  ],
+  "input_types": [
+    "Text",
+    "Image",
+    "Audio",
+    "Video",
+    "API"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "SUPPORT_TICKET",
+    "HELP_CENTER",
+    "DOCUMENTATION"
+  ],
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "app_store_url": "https://apps.apple.com/us/app/qiscus-omnichannel-chat/id1507748978",
+  "play_store_url": "https://play.google.com/store/apps/details?id=com.qiscus.qismo.chat",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://documentation.qiscus.com/omnichannel-chat/authentication.md"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "JavaScript",
+        "Java"
+      ],
+      "name": "Qiscus Chat SDK",
+      "url": "https://www.npmjs.com/package/qiscus-sdk-core"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Microsoft Entra ID"
+      ],
+      "protocol": "SAML"
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google"
+      ]
+    }
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "monitait-vision-engine",
+  "name": "monitait_vision_engine",
+  "url": "https://intelloro.com/tools/monitait-vision-engine",
+  "tagline": "Transform your business with AI-based solutions for industrial monitoring and quality control.",
+  "category_id": "computer-vision",
+  "taskCategories": [
+    "computer-vision"
+  ],
+  "capabilities": [
+    "vision",
+    "data-analysis",
+    "automation",
+    "image-gen",
+    "data-labeling"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://smartfalcon-ai.com",
+  "githubUrl": "https://github.com/SMART-FALCON-AI/monitait_vision_engine",
+  "githubStars": 1,
+  "companyName": "Smart Falcon",
+  "country": "Iran",
+  "founding_year": 2023,
+  "launch_date": "2026-01-05",
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "ON_PREMISE",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Image"
+  ],
+  "output_types": [
+    "Text",
+    "Image"
+  ],
+  "runtimeType": [
+    "cuda"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "EMAIL"
+  ],
+  "worksOffline": true,
+  "requiresParentApp": false
+}

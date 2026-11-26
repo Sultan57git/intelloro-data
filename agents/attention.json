@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "attention",
+  "name": "Attention",
+  "url": "https://intelloro.com/agents/attention",
+  "tagline": "AI agents that learn from your best sales conversations",
+  "category_id": "sales",
+  "taskCategories": [
+    "sales-crm",
+    "automation-agents",
+    "data-analytics",
+    "voice-speech"
+  ],
+  "capabilities": [
+    "automation",
+    "data-analysis",
+    "speech-to-text",
+    "forecasting",
+    "memory",
+    "chat",
+    "extraction"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "ASSISTANT",
+  "website_url": "https://attention.com",
+  "documentationUrl": "https://docs.attention.com/welcome",
+  "changelogUrl": "https://docs.attention.com/change-log.md",
+  "status_page_url": "https://status.attention.com",
+  "companyName": "BenWick, Inc.",
+  "country": "United States",
+  "founding_year": 2021,
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB",
+    "API",
+    "DESKTOP",
+    "SLACK",
+    "MICROSOFT_TEAMS"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Audio",
+    "Video",
+    "API"
+  ],
+  "output_types": [
+    "Text",
+    "Document"
+  ],
+  "data_export_formats": [
+    "CSV"
+  ],
+  "maxFileUploadSize": "100 MB",
+  "support_channels": [
+    "EMAIL",
+    "SUPPORT_TICKET",
+    "ACCOUNT_MANAGER",
+    "HELP_CENTER",
+    "KNOWLEDGE_BASE",
+    "DOCUMENTATION"
+  ],
+  "mcpServerType": "STREAMABLE_HTTP",
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://docs.attention.com/api-authentication"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta",
+        "Microsoft Entra ID",
+        "Google Workspace"
+      ],
+      "scim": true
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google"
+      ]
+    }
+  }
+}

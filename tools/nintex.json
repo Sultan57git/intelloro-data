@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "nintex",
+  "name": "Nintex",
+  "url": "https://intelloro.com/tools/nintex",
+  "tagline": "Process Management & Workflow Automation Software",
+  "category_id": "automation",
+  "taskCategories": [
+    "automation-agents"
+  ],
+  "capabilities": [
+    "automation",
+    "writing",
+    "agent"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://nintex.com",
+  "documentationUrl": "https://help.nintex.com/",
+  "changelogUrl": "https://www.nintex.com/platforms/whats-new/",
+  "status_page_url": "https://status.nintex.com/",
+  "companyName": "Nintex",
+  "country": "United States",
+  "founding_year": 2006,
+  "launch_date": "2006-01-01",
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB",
+    "API",
+    "MOBILE"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English",
+    "French",
+    "Spanish",
+    "German",
+    "Japanese"
+  ],
+  "input_types": [
+    "Document",
+    "Text"
+  ],
+  "output_types": [
+    "Document",
+    "Text"
+  ],
+  "support_channels": [
+    "SUPPORT_TICKET",
+    "HELP_CENTER",
+    "DOCUMENTATION",
+    "COMMUNITY_FORUM"
+  ],
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://www.nintex.com/guided-tour/",
+  "worksOffline": true,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "app_store_url": "https://apps.apple.com/us/app/nintex-mobile/id645766307",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "docsUrl": "https://developer.nintex.com/docs/nw-api-docs/getting-started"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta",
+        "Microsoft Entra ID",
+        "OneLogin"
+      ],
+      "protocol": "SAML"
+    }
+  }
+}

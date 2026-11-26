@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "talentlens",
+  "name": "TalentLens",
+  "url": "https://intelloro.com/tools/talentlens",
+  "tagline": "AI-powered resume screening tool for HR",
+  "category_id": "hr-recruitment",
+  "taskCategories": [
+    "hr-recruiting"
+  ],
+  "capabilities": [
+    "writing",
+    "summarization",
+    "data-analysis",
+    "extraction"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://talentLens.qt.cool",
+  "documentationUrl": "https://github.com/1186258278/TalentLens/raw/main/README_EN.md",
+  "changelogUrl": "https://github.com/1186258278/TalentLens/blob/main/CHANGELOG.md",
+  "githubUrl": "https://github.com/1186258278/TalentLens",
+  "githubStars": 15,
+  "openSource": true,
+  "license": [
+    "GPL-3.0"
+  ],
+  "companyName": "武汉晴辰天下网络科技有限公司",
+  "country": "China",
+  "founding_year": 2025,
+  "launch_date": "2026-02-06",
+  "pricing_type": "OPEN_SOURCE",
+  "platforms": [
+    "DESKTOP"
+  ],
+  "deployment_type": "SELF_HOSTED",
+  "languages_supported": [
+    "English",
+    "Chinese"
+  ],
+  "input_types": [
+    "PDF",
+    "Image",
+    "Document"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "support_channels": [
+    "GITHUB"
+  ],
+  "requiresParentApp": false
+}

@@ -1,0 +1,108 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "otter-ai",
+  "name": "Otter.ai",
+  "url": "https://intelloro.com/tools/otter-ai",
+  "tagline": "AI Meeting Notetaker, Transcription & Insights",
+  "category_id": "meeting-assistants",
+  "taskCategories": [
+    "productivity",
+    "voice-speech",
+    "text-processing",
+    "automation-agents"
+  ],
+  "capabilities": [
+    "chat",
+    "writing",
+    "summarization",
+    "translation",
+    "voice",
+    "file-upload",
+    "data-analysis",
+    "automation",
+    "agent",
+    "speech-to-text"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://otter.ai",
+  "documentationUrl": "https://help.otter.ai/hc/en-us",
+  "status_page_url": "https://status.otter.ai/",
+  "companyName": "Otter.ai Inc",
+  "country": "United States",
+  "founding_year": 2016,
+  "launch_date": "2018-01-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "MOBILE",
+    "DESKTOP",
+    "BROWSER_EXTENSION"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "Japanese"
+  ],
+  "input_types": [
+    "Audio",
+    "Video",
+    "Text",
+    "URL"
+  ],
+  "output_types": [
+    "Text",
+    "Document",
+    "Audio"
+  ],
+  "data_export_formats": [
+    "MP3",
+    "TXT",
+    "PDF",
+    "DOCX",
+    "SRT"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL",
+    "HELP_CENTER"
+  ],
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "worksOffline": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "chromeStoreUrl": "https://chromewebstore.google.com/detail/otterai-transcribe-record/bnmojkbbkkonlmlfgejehefjldooiedp",
+  "app_store_url": "https://apps.apple.com/us/app/otter-voice-meeting-notes/id1276437113",
+  "play_store_url": "https://play.google.com/store/apps/details?id=com.aisense.otter",
+  "developerAccess": {
+    "api": {
+      "access": "ENTERPRISE",
+      "type": "REST",
+      "docsUrl": "https://help.otter.ai/hc/en-us/articles/36130822688279-Otter-ai-Public-API"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta",
+        "Microsoft Entra ID",
+        "Google Workspace"
+      ],
+      "protocol": "SAML",
+      "scim": true
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "Apple",
+        "Microsoft"
+      ]
+    }
+  }
+}

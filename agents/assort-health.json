@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "assort-health",
+  "name": "Assort Health",
+  "url": "https://intelloro.com/agents/assort-health",
+  "tagline": "AI Voice Agent for Healthcare | 300M+ Patient Interactions",
+  "category_id": "voice-agents",
+  "taskCategories": [
+    "voice-agents",
+    "project-management",
+    "healthcare"
+  ],
+  "capabilities": [
+    "voice",
+    "automation",
+    "scheduling",
+    "data-analysis",
+    "extraction"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "WORKFLOW",
+  "website_url": "https://assorthealth.com",
+  "status_page_url": "https://status.assorthealth.com/",
+  "companyName": "Assort Health",
+  "country": "United States",
+  "founding_year": 2023,
+  "launch_date": "2024-03-14",
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Audio",
+    "Text"
+  ],
+  "output_types": [
+    "Audio",
+    "Text"
+  ],
+  "responseTime": "FAST",
+  "worksOffline": false,
+  "requiresParentApp": false
+}

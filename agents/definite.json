@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "definite",
+  "name": "Definite",
+  "url": "https://intelloro.com/agents/definite",
+  "tagline": "The AI-native data platform",
+  "category_id": "agentic-analytics",
+  "taskCategories": [
+    "data-analytics",
+    "automation-agents",
+    "multi-agent-systems"
+  ],
+  "capabilities": [
+    "data-analysis",
+    "automation",
+    "agent",
+    "rag"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "ASSISTANT",
+  "website_url": "https://definite.app",
+  "documentationUrl": "https://docs.definite.app/",
+  "status_page_url": "https://status.definite.app/",
+  "companyName": "Luabase, Inc.",
+  "country": "United States",
+  "founding_year": 2023,
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "API",
+    "CLI"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "API",
+    "CSV",
+    "JSON",
+    "Code",
+    "URL",
+    "Spreadsheet"
+  ],
+  "output_types": [
+    "Text",
+    "JSON",
+    "Spreadsheet"
+  ],
+  "data_export_formats": [
+    "CSV",
+    "XLSX",
+    "JSON"
+  ],
+  "maxFileUploadSize": "100 MB",
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "EMAIL",
+    "SLACK"
+  ],
+  "mcpServerType": "STREAMABLE_HTTP",
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "worksOffline": true,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://www.definite.app/docs/api"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "Python"
+      ],
+      "name": "definite-sdk",
+      "url": "https://pypi.org/project/definite-sdk/"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Google Workspace"
+      ],
+      "protocol": "OIDC",
+      "scim": true
+    }
+  }
+}

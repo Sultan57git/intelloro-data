@@ -1,0 +1,82 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "traycer",
+  "name": "Traycer",
+  "url": "https://intelloro.com/agents/traycer",
+  "tagline": "The Nerve Center for Agentic Coding",
+  "category_id": "coding",
+  "taskCategories": [
+    "code-assistant",
+    "multi-agent-systems",
+    "automation-agents"
+  ],
+  "capabilities": [
+    "code",
+    "code-review",
+    "automation",
+    "memory",
+    "agent"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://traycer.ai",
+  "documentationUrl": "https://docs.traycer.ai/",
+  "changelogUrl": "https://docs.traycer.ai/changelog",
+  "status_page_url": "https://traycer.ai/status",
+  "githubUrl": "https://github.com/traycerai",
+  "openSource": true,
+  "companyName": "Traycer AI, Inc.",
+  "country": "United States",
+  "founding_year": 2024,
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "DESKTOP",
+    "MOBILE",
+    "CLI",
+    "BROWSER_EXTENSION"
+  ],
+  "deployment_type": "SELF_HOSTED",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Code"
+  ],
+  "output_types": [
+    "Code",
+    "Text"
+  ],
+  "data_export_formats": [
+    "MD",
+    "PDF",
+    "ZIP"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "EMAIL"
+  ],
+  "mcp_compatible": true,
+  "supportsBYOModel": true,
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "worksOffline": true,
+  "requiresParentApp": false,
+  "app_store_url": "https://apps.apple.com/us/app/traycer/id6800259174",
+  "play_store_url": "https://play.google.com/store/apps/details?id=ai.traycer.app.android",
+  "developerAccess": {
+    "webhook": {
+      "enabled": true
+    }
+  },
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "GitHub",
+        "Google",
+        "Apple"
+      ]
+    }
+  }
+}

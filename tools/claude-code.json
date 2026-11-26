@@ -1,0 +1,121 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "claude-code",
+  "name": "Claude Code",
+  "url": "https://intelloro.com/tools/claude-code",
+  "tagline": "Code faster with an agentic AI assistant that understands your codebase.",
+  "category_id": "coding",
+  "taskCategories": [
+    "code-assistant",
+    "orchestration-agents",
+    "developer-platform"
+  ],
+  "capabilities": [
+    "code",
+    "code-review",
+    "writing",
+    "summarization",
+    "translation",
+    "vision",
+    "data-analysis",
+    "automation",
+    "agent",
+    "prompt-opt"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://platform.claude.com/docs/en/docs/claude-code",
+  "documentationUrl": "https://code.claude.com/docs/en/overview",
+  "changelogUrl": "https://code.claude.com/docs/en/changelog",
+  "status_page_url": "https://status.anthropic.com",
+  "githubUrl": "https://github.com/anthropics/claude-code",
+  "githubStars": 151109,
+  "companyName": "Anthropic",
+  "country": "United States",
+  "founding_year": 2021,
+  "launch_date": "2025-02-24",
+  "pricing_type": "PAID",
+  "platforms": [
+    "CLI",
+    "DESKTOP",
+    "WEB",
+    "BROWSER_EXTENSION",
+    "MOBILE"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English",
+    "German",
+    "Spanish",
+    "French",
+    "Indonesian",
+    "Italian",
+    "Japanese",
+    "Korean",
+    "Portuguese",
+    "Russian",
+    "Chinese"
+  ],
+  "input_types": [
+    "Text",
+    "Code",
+    "Image"
+  ],
+  "output_types": [
+    "Text",
+    "Code"
+  ],
+  "data_export_formats": [
+    "TXT",
+    "JSON"
+  ],
+  "maxFileUploadSize": "500MB",
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL",
+    "IN_APP_CHAT",
+    "HELP_CENTER"
+  ],
+  "mcp_compatible": true,
+  "mcpServerType": "STDIO",
+  "functionCallingSupport": true,
+  "hasTeamFeatures": true,
+  "maxTeamMembers": 150,
+  "noSignupRequired": false,
+  "worksOffline": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "chromeStoreUrl": "https://chromewebstore.google.com/detail/claude/fcoeoabgfenejglbffodgkkbkcdhcgfn",
+  "vscodeMarketplaceUrl": "https://marketplace.visualstudio.com/items?itemName=anthropic.claude-code",
+  "jetbrainsMarketplaceUrl": "https://plugins.jetbrains.com/plugin/27310-claude-code-beta-",
+  "app_store_url": "https://apps.apple.com/us/app/claude-by-anthropic/id6473753684",
+  "play_store_url": "https://play.google.com/store/apps/details?id=com.anthropic.claude",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://code.claude.com/docs/en/routines#add-an-api-trigger"
+    },
+    "sdk": {
+      "available": false
+    },
+    "webhook": {
+      "enabled": true
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta",
+        "Microsoft Entra ID",
+        "Google Workspace",
+        "OneLogin",
+        "JumpCloud",
+        "Duo"
+      ],
+      "protocol": "SAML",
+      "scim": true
+    }
+  }
+}

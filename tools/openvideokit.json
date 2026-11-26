@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "openvideokit",
+  "name": "openvideokit",
+  "url": "https://intelloro.com/tools/openvideokit",
+  "tagline": "A scene-based, AI-first video editor with a built-in copilot and MCP agent compatibility.",
+  "category_id": "video-editing",
+  "taskCategories": [
+    "video-editing",
+    "video-generation",
+    "multi-agent-systems"
+  ],
+  "capabilities": [
+    "video-edit",
+    "video-gen",
+    "text-to-speech",
+    "agent",
+    "automation",
+    "rag"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://openvideokit.com",
+  "documentationUrl": "https://www.openvideokit.com/get-started",
+  "changelogUrl": "https://www.openvideokit.com/blog",
+  "githubUrl": "https://github.com/quanhua92/openvideokit",
+  "githubStars": 2,
+  "openSource": true,
+  "license": [
+    "MIT"
+  ],
+  "companyName": "OpenVideoKit",
+  "country": "Global",
+  "founding_year": 2026,
+  "launch_date": "2024-01-01",
+  "pricing_type": "OPEN_SOURCE",
+  "platforms": [
+    "WEB",
+    "CLI"
+  ],
+  "deployment_type": "SELF_HOSTED",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Video"
+  ],
+  "output_types": [
+    "Video",
+    "Audio"
+  ],
+  "data_export_formats": [
+    "MP4"
+  ],
+  "support_channels": [
+    "GITHUB"
+  ],
+  "mcpServerType": "STREAMABLE_HTTP",
+  "supportsBYOModel": true,
+  "hasDemo": true,
+  "demoUrl": "https://www.openvideokit.com/templates",
+  "noSignupRequired": true,
+  "worksOffline": true,
+  "requiresParentApp": false
+}

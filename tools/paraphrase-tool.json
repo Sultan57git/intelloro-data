@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "paraphrase-tool",
+  "name": "Paraphrase Tool",
+  "url": "https://intelloro.com/tools/paraphrase-tool",
+  "tagline": "Rephrase sentences online with a free AI paraphraser that supports over 100 languages.",
+  "category_id": "writing",
+  "taskCategories": [
+    "general-writing",
+    "text-processing"
+  ],
+  "capabilities": [
+    "writing",
+    "summarization",
+    "translation",
+    "chat",
+    "file-upload",
+    "classification"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://paraphrasetool.com",
+  "companyName": "Rephrase Media Inc.",
+  "country": "United States",
+  "launch_date": "2021-01-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "Spanish",
+    "French",
+    "Hindi",
+    "Chinese",
+    "German",
+    "Greek",
+    "Malay"
+  ],
+  "input_types": [
+    "Text",
+    "PDF",
+    "Document"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "data_export_formats": [
+    "TXT",
+    "PDF",
+    "DOCX"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "EMAIL",
+    "HELP_CENTER"
+  ],
+  "hasDemo": true,
+  "demoUrl": "https://paraphrasetool.com",
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "NONE"
+    }
+  }
+}

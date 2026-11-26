@@ -1,0 +1,125 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "hive-ai",
+  "name": "Hive AI",
+  "url": "https://intelloro.com/tools/hive-ai",
+  "tagline": "The #1 Project Management Software For Teams",
+  "category_id": "project-management",
+  "taskCategories": [
+    "project-management",
+    "automation-agents",
+    "general-writing",
+    "data-analytics",
+    "sales-crm"
+  ],
+  "capabilities": [
+    "chat",
+    "writing",
+    "summarization",
+    "file-upload",
+    "data-analysis",
+    "automation",
+    "agent",
+    "rag"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://hive.com",
+  "documentationUrl": "https://developers.hive.com/",
+  "changelogUrl": "https://hiveteams.canny.io",
+  "status_page_url": "https://status.hive.com",
+  "companyName": "Hive",
+  "country": "United States",
+  "founding_year": 2015,
+  "launch_date": "2016-01-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "API",
+    "MOBILE",
+    "DESKTOP"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English",
+    "French",
+    "Ukrainian",
+    "Portuguese",
+    "Greek",
+    "Spanish",
+    "Japanese",
+    "German",
+    "Russian",
+    "Polish",
+    "Dutch",
+    "Italian",
+    "Korean",
+    "Swedish",
+    "Chinese (Traditional)",
+    "Chinese (Simplified)",
+    "Turkish"
+  ],
+  "input_types": [
+    "Text",
+    "PDF",
+    "Image",
+    "Video",
+    "URL",
+    "CSV",
+    "JSON",
+    "Document"
+  ],
+  "output_types": [
+    "Text",
+    "Document",
+    "Image",
+    "Video",
+    "JSON"
+  ],
+  "data_export_formats": [
+    "CSV",
+    "JSON"
+  ],
+  "support_channels": [
+    "HELP_CENTER"
+  ],
+  "mcp_compatible": true,
+  "mcpServerType": "STREAMABLE_HTTP",
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "worksOffline": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "app_store_url": "https://apps.apple.com/us/app/hive-manage-projects/id6739138905",
+  "play_store_url": "https://play.google.com/store/apps/details?id=com.hive.android.app",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://developers.hive.com/reference/introduction"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta",
+        "OneLogin",
+        "Google Workspace",
+        "Microsoft Entra ID"
+      ],
+      "protocol": "SAML",
+      "scim": true
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "Microsoft"
+      ]
+    }
+  }
+}

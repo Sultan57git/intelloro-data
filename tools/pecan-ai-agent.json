@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "pecan-ai-agent",
+  "name": "Pecan AI",
+  "url": "https://intelloro.com/tools/pecan-ai-agent",
+  "tagline": "Predictive Analytics Software For Humans",
+  "category_id": "data-analytics",
+  "taskCategories": [
+    "data-analytics",
+    "finance-accounting",
+    "sales-crm",
+    "marketing-general"
+  ],
+  "capabilities": [
+    "data-analysis",
+    "forecasting",
+    "automation",
+    "agent",
+    "rag",
+    "classification",
+    "extraction"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://pecan.ai",
+  "documentationUrl": "https://help.pecan.ai/en/",
+  "companyName": "Pecan AI Ltd.",
+  "country": "Israel",
+  "founding_year": 2018,
+  "launch_date": "2018-01-01",
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "CSV",
+    "Spreadsheet"
+  ],
+  "output_types": [
+    "Text",
+    "CSV",
+    "JSON",
+    "Spreadsheet"
+  ],
+  "data_export_formats": [
+    "CSV",
+    "XLSX",
+    "PARQUET"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "IN_APP_CHAT",
+    "EMAIL",
+    "ACCOUNT_MANAGER"
+  ],
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://www.pecan.ai/product-tour/",
+  "noSignupRequired": false,
+  "worksOffline": false,
+  "requiresParentApp": false,
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Google Workspace",
+        "Microsoft Entra ID"
+      ],
+      "protocol": "SAML"
+    }
+  }
+}

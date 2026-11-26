@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "gravitywrite",
+  "name": "GravityWrite",
+  "url": "https://intelloro.com/tools/gravitywrite",
+  "tagline": "Stop Paying For 5 AI Tools. Get Them All In One.",
+  "category_id": "marketing",
+  "taskCategories": [
+    "general-writing",
+    "image-generation",
+    "video-generation",
+    "social-media",
+    "nocode-builder"
+  ],
+  "capabilities": [
+    "writing",
+    "image-gen",
+    "video-gen",
+    "summarization"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://gravitywrite.com",
+  "companyName": "Website Learners Private Limited",
+  "country": "India",
+  "founding_year": 2020,
+  "launch_date": "2023-07-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "MOBILE"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Image",
+    "URL",
+    "Audio",
+    "Video",
+    "Document"
+  ],
+  "output_types": [
+    "Text",
+    "Image",
+    "Video",
+    "Audio",
+    "Document",
+    "URL"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL",
+    "CHAT",
+    "COMMUNITY_FORUM"
+  ],
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "play_store_url": "https://play.google.com/store/apps/details?id=com.app.gravity_summarizer",
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google"
+      ]
+    }
+  }
+}

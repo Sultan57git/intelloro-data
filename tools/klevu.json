@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "klevu",
+  "name": "Athos Commerce",
+  "url": "https://intelloro.com/tools/klevu",
+  "tagline": "A new path to peak commerce performance",
+  "category_id": "e-commerce",
+  "taskCategories": [
+    "ecommerce",
+    "search-discovery",
+    "marketing-general"
+  ],
+  "capabilities": [
+    "chat",
+    "search",
+    "recommendation",
+    "data-analysis",
+    "automation",
+    "agent",
+    "embedding",
+    "prompt-opt",
+    "seo-opt"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://athoscommerce.com",
+  "documentationUrl": "https://athoscommerce.com/products/api-integrations/",
+  "changelogUrl": "https://athoscommerce.com/product-launch-2026/",
+  "status_page_url": "https://status.searchspring.com/",
+  "companyName": "Athos Commerce",
+  "country": "United States",
+  "founding_year": 2025,
+  "launch_date": "2026-01-01",
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "URL"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "SUPPORT_TICKET",
+    "HELP_CENTER",
+    "PHONE"
+  ],
+  "hasTeamFeatures": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://docs.athoscommerce.com/reference"
+    }
+  }
+}

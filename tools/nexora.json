@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "nexora",
+  "name": "Nexora",
+  "url": "https://intelloro.com/tools/nexora",
+  "tagline": "Every AI model. One orchestration layer.",
+  "category_id": "ai-gateways",
+  "taskCategories": [
+    "multi-agent-systems",
+    "developer-platform",
+    "automation-agents"
+  ],
+  "capabilities": [
+    "agent",
+    "automation",
+    "rag",
+    "chat",
+    "browsing",
+    "memory",
+    "file-upload",
+    "data-analysis",
+    "code",
+    "fine-tuning",
+    "embedding",
+    "extraction"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://nexora.parendum.com",
+  "documentationUrl": "https://docs.nexora.parendum.com",
+  "changelogUrl": "https://nexora.parendum.com/changelog",
+  "githubUrl": "https://github.com/ParendumOU/Nexora",
+  "githubStars": 26,
+  "openSource": true,
+  "license": [
+    "MIT"
+  ],
+  "companyName": "Parendum OÜ",
+  "country": "Estonia",
+  "founding_year": 2023,
+  "launch_date": "2026-06-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "MOBILE",
+    "API",
+    "CLI"
+  ],
+  "deployment_type": "SELF_HOSTED",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Code",
+    "API"
+  ],
+  "output_types": [
+    "Text",
+    "Code"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "GITHUB",
+    "DISCORD",
+    "EMAIL",
+    "DOCUMENTATION"
+  ],
+  "mcp_compatible": true,
+  "supportsBYOModel": true,
+  "hasTeamFeatures": true,
+  "worksOffline": true,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://docs.nexora.parendum.com/api-reference/authentication/"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "protocol": "SAML",
+      "scim": true
+    }
+  }
+}

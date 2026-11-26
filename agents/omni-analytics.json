@@ -1,0 +1,122 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "omni-analytics",
+  "name": "Omni Analytics",
+  "url": "https://intelloro.com/agents/omni-analytics",
+  "tagline": "The AI analytics platform that turns your data into a source of truth for AI.",
+  "category_id": "agentic-analytics",
+  "taskCategories": [
+    "data-analytics",
+    "automation-agents"
+  ],
+  "capabilities": [
+    "data-analysis",
+    "automation",
+    "search",
+    "extraction",
+    "writing",
+    "chat"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "ASSISTANT",
+  "website_url": "https://omni.co/",
+  "documentationUrl": "https://docs.omni.co",
+  "changelogUrl": "https://docs.omni.co/changelog",
+  "status_page_url": "https://status.omniapp.co",
+  "githubUrl": "https://github.com/exploreomni",
+  "companyName": "Omni Analytics Inc.",
+  "country": "United States",
+  "founding_year": 2022,
+  "launch_date": "2022-01-01",
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB",
+    "API",
+    "CLI",
+    "SLACK"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English",
+    "Arabic",
+    "German",
+    "Spanish",
+    "French",
+    "Hebrew",
+    "Italian",
+    "Japanese",
+    "Korean",
+    "Norwegian",
+    "Portuguese",
+    "Swedish",
+    "Thai",
+    "Vietnamese",
+    "Chinese"
+  ],
+  "input_types": [
+    "Text",
+    "API"
+  ],
+  "output_types": [
+    "Text",
+    "Spreadsheet",
+    "Document"
+  ],
+  "data_export_formats": [
+    "PDF",
+    "PNG"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "EMAIL",
+    "SUPPORT_TICKET",
+    "COMMUNITY_FORUM",
+    "HELP_CENTER",
+    "KNOWLEDGE_BASE",
+    "DOCUMENTATION"
+  ],
+  "mcpServerType": "STREAMABLE_HTTP",
+  "supportsBYOModel": true,
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://docs.omni.co/api"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "TypeScript",
+        "Python"
+      ],
+      "name": "@omni-co/embed",
+      "url": "https://www.npmjs.com/package/@omni-co/embed"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta",
+        "Microsoft Entra ID",
+        "Google Workspace"
+      ],
+      "protocol": "SAML",
+      "scim": true
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google"
+      ]
+    }
+  }
+}

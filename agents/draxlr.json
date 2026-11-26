@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "draxlr",
+  "name": "Draxlr",
+  "url": "https://intelloro.com/agents/draxlr",
+  "tagline": "Build Dashboards on Your SQL Database, No Code BI Tool",
+  "category_id": "agentic-analytics",
+  "taskCategories": [
+    "data-analytics",
+    "automation-agents"
+  ],
+  "capabilities": [
+    "data-analysis",
+    "automation",
+    "chat",
+    "search",
+    "extraction"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "ASSISTANT",
+  "website_url": "https://www.draxlr.com",
+  "documentationUrl": "https://docs.draxlr.com/docs/introduction",
+  "changelogUrl": "https://www.draxlr.com/changelog/",
+  "companyName": "Inkoop Consultancy Pvt. Ltd.",
+  "country": "India",
+  "founding_year": 2016,
+  "launch_date": "2022-01-01",
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB",
+    "API",
+    "SLACK"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Code",
+    "CSV",
+    "Spreadsheet",
+    "API"
+  ],
+  "output_types": [
+    "Text",
+    "Code",
+    "PDF",
+    "CSV",
+    "Spreadsheet"
+  ],
+  "data_export_formats": [
+    "CSV",
+    "XLSX",
+    "PNG",
+    "PDF"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "CHAT",
+    "EMAIL"
+  ],
+  "mcpServerType": "STREAMABLE_HTTP",
+  "supportsBYOModel": true,
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://www.draxlr.com/databases/postgres-live-demo/",
+  "noSignupRequired": false,
+  "worksOffline": true,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://docs.draxlr.com/docs/automation/api-endpoint"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta"
+      ],
+      "protocol": "SAML"
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google"
+      ]
+    }
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "digitalgenius",
+  "name": "DigitalGenius",
+  "url": "https://intelloro.com/agents/digitalgenius",
+  "tagline": "The AI Agent built for Ecommerce",
+  "category_id": "customer-support",
+  "taskCategories": [
+    "customer-support",
+    "ecommerce",
+    "automation-agents",
+    "ai-chatbot"
+  ],
+  "capabilities": [
+    "chat",
+    "automation",
+    "memory",
+    "data-analysis",
+    "extraction",
+    "classification",
+    "summarization",
+    "translation",
+    "vision"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://digitalgenius.com",
+  "documentationUrl": "https://docs.digitalgenius.com",
+  "changelogUrl": "https://docs.digitalgenius.com/docs/release-notes.md",
+  "status_page_url": "https://status.digitalgenius.com/",
+  "companyName": "DigitalGenius",
+  "country": "United Kingdom",
+  "founding_year": 2014,
+  "launch_date": "2020-01-01",
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "Dutch",
+    "German",
+    "Spanish",
+    "French",
+    "Japanese",
+    "Swedish",
+    "Portuguese",
+    "Norwegian",
+    "Italian",
+    "Danish",
+    "Polish",
+    "Finnish",
+    "Lithuanian",
+    "Latvian",
+    "Romanian",
+    "Slovak",
+    "Estonian",
+    "Czech",
+    "Korean",
+    "Chinese"
+  ],
+  "input_types": [
+    "Text",
+    "Image",
+    "URL"
+  ],
+  "output_types": [
+    "Text",
+    "Image"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "EMAIL",
+    "SUPPORT_PORTAL"
+  ],
+  "functionCallingSupport": true,
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "sdk": {
+      "available": true,
+      "languages": [
+        "JavaScript",
+        "Swift",
+        "Kotlin"
+      ],
+      "name": "Genius Chat SDK",
+      "url": "https://github.com/DigitalGenius/genius-chat-widget-sdk-ios"
+    },
+    "webhook": {
+      "enabled": false
+    }
+  }
+}

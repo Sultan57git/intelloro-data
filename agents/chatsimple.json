@@ -1,0 +1,84 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "chatsimple",
+  "name": "Expertise AI",
+  "url": "https://intelloro.com/agents/chatsimple",
+  "tagline": "Deploy AI agents for sales and customer experience to turn customer questions into resolutions and opportunities.",
+  "category_id": "sales",
+  "taskCategories": [
+    "sales-crm",
+    "customer-support",
+    "automation-agents"
+  ],
+  "capabilities": [
+    "chat",
+    "automation",
+    "search",
+    "data-analysis",
+    "writing",
+    "voice",
+    "memory",
+    "extraction"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "WORKFLOW",
+  "website_url": "https://www.expertise.ai",
+  "documentationUrl": "https://docs.expertise.ai",
+  "changelogUrl": "https://www.expertise.ai/changelog",
+  "status_page_url": "https://status.expertise.ai",
+  "companyName": "Chatsimple Inc.",
+  "country": "Canada",
+  "founding_year": 2023,
+  "launch_date": "2023-06-12",
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English",
+    "French"
+  ],
+  "input_types": [
+    "Text",
+    "URL",
+    "CSV",
+    "Spreadsheet",
+    "Document",
+    "API"
+  ],
+  "output_types": [
+    "Text",
+    "CSV",
+    "JSON",
+    "Spreadsheet",
+    "Document"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "EMAIL",
+    "SUPPORT_TICKET",
+    "HELP_CENTER",
+    "KNOWLEDGE_BASE",
+    "DOCUMENTATION"
+  ],
+  "mcp_compatible": true,
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://book.expertise.ai/nick-raja/30-minute-meeting",
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "webhook": {
+      "enabled": true
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "protocol": "SAML",
+      "scim": true
+    }
+  }
+}

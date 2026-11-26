@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "cursor",
+  "name": "Cursor",
+  "url": "https://intelloro.com/tools/cursor",
+  "tagline": "Cursor is your coding agent for building ambitious software",
+  "category_id": "coding",
+  "productType": "STANDALONE",
+  "website_url": "https://www.cursor.com",
+  "documentationUrl": "https://cursor.com/docs",
+  "changelogUrl": "https://cursor.com/changelog",
+  "status_page_url": "https://status.cursor.com/",
+  "companyName": "Anysphere, Inc.",
+  "country": "United States",
+  "founding_year": 2022,
+  "launch_date": "2023-01-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "DESKTOP",
+    "WEB",
+    "CLI",
+    "SLACK",
+    "MOBILE"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English",
+    "Chinese",
+    "Japanese",
+    "Spanish",
+    "French",
+    "Portuguese",
+    "Korean",
+    "German",
+    "Hindi"
+  ],
+  "support_channels": [
+    "HELP_CENTER",
+    "EMAIL",
+    "COMMUNITY_FORUM"
+  ],
+  "mcp_compatible": true,
+  "supportsBYOModel": true,
+  "hasTeamFeatures": true,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "app_store_url": "https://apps.apple.com/us/app/cursor/id6767085653",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://cursor.com/docs/api"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "TypeScript",
+        "Python"
+      ],
+      "name": "@cursor/sdk",
+      "url": "https://www.npmjs.com/package/@cursor/sdk"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta",
+        "Microsoft Entra ID",
+        "Google Workspace"
+      ],
+      "protocol": "SAML",
+      "scim": true
+    }
+  }
+}

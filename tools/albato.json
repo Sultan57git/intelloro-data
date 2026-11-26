@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "albato",
+  "name": "Albato",
+  "url": "https://intelloro.com/tools/albato",
+  "tagline": "Embedded iPaaS for SaaS & AI agents — 1,000+ native integrations",
+  "category_id": "automation",
+  "taskCategories": [
+    "automation-agents",
+    "orchestration-agents",
+    "developer-platform"
+  ],
+  "capabilities": [
+    "automation",
+    "rag"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://albato.com",
+  "documentationUrl": "https://albato.com/wiki",
+  "changelogUrl": "https://roadmap.albato.com/public",
+  "companyName": "Albato Limited",
+  "country": "Portugal",
+  "founding_year": 2018,
+  "launch_date": "2021-09-03",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English",
+    "Portuguese",
+    "Spanish"
+  ],
+  "input_types": [
+    "Text",
+    "API"
+  ],
+  "output_types": [
+    "Text",
+    "API"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "ACCOUNT_MANAGER",
+    "CHAT",
+    "HELP_CENTER",
+    "EMAIL"
+  ],
+  "mcpServerType": "STREAMABLE_HTTP",
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "ENTERPRISE",
+      "type": "REST",
+      "docsUrl": "https://albato.com/en/wiki/embedded-api-methods"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  },
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "Facebook"
+      ]
+    }
+  }
+}

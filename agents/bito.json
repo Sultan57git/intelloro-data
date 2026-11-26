@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "bito",
+  "name": "Bito",
+  "url": "https://intelloro.com/agents/bito",
+  "tagline": "Cut your agent bill in half with context-driven model routing.",
+  "category_id": "coding",
+  "taskCategories": [
+    "code-assistant",
+    "developer-platform",
+    "prompt-engineering"
+  ],
+  "capabilities": [
+    "code",
+    "code-review",
+    "automation",
+    "search",
+    "rag"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "ASSISTANT",
+  "website_url": "https://bito.ai",
+  "documentationUrl": "https://docs.bito.ai/",
+  "changelogUrl": "https://docs.bito.ai/whats-new",
+  "status_page_url": "https://status.bito.ai/",
+  "githubUrl": "https://github.com/gitbito",
+  "companyName": "Bito Inc.",
+  "country": "United States",
+  "founding_year": 2021,
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB",
+    "CLI",
+    "SLACK",
+    "MICROSOFT_TEAMS"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Code",
+    "Text",
+    "API",
+    "URL"
+  ],
+  "output_types": [
+    "Code",
+    "Text"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL"
+  ],
+  "mcpServerType": "STREAMABLE_HTTP",
+  "functionCallingSupport": true,
+  "supportsBYOModel": true,
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "worksOffline": true,
+  "requiresParentApp": false,
+  "vscodeMarketplaceUrl": "https://marketplace.visualstudio.com/items?itemName=Bito.Bito",
+  "jetbrainsMarketplaceUrl": "https://plugins.jetbrains.com/plugin/18289-bito",
+  "developerAccess": {
+    "api": {
+      "access": "ENTERPRISE",
+      "type": "REST",
+      "docsUrl": "https://docs.bito.ai/governor/overview"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Google Workspace",
+        "Okta",
+        "Microsoft Entra ID",
+        "Ping Identity",
+        "OneLogin",
+        "Keycloak",
+        "JumpCloud",
+        "Auth0",
+        "Duo",
+        "Salesforce"
+      ],
+      "protocol": "SAML"
+    }
+  }
+}

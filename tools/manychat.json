@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "manychat",
+  "name": "ManyChat",
+  "url": "https://intelloro.com/tools/manychat",
+  "tagline": "Chat Marketing Made Easy",
+  "category_id": "marketing",
+  "taskCategories": [
+    "chatbot-builder",
+    "social-media",
+    "marketing-general",
+    "sales-crm"
+  ],
+  "capabilities": [
+    "chat",
+    "automation",
+    "writing"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://manychat.com",
+  "documentationUrl": "https://help.manychat.com/hc/en-us",
+  "changelogUrl": "https://community.manychat.com/product-updates",
+  "status_page_url": "https://status.manychat.com/",
+  "companyName": "Manychat, Inc.",
+  "country": "United States",
+  "founding_year": 2016,
+  "launch_date": "2015-01-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "MOBILE",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "Spanish",
+    "Portuguese"
+  ],
+  "input_types": [
+    "Text",
+    "URL"
+  ],
+  "output_types": [
+    "Text",
+    "URL",
+    "Image",
+    "Video",
+    "Audio",
+    "Document",
+    "PDF",
+    "JSON",
+    "CSV",
+    "API"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL",
+    "SUPPORT_TICKET",
+    "SUPPORT_PORTAL",
+    "HELP_CENTER"
+  ],
+  "hasTeamFeatures": true,
+  "maxTeamMembers": 10,
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "app_store_url": "https://apps.apple.com/us/app/manychat/id1460129210",
+  "play_store_url": "https://play.google.com/store/apps/details?id=com.manychat",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://api.manychat.com/swagger"
+    },
+    "sandbox": {
+      "access": "LOGIN_REQUIRED"
+    }
+  },
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Facebook"
+      ]
+    }
+  }
+}

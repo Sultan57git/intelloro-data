@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "intercom-fin-agent",
+  "name": "Intercom Fin Agent",
+  "url": "https://intelloro.com/agents/intercom-fin-agent",
+  "tagline": "Fin — the highest performing AI customer service agent (Intercom)",
+  "category_id": "customer-support",
+  "taskCategories": [
+    "customer-support",
+    "ai-chatbot",
+    "automation-agents",
+    "sales-crm",
+    "ecommerce"
+  ],
+  "capabilities": [
+    "chat",
+    "data-analysis",
+    "automation",
+    "agent",
+    "rag"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "ASSISTANT",
+  "website_url": "https://www.intercom.com/fin",
+  "documentationUrl": "https://fin.ai/help/en",
+  "changelogUrl": "https://fin.ai/updates",
+  "status_page_url": "https://www.finstatus.com/",
+  "companyName": "Intercom",
+  "country": "United States",
+  "founding_year": 2011,
+  "launch_date": "2023-01-01",
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB",
+    "API",
+    "SLACK",
+    "MOBILE"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "API",
+    "URL",
+    "Document"
+  ],
+  "output_types": [
+    "Text",
+    "API"
+  ],
+  "data_export_formats": [
+    "CSV"
+  ],
+  "maxFileUploadSize": "100MB",
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL",
+    "CHAT",
+    "PHONE",
+    "COMMUNITY_FORUM",
+    "HELP_CENTER"
+  ],
+  "mcp_compatible": true,
+  "mcpServerType": "STREAMABLE_HTTP",
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://fin.ai/view-demos",
+  "noSignupRequired": false,
+  "worksOffline": false,
+  "requiresParentApp": false,
+  "app_store_url": "https://apps.apple.com/us/app/intercom-conversations/id739927601",
+  "play_store_url": "https://play.google.com/store/apps/details?id=io.intercom.android",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://developers.intercom.com/docs/references/introduction"
+    },
+    "webhook": {
+      "enabled": true
+    },
+    "sandbox": {
+      "access": "NONE"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta",
+        "Microsoft Entra ID",
+        "OneLogin"
+      ],
+      "protocol": "SAML",
+      "scim": true
+    },
+    "oauth": {
+      "enabled": false
+    }
+  }
+}

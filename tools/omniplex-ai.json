@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "omniplex-ai",
+  "name": "Omniplex AI",
+  "url": "https://intelloro.com/tools/omniplex-ai",
+  "tagline": "Where Knowledge Evolves",
+  "category_id": "search",
+  "taskCategories": [
+    "search-discovery"
+  ],
+  "capabilities": [
+    "chat",
+    "search",
+    "file-upload"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://omniplex.ai",
+  "githubUrl": "https://github.com/Omniplex-ai/omniplex",
+  "githubStars": 1062,
+  "openSource": true,
+  "license": [
+    "AGPL-3.0"
+  ],
+  "companyName": "Synthronex Technologies Pvt Ltd",
+  "country": "India",
+  "founding_year": 2023,
+  "launch_date": "2024-01-01",
+  "pricing_type": "OPEN_SOURCE",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "SELF_HOSTED",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "maxFileUploadSize": "5MB",
+  "support_channels": [
+    "EMAIL"
+  ],
+  "requiresParentApp": false,
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google"
+      ]
+    }
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "paxton-ai",
+  "name": "Paxton AI",
+  "url": "https://intelloro.com/agents/paxton-ai",
+  "tagline": "AI for Litigation Teams",
+  "category_id": "legal-agents",
+  "taskCategories": [
+    "legal-compliance",
+    "legal drafting",
+    "litigation support"
+  ],
+  "capabilities": [
+    "writing",
+    "summarization",
+    "search",
+    "data-analysis",
+    "extraction"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "ASSISTANT",
+  "website_url": "https://paxton.ai",
+  "documentationUrl": "https://paxton.gitbook.io/help/",
+  "companyName": "Paxton AI, Inc.",
+  "country": "United States",
+  "founding_year": 2023,
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Document"
+  ],
+  "output_types": [
+    "Text",
+    "Document"
+  ],
+  "support_channels": [
+    "EMAIL",
+    "HELP_CENTER"
+  ],
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "worksOffline": false,
+  "requiresParentApp": false,
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google"
+      ]
+    }
+  }
+}

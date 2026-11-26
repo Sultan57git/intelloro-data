@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "bardeen",
+  "name": "Bardeen",
+  "url": "https://intelloro.com/agents/bardeen",
+  "tagline": "Find and reach leads no one else can — AI automation & scraping",
+  "category_id": "workflow",
+  "taskCategories": [
+    "automation-agents",
+    "sales-crm",
+    "hr-recruiting",
+    "real-estate"
+  ],
+  "capabilities": [
+    "automation",
+    "search",
+    "browsing",
+    "data-analysis",
+    "extraction"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "WORKFLOW",
+  "website_url": "https://www.bardeen.ai",
+  "documentationUrl": "https://support.bardeen.ai/",
+  "changelogUrl": "https://www.bardeen.ai/release-notes",
+  "companyName": "Bardeen",
+  "country": "United States",
+  "founding_year": 2020,
+  "launch_date": "2021-01-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "BROWSER_EXTENSION",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "German",
+    "English",
+    "Spanish",
+    "French",
+    "Italian",
+    "Russian",
+    "Arabic",
+    "Hindi",
+    "Chinese"
+  ],
+  "input_types": [
+    "URL",
+    "Text",
+    "Spreadsheet"
+  ],
+  "output_types": [
+    "CSV",
+    "Spreadsheet",
+    "Text"
+  ],
+  "data_export_formats": [
+    "CSV"
+  ],
+  "support_channels": [
+    "HELP_CENTER",
+    "COMMUNITY_FORUM",
+    "EMAIL"
+  ],
+  "hasTeamFeatures": true,
+  "requiresParentApp": true,
+  "parentPlatform": "Chrome",
+  "chromeStoreUrl": "https://chromewebstore.google.com/detail/bardeen-automate-browser/ihhkmalpkhkoedlmcnilbbhhbhnicjga"
+}

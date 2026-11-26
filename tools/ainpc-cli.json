@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "ainpc-cli",
+  "name": "ainpc-cli",
+  "url": "https://intelloro.com/tools/ainpc-cli",
+  "tagline": "NPCs That Remember, React, and Evolve.",
+  "category_id": "game-development",
+  "taskCategories": [
+    "gaming"
+  ],
+  "capabilities": [
+    "chat",
+    "memory",
+    "file-upload",
+    "automation",
+    "agent",
+    "rag"
+  ],
+  "productType": "INFERENCE_API",
+  "website_url": "https://ainpcengine.com",
+  "documentationUrl": "https://ainpcengine.com/docs",
+  "githubUrl": "https://github.com/jyswee/ainpc-cli",
+  "githubStars": 1,
+  "license": [
+    "NOASSERTION"
+  ],
+  "companyName": "Tyga.Cloud Ltd.",
+  "country": "United Kingdom",
+  "founding_year": 2023,
+  "pricing_type": "PAID",
+  "platforms": [
+    "API",
+    "CLI",
+    "WEB"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English",
+    "French",
+    "German",
+    "Spanish",
+    "Japanese"
+  ],
+  "input_types": [
+    "Text",
+    "JSON",
+    "API"
+  ],
+  "output_types": [
+    "Text",
+    "JSON",
+    "API"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL"
+  ],
+  "mcpServerType": "STDIO",
+  "hasDemo": true,
+  "demoUrl": "https://ainpcengine.com/demo",
+  "noSignupRequired": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://ainpcengine.com/docs"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "JavaScript",
+        "C#",
+        "Rust"
+      ],
+      "name": "ainpcengine",
+      "url": "https://www.npmjs.com/package/ainpcengine"
+    }
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "k8sgpt",
+  "name": "k8sGPT",
+  "url": "https://intelloro.com/agents/k8sgpt",
+  "tagline": "Giving Kubernetes Superpowers to Everyone",
+  "category_id": "devops",
+  "taskCategories": [
+    "developer-platform",
+    "automation-agents"
+  ],
+  "capabilities": [
+    "automation",
+    "data-analysis",
+    "search",
+    "observability"
+  ],
+  "productType": "MCP_SERVER",
+  "website_url": "https://k8sgpt.ai",
+  "documentationUrl": "https://k8sgpt.ai/docs",
+  "githubUrl": "https://github.com/k8sgpt-ai/k8sgpt",
+  "githubStars": 8329,
+  "openSource": true,
+  "license": [
+    "Apache-2.0"
+  ],
+  "companyName": "K8sGPT",
+  "country": "United States",
+  "founding_year": 2023,
+  "launch_date": "2023-03-21",
+  "pricing_type": "OPEN_SOURCE",
+  "platforms": [
+    "CLI",
+    "API"
+  ],
+  "deployment_type": "SELF_HOSTED",
+  "input_types": [
+    "Code",
+    "Text",
+    "API"
+  ],
+  "output_types": [
+    "Text",
+    "Code"
+  ],
+  "support_channels": [
+    "SLACK",
+    "GITHUB",
+    "DOCUMENTATION"
+  ],
+  "mcpServerType": "STDIO",
+  "supportsBYOModel": true,
+  "hasDemo": true,
+  "demoUrl": "https://k8sgpt.ai/docs/tutorials/playground",
+  "worksOffline": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC"
+    }
+  }
+}

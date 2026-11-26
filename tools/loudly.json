@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "loudly",
+  "name": "Loudly",
+  "url": "https://intelloro.com/tools/loudly",
+  "tagline": "AI Music Platform for Creators, Artists and Brands",
+  "category_id": "audio-generation",
+  "taskCategories": [
+    "music-audio"
+  ],
+  "capabilities": [
+    "audio-gen",
+    "audio-edit",
+    "music-gen",
+    "embedding",
+    "extraction"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://loudly.com",
+  "documentationUrl": "https://www.loudly.com/developers",
+  "companyName": "Loudly GmbH",
+  "country": "Germany",
+  "founding_year": 2011,
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Audio"
+  ],
+  "output_types": [
+    "Audio"
+  ],
+  "data_export_formats": [
+    "MP3",
+    "WAV"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "EMAIL",
+    "HELP_CENTER",
+    "KNOWLEDGE_BASE"
+  ],
+  "hasDemo": true,
+  "demoUrl": "https://www.loudly.com/music/ai-music-generator",
+  "noSignupRequired": false,
+  "worksOffline": false,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://www.loudly.com/developers"
+    },
+    "sandbox": {
+      "access": "LOGIN_REQUIRED"
+    }
+  }
+}

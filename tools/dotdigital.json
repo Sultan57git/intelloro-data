@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "dotdigital",
+  "name": "Dotdigital",
+  "url": "https://intelloro.com/tools/dotdigital",
+  "tagline": "Cross-channel marketing automation platform with AI agents.",
+  "category_id": "marketing",
+  "taskCategories": [
+    "email-communication",
+    "general-writing",
+    "marketing-general",
+    "data-analytics"
+  ],
+  "capabilities": [
+    "automation",
+    "data-analysis",
+    "recommendation",
+    "agent"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://dotdigital.com",
+  "documentationUrl": "https://developer.dotdigital.com/",
+  "changelogUrl": "https://dotdigital.com/category/product-release/",
+  "status_page_url": "https://dotdigitalstatus.com/",
+  "companyName": "dotdigital EMEA Limited",
+  "country": "United Kingdom",
+  "founding_year": 1999,
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "Japanese"
+  ],
+  "input_types": [
+    "Text",
+    "URL"
+  ],
+  "output_types": [
+    "Text",
+    "Image",
+    "PDF",
+    "Document",
+    "API"
+  ],
+  "support_channels": [
+    "CHAT",
+    "EMAIL",
+    "PHONE",
+    "ACCOUNT_MANAGER",
+    "HELP_CENTER",
+    "KNOWLEDGE_BASE",
+    "DOCUMENTATION"
+  ],
+  "mcpServerType": "STREAMABLE_HTTP",
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "worksOffline": false,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://marketing.developer.dotdigital.com/reference"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "Java",
+        "Kotlin",
+        "JavaScript"
+      ],
+      "name": "App Messaging SDK",
+      "url": "https://github.com/comapi/comapi-sdk-android"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta",
+        "Microsoft Entra ID",
+        "Ping Identity",
+        "Google Workspace",
+        "OneLogin"
+      ],
+      "protocol": "OIDC"
+    }
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "snyk-code",
+  "name": "Snyk Code",
+  "url": "https://intelloro.com/tools/snyk-code",
+  "tagline": "SAST Code Scanning & Security Analysis",
+  "category_id": "cybersecurity",
+  "taskCategories": [
+    "code-assistant",
+    "cybersecurity",
+    "developer-platform"
+  ],
+  "capabilities": [
+    "code-review",
+    "code",
+    "threat-detection",
+    "anomaly-detection",
+    "extraction"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://snyk.io/product/snyk-code",
+  "documentationUrl": "https://docs.snyk.io/",
+  "changelogUrl": "https://updates.snyk.io/",
+  "status_page_url": "https://status.snyk.io/",
+  "githubUrl": "https://github.com/snyk/vscode-extension",
+  "githubStars": 112,
+  "license": [
+    "MIT"
+  ],
+  "companyName": "Snyk Limited",
+  "country": "United States",
+  "founding_year": 2015,
+  "launch_date": "2021-01-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "CLI",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "German",
+    "Spanish",
+    "French",
+    "Japanese",
+    "Portuguese"
+  ],
+  "input_types": [
+    "Code"
+  ],
+  "output_types": [
+    "Code",
+    "Text"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "KNOWLEDGE_BASE",
+    "DOCUMENTATION",
+    "COMMUNITY_FORUM"
+  ],
+  "mcpServerType": "STDIO",
+  "hasTeamFeatures": true,
+  "maxTeamMembers": 10,
+  "noSignupRequired": false,
+  "worksOffline": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "vscodeMarketplaceUrl": "https://marketplace.visualstudio.com/items?itemName=snyk-security.snyk-vulnerability-scanner",
+  "jetbrainsMarketplaceUrl": "https://plugins.jetbrains.com/plugin/10972-snyk-vulnerability-scanner",
+  "developerAccess": {
+    "api": {
+      "access": "ENTERPRISE",
+      "type": "REST",
+      "docsUrl": "https://docs.snyk.io/developer-tools/snyk-api/reference"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta",
+        "Microsoft Entra ID",
+        "Ping Identity",
+        "Google Workspace",
+        "OneLogin"
+      ],
+      "protocol": "SAML"
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "GitHub",
+        "Google"
+      ]
+    }
+  }
+}

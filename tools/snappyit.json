@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "snappyit",
+  "name": "Snappyit",
+  "url": "https://intelloro.com/tools/snappyit",
+  "tagline": "Generate AI model shots, flat lays, ghost mannequin images, recolors, and videos for apparel listings.",
+  "category_id": "image-editing",
+  "taskCategories": [
+    "image-editing",
+    "image-generation",
+    "video-generation"
+  ],
+  "capabilities": [
+    "image-gen",
+    "video-gen",
+    "image-edit",
+    "video-edit"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://snappyit.ai/",
+  "companyName": "Infinity Intelligent LLC",
+  "country": "United States",
+  "founding_year": 2025,
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "MOBILE"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "German",
+    "Spanish",
+    "French",
+    "Italian",
+    "Japanese",
+    "Portuguese"
+  ],
+  "input_types": [
+    "Image",
+    "Text"
+  ],
+  "output_types": [
+    "Image",
+    "Video"
+  ],
+  "support_channels": [
+    "EMAIL"
+  ],
+  "hasDemo": true,
+  "demoUrl": "https://snappyit.ai/snappyit/video-generator?landing=product-video&category=product",
+  "requiresParentApp": false,
+  "app_store_url": "https://apps.apple.com/app/apple-store/id6785401241?pt=128909519&ct=web_footer_ios_202608&mt=8",
+  "play_store_url": "https://play.google.com/store/apps/details?id=ai.snappyit.app.prod&referrer=media_source%3Dweb%26utm_source%3Dweb%26utm_medium%3Dqr%26campaign%3Dweb_qr_footer_202607%26utm_campaign%3Dweb_qr_footer_202607%26landing_page%3Dfooter"
+}

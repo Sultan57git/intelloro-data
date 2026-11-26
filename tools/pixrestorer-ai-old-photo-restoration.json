@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "pixrestorer-ai-old-photo-restoration",
+  "name": "PixRestorer-AI Old Photo Restoration",
+  "url": "https://intelloro.com/tools/pixrestorer-ai-old-photo-restoration",
+  "tagline": "Restore and colorize old photos with AI, free online.",
+  "category_id": "image-editing",
+  "taskCategories": [
+    "image-editing"
+  ],
+  "capabilities": [
+    "image-edit",
+    "image-gen"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://pixrestorer.com/",
+  "changelogUrl": "https://pixrestorer.com/changelog",
+  "companyName": "PixRestorer",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "Japanese"
+  ],
+  "input_types": [
+    "Image"
+  ],
+  "output_types": [
+    "Image"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "EMAIL"
+  ],
+  "hasDemo": true,
+  "demoUrl": "https://pixrestorer.com/tools/restore-old-photos",
+  "noSignupRequired": false,
+  "worksOffline": false,
+  "requiresParentApp": false,
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google"
+      ]
+    }
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "qlik-ai",
+  "name": "Qlik AI",
+  "url": "https://intelloro.com/tools/qlik-ai",
+  "tagline": "Data integration, quality, and analytics platform",
+  "category_id": "data-analytics",
+  "taskCategories": [
+    "data-analytics",
+    "automation-agents",
+    "multi-agent-systems"
+  ],
+  "capabilities": [
+    "data-analysis",
+    "automation",
+    "agent",
+    "rag",
+    "fine-tuning",
+    "forecasting",
+    "classification",
+    "extraction",
+    "anomaly-detection"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://qlik.com",
+  "documentationUrl": "https://help.qlik.com/en-US",
+  "changelogUrl": "https://www.qlik.com/us/qlik-product-recap-june-2026",
+  "status_page_url": "https://status.qlikcloud.com/",
+  "companyName": "QlikTech International AB",
+  "country": "United States",
+  "founding_year": 1993,
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB",
+    "MOBILE",
+    "API"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English",
+    "German",
+    "Spanish",
+    "French",
+    "Italian",
+    "Portuguese",
+    "Japanese"
+  ],
+  "input_types": [
+    "Text",
+    "URL",
+    "CSV",
+    "JSON",
+    "Spreadsheet",
+    "Document",
+    "API"
+  ],
+  "output_types": [
+    "Text",
+    "CSV",
+    "JSON",
+    "Spreadsheet",
+    "Document"
+  ],
+  "support_channels": [
+    "IN_APP_CHAT",
+    "COMMUNITY_FORUM",
+    "SUPPORT_TICKET",
+    "HELP_CENTER",
+    "DOCUMENTATION"
+  ],
+  "supportsBYOModel": true,
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://tour.qlik.com/hub/wwqvcgkdvvzk",
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "app_store_url": "https://apps.apple.com/us/app/qlik-analytics/id1523006591",
+  "play_store_url": "https://play.google.com/store/apps/details?id=com.qlik.qsm",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://qlik.dev/apis/rest/"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "JavaScript",
+        "TypeScript"
+      ],
+      "name": "@qlik/api",
+      "url": "https://www.npmjs.com/package/@qlik/api"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "textio",
+  "name": "Textio",
+  "url": "https://intelloro.com/tools/textio",
+  "tagline": "Give better feedback faster — inclusive writing for HR",
+  "category_id": "hr-recruitment",
+  "taskCategories": [
+    "hr-recruiting"
+  ],
+  "capabilities": [
+    "writing",
+    "summarization",
+    "data-analysis",
+    "prompt-opt"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://textio.com",
+  "documentationUrl": "https://support.textio.com",
+  "status_page_url": "https://status.textio.com/",
+  "companyName": "Textio",
+  "country": "United States",
+  "founding_year": 2014,
+  "launch_date": "2014-01-01",
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "support_channels": [
+    "EMAIL",
+    "SUPPORT_TICKET",
+    "HELP_CENTER"
+  ],
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "worksOffline": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "chromeStoreUrl": "https://chromewebstore.google.com/detail/textio-for-chrome/iddnbalhmdkipfcopclcnchagfbmcgjb",
+  "edgeStoreUrl": "https://microsoftedge.microsoft.com/addons/detail/textio-for-edge/lepeeedkfacjckpbanljelhkgbjonnpk",
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Microsoft Entra ID",
+        "Okta"
+      ],
+      "protocol": "SAML"
+    }
+  }
+}

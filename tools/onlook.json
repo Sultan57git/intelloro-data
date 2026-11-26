@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "onlook",
+  "name": "Onlook",
+  "url": "https://intelloro.com/tools/onlook",
+  "tagline": "The Developer Tool for Designers.",
+  "category_id": "coding",
+  "taskCategories": [
+    "design-graphics",
+    "code-assistant",
+    "nocode-builder",
+    "developer-platform"
+  ],
+  "capabilities": [
+    "code",
+    "image-edit",
+    "writing",
+    "automation",
+    "chat"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://onlook.com",
+  "documentationUrl": "https://docs.onlook.com",
+  "githubUrl": "https://github.com/onlook-dev/onlook",
+  "githubStars": 26906,
+  "openSource": true,
+  "license": [
+    "Apache-2.0"
+  ],
+  "companyName": "On Off, Inc.",
+  "country": "United States",
+  "founding_year": 2024,
+  "pricing_type": "FREEMIUM",
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Code"
+  ],
+  "output_types": [
+    "Code",
+    "Image",
+    "Text",
+    "URL"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL"
+  ],
+  "hasTeamFeatures": true,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "protocol": "SAML"
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "GitHub"
+      ]
+    }
+  }
+}

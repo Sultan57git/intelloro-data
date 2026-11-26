@@ -1,0 +1,100 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "lofty",
+  "name": "Lofty",
+  "url": "https://intelloro.com/agents/lofty",
+  "tagline": "Agentic AI platform for real estate — CRM, lead gen & automation",
+  "category_id": "real-estate-agents",
+  "taskCategories": [
+    "real-estate",
+    "sales-crm",
+    "marketing-general",
+    "multi-agent-systems",
+    "nocode-builder"
+  ],
+  "capabilities": [
+    "automation",
+    "search",
+    "writing",
+    "data-analysis"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "AUTONOMOUS",
+  "website_url": "https://lofty.com",
+  "documentationUrl": "https://help.lofty.com",
+  "status_page_url": "https://status.lofty.com",
+  "companyName": "Lofty Inc.",
+  "country": "United States",
+  "founding_year": 2016,
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB",
+    "MOBILE",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Image",
+    "URL",
+    "Document",
+    "API"
+  ],
+  "output_types": [
+    "Text",
+    "Image",
+    "URL",
+    "Document"
+  ],
+  "data_export_formats": [
+    "CSV"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "PHONE",
+    "EMAIL",
+    "CHAT",
+    "HELP_CENTER",
+    "KNOWLEDGE_BASE"
+  ],
+  "mcp_compatible": true,
+  "mcpServerType": "STREAMABLE_HTTP",
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://lofty.com/#request-demo",
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "app_store_url": "https://apps.apple.com/us/app/lofty-real-estate-platform/id1066013148",
+  "play_store_url": "https://play.google.com/store/apps/details?id=com.renren.estate.android",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://developer.lofty.com/api-reference/leads/overview"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Google Workspace",
+        "Okta",
+        "OneLogin"
+      ],
+      "protocol": "SAML"
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google"
+      ]
+    }
+  }
+}

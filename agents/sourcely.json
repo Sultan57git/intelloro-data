@@ -1,0 +1,82 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "sourcely",
+  "name": "Sourcely",
+  "url": "https://intelloro.com/agents/sourcely",
+  "tagline": "Find Sources in Seconds. Save Your Sleep.",
+  "category_id": "research",
+  "taskCategories": [
+    "research-science",
+    "text-processing",
+    "search-discovery"
+  ],
+  "capabilities": [
+    "search",
+    "summarization",
+    "chat",
+    "data-analysis",
+    "extraction"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "ASSISTANT",
+  "website_url": "https://www.sourcely.net",
+  "documentationUrl": "https://docs.sourcely.net",
+  "changelogUrl": "https://www.sourcely.net/updates",
+  "companyName": "Sourcely",
+  "country": "Global",
+  "founding_year": 2023,
+  "launch_date": "2024-11-27",
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text"
+  ],
+  "output_types": [
+    "Text",
+    "PDF"
+  ],
+  "data_export_formats": [
+    "DOCX",
+    "PDF",
+    "BIBTEX"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "EMAIL",
+    "PHONE"
+  ],
+  "mcpServerType": "STREAMABLE_HTTP",
+  "hasDemo": true,
+  "demoUrl": "https://www.sourcely.net/#",
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://docs.sourcely.net/docs"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": false
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google"
+      ]
+    }
+  }
+}

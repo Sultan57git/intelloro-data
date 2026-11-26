@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "task-copilot",
+  "name": "task-copilot",
+  "url": "https://intelloro.com/tools/task-copilot",
+  "tagline": "Manage your tasks with AI assistance.",
+  "category_id": "project-management",
+  "taskCategories": [
+    "project-management",
+    "personal-assistant"
+  ],
+  "capabilities": [
+    "chat"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://task-copilot.vamsi.app",
+  "githubUrl": "https://github.com/vamsi4845/task-copilot",
+  "githubStars": 0,
+  "companyName": "task-copilot",
+  "country": "Global",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "hasDemo": true,
+  "demoUrl": "https://dar5y10gv8dj8.cloudfront.net/others/Task_Copilot_Intro.mp4",
+  "noSignupRequired": true,
+  "worksOffline": false,
+  "requiresParentApp": false
+}

@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "supio",
+  "name": "Supio",
+  "url": "https://intelloro.com/agents/supio",
+  "tagline": "Superior AI for Plaintiff Law Firms",
+  "category_id": "legal-agents",
+  "taskCategories": [
+    "legal-compliance",
+    "automation-agents",
+    "data-analytics",
+    "litigation"
+  ],
+  "capabilities": [
+    "data-analysis",
+    "writing",
+    "summarization",
+    "extraction",
+    "automation",
+    "chat",
+    "rag",
+    "search",
+    "memory"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://supio.com",
+  "companyName": "DocEquity, Inc.",
+  "country": "United States",
+  "founding_year": 2021,
+  "launch_date": "2021-01-01",
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "PDF",
+    "Document",
+    "API"
+  ],
+  "output_types": [
+    "Text",
+    "Document"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL",
+    "SUPPORT_PORTAL"
+  ],
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "ENTERPRISE",
+      "type": "REST"
+    }
+  }
+}

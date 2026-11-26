@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "voiceowl",
+  "name": "VoiceOwl",
+  "url": "https://intelloro.com/agents/voiceowl",
+  "tagline": "Revolutionizing Sales & Marketing Acceleration with human-like voice virtual agents.",
+  "category_id": "voice-agents",
+  "taskCategories": [
+    "voice-agents",
+    "automation-agents",
+    "customer-support",
+    "sales-crm"
+  ],
+  "capabilities": [
+    "voice",
+    "automation",
+    "data-analysis",
+    "search",
+    "text-to-speech",
+    "speech-to-text"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "ASSISTANT",
+  "website_url": "https://voiceowl.ai",
+  "companyName": "Voiceowl bot Pvt. Ltd.",
+  "country": "India",
+  "founding_year": 2023,
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Audio"
+  ],
+  "output_types": [
+    "Audio",
+    "Text"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL"
+  ],
+  "noSignupRequired": false,
+  "requiresParentApp": false
+}

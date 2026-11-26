@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "aiva",
+  "name": "Aiva",
+  "url": "https://intelloro.com/tools/aiva",
+  "tagline": "Your personal AI music generation assistant",
+  "category_id": "audio-generation",
+  "taskCategories": [
+    "music-audio"
+  ],
+  "capabilities": [
+    "music-gen"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://aiva.ai",
+  "documentationUrl": "https://aiva.crisp.help/en/",
+  "companyName": "Aiva Technologies SARL",
+  "country": "Luxembourg",
+  "founding_year": 2016,
+  "launch_date": "2016-01-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "DESKTOP"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Audio",
+    "URL"
+  ],
+  "output_types": [
+    "Audio"
+  ],
+  "data_export_formats": [
+    "MP3",
+    "MIDI",
+    "WAV"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "CHAT",
+    "EMAIL"
+  ],
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "ENTERPRISE"
+    }
+  }
+}

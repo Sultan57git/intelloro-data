@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "meeting-bot",
+  "name": "meeting-bot",
+  "url": "https://intelloro.com/tools/meeting-bot",
+  "tagline": "Capture every voice, identify speakers, and transcribe instantly for perfect meeting memory.",
+  "category_id": "meeting-assistants",
+  "taskCategories": [
+    "productivity",
+    "voice-speech",
+    "text-processing"
+  ],
+  "capabilities": [
+    "chat",
+    "writing",
+    "summarization",
+    "speech-to-text",
+    "extraction"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://meeting-bot.adityashah27.dev/",
+  "status_page_url": "https://meeting-bot.adityashah27.dev/",
+  "githubUrl": "https://github.com/adityashah2701/meeting-bot",
+  "githubStars": 1,
+  "openSource": true,
+  "license": [
+    "MIT"
+  ],
+  "companyName": "Meeting Bot",
+  "country": "Global",
+  "founding_year": 2026,
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Audio"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "requiresParentApp": false
+}

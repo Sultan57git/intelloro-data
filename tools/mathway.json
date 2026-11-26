@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "mathway",
+  "name": "Mathway",
+  "url": "https://intelloro.com/tools/mathway",
+  "tagline": "Algebra Problem Solver — get the steps",
+  "category_id": "education",
+  "taskCategories": [
+    "education-learning"
+  ],
+  "capabilities": [
+    "writing",
+    "data-analysis"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://mathway.com",
+  "companyName": "Chegg",
+  "country": "United States",
+  "founding_year": 2003,
+  "launch_date": "2003-01-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "MOBILE"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "Spanish",
+    "Portuguese",
+    "Arabic",
+    "Chinese",
+    "Russian",
+    "Korean",
+    "Hindi",
+    "German",
+    "French",
+    "Japanese",
+    "Italian",
+    "Indonesian",
+    "Vietnamese"
+  ],
+  "input_types": [
+    "Text",
+    "Image"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "support_channels": [
+    "HELP_CENTER"
+  ],
+  "hasDemo": true,
+  "demoUrl": "https://www.mathway.com/",
+  "noSignupRequired": true,
+  "requiresParentApp": false,
+  "app_store_url": "https://apps.apple.com/us/app/mathway-math-problem-solver/id467329677",
+  "play_store_url": "https://play.google.com/store/apps/details?id=com.bagatrix.mathway.android&hl=en-us"
+}

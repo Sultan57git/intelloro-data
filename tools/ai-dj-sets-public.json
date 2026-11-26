@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "ai-dj-sets-public",
+  "name": "ai-dj-sets-public",
+  "url": "https://intelloro.com/tools/ai-dj-sets-public",
+  "tagline": "Turn your Rekordbox library into AI-crafted DJ sets.",
+  "category_id": "audio-generation",
+  "taskCategories": [
+    "music-audio"
+  ],
+  "capabilities": [
+    "audio-gen",
+    "automation",
+    "writing"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://aidjsets.com",
+  "githubUrl": "https://github.com/creazy231/ai-dj-sets-public",
+  "githubStars": 3,
+  "companyName": "AIDJSets",
+  "country": "Germany",
+  "founding_year": 2026,
+  "pricing_type": "PAID",
+  "platforms": [
+    "DESKTOP"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Audio",
+    "Text"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "data_export_formats": [
+    "M3U"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL"
+  ],
+  "noSignupRequired": false,
+  "worksOffline": false,
+  "requiresParentApp": true,
+  "parentPlatform": "Rekordbox",
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google"
+      ]
+    }
+  }
+}

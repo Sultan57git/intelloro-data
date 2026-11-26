@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "leju-robot",
+  "name": "Leju Robot",
+  "url": "https://intelloro.com/agents/leju-robot",
+  "tagline": "Leader in the industrialization of humanoid robots.",
+  "category_id": "physical-agents",
+  "taskCategories": [
+    "physical-agents",
+    "education-learning"
+  ],
+  "capabilities": [
+    "robotics"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://www.lejurobot.com",
+  "documentationUrl": "https://www.lejurobot.com/en/service/docs",
+  "changelogUrl": "https://www.lejurobot.com/en/news",
+  "companyName": "Leju（Shenzhen）Robotics Co.Ltd.",
+  "country": "China",
+  "founding_year": 2016,
+  "launch_date": "2016-01-01",
+  "platforms": [
+    "WEB"
+  ],
+  "languages_supported": [
+    "English"
+  ],
+  "support_channels": [
+    "PHONE",
+    "COMMUNITY_FORUM",
+    "DOCUMENTATION"
+  ],
+  "requiresParentApp": false,
+  "developerAccess": {
+    "sdk": {
+      "available": true,
+      "languages": [
+        "Python"
+      ],
+      "name": "kuavo-humanoid-sdk",
+      "url": "https://pypi.org/project/kuavo-humanoid-sdk/"
+    }
+  }
+}

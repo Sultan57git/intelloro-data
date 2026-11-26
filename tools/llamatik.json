@@ -1,0 +1,118 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "llamatik",
+  "name": "Llamatik",
+  "url": "https://intelloro.com/tools/llamatik",
+  "tagline": "Private AI that runs on your device.",
+  "category_id": "edge-ai",
+  "taskCategories": [
+    "edge-ai",
+    "code-assistant",
+    "image-generation",
+    "voice-speech",
+    "vector-databases"
+  ],
+  "capabilities": [
+    "chat",
+    "image-gen",
+    "video-gen",
+    "audio-gen",
+    "code",
+    "writing",
+    "summarization",
+    "translation",
+    "voice",
+    "vision",
+    "embedding",
+    "rag",
+    "agent",
+    "fine-tuning"
+  ],
+  "productType": "FRAMEWORK",
+  "website_url": "https://www.llamatik.com",
+  "documentationUrl": "https://docs.llamatik.com",
+  "changelogUrl": "https://docs.llamatik.com/llamatik-code/changelog/",
+  "githubUrl": "https://github.com/llamatik/Llamatik",
+  "githubStars": 220,
+  "openSource": true,
+  "companyName": "Llamatik",
+  "founding_year": 2025,
+  "launch_date": "2025-01-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "DESKTOP",
+    "MOBILE",
+    "API"
+  ],
+  "deployment_type": "SELF_HOSTED",
+  "languages_supported": [
+    "English",
+    "Catalan",
+    "German",
+    "Spanish",
+    "Persian",
+    "French",
+    "Hindi",
+    "Italian",
+    "Japanese",
+    "Portuguese",
+    "Russian",
+    "Chinese"
+  ],
+  "input_types": [
+    "Text",
+    "Image",
+    "Audio",
+    "Code",
+    "JSON"
+  ],
+  "output_types": [
+    "Text",
+    "Image",
+    "Audio",
+    "Video",
+    "Code",
+    "JSON"
+  ],
+  "runtimeType": [
+    "cpu",
+    "metal",
+    "vulkan",
+    "cuda",
+    "wasm"
+  ],
+  "support_channels": [
+    "GITHUB",
+    "DOCUMENTATION",
+    "DISCORD",
+    "COMMUNITY_FORUM"
+  ],
+  "mcp_compatible": true,
+  "functionCallingSupport": true,
+  "supportsBYOModel": true,
+  "hasDemo": true,
+  "demoUrl": "https://www.llamatik.com/prompt/",
+  "noSignupRequired": true,
+  "worksOffline": true,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "jetbrainsMarketplaceUrl": "https://plugins.jetbrains.com/plugin/31304-llamatik-code",
+  "app_store_url": "https://apps.apple.com/us/app/llamatik-local-ai-chatbot/id6755773708",
+  "play_store_url": "https://play.google.com/store/apps/details?id=com.llamatik.app.android",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "docsUrl": "https://docs.llamatik.com/llamatik-server/api/"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "Kotlin"
+      ],
+      "name": "com.llamatik:sdk",
+      "url": "https://search.maven.org/search?q=g:com.llamatik"
+    }
+  }
+}

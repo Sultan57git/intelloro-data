@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "landbase",
+  "name": "Landbase",
+  "url": "https://intelloro.com/agents/landbase",
+  "tagline": "GTM infrastructure for the agentic era",
+  "category_id": "sales",
+  "taskCategories": [
+    "sales-crm",
+    "automation-agents",
+    "marketing-general"
+  ],
+  "capabilities": [
+    "automation",
+    "data-analysis",
+    "search",
+    "extraction",
+    "forecasting",
+    "recommendation"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "AUTONOMOUS",
+  "website_url": "https://www.landbase.com",
+  "documentationUrl": "https://www.landbase.com/docs",
+  "githubUrl": "https://github.com/landbase",
+  "companyName": "Landbase, Inc.",
+  "country": "United States",
+  "founding_year": 2023,
+  "launch_date": "2024-09-11",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "CLI",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "URL"
+  ],
+  "output_types": [
+    "Text",
+    "CSV",
+    "JSON"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL"
+  ],
+  "mcpServerType": "STREAMABLE_HTTP",
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC"
+    }
+  },
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "Microsoft"
+      ]
+    }
+  }
+}

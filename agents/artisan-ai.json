@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "artisan-ai",
+  "name": "Artisan AI",
+  "url": "https://intelloro.com/agents/artisan-ai",
+  "tagline": "Ava, the AI BDR that books meetings on autopilot",
+  "category_id": "sales",
+  "taskCategories": [
+    "sales-crm",
+    "automation-agents"
+  ],
+  "capabilities": [
+    "automation",
+    "scheduling",
+    "data-analysis",
+    "search",
+    "browsing"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "AUTONOMOUS",
+  "website_url": "https://artisan.co",
+  "documentationUrl": "https://support.artisan.co/",
+  "companyName": "Artisan",
+  "country": "United States",
+  "founding_year": 2023,
+  "launch_date": "2023-01-01",
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "CSV",
+    "API"
+  ],
+  "output_types": [
+    "Text",
+    "API"
+  ],
+  "data_export_formats": [
+    "CSV"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "HELP_CENTER",
+    "SLACK",
+    "ACCOUNT_MANAGER"
+  ],
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "worksOffline": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://support.artisan.co/webhook-documentation"
+    },
+    "sdk": {
+      "available": false
+    },
+    "webhook": {
+      "enabled": false
+    },
+    "sandbox": {
+      "access": "NONE"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "protocol": "SAML",
+      "scim": true
+    }
+  }
+}

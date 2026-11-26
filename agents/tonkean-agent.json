@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "tonkean-agent",
+  "name": "Tonkean",
+  "url": "https://intelloro.com/agents/tonkean-agent",
+  "tagline": "The No.1 agentic orchestration platform for the enterprise",
+  "category_id": "workflow",
+  "taskCategories": [
+    "automation-agents",
+    "multi-agent-systems",
+    "legal-compliance",
+    "finance-accounting",
+    "customer-support"
+  ],
+  "capabilities": [
+    "automation",
+    "agent",
+    "data-analysis",
+    "extraction"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "WORKFLOW",
+  "website_url": "https://tonkean.com",
+  "documentationUrl": "https://docs.tonkean.com/",
+  "changelogUrl": "https://docs.tonkean.com/en/release-notes.html",
+  "status_page_url": "https://status.tonkean.com",
+  "companyName": "Tonkean",
+  "country": "United States",
+  "founding_year": 2015,
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Document",
+    "PDF",
+    "CSV",
+    "JSON",
+    "Spreadsheet",
+    "Image",
+    "API"
+  ],
+  "output_types": [
+    "Text",
+    "Document",
+    "CSV",
+    "JSON",
+    "Spreadsheet",
+    "API"
+  ],
+  "maxFileUploadSize": "15MB",
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "EMAIL",
+    "IN_APP_CHAT",
+    "CHAT",
+    "SLACK"
+  ],
+  "hasTeamFeatures": true,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "NONE"
+    },
+    "sdk": {
+      "available": false
+    },
+    "webhook": {
+      "enabled": false
+    },
+    "sandbox": {
+      "access": "NONE"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta"
+      ],
+      "protocol": "SAML",
+      "scim": true
+    }
+  }
+}

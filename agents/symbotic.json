@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "symbotic",
+  "name": "Symbotic",
+  "url": "https://intelloro.com/agents/symbotic",
+  "tagline": "Total warehouse automation robotics & AI software",
+  "category_id": "physical-agents",
+  "taskCategories": [
+    "physical-agents",
+    "data-analytics",
+    "ecommerce",
+    "warehouse automation"
+  ],
+  "capabilities": [
+    "automation",
+    "robotics",
+    "data-analysis"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "AUTONOMOUS",
+  "website_url": "https://www.symbotic.com",
+  "companyName": "Symbotic Inc.",
+  "country": "United States",
+  "founding_year": 2007,
+  "launch_date": "2007-01-01",
+  "pricing_type": "ENTERPRISE",
+  "deployment_type": "ON_PREMISE",
+  "languages_supported": [
+    "English",
+    "Spanish",
+    "Vietnamese"
+  ],
+  "responseTime": "SLOW",
+  "support_channels": [
+    "EMAIL",
+    "PHONE"
+  ],
+  "requiresParentApp": false
+}

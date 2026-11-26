@@ -1,0 +1,121 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "agno",
+  "name": "Agno",
+  "url": "https://intelloro.com/tools/agno",
+  "tagline": "Agent framework & high-performance runtime for multi-agent systems",
+  "category_id": "agent-builders",
+  "taskCategories": [
+    "multi-agent-systems",
+    "orchestration-agents",
+    "developer-platform",
+    "automation-agents",
+    "ai-observability"
+  ],
+  "capabilities": [
+    "agent",
+    "code",
+    "data-analysis",
+    "search",
+    "memory",
+    "file-upload",
+    "text-to-speech",
+    "image-gen",
+    "video-gen",
+    "model-eval",
+    "fine-tuning",
+    "rag",
+    "automation",
+    "moderation"
+  ],
+  "productType": "FRAMEWORK",
+  "website_url": "https://www.agno.com",
+  "documentationUrl": "https://docs.agno.com",
+  "changelogUrl": "https://www.agno.com/changelog",
+  "status_page_url": "https://status.agno.com/",
+  "githubUrl": "https://github.com/agno-agi/agno",
+  "githubStars": 41742,
+  "openSource": true,
+  "license": [
+    "Apache-2.0"
+  ],
+  "companyName": "Agno Inc.",
+  "country": "United States",
+  "founding_year": 2021,
+  "launch_date": "2022-01-01",
+  "pricing_type": "OPEN_SOURCE",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "SELF_HOSTED",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Image",
+    "Video",
+    "Code",
+    "URL",
+    "Document",
+    "API"
+  ],
+  "output_types": [
+    "Text",
+    "Audio",
+    "Video",
+    "Code",
+    "CSV",
+    "JSON",
+    "Document",
+    "API"
+  ],
+  "data_export_formats": [
+    "CSV",
+    "JSON",
+    "TXT",
+    "DOCX",
+    "HTML"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL",
+    "DISCORD"
+  ],
+  "mcp_compatible": true,
+  "mcpServerType": "STREAMABLE_HTTP",
+  "functionCallingSupport": true,
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "worksOffline": true,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://docs.agno.com/features/api"
+    },
+    "sdk": {
+      "available": false
+    },
+    "webhook": {
+      "enabled": false
+    },
+    "sandbox": {
+      "access": "LOGIN_REQUIRED"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "protocol": "SAML",
+      "scim": false
+    },
+    "oauth": {
+      "enabled": false
+    }
+  }
+}

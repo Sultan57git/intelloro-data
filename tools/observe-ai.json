@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "observe-ai",
+  "name": "Observe.AI",
+  "url": "https://intelloro.com/tools/observe-ai",
+  "tagline": "Purpose-Built AI Agents. One CX Platform.",
+  "category_id": "customer-support",
+  "taskCategories": [
+    "customer-support",
+    "automation-agents",
+    "legal-compliance",
+    "data-analytics"
+  ],
+  "capabilities": [
+    "chat",
+    "voice",
+    "vision",
+    "data-analysis",
+    "automation",
+    "agent",
+    "rag",
+    "speech-to-text",
+    "ocr",
+    "classification",
+    "extraction",
+    "moderation"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://www.observe.ai",
+  "documentationUrl": "https://help.observe.ai/hc/en-us",
+  "status_page_url": "https://status.observe.ai",
+  "companyName": "Observe.AI",
+  "country": "United States",
+  "founding_year": 2017,
+  "launch_date": "2017-01-01",
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Audio",
+    "API"
+  ],
+  "output_types": [
+    "Text",
+    "Audio"
+  ],
+  "responseTime": "INSTANT",
+  "support_channels": [
+    "HELP_CENTER",
+    "PHONE",
+    "EMAIL"
+  ],
+  "mcp_compatible": true,
+  "supportsBYOModel": true,
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://api-docs.observe.ai/"
+    },
+    "sandbox": {
+      "access": "LOGIN_REQUIRED"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta"
+      ],
+      "scim": true
+    }
+  }
+}

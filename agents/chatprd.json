@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "chatprd",
+  "name": "ChatPRD",
+  "url": "https://intelloro.com/agents/chatprd",
+  "tagline": "The #1 AI Platform for Product Managers",
+  "category_id": "assistant",
+  "taskCategories": [
+    "productivity",
+    "general-writing",
+    "project-management"
+  ],
+  "capabilities": [
+    "writing",
+    "summarization",
+    "data-analysis",
+    "automation",
+    "agent",
+    "search"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "ASSISTANT",
+  "website_url": "https://chatprd.ai",
+  "documentationUrl": "https://www.chatprd.ai/docs",
+  "changelogUrl": "https://www.chatprd.ai/docs",
+  "status_page_url": "https://status.chatprd.ai/",
+  "companyName": "ChatPRD, LLC",
+  "country": "United States",
+  "founding_year": 2023,
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "API",
+    "SLACK",
+    "MICROSOFT_TEAMS"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Document",
+    "URL",
+    "API"
+  ],
+  "output_types": [
+    "Text",
+    "Document"
+  ],
+  "data_export_formats": [
+    "MD",
+    "DOCX"
+  ],
+  "support_channels": [
+    "EMAIL",
+    "SUPPORT_TICKET",
+    "ACCOUNT_MANAGER",
+    "HELP_CENTER",
+    "DOCUMENTATION"
+  ],
+  "mcp_compatible": true,
+  "mcpServerType": "STREAMABLE_HTTP",
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://www.chatprd.ai/docs/api"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta",
+        "Microsoft Entra ID",
+        "Google Workspace"
+      ]
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google"
+      ]
+    }
+  }
+}

@@ -1,0 +1,132 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "deepbrain-ai",
+  "name": "DeepBrain AI",
+  "url": "https://intelloro.com/tools/deepbrain-ai",
+  "tagline": "Best AI Video Generator — AI Studios",
+  "category_id": "video-generation",
+  "taskCategories": [
+    "video-generation",
+    "video-editing",
+    "general-writing",
+    "voice-speech"
+  ],
+  "capabilities": [
+    "video-gen",
+    "audio-gen",
+    "writing",
+    "translation",
+    "voice",
+    "vision",
+    "image-gen",
+    "text-to-speech",
+    "speech-to-text",
+    "3d-gen",
+    "classification",
+    "extraction",
+    "moderation"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://deepbrain.io",
+  "documentationUrl": "https://docs.deepbrain.io/",
+  "status_page_url": "https://status.aistudios.com",
+  "companyName": "DeepBrain AI",
+  "country": "South Korea",
+  "founding_year": 2016,
+  "launch_date": "2023-01-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "German",
+    "Japanese",
+    "Spanish",
+    "Russian",
+    "French",
+    "Arabic",
+    "Portuguese",
+    "Korean",
+    "Vietnamese",
+    "Chinese",
+    "Bangla",
+    "Hindi"
+  ],
+  "input_types": [
+    "Text",
+    "Image",
+    "Video",
+    "URL",
+    "PDF",
+    "Document",
+    "Audio"
+  ],
+  "output_types": [
+    "Video",
+    "Image",
+    "Text",
+    "Audio",
+    "PDF",
+    "Document",
+    "CSV",
+    "API"
+  ],
+  "data_export_formats": [
+    "MP4",
+    "SRT"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "HELP_CENTER",
+    "ACCOUNT_MANAGER",
+    "COMMUNITY_FORUM"
+  ],
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "worksOffline": false,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://docs.deepbrain.io/"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "JavaScript",
+        "C#"
+      ],
+      "url": "https://github.com/DeepBrain-AI/docs"
+    },
+    "webhook": {
+      "enabled": true
+    },
+    "sandbox": {
+      "access": "NONE"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta",
+        "Microsoft Entra ID"
+      ],
+      "protocol": "SAML",
+      "scim": false
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "Microsoft",
+        "Apple"
+      ]
+    }
+  }
+}

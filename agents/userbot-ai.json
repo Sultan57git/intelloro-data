@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "userbot-ai",
+  "name": "Userbot.ai",
+  "url": "https://intelloro.com/agents/userbot-ai",
+  "tagline": "La Piattaforma per Costruire e Governare Agenti AI",
+  "category_id": "customer-support",
+  "taskCategories": [
+    "customer-support",
+    "automation-agents",
+    "chatbot-builder",
+    "data-analytics"
+  ],
+  "capabilities": [
+    "chat",
+    "voice",
+    "vision",
+    "data-analysis",
+    "automation",
+    "agent",
+    "rag",
+    "extraction"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://userbot.ai",
+  "changelogUrl": "https://userbot.ai/blog/vi-presentiamo-userbot-3-0-la-piattaforma-di-agenti-ai-piu-evoluta-di-sempre/",
+  "status_page_url": "https://status.userbot.ai/",
+  "companyName": "Neuraltech SRL",
+  "country": "Italy",
+  "founding_year": 2017,
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "Italian"
+  ],
+  "input_types": [
+    "Text",
+    "Document",
+    "URL",
+    "API"
+  ],
+  "output_types": [
+    "Text",
+    "Image",
+    "Audio"
+  ],
+  "support_channels": [
+    "EMAIL"
+  ],
+  "mcp_compatible": true,
+  "functionCallingSupport": true,
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://userbot.typeform.com/to/ctnyuoTq",
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://docs.userbot.ai/api"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Google Workspace",
+        "Microsoft Entra ID",
+        "Keycloak"
+      ],
+      "protocol": "OIDC"
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "Microsoft"
+      ]
+    }
+  }
+}

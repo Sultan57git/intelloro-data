@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "amp-sourcegraph",
+  "name": "Amp",
+  "url": "https://intelloro.com/agents/amp-sourcegraph",
+  "tagline": "The frontier coding agent — web, terminal & phone",
+  "category_id": "coding",
+  "taskCategories": [
+    "code-assistant",
+    "automation-agents"
+  ],
+  "capabilities": [
+    "code",
+    "search",
+    "browsing",
+    "automation",
+    "agent",
+    "data-analysis"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "AUTONOMOUS",
+  "website_url": "https://ampcode.com",
+  "documentationUrl": "https://ampcode.com/manual",
+  "changelogUrl": "https://ampcode.com/chronicle",
+  "status_page_url": "https://ampcodestatus.com/",
+  "companyName": "Amp Frontier Corporation",
+  "country": "United States",
+  "founding_year": 2025,
+  "launch_date": "2025-05-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "CLI"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Code",
+    "URL",
+    "CSV",
+    "JSON"
+  ],
+  "output_types": [
+    "Text",
+    "Code",
+    "CSV",
+    "JSON",
+    "Document",
+    "API"
+  ],
+  "data_export_formats": [
+    "CSV",
+    "JSON",
+    "SVG"
+  ],
+  "responseTime": "MODERATE",
+  "mcp_compatible": true,
+  "functionCallingSupport": true,
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "worksOffline": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://ampcode.com/api/external"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "TypeScript",
+        "Python"
+      ],
+      "name": "@ampcode/sdk",
+      "url": "https://www.npmjs.com/package/@ampcode/sdk"
+    },
+    "sandbox": {
+      "access": "NONE"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta"
+      ],
+      "protocol": "SAML",
+      "scim": true
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "Apple"
+      ]
+    }
+  }
+}

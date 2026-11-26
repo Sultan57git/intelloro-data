@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "deerflow",
+  "name": "DeerFlow",
+  "url": "https://intelloro.com/agents/deerflow",
+  "tagline": "An open-source SuperAgent harness that researches, codes, and creates.",
+  "category_id": "orchestration-agents",
+  "taskCategories": [
+    "multi-agent-systems",
+    "code-assistant",
+    "data-analytics",
+    "search-discovery",
+    "general-writing"
+  ],
+  "capabilities": [
+    "data-analysis",
+    "code",
+    "video-gen",
+    "image-gen",
+    "search",
+    "browsing",
+    "memory",
+    "automation",
+    "agent"
+  ],
+  "productType": "FRAMEWORK",
+  "website_url": "https://deerflow.tech",
+  "documentationUrl": "https://deerflow.tech/en/docs",
+  "changelogUrl": "https://github.com/bytedance/deer-flow/blob/main/CHANGELOG.md",
+  "githubUrl": "https://github.com/bytedance/deer-flow",
+  "githubStars": 83555,
+  "openSource": true,
+  "license": [
+    "MIT"
+  ],
+  "companyName": "ByteDance",
+  "country": "China",
+  "founding_year": 2012,
+  "launch_date": "2026-01-01",
+  "pricing_type": "OPEN_SOURCE",
+  "platforms": [
+    "WEB",
+    "CLI"
+  ],
+  "deployment_type": "SELF_HOSTED",
+  "languages_supported": [
+    "English",
+    "Chinese"
+  ],
+  "input_types": [
+    "Text",
+    "URL",
+    "Code"
+  ],
+  "output_types": [
+    "Text",
+    "Code",
+    "Video",
+    "Image",
+    "Document",
+    "URL"
+  ],
+  "responseTime": "SLOW",
+  "support_channels": [
+    "GITHUB"
+  ],
+  "mcp_compatible": true,
+  "functionCallingSupport": true,
+  "supportsBYOModel": true,
+  "hasTeamFeatures": true,
+  "worksOffline": true,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://github.com/bytedance/deer-flow/blob/main/backend/docs/API.md"
+    },
+    "webhook": {
+      "enabled": false
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Keycloak",
+        "Google Workspace",
+        "Microsoft Entra ID",
+        "Okta"
+      ],
+      "protocol": "OIDC"
+    }
+  }
+}

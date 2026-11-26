@@ -1,0 +1,84 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "1up",
+  "name": "1up",
+  "url": "https://intelloro.com/agents/1up",
+  "tagline": "The Answer Engine for Sales Teams",
+  "category_id": "sales",
+  "taskCategories": [
+    "productivity",
+    "search-discovery",
+    "automation-agents",
+    "sales-crm"
+  ],
+  "capabilities": [
+    "automation",
+    "search",
+    "writing",
+    "data-analysis",
+    "rag"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "ASSISTANT",
+  "website_url": "https://1up.ai",
+  "documentationUrl": "https://help.1up.ai/en/",
+  "companyName": "1up Corp",
+  "country": "United States",
+  "founding_year": 2024,
+  "launch_date": "2024-01-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "BROWSER_EXTENSION",
+    "MICROSOFT_TEAMS"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "PDF",
+    "URL",
+    "CSV",
+    "Spreadsheet",
+    "Document"
+  ],
+  "output_types": [
+    "Text",
+    "Document",
+    "Spreadsheet"
+  ],
+  "data_export_formats": [
+    "DOCX",
+    "XLSX",
+    "PDF"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL",
+    "SUPPORT_TICKET"
+  ],
+  "mcpServerType": "STREAMABLE_HTTP",
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "chromeStoreUrl": "https://chromewebstore.google.com/detail/1up-chrome-extension/gmelelaeonjhacddbbiabbefajpgjbji",
+  "edgeStoreUrl": "https://microsoftedge.microsoft.com/addons/detail/1up-edge-extension/gedpfnnlaohlkopcgladpjlgpgdaddpj",
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Microsoft Entra ID"
+      ]
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "Microsoft"
+      ]
+    }
+  }
+}

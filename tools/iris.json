@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "iris",
+  "name": "iris",
+  "url": "https://intelloro.com/tools/iris",
+  "tagline": "Build reliable AI systems with a unified Go SDK for LLM providers.",
+  "category_id": "ai-sdks",
+  "taskCategories": [
+    "developer-platform"
+  ],
+  "capabilities": [
+    "code",
+    "embedding",
+    "image-gen"
+  ],
+  "productType": "FRAMEWORK",
+  "website_url": "https://docs.petallabs.io/iris/overview/",
+  "documentationUrl": "https://docs.petallabs.io/iris/overview/",
+  "githubUrl": "https://github.com/petal-labs/iris",
+  "githubStars": 1,
+  "openSource": true,
+  "companyName": "Petal Labs",
+  "country": "Global",
+  "launch_date": "2026-02-02",
+  "platforms": [
+    "API",
+    "CLI"
+  ],
+  "deployment_type": "SELF_HOSTED",
+  "input_types": [
+    "Text",
+    "Image",
+    "API"
+  ],
+  "output_types": [
+    "Text",
+    "Image",
+    "Code"
+  ],
+  "support_channels": [
+    "DOCUMENTATION"
+  ],
+  "functionCallingSupport": true,
+  "worksOffline": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "sdk": {
+      "available": false,
+      "languages": [
+        "Go"
+      ],
+      "url": "https://github.com/petal-labs/iris"
+    }
+  }
+}

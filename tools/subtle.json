@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "subtle",
+  "name": "Subtle",
+  "url": "https://intelloro.com/tools/subtle",
+  "tagline": "Talk to your tech without talking to the room.",
+  "category_id": "ai-wearables-personal-ai",
+  "taskCategories": [
+    "voice-speech",
+    "ai-chatbot",
+    "productivity"
+  ],
+  "capabilities": [
+    "chat",
+    "writing",
+    "voice",
+    "speech-to-text"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://subtle.co/",
+  "documentationUrl": "https://support.subtle.co/",
+  "companyName": "Skywalk, Inc. d/b/a Subtle Computing",
+  "country": "United States",
+  "founding_year": 2023,
+  "launch_date": "2026-01-04",
+  "pricing_type": "PAID",
+  "platforms": [
+    "MOBILE",
+    "DESKTOP"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Audio"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL",
+    "SUPPORT_TICKET",
+    "HELP_CENTER",
+    "KNOWLEDGE_BASE"
+  ],
+  "noSignupRequired": false,
+  "worksOffline": true,
+  "requiresParentApp": false,
+  "app_store_url": "https://apps.apple.com/us/app/subtle-voicebuds/id6748969743"
+}

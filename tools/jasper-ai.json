@@ -1,0 +1,100 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "jasper-ai",
+  "name": "Jasper",
+  "url": "https://intelloro.com/tools/jasper-ai",
+  "tagline": "Put AI agents to work for marketing",
+  "category_id": "marketing",
+  "taskCategories": [
+    "general-writing",
+    "seo-content",
+    "copywriting-marketing",
+    "image-generation",
+    "text-processing"
+  ],
+  "capabilities": [
+    "writing",
+    "image-gen",
+    "translation",
+    "chat",
+    "summarization",
+    "file-upload",
+    "data-analysis",
+    "automation",
+    "agent",
+    "image-edit",
+    "prompt-opt",
+    "seo-opt"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://www.jasper.ai",
+  "documentationUrl": "https://help.jasper.ai",
+  "status_page_url": "https://status.jasper.ai",
+  "companyName": "Jasper AI, INC.",
+  "country": "United States",
+  "founding_year": 2020,
+  "launch_date": "2021-01-01",
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB",
+    "API",
+    "BROWSER_EXTENSION"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Image",
+    "Video",
+    "Audio",
+    "URL",
+    "Document"
+  ],
+  "output_types": [
+    "Text",
+    "Image",
+    "Document",
+    "URL"
+  ],
+  "data_export_formats": [
+    "DOCX"
+  ],
+  "support_channels": [
+    "EMAIL"
+  ],
+  "mcpServerType": "STREAMABLE_HTTP",
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "chromeStoreUrl": "https://chromewebstore.google.com/detail/jasper-everywhere-extensi/bpiohchncadidhohcajcnoelomephkdd",
+  "edgeStoreUrl": "https://microsoftedge.microsoft.com/addons/detail/jasper-everywhere-extensi/kdhahimmmhahbmkojbgioimibgkccapp",
+  "developerAccess": {
+    "api": {
+      "access": "ENTERPRISE",
+      "type": "REST",
+      "docsUrl": "https://developers.jasper.ai/reference"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta",
+        "Microsoft Entra ID",
+        "Google Workspace"
+      ],
+      "protocol": "SAML",
+      "scim": true
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google"
+      ]
+    }
+  }
+}

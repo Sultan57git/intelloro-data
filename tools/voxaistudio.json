@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "voxaistudio",
+  "name": "VoxAIStudio",
+  "url": "https://intelloro.com/tools/voxaistudio",
+  "tagline": "Transform Text into Natural Speech",
+  "category_id": "audio-generation",
+  "taskCategories": [
+    "music-audio",
+    "voice-speech"
+  ],
+  "capabilities": [
+    "text-to-speech",
+    "voice-cloning",
+    "audio-gen"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://www.voxaistudio.com/",
+  "githubUrl": "https://github.com/ahmetsukkar/VoxAIStudio",
+  "githubStars": 0,
+  "companyName": "Vox AI Studio",
+  "country": "Türkiye",
+  "launch_date": "2026-03-25",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "Turkish",
+    "Spanish",
+    "French",
+    "German",
+    "Arabic",
+    "Japanese"
+  ],
+  "input_types": [
+    "Text",
+    "Audio"
+  ],
+  "output_types": [
+    "Audio"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "EMAIL"
+  ],
+  "hasDemo": true,
+  "demoUrl": "https://www.voxaistudio.com/",
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC"
+    }
+  }
+}

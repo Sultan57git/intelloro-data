@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "venice-ai",
+  "name": "Venice AI",
+  "url": "https://intelloro.com/tools/venice-ai",
+  "tagline": "Private, uncensored AI — chat, image, video & agents",
+  "category_id": "chatbots",
+  "taskCategories": [
+    "ai-chatbot",
+    "image-generation",
+    "video-generation",
+    "music-audio",
+    "code-assistant"
+  ],
+  "capabilities": [
+    "chat",
+    "voice",
+    "vision",
+    "browsing",
+    "agent",
+    "image-gen",
+    "video-gen",
+    "audio-gen",
+    "code",
+    "writing",
+    "summarization",
+    "translation",
+    "search",
+    "memory",
+    "file-upload",
+    "data-analysis",
+    "automation",
+    "rag",
+    "fine-tuning",
+    "image-edit"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://venice.ai",
+  "documentationUrl": "https://docs.venice.ai/",
+  "changelogUrl": "https://featurebase.venice.ai/changelog",
+  "status_page_url": "https://veniceai-status.com/",
+  "companyName": "Venice AI",
+  "country": "United States",
+  "founding_year": 2024,
+  "launch_date": "2024-05-10",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "API",
+    "CLI",
+    "MOBILE"
+  ],
+  "deployment_type": "CLOUD",
+  "input_types": [
+    "Text",
+    "Image",
+    "Video",
+    "Audio",
+    "Code",
+    "URL",
+    "Document"
+  ],
+  "output_types": [
+    "Text",
+    "Image",
+    "Video",
+    "Audio",
+    "Code"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL",
+    "DISCORD",
+    "HELP_CENTER",
+    "KNOWLEDGE_BASE",
+    "DOCUMENTATION"
+  ],
+  "mcpServerType": "STDIO",
+  "functionCallingSupport": true,
+  "hasDemo": true,
+  "demoUrl": "https://venice.ai/chat",
+  "noSignupRequired": true,
+  "requiresParentApp": false,
+  "app_store_url": "https://apps.apple.com/us/app/venice-ai/id6742061900",
+  "play_store_url": "https://play.google.com/store/apps/details?id=com.ai.venice",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://docs.venice.ai/api-reference/api-spec"
+    }
+  },
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Apple",
+        "Google",
+        "Discord"
+      ]
+    }
+  }
+}

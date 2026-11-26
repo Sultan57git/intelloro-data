@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "nlux",
+  "name": "nlux",
+  "url": "https://intelloro.com/tools/nlux",
+  "tagline": "The Powerful Conversational AI JavaScript Library",
+  "category_id": "ai-sdks",
+  "taskCategories": [
+    "ai-chatbot",
+    "developer-platform"
+  ],
+  "capabilities": [
+    "chat",
+    "writing",
+    "file-upload",
+    "fine-tuning"
+  ],
+  "productType": "FRAMEWORK",
+  "website_url": "https://docs.nlkit.com/nlux",
+  "documentationUrl": "https://docs.nlkit.com/nlux",
+  "githubUrl": "https://github.com/nlkitai/nlux",
+  "githubStars": 1387,
+  "openSource": true,
+  "license": [
+    "MPL-2.0"
+  ],
+  "companyName": "nlkit",
+  "country": "Global",
+  "founding_year": 2024,
+  "pricing_type": "OPEN_SOURCE",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "SELF_HOSTED",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Code"
+  ],
+  "output_types": [
+    "Text",
+    "Code"
+  ],
+  "support_channels": [
+    "DISCORD",
+    "GITHUB"
+  ],
+  "hasDemo": true,
+  "demoUrl": "https://docs.nlkit.com/nlux/examples/react-js-ai-assistant",
+  "noSignupRequired": true,
+  "requiresParentApp": false
+}

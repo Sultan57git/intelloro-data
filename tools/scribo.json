@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "scribo",
+  "name": "scribo",
+  "url": "https://intelloro.com/tools/scribo",
+  "tagline": "Free, Compliant E-Invoicing in 2 Minutes",
+  "category_id": "finance",
+  "taskCategories": [
+    "finance-accounting"
+  ],
+  "capabilities": [
+    "writing",
+    "automation",
+    "extraction"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://scribo.causaprima.ai",
+  "documentationUrl": "https://scribo.causaprima.ai/docs",
+  "githubUrl": "https://github.com/causa-prima-ai/scribo",
+  "githubStars": 18,
+  "openSource": true,
+  "license": [
+    "NOASSERTION"
+  ],
+  "companyName": "Causa Prima Germany GmbH",
+  "country": "Germany",
+  "founding_year": 2026,
+  "pricing_type": "FREE",
+  "platforms": [
+    "WEB",
+    "API",
+    "CLI"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "German"
+  ],
+  "input_types": [
+    "Text",
+    "API"
+  ],
+  "output_types": [
+    "PDF",
+    "JSON"
+  ],
+  "data_export_formats": [
+    "PDF",
+    "XML"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL",
+    "DOCUMENTATION"
+  ],
+  "mcpServerType": "STREAMABLE_HTTP",
+  "worksOffline": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://scribo.causaprima.ai/docs/api"
+    }
+  }
+}

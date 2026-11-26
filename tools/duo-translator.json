@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "duo-translator",
+  "name": "duo-translator",
+  "url": "https://intelloro.com/tools/duo-translator",
+  "tagline": "Your All-in-One AI Translation & Writing Assistant",
+  "category_id": "translation",
+  "taskCategories": [
+    "text-processing"
+  ],
+  "capabilities": [
+    "translation",
+    "writing",
+    "summarization"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://duotranslator.com",
+  "documentationUrl": "https://duotranslator.com/en/docs",
+  "githubUrl": "https://github.com/linuxscreen/duo-translator",
+  "githubStars": 259,
+  "openSource": true,
+  "license": [
+    "GPL-3.0"
+  ],
+  "companyName": "Duo Translator",
+  "country": "Global",
+  "founding_year": 2026,
+  "pricing_type": "FREE",
+  "platforms": [
+    "BROWSER_EXTENSION",
+    "MOBILE"
+  ],
+  "deployment_type": "SELF_HOSTED",
+  "languages_supported": [
+    "English",
+    "Chinese"
+  ],
+  "input_types": [
+    "Text",
+    "URL"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "support_channels": [
+    "DOCUMENTATION"
+  ],
+  "supportsBYOModel": true,
+  "noSignupRequired": true,
+  "requiresParentApp": true,
+  "parentPlatform": "Chrome",
+  "chromeStoreUrl": "https://chromewebstore.google.com/detail/pjniaipnjcdiiglednmhgmjmpmllelke",
+  "firefoxUrl": "https://addons.mozilla.org/firefox/addon/duo-translator/",
+  "edgeStoreUrl": "https://microsoftedge.microsoft.com/addons/detail/aagmdliblgcoijibaiohkdfpkopekoeo",
+  "app_store_url": "https://apps.apple.com/us/app/duo-translator-for-safari/id6824118949",
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google"
+      ]
+    }
+  }
+}

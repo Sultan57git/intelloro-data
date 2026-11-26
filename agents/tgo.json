@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "tgo",
+  "name": "tgo",
+  "url": "https://intelloro.com/agents/tgo",
+  "tagline": "Multi-channel access, Knowledge base, Multi-agent orchestration, Major LLM support",
+  "category_id": "customer-support",
+  "taskCategories": [
+    "customer-support",
+    "automation-agents",
+    "chatbot-builder"
+  ],
+  "capabilities": [
+    "automation",
+    "rag",
+    "chat"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://tgo.ai",
+  "documentationUrl": "https://tgo.ai/en/intro",
+  "githubUrl": "https://github.com/tgoai/tgo",
+  "githubStars": 626,
+  "license": [
+    "Apache-2.0 (modified)"
+  ],
+  "companyName": "Shanghai Xindida Technology Co., Ltd.",
+  "country": "China",
+  "pricing_type": "OPEN_SOURCE",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "SELF_HOSTED",
+  "languages_supported": [
+    "English",
+    "Chinese"
+  ],
+  "input_types": [
+    "Text"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "maxFileUploadSize": "10MB",
+  "mcp_compatible": true,
+  "mcpServerType": "STDIO",
+  "hasTeamFeatures": true,
+  "requiresParentApp": false
+}

@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "allvoicelab",
+  "name": "allvoicelab",
+  "url": "https://intelloro.com/tools/allvoicelab",
+  "tagline": "High Fidelity Voice Cloning & Text-to-Speech",
+  "category_id": "voice-speech",
+  "taskCategories": [
+    "voice-speech",
+    "video-editing"
+  ],
+  "capabilities": [
+    "text-to-speech",
+    "voice-cloning",
+    "audio-edit",
+    "video-edit",
+    "translation",
+    "speech-to-text"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://www.allvoicelab.com/",
+  "documentationUrl": "https://www.allvoicelab.com/docs",
+  "githubUrl": "https://github.com/allvoicelab/allvoicelab",
+  "githubStars": 8,
+  "companyName": "QUTRAN TECH PTE. LTD.",
+  "country": "Singapore",
+  "founding_year": 2025,
+  "launch_date": "2025-04-07",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "French",
+    "German",
+    "Chinese",
+    "Japanese",
+    "Korean"
+  ],
+  "input_types": [
+    "Text",
+    "Audio",
+    "Video"
+  ],
+  "output_types": [
+    "Audio",
+    "Video",
+    "Text"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL"
+  ],
+  "mcpServerType": "STDIO",
+  "hasDemo": true,
+  "demoUrl": "https://www.allvoicelab.com/text-to-speech",
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://www.allvoicelab.com/docs"
+    }
+  }
+}

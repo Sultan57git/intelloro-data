@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "oryname",
+  "name": "Oryname",
+  "url": "https://intelloro.com/tools/oryname",
+  "tagline": "Forge the perfect name for your next big thing.",
+  "category_id": "design",
+  "capabilities": [
+    "writing"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://oryname.biz/",
+  "companyName": "Oryname",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "hasDemo": true,
+  "demoUrl": "https://www.oryname.biz/app",
+  "noSignupRequired": true,
+  "requiresParentApp": false
+}

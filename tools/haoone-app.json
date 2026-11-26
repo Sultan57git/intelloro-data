@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "haoone-app",
+  "name": "haoone-app",
+  "url": "https://intelloro.com/tools/haoone-app",
+  "tagline": "AI-powered professional subtitle software for video editing workflows.",
+  "category_id": "video-editing",
+  "taskCategories": [
+    "video-editing",
+    "voice-speech",
+    "text-processing"
+  ],
+  "capabilities": [
+    "writing",
+    "translation",
+    "audio-edit",
+    "video-edit"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://www.haoai.pro/haoone",
+  "documentationUrl": "https://www.haoai.pro/haoone",
+  "githubUrl": "https://github.com/minghe36/haoone-app",
+  "githubStars": 651,
+  "companyName": "浩叔",
+  "country": "China",
+  "founding_year": 2025,
+  "launch_date": "2025-01-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "DESKTOP",
+    "CLI"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "Chinese",
+    "English",
+    "Japanese"
+  ],
+  "input_types": [
+    "Audio",
+    "Video"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "data_export_formats": [
+    "SRT"
+  ],
+  "runtimeType": [
+    "cuda",
+    "metal",
+    "vulkan"
+  ],
+  "support_channels": [
+    "EMAIL"
+  ],
+  "noSignupRequired": true,
+  "worksOffline": true,
+  "requiresParentApp": false
+}

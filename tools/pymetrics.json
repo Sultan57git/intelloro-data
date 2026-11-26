@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "pymetrics",
+  "name": "Pymetrics",
+  "url": "https://intelloro.com/tools/pymetrics",
+  "tagline": "Game-based talent assessments (part of Harver)",
+  "category_id": "hr-recruitment",
+  "taskCategories": [
+    "hr-recruiting"
+  ],
+  "capabilities": [
+    "automation",
+    "data-analysis",
+    "classification"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://harver.com",
+  "documentationUrl": "https://harver.com/software/reference-checking/",
+  "changelogUrl": "https://harver.com/resources/#productupdates",
+  "companyName": "Harver",
+  "country": "Netherlands",
+  "founding_year": 2015,
+  "launch_date": "2015-01-01",
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB",
+    "MOBILE"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "Arabic",
+    "Czech",
+    "Danish",
+    "Dutch",
+    "Finnish",
+    "French",
+    "German",
+    "Greek",
+    "Hebrew",
+    "Hungarian",
+    "Indonesian",
+    "Italian",
+    "Japanese",
+    "Korean",
+    "Mongolian",
+    "Norwegian Bokmål",
+    "Polish",
+    "Portuguese",
+    "Romanian",
+    "Russian",
+    "Chinese",
+    "Spanish",
+    "Swahili",
+    "Swedish",
+    "Thai",
+    "Turkish",
+    "Ukrainian",
+    "Vietnamese"
+  ],
+  "support_channels": [
+    "EMAIL"
+  ],
+  "noSignupRequired": false,
+  "worksOffline": false,
+  "requiresParentApp": false,
+  "app_store_url": "https://apps.apple.com/us/app/pymetrics/id1002728475",
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta"
+      ],
+      "protocol": "SAML"
+    }
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "kombai",
+  "name": "Kombai",
+  "url": "https://intelloro.com/agents/kombai",
+  "tagline": "Your AI design engineer",
+  "category_id": "coding",
+  "taskCategories": [
+    "code-assistant",
+    "design-graphics",
+    "automation-agents",
+    "developer-platform"
+  ],
+  "capabilities": [
+    "code",
+    "automation",
+    "browsing",
+    "image-gen",
+    "video-gen",
+    "search",
+    "memory",
+    "data-analysis",
+    "extraction"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "AUTONOMOUS",
+  "website_url": "https://kombai.com",
+  "documentationUrl": "https://docs.kombai.com/",
+  "changelogUrl": "https://kombai.com/changelog/",
+  "companyName": "Kombai, Inc.",
+  "country": "United States",
+  "founding_year": 2022,
+  "launch_date": "2025-07-31",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "DESKTOP",
+    "BROWSER_EXTENSION",
+    "CLI",
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Image",
+    "Code",
+    "URL",
+    "JSON"
+  ],
+  "output_types": [
+    "Code",
+    "Text",
+    "Image",
+    "Video",
+    "JSON",
+    "URL"
+  ],
+  "data_export_formats": [
+    "HTML",
+    "PNG"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "EMAIL",
+    "COMMUNITY"
+  ],
+  "mcp_compatible": true,
+  "hasTeamFeatures": true,
+  "maxTeamMembers": 100,
+  "noSignupRequired": false,
+  "worksOffline": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "vscodeMarketplaceUrl": "https://marketplace.visualstudio.com/items?itemName=Kombai.kombai",
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "protocol": "SAML"
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google"
+      ]
+    }
+  }
+}

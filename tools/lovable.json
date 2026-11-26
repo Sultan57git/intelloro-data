@@ -1,0 +1,112 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "lovable",
+  "name": "Lovable",
+  "url": "https://intelloro.com/tools/lovable",
+  "tagline": "AI App Builder — Vibe Code Apps & Websites with AI, Fast",
+  "category_id": "coding",
+  "taskCategories": [
+    "nocode-builder",
+    "data-analytics",
+    "ecommerce"
+  ],
+  "capabilities": [
+    "chat",
+    "code",
+    "writing",
+    "image-gen",
+    "data-analysis",
+    "automation",
+    "search",
+    "file-upload"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://lovable.dev",
+  "documentationUrl": "https://docs.lovable.dev/",
+  "changelogUrl": "https://docs.lovable.dev/changelog",
+  "status_page_url": "https://status.lovable.dev/",
+  "companyName": "Lovable",
+  "country": "Sweden",
+  "founding_year": 2023,
+  "launch_date": "2024-01-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "DESKTOP",
+    "MOBILE",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "Portuguese",
+    "German",
+    "French",
+    "Spanish",
+    "Italian",
+    "Hindi",
+    "Indonesian",
+    "Thai",
+    "Korean",
+    "Japanese"
+  ],
+  "input_types": [
+    "Text",
+    "Code",
+    "URL"
+  ],
+  "output_types": [
+    "Text",
+    "Image",
+    "Video",
+    "Code",
+    "PDF",
+    "Document",
+    "Spreadsheet",
+    "API",
+    "URL"
+  ],
+  "support_channels": [
+    "EMAIL",
+    "SUPPORT_TICKET",
+    "DISCORD",
+    "HELP_CENTER",
+    "KNOWLEDGE_BASE",
+    "DOCUMENTATION"
+  ],
+  "mcp_compatible": true,
+  "mcpServerType": "STREAMABLE_HTTP",
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "app_store_url": "https://apps.apple.com/us/app/lovable-build-apps-with-ai/id6757471107",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "docsUrl": "https://docs.lovable.dev/api-reference/introduction"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta",
+        "Auth0",
+        "Microsoft Entra ID",
+        "Google Workspace"
+      ],
+      "protocol": "SAML",
+      "scim": true
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "GitHub",
+        "Apple"
+      ]
+    }
+  }
+}

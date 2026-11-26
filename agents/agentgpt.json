@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "agentgpt",
+  "name": "AgentGPT",
+  "url": "https://intelloro.com/agents/agentgpt",
+  "tagline": "Configure & deploy autonomous AI agents",
+  "category_id": "autonomous",
+  "taskCategories": [
+    "automation-agents",
+    "general-writing"
+  ],
+  "capabilities": [
+    "automation",
+    "agent",
+    "search",
+    "browsing",
+    "writing",
+    "code",
+    "data-analysis",
+    "scheduling"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "AUTONOMOUS",
+  "website_url": "https://agentgpt.reworkd.ai",
+  "documentationUrl": "https://reworkd.ai/docs",
+  "changelogUrl": "https://github.com/reworkd/AgentGPT/releases",
+  "githubUrl": "https://github.com/reworkd/AgentGPT",
+  "githubStars": 36307,
+  "openSource": true,
+  "license": [
+    "GPL-3.0"
+  ],
+  "companyName": "Reworkd",
+  "country": "United States",
+  "founding_year": 2023,
+  "launch_date": "2023-04-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "URL"
+  ],
+  "output_types": [
+    "Text",
+    "Code",
+    "Document",
+    "Spreadsheet",
+    "Image"
+  ],
+  "responseTime": "MODERATE",
+  "hasDemo": true,
+  "demoUrl": "https://agentgpt.reworkd.ai",
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "sdk": {
+      "available": false
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "protocol": "SAML"
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "GitHub",
+        "Discord"
+      ]
+    }
+  }
+}

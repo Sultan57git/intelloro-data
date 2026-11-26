@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "dictatekeyboard",
+  "name": "DictateKeyboard",
+  "url": "https://intelloro.com/tools/dictatekeyboard",
+  "tagline": "Your voice. Any model. One keyboard.",
+  "category_id": "voice-speech",
+  "taskCategories": [
+    "voice-speech",
+    "general-writing",
+    "text-processing"
+  ],
+  "capabilities": [
+    "speech-to-text",
+    "writing",
+    "translation",
+    "summarization",
+    "voice",
+    "file-upload"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://dictatekeyboard.com",
+  "githubUrl": "https://github.com/DevEmperor/DictateKeyboard",
+  "githubStars": 323,
+  "openSource": true,
+  "license": [
+    "Apache-2.0"
+  ],
+  "companyName": "Jannis Zahn",
+  "country": "Germany",
+  "launch_date": "2024-06-02",
+  "pricing_type": "OPEN_SOURCE",
+  "platforms": [
+    "MOBILE"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English",
+    "French",
+    "Dutch",
+    "Polish",
+    "Ukrainian",
+    "Finnish",
+    "Turkish",
+    "Greek",
+    "Bulgarian",
+    "Croatian",
+    "Japanese",
+    "Vietnamese",
+    "Arabic",
+    "Hebrew",
+    "Hindi",
+    "Persian",
+    "Bangla",
+    "Tamil",
+    "Urdu",
+    "Indonesian"
+  ],
+  "input_types": [
+    "Audio",
+    "Video"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "responseTime": "INSTANT",
+  "support_channels": [
+    "EMAIL",
+    "GITHUB",
+    "HELP_CENTER"
+  ],
+  "supportsBYOModel": true,
+  "noSignupRequired": true,
+  "worksOffline": true,
+  "requiresParentApp": false,
+  "play_store_url": "https://play.google.com/store/apps/details?id=net.devemperor.dictate"
+}

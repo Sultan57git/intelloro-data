@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "coderabbit",
+  "name": "CodeRabbit",
+  "url": "https://intelloro.com/agents/coderabbit",
+  "tagline": "AI code reviews — the validation layer for AI-generated code",
+  "category_id": "coding",
+  "taskCategories": [
+    "code-assistant",
+    "cybersecurity",
+    "developer-platform",
+    "automation-agents",
+    "multi-agent-systems"
+  ],
+  "capabilities": [
+    "code",
+    "code-review",
+    "automation",
+    "data-analysis",
+    "search",
+    "memory",
+    "agent",
+    "rag"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "COPILOT",
+  "website_url": "https://coderabbit.ai",
+  "documentationUrl": "https://docs.coderabbit.ai",
+  "changelogUrl": "https://docs.coderabbit.ai/changelog/",
+  "status_page_url": "https://status.coderabbit.ai",
+  "companyName": "CodeRabbit, Inc.",
+  "country": "United States",
+  "founding_year": 2023,
+  "launch_date": "2023-01-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "API",
+    "CLI"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Code",
+    "URL",
+    "API"
+  ],
+  "output_types": [
+    "Code",
+    "Text",
+    "API"
+  ],
+  "data_export_formats": [
+    "CSV"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "SUPPORT_TICKET",
+    "DISCORD",
+    "DOCUMENTATION"
+  ],
+  "mcp_compatible": true,
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "worksOffline": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "vscodeMarketplaceUrl": "https://marketplace.visualstudio.com/items?itemName=CodeRabbit.coderabbit-vscode",
+  "developerAccess": {
+    "api": {
+      "access": "ENTERPRISE",
+      "type": "REST",
+      "docsUrl": "https://docs.coderabbit.ai/api"
+    },
+    "sdk": {
+      "available": false
+    },
+    "webhook": {
+      "enabled": false
+    },
+    "sandbox": {
+      "access": "NONE"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta",
+        "Google Workspace",
+        "Microsoft Entra ID"
+      ]
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "GitHub"
+      ]
+    }
+  }
+}

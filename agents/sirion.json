@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "sirion",
+  "name": "Sirion",
+  "url": "https://intelloro.com/agents/sirion",
+  "tagline": "Effortless conversations meet purpose-built AI agents.",
+  "category_id": "legal-agents",
+  "taskCategories": [
+    "legal-compliance",
+    "finance-accounting",
+    "automation-agents"
+  ],
+  "capabilities": [
+    "data-analysis",
+    "automation",
+    "extraction",
+    "search",
+    "writing",
+    "summarization",
+    "rag"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "AUTONOMOUS",
+  "website_url": "https://www.sirion.ai/",
+  "companyName": "Sirion",
+  "country": "United States",
+  "founding_year": 2012,
+  "launch_date": "2012-01-01",
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "German",
+    "French"
+  ],
+  "input_types": [
+    "Document",
+    "Text"
+  ],
+  "output_types": [
+    "Document",
+    "Text"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "EMAIL"
+  ],
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta"
+      ],
+      "protocol": "SAML"
+    }
+  }
+}

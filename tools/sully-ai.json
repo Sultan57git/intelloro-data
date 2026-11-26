@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "sully-ai",
+  "name": "Sully.ai",
+  "url": "https://intelloro.com/tools/sully-ai",
+  "tagline": "More capacity for care.",
+  "category_id": "healthcare",
+  "taskCategories": [
+    "healthcare",
+    "personal-assistant",
+    "medical coding",
+    "medical dictation"
+  ],
+  "capabilities": [
+    "chat",
+    "writing",
+    "summarization",
+    "voice",
+    "file-upload",
+    "automation",
+    "agent",
+    "extraction",
+    "text-to-speech",
+    "speech-to-text"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://sully.ai",
+  "documentationUrl": "https://sully.gitbook.io/sully.ai-docs/FEM1tMOJsSSszbLOgKLA/",
+  "changelogUrl": "https://www.sully.ai/release-notes",
+  "status_page_url": "https://status.sully.ai",
+  "companyName": "Odiggo Inc dba Sully.ai",
+  "country": "United States",
+  "founding_year": 2023,
+  "launch_date": "2023-01-01",
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB",
+    "API",
+    "MOBILE"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Audio"
+  ],
+  "output_types": [
+    "Text",
+    "Document",
+    "JSON"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "EMAIL",
+    "DOCUMENTATION"
+  ],
+  "functionCallingSupport": true,
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://www.sully.ai/demo-em",
+  "noSignupRequired": false,
+  "worksOffline": true,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "app_store_url": "https://apps.apple.com/us/app/sully-ai-medical-assistant/id6480042831",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://docs.sully.ai/"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "TypeScript",
+        "Python"
+      ],
+      "name": "Sully SDK",
+      "url": "https://www.npmjs.com/package/@sullyai/sullyai"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  }
+}

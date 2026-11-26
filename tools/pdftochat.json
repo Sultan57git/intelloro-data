@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "pdftochat",
+  "name": "pdftochat",
+  "url": "https://intelloro.com/tools/pdftochat",
+  "tagline": "Chat with your PDFs in seconds for free.",
+  "category_id": "productivity",
+  "taskCategories": [
+    "ai-chatbot"
+  ],
+  "capabilities": [
+    "chat",
+    "summarization"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://www.pdftochat.com/",
+  "githubUrl": "https://github.com/Nutlope/pdftochat",
+  "githubStars": 1445,
+  "openSource": true,
+  "license": [
+    "MIT"
+  ],
+  "companyName": "PDFtoChat",
+  "country": "Global",
+  "pricing_type": "FREE",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "input_types": [
+    "PDF"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "noSignupRequired": false,
+  "requiresParentApp": false
+}

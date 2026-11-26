@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "smodin",
+  "name": "Smodin",
+  "url": "https://intelloro.com/tools/smodin",
+  "tagline": "Write with AI. Submit with confidence.",
+  "category_id": "writing",
+  "taskCategories": [
+    "general-writing",
+    "text-processing"
+  ],
+  "capabilities": [
+    "chat",
+    "writing",
+    "summarization",
+    "translation",
+    "file-upload",
+    "data-analysis",
+    "image-edit",
+    "text-to-speech",
+    "speech-to-text",
+    "ocr",
+    "embedding",
+    "forecasting",
+    "classification",
+    "extraction",
+    "moderation",
+    "prompt-opt",
+    "seo-opt"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://smodin.io",
+  "documentationUrl": "https://smodin.io/api",
+  "companyName": "Smodin LLC",
+  "country": "United States",
+  "founding_year": 2017,
+  "launch_date": "2017-01-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "API",
+    "BROWSER_EXTENSION"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "Arabic",
+    "French",
+    "German",
+    "Greek",
+    "Hungarian",
+    "Italian",
+    "Portuguese",
+    "Spanish",
+    "Swedish",
+    "Turkish",
+    "Ukrainian"
+  ],
+  "input_types": [
+    "Text",
+    "Document",
+    "PDF"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "data_export_formats": [
+    "TXT",
+    "DOCX",
+    "PDF"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL",
+    "HELP_CENTER"
+  ],
+  "hasDemo": true,
+  "demoUrl": "https://smodin.io/",
+  "noSignupRequired": true,
+  "requiresParentApp": false,
+  "chromeStoreUrl": "https://chromewebstore.google.com/detail/smodin-detect-ai-humanize/aighbajkamplcinockonchknbclndded",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://docs.smodin.io/"
+    }
+  },
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "Facebook"
+      ]
+    }
+  }
+}

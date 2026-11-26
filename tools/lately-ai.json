@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "lately-ai",
+  "name": "Lately",
+  "url": "https://intelloro.com/tools/lately-ai",
+  "tagline": "Content Creation AI Assistant for social media",
+  "category_id": "social-media-management",
+  "taskCategories": [
+    "social-media",
+    "general-writing",
+    "seo-content",
+    "data-analytics"
+  ],
+  "capabilities": [
+    "writing",
+    "summarization",
+    "scheduling",
+    "data-analysis",
+    "automation",
+    "voice"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://lately.ai",
+  "documentationUrl": "https://lately.ai/resources/help-center",
+  "companyName": "Lately, Inc.",
+  "country": "United States",
+  "founding_year": 2014,
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "Spanish",
+    "Italian",
+    "Portuguese",
+    "Japanese",
+    "German",
+    "French",
+    "Dutch"
+  ],
+  "input_types": [
+    "Text",
+    "Audio",
+    "Video",
+    "URL"
+  ],
+  "output_types": [
+    "Text",
+    "Audio",
+    "Video",
+    "CSV"
+  ],
+  "data_export_formats": [
+    "CSV"
+  ],
+  "support_channels": [
+    "HELP_CENTER",
+    "CHAT",
+    "EMAIL"
+  ],
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "requiresParentApp": false
+}

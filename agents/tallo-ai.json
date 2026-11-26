@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "tallo-ai",
+  "name": "TALLO AI",
+  "url": "https://intelloro.com/agents/tallo-ai",
+  "tagline": "Automate finance operations with AI, get real-time insights instantly.",
+  "category_id": "finance-agents",
+  "taskCategories": [
+    "finance-accounting",
+    "automation-agents",
+    "data-analytics"
+  ],
+  "capabilities": [
+    "automation",
+    "data-analysis",
+    "extraction",
+    "chat"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "ASSISTANT",
+  "website_url": "https://talloai.com",
+  "companyName": "Tallo",
+  "country": "Global",
+  "founding_year": 2026,
+  "launch_date": "2026-01-01",
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "input_types": [
+    "Document"
+  ],
+  "output_types": [
+    "Text",
+    "Document",
+    "Spreadsheet"
+  ],
+  "support_channels": [
+    "EMAIL"
+  ],
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "auditLogs": true,
+  "requiresParentApp": false
+}

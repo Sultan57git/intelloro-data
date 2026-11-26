@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "siena-ai",
+  "name": "Siena",
+  "url": "https://intelloro.com/agents/siena-ai",
+  "tagline": "Empathic AI agents for commerce — CX operating system",
+  "category_id": "customer-support",
+  "taskCategories": [
+    "customer-support",
+    "ecommerce",
+    "automation-agents",
+    "social-media"
+  ],
+  "capabilities": [
+    "automation",
+    "chat",
+    "data-analysis",
+    "memory",
+    "search"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "AUTONOMOUS",
+  "website_url": "https://siena.cx",
+  "documentationUrl": "https://www.siena.cx/products/docs",
+  "changelogUrl": "https://www.siena.cx/product-updates",
+  "status_page_url": "https://status.siena.cx",
+  "companyName": "Siena Labs Inc.",
+  "country": "United States",
+  "founding_year": 2022,
+  "launch_date": "2023-01-01",
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "API"
+  ],
+  "output_types": [
+    "Text",
+    "API"
+  ],
+  "data_export_formats": [
+    "JSON"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "SLACK"
+  ],
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "worksOffline": false,
+  "requiresParentApp": true,
+  "parentPlatform": "Shopify",
+  "developerAccess": {
+    "sandbox": {
+      "access": "LOGIN_REQUIRED"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "protocol": "SAML",
+      "scim": false
+    },
+    "oauth": {
+      "enabled": false
+    }
+  }
+}

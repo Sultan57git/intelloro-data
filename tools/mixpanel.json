@@ -1,0 +1,100 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "mixpanel",
+  "name": "Mixpanel",
+  "url": "https://intelloro.com/tools/mixpanel",
+  "tagline": "Product Intelligence Platform for the AI Era",
+  "category_id": "data-analytics",
+  "taskCategories": [
+    "data-analytics"
+  ],
+  "capabilities": [
+    "chat",
+    "data-analysis",
+    "automation",
+    "agent",
+    "rag",
+    "model-eval",
+    "observability"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://mixpanel.com",
+  "documentationUrl": "https://docs.mixpanel.com/",
+  "changelogUrl": "https://docs.mixpanel.com/changelogs",
+  "status_page_url": "https://status.mixpanel.com/",
+  "companyName": "Mixpanel",
+  "country": "United States",
+  "founding_year": 2019,
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "MOBILE",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "Japanese",
+    "Korean",
+    "Indonesian"
+  ],
+  "input_types": [
+    "API"
+  ],
+  "output_types": [
+    "Text",
+    "JSON"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "COMMUNITY_FORUM",
+    "EMAIL",
+    "SUPPORT_TICKET",
+    "ACCOUNT_MANAGER",
+    "SLACK",
+    "HELP_CENTER",
+    "DOCUMENTATION"
+  ],
+  "mcpServerType": "STREAMABLE_HTTP",
+  "hasTeamFeatures": true,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "docsUrl": "https://docs.mixpanel.com/reference/overview"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "JavaScript",
+        "Python",
+        "Ruby",
+        "PHP",
+        "Go",
+        "Java",
+        "Swift"
+      ],
+      "name": "Mixpanel SDKs",
+      "url": "https://github.com/mixpanel/mixpanel-js"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta",
+        "Microsoft Entra ID",
+        "JumpCloud",
+        "Google Workspace",
+        "OneLogin"
+      ],
+      "protocol": "SAML",
+      "scim": true
+    }
+  }
+}

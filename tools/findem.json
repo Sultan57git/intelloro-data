@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "findem",
+  "name": "Findem",
+  "url": "https://intelloro.com/tools/findem",
+  "tagline": "AI Talent Intelligence for Hiring & Workforce Planning",
+  "category_id": "hr-recruitment",
+  "taskCategories": [
+    "hr-recruiting"
+  ],
+  "capabilities": [
+    "chat",
+    "automation",
+    "agent",
+    "data-analysis"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://findem.ai",
+  "documentationUrl": "https://findem.zendesk.com/hc/en-us",
+  "status_page_url": "https://findem.statuspage.io",
+  "companyName": "Findem",
+  "country": "United States",
+  "founding_year": 2019,
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "URL"
+  ],
+  "output_types": [
+    "Text",
+    "Document"
+  ],
+  "support_channels": [
+    "HELP_CENTER"
+  ],
+  "hasTeamFeatures": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "ENTERPRISE"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta",
+        "Ping Identity",
+        "Microsoft Entra ID"
+      ]
+    }
+  }
+}

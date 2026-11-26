@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "higgsfield-ai",
+  "name": "Higgsfield AI",
+  "url": "https://intelloro.com/tools/higgsfield-ai",
+  "tagline": "AI-native creative suite for filmmakers & creators",
+  "category_id": "video-generation",
+  "taskCategories": [
+    "video-generation",
+    "image-generation",
+    "video-editing",
+    "marketing-general"
+  ],
+  "capabilities": [
+    "image-gen",
+    "video-gen",
+    "audio-gen",
+    "image-edit",
+    "video-edit",
+    "text-to-speech",
+    "automation",
+    "agent",
+    "embedding",
+    "prompt-opt"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://higgsfield.ai",
+  "documentationUrl": "https://higgsfield.ai/creator-hub/help-center",
+  "status_page_url": "https://status.higgsfield.ai",
+  "companyName": "Higgsfield Inc.",
+  "country": "United States",
+  "founding_year": 2023,
+  "launch_date": "2025-01-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "MOBILE"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Image",
+    "Video",
+    "Audio",
+    "URL"
+  ],
+  "output_types": [
+    "Video",
+    "Image",
+    "Audio"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "EMAIL",
+    "SLACK",
+    "ACCOUNT_MANAGER"
+  ],
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://higgsfield.ai",
+  "noSignupRequired": false,
+  "worksOffline": false,
+  "requiresParentApp": false,
+  "chromeStoreUrl": "https://chromewebstore.google.com/detail/higgsfield-reference/oohmjaflbknghbidmaoonmchcodhmkgj",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://docs.higgsfield.ai/docs/api-reference/overview"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "Python",
+        "TypeScript"
+      ],
+      "name": "higgsfield-client",
+      "url": "https://github.com/higgsfield-ai/higgsfield-client"
+    },
+    "webhook": {
+      "enabled": true
+    },
+    "sandbox": {
+      "access": "LOGIN_REQUIRED"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta",
+        "Microsoft Entra ID",
+        "Google Workspace"
+      ],
+      "protocol": "SAML",
+      "scim": false
+    },
+    "oauth": {
+      "enabled": false
+    }
+  }
+}

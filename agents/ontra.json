@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "ontra",
+  "name": "Ontra",
+  "url": "https://intelloro.com/agents/ontra",
+  "tagline": "AI-native services for private markets",
+  "category_id": "legal-agents",
+  "taskCategories": [
+    "legal-compliance",
+    "automation-agents"
+  ],
+  "capabilities": [
+    "automation",
+    "data-analysis",
+    "extraction",
+    "writing",
+    "search",
+    "memory"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://ontra.ai",
+  "companyName": "Ontra, LLC.",
+  "country": "United States",
+  "founding_year": 2014,
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Document",
+    "Text"
+  ],
+  "output_types": [
+    "Document",
+    "Text"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "EMAIL"
+  ],
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://app.storylane.io/share/89z3jgyjxyn2",
+  "noSignupRequired": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "ENTERPRISE"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta",
+        "Microsoft Entra ID",
+        "Google Workspace"
+      ],
+      "protocol": "SAML",
+      "scim": true
+    }
+  }
+}

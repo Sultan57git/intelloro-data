@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "growthxelevate",
+  "name": "GrowthXElevate",
+  "url": "https://intelloro.com/tools/growthxelevate",
+  "tagline": "AI LinkedIn Post Generator in Your Voice — scored before you publish.",
+  "category_id": "social-media-management",
+  "taskCategories": [
+    "social-media",
+    "general-writing",
+    "copywriting-marketing"
+  ],
+  "capabilities": [
+    "writing",
+    "scheduling"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://growthxelevate.com/",
+  "companyName": "GrowthXElevate",
+  "launch_date": "2026-08-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text"
+  ],
+  "output_types": [
+    "Text",
+    "PDF"
+  ],
+  "data_export_formats": [
+    "PDF"
+  ],
+  "responseTime": "FAST",
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "LinkedIn"
+      ]
+    }
+  }
+}

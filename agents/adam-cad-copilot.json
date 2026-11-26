@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "adam-cad-copilot",
+  "name": "Adam CAD Copilot",
+  "url": "https://intelloro.com/agents/adam-cad-copilot",
+  "tagline": "The AI CAD workspace for hardware teams",
+  "category_id": "assistant",
+  "taskCategories": [
+    "automation-agents",
+    "productivity"
+  ],
+  "capabilities": [
+    "code",
+    "automation",
+    "search",
+    "browsing",
+    "memory",
+    "file-upload",
+    "data-analysis"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "ASSISTANT",
+  "website_url": "https://adam.new",
+  "documentationUrl": "https://docs.adam.new",
+  "changelogUrl": "https://adam.new/changelog",
+  "status_page_url": "https://status.adam.new",
+  "companyName": "Adam AI Labs, Inc",
+  "country": "United States",
+  "founding_year": 2025,
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "API",
+    "MOBILE",
+    "SLACK",
+    "MICROSOFT_TEAMS"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Image",
+    "PDF",
+    "Code",
+    "URL",
+    "CSV",
+    "JSON",
+    "Spreadsheet",
+    "Document",
+    "API"
+  ],
+  "output_types": [
+    "Text",
+    "Code",
+    "PDF",
+    "JSON",
+    "Document",
+    "3D"
+  ],
+  "data_export_formats": [
+    "CSV",
+    "JSON"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "EMAIL",
+    "SUPPORT_TICKET",
+    "HELP_CENTER",
+    "KNOWLEDGE_BASE",
+    "DOCUMENTATION",
+    "DISCORD"
+  ],
+  "mcp_compatible": true,
+  "mcpServerType": "STREAMABLE_HTTP",
+  "hasTeamFeatures": true,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://docs.adam.new/api-reference/introduction"
+    },
+    "webhook": {
+      "enabled": false
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google"
+      ]
+    }
+  }
+}

@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "databricks-ai",
+  "name": "Databricks",
+  "url": "https://intelloro.com/tools/databricks-ai",
+  "tagline": "Leading Data and AI Platform for Enterprises",
+  "category_id": "data-analytics",
+  "taskCategories": [
+    "data-analytics",
+    "mlops-training",
+    "automation-agents",
+    "cybersecurity",
+    "ai-governance"
+  ],
+  "capabilities": [
+    "data-analysis",
+    "automation",
+    "agent",
+    "rag",
+    "fine-tuning",
+    "embedding",
+    "forecasting",
+    "classification",
+    "extraction",
+    "model-eval",
+    "synthetic-data-gen",
+    "recommendation",
+    "moderation",
+    "prompt-opt",
+    "observability"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://databricks.com",
+  "documentationUrl": "https://www.databricks.com/databricks-documentation",
+  "changelogUrl": "https://docs.databricks.com/release-notes/index.html",
+  "status_page_url": "https://status.databricks.com/",
+  "companyName": "Databricks Inc.",
+  "country": "United States",
+  "founding_year": 2013,
+  "launch_date": "2015-06-15",
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB",
+    "API",
+    "CLI",
+    "MOBILE"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "Japanese",
+    "Portuguese",
+    "French"
+  ],
+  "input_types": [
+    "Text",
+    "Code",
+    "API"
+  ],
+  "output_types": [
+    "Text",
+    "Code",
+    "API"
+  ],
+  "data_export_formats": [
+    "HTML",
+    "CSV",
+    "PARQUET",
+    "JSON",
+    "TXT",
+    "XML"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "COMMUNITY_FORUM",
+    "DOCUMENTATION"
+  ],
+  "mcp_compatible": true,
+  "functionCallingSupport": true,
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://www.databricks.com/resources/demos",
+  "noSignupRequired": false,
+  "worksOffline": false,
+  "requiresParentApp": false,
+  "vscodeMarketplaceUrl": "https://marketplace.visualstudio.com/items?itemName=databricks.databricks",
+  "play_store_url": "https://play.google.com/store/apps/details?id=com.databricks.one.mobile",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://docs.databricks.com/api/workspace/introduction"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "Python"
+      ],
+      "name": "databricks-sdk",
+      "url": "https://github.com/databricks/databricks-sdk-py"
+    },
+    "webhook": {
+      "enabled": true
+    },
+    "sandbox": {
+      "access": "LOGIN_REQUIRED"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta",
+        "Microsoft Entra ID",
+        "OneLogin",
+        "Keycloak",
+        "JumpCloud"
+      ],
+      "protocol": "SAML",
+      "scim": true
+    },
+    "oauth": {
+      "enabled": false
+    }
+  }
+}

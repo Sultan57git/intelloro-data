@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "cobbery-gene",
+  "name": "Cobbery (Gene)",
+  "url": "https://intelloro.com/agents/cobbery-gene",
+  "tagline": "For Winning Matters, When Winning Matters.",
+  "category_id": "legal-agents",
+  "taskCategories": [
+    "legal-compliance",
+    "data-analytics",
+    "automation-agents",
+    "litigation"
+  ],
+  "capabilities": [
+    "search"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://cobbery.com/",
+  "companyName": "Cobbery, Inc.",
+  "country": "United States",
+  "founding_year": 2020,
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Document",
+    "URL",
+    "API",
+    "CSV",
+    "Spreadsheet"
+  ],
+  "output_types": [
+    "Text",
+    "Document"
+  ],
+  "data_export_formats": [
+    "EDRM"
+  ],
+  "support_channels": [
+    "EMAIL"
+  ],
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "worksOffline": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "Microsoft"
+      ]
+    }
+  }
+}

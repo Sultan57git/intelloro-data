@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "kyligence",
+  "name": "Kyligence",
+  "url": "https://intelloro.com/agents/kyligence",
+  "tagline": "Revolutionize Analytics with AI-Powered Metrics Platform",
+  "category_id": "agentic-analytics",
+  "taskCategories": [
+    "data-analytics"
+  ],
+  "capabilities": [
+    "data-analysis",
+    "automation",
+    "search",
+    "chat"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "COPILOT",
+  "website_url": "https://www.kyligence.io",
+  "documentationUrl": "https://docs.kyligence.io/",
+  "githubUrl": "https://github.com/Kyligence/zen-ml-toolkit",
+  "companyName": "Kyligence, Inc.",
+  "country": "United States",
+  "founding_year": 2016,
+  "launch_date": "2016-01-01",
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English",
+    "Chinese"
+  ],
+  "input_types": [
+    "Text",
+    "API"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "EMAIL",
+    "PHONE",
+    "SUPPORT_TICKET"
+  ],
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://kyligence.io/copilot/#Interactive-demo",
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "type": "REST"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Microsoft Entra ID"
+      ],
+      "protocol": "LDAP"
+    }
+  }
+}

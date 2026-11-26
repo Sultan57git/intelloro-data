@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "filmora",
+  "name": "Filmora",
+  "url": "https://intelloro.com/tools/filmora",
+  "tagline": "AI Video Editor — Edit Faster, Smarter and Easier",
+  "category_id": "video-editing",
+  "taskCategories": [
+    "video-editing",
+    "video-generation",
+    "music-audio",
+    "image-generation"
+  ],
+  "capabilities": [
+    "video-edit",
+    "image-gen",
+    "text-to-speech",
+    "music-gen",
+    "speech-to-text",
+    "translation",
+    "video-gen",
+    "image-edit",
+    "audio-edit",
+    "writing",
+    "summarization",
+    "file-upload",
+    "voice",
+    "vision"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://filmora.wondershare.com",
+  "documentationUrl": "https://filmora.wondershare.com/guide/",
+  "changelogUrl": "https://filmora.wondershare.com/whats-new-in-filmora-video-editor.html",
+  "companyName": "Wondershare",
+  "country": "China",
+  "founding_year": 2003,
+  "launch_date": "2010-01-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "DESKTOP",
+    "MOBILE"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English",
+    "Arabic",
+    "Chinese",
+    "French",
+    "German",
+    "Indonesian",
+    "Italian",
+    "Japanese",
+    "Korean",
+    "Portuguese",
+    "Spanish",
+    "Russian",
+    "Polish",
+    "Dutch",
+    "Romanian"
+  ],
+  "input_types": [
+    "Video",
+    "Image",
+    "Audio",
+    "Text"
+  ],
+  "output_types": [
+    "Video",
+    "Audio",
+    "Text"
+  ],
+  "data_export_formats": [
+    "MP4",
+    "MOV"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "EMAIL",
+    "SUPPORT_PORTAL",
+    "HELP_CENTER",
+    "KNOWLEDGE_BASE",
+    "DOCUMENTATION"
+  ],
+  "hasTeamFeatures": true,
+  "requiresParentApp": false,
+  "app_store_url": "https://apps.apple.com/us/app/filmora-ai-video-editor-maker/id1019382747",
+  "play_store_url": "https://play.google.com/store/apps/details?id=com.wondershare.filmorago"
+}

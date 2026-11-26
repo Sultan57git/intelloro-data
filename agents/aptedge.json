@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "aptedge",
+  "name": "AptEdge",
+  "url": "https://intelloro.com/agents/aptedge",
+  "tagline": "The Autonomous Support Engineer for complex B2B Technical Support",
+  "category_id": "customer-support",
+  "taskCategories": [
+    "customer-support",
+    "automation-agents",
+    "search-discovery",
+    "data-analytics"
+  ],
+  "capabilities": [
+    "automation",
+    "search",
+    "data-analysis",
+    "writing",
+    "summarization",
+    "extraction",
+    "rag"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "AUTONOMOUS",
+  "website_url": "https://aptedge.io",
+  "documentationUrl": "https://www.aptedge.io/en",
+  "status_page_url": "https://aptedge.statuspage.io/",
+  "companyName": "AptEdge, Inc.",
+  "country": "United States",
+  "founding_year": 2020,
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB",
+    "API",
+    "SLACK",
+    "MICROSOFT_TEAMS"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Document",
+    "Code",
+    "URL"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "responseTime": "SLOW",
+  "support_channels": [
+    "EMAIL",
+    "SUPPORT_TICKET",
+    "HELP_CENTER",
+    "KNOWLEDGE_BASE",
+    "DOCUMENTATION"
+  ],
+  "mcp_compatible": true,
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://aptedge.io/demo",
+  "noSignupRequired": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "ENTERPRISE"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta",
+        "OneLogin",
+        "Microsoft Entra ID"
+      ],
+      "protocol": "OIDC"
+    }
+  }
+}

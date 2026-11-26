@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "codegpt",
+  "name": "CodeGPT",
+  "url": "https://intelloro.com/tools/codegpt",
+  "tagline": "The AI coding agent for every model, built for full visibility, flexibility, and cost control.",
+  "category_id": "coding",
+  "taskCategories": [
+    "code-assistant",
+    "automation-agents",
+    "productivity"
+  ],
+  "capabilities": [
+    "code",
+    "code-review",
+    "writing",
+    "summarization",
+    "agent",
+    "file-upload",
+    "data-analysis",
+    "automation",
+    "rag",
+    "prompt-opt"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://codegpt.co",
+  "documentationUrl": "https://docs.codegpt.co/docs/intro",
+  "status_page_url": "https://status.codegpt.co",
+  "companyName": "CodeGPT LLC",
+  "country": "United States",
+  "founding_year": 2023,
+  "launch_date": "2022-12-25",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "API"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Code",
+    "Text"
+  ],
+  "output_types": [
+    "Code",
+    "Text"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL"
+  ],
+  "mcp_compatible": true,
+  "supportsBYOModel": true,
+  "hasTeamFeatures": true,
+  "noSignupRequired": true,
+  "worksOffline": true,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "vscodeMarketplaceUrl": "https://marketplace.visualstudio.com/items?itemName=DanielSanMedium.dscodegpt",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "GitHub",
+        "Microsoft"
+      ]
+    }
+  }
+}

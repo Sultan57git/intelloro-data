@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "powerdrill",
+  "name": "Powerdrill",
+  "url": "https://intelloro.com/agents/powerdrill",
+  "tagline": "The AI data analyst that shows its work",
+  "category_id": "agentic-analytics",
+  "taskCategories": [
+    "data-analytics",
+    "automation-agents",
+    "personal-assistant",
+    "text-processing"
+  ],
+  "capabilities": [
+    "data-analysis",
+    "summarization",
+    "chat",
+    "code",
+    "image-gen",
+    "speech-to-text",
+    "text-to-speech",
+    "automation",
+    "search",
+    "memory",
+    "rag"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://powerdrill.ai",
+  "documentationUrl": "https://docs.powerdrill.ai/get-started/introduction",
+  "changelogUrl": "https://powerdrill.ai/changelog",
+  "githubUrl": "https://github.com/powerdrillai",
+  "companyName": "DATACLOUD",
+  "country": "Singapore",
+  "founding_year": 2023,
+  "launch_date": "2026-01-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "Spanish",
+    "French",
+    "German",
+    "Italian",
+    "Portuguese",
+    "Dutch",
+    "Russian",
+    "Japanese",
+    "Korean",
+    "Chinese",
+    "Arabic",
+    "Hindi",
+    "Indonesian",
+    "Turkish",
+    "Vietnamese",
+    "Thai",
+    "Polish"
+  ],
+  "input_types": [
+    "Text",
+    "Image",
+    "PDF",
+    "Audio",
+    "URL",
+    "CSV",
+    "Spreadsheet",
+    "Document"
+  ],
+  "output_types": [
+    "Text",
+    "Image",
+    "PDF",
+    "Audio",
+    "Code",
+    "CSV",
+    "Spreadsheet",
+    "Document"
+  ],
+  "data_export_formats": [
+    "CSV",
+    "PDF",
+    "PPTX",
+    "XLSX",
+    "PNG"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "EMAIL",
+    "DISCORD",
+    "COMMUNITY_FORUM"
+  ],
+  "mcp_compatible": true,
+  "mcpServerType": "STDIO",
+  "hasTeamFeatures": true,
+  "noSignupRequired": true,
+  "worksOffline": false,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://docs.powerdrill.ai/api-reference/v2/overview"
+    }
+  },
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "GitHub"
+      ]
+    }
+  }
+}

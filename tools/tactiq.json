@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "tactiq",
+  "name": "Tactiq",
+  "url": "https://intelloro.com/tools/tactiq",
+  "tagline": "AI Note Taker for Google Meet, Zoom & Teams",
+  "category_id": "meeting-assistants",
+  "taskCategories": [
+    "productivity",
+    "voice-speech",
+    "automation-agents",
+    "general-writing"
+  ],
+  "capabilities": [
+    "chat",
+    "writing",
+    "summarization",
+    "translation",
+    "speech-to-text",
+    "file-upload",
+    "automation",
+    "rag"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://tactiq.io",
+  "documentationUrl": "https://help.tactiq.io/",
+  "changelogUrl": "https://tactiq.io/changelog",
+  "status_page_url": "https://status.tactiq.io/",
+  "companyName": "Tactiq",
+  "country": "Australia",
+  "founding_year": 2020,
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "BROWSER_EXTENSION",
+    "WEB",
+    "DESKTOP"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English",
+    "Portuguese",
+    "Spanish",
+    "Japanese"
+  ],
+  "input_types": [
+    "Text",
+    "Audio",
+    "Video"
+  ],
+  "output_types": [
+    "Text",
+    "Document"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL",
+    "HELP_CENTER",
+    "CHAT",
+    "SUPPORT_TICKET"
+  ],
+  "mcpServerType": "STREAMABLE_HTTP",
+  "hasTeamFeatures": true,
+  "requiresParentApp": false,
+  "chromeStoreUrl": "https://chromewebstore.google.com/detail/tactiq-chatgpt-meeting-su/fggkaccpbmombhnjkjokndojfgagejfb",
+  "edgeStoreUrl": "https://microsoftedge.microsoft.com/addons/detail/tactiq-for-google-meet-tr/ldihbakgcndcoojkibjniljbadkanaic",
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "protocol": "SAML"
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "momenta",
+  "name": "Momenta",
+  "url": "https://intelloro.com/agents/momenta",
+  "tagline": "Better AI, Better Life.",
+  "category_id": "physical-agents",
+  "taskCategories": [
+    "physical-agents"
+  ],
+  "capabilities": [
+    "automation",
+    "vision"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "AUTONOMOUS",
+  "website_url": "https://momenta.ai",
+  "companyName": "Momenta",
+  "country": "China",
+  "founding_year": 2016,
+  "languages_supported": [
+    "English",
+    "Chinese"
+  ],
+  "support_channels": [
+    "EMAIL"
+  ],
+  "requiresParentApp": false
+}

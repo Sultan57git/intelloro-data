@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "auditoria",
+  "name": "Auditoria",
+  "url": "https://intelloro.com/agents/auditoria",
+  "tagline": "The First AI Workforce built for Enterprise Finance Teams",
+  "category_id": "finance-agents",
+  "taskCategories": [
+    "finance-accounting",
+    "automation-agents",
+    "legal-compliance"
+  ],
+  "capabilities": [
+    "automation",
+    "data-analysis",
+    "extraction",
+    "search",
+    "writing"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "AUTONOMOUS",
+  "website_url": "https://auditoria.ai",
+  "documentationUrl": "https://docs.auditoria.ai/hc/en-us",
+  "status_page_url": "https://status.auditoria.ai/",
+  "companyName": "Auditoria.AI Inc",
+  "country": "United States",
+  "founding_year": 2019,
+  "launch_date": "2019-01-01",
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "input_types": [
+    "Text",
+    "Document",
+    "API"
+  ],
+  "output_types": [
+    "Text",
+    "Document"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "EMAIL"
+  ],
+  "hasTeamFeatures": true,
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Microsoft Entra ID",
+        "Okta",
+        "OneLogin"
+      ],
+      "protocol": "SAML"
+    }
+  }
+}

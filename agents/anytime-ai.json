@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "anytime-ai",
+  "name": "Anytime AI",
+  "url": "https://intelloro.com/agents/anytime-ai",
+  "tagline": "Your Agentic Coworker for Complex Litigation.",
+  "category_id": "legal-agents",
+  "taskCategories": [
+    "legal-compliance",
+    "text-processing",
+    "automation-agents",
+    "general-writing"
+  ],
+  "capabilities": [
+    "data-analysis",
+    "automation",
+    "agent",
+    "rag",
+    "summarization",
+    "writing",
+    "search"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://www.anytimeai.ai/",
+  "companyName": "Anytime AI",
+  "country": "United States",
+  "founding_year": 2023,
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "PDF",
+    "CSV",
+    "Spreadsheet",
+    "Document"
+  ],
+  "output_types": [
+    "Text",
+    "Document"
+  ],
+  "data_export_formats": [
+    "CSV",
+    "XLSX"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "EMAIL",
+    "PHONE"
+  ],
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "auditLogs": true,
+  "requiresParentApp": false
+}

@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "benten",
+  "name": "benten",
+  "url": "https://intelloro.com/tools/benten",
+  "tagline": "Open-source observability for Voice AI that measures conversation quality.",
+  "category_id": "ai-observability",
+  "taskCategories": [
+    "ai-observability"
+  ],
+  "capabilities": [
+    "observability",
+    "voice"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://bentenai.tech",
+  "documentationUrl": "https://github.com/ayusrjn/benten#readme",
+  "githubUrl": "https://github.com/ayusrjn/benten",
+  "githubStars": 12,
+  "openSource": true,
+  "license": [
+    "MIT"
+  ],
+  "companyName": "Benten",
+  "country": "Global",
+  "founding_year": 2026,
+  "pricing_type": "OPEN_SOURCE",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "SELF_HOSTED",
+  "input_types": [
+    "Audio"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "support_channels": [
+    "GITHUB",
+    "DOCUMENTATION"
+  ],
+  "requiresParentApp": false,
+  "developerAccess": {
+    "webhook": {
+      "enabled": false
+    }
+  }
+}

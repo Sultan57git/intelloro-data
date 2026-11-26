@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "aivx",
+  "name": "AIVX",
+  "url": "https://intelloro.com/tools/aivx",
+  "tagline": "Create AI product photography, AI model images, and lookbooks without booking a studio.",
+  "category_id": "image-generation",
+  "taskCategories": [
+    "image-generation",
+    "video-generation",
+    "design-graphics",
+    "social-media",
+    "ecommerce"
+  ],
+  "capabilities": [
+    "image-gen",
+    "video-gen",
+    "image-edit"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://aivx.in/",
+  "companyName": "AIVX",
+  "country": "India",
+  "launch_date": "2026-01-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "MOBILE"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Image"
+  ],
+  "output_types": [
+    "Image",
+    "Video"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "EMAIL"
+  ],
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "app_store_url": "https://apps.apple.com/us/app/aivx-studio/id6778337609",
+  "developerAccess": {
+    "api": {
+      "access": "ENTERPRISE"
+    }
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "slang-ai",
+  "name": "Slang AI",
+  "url": "https://intelloro.com/agents/slang-ai",
+  "tagline": "The Voice AI Reservation Tool for Restaurants",
+  "category_id": "voice-agents",
+  "taskCategories": [
+    "voice-agents",
+    "customer-support",
+    "automation-agents",
+    "data-analytics"
+  ],
+  "capabilities": [
+    "voice",
+    "automation",
+    "scheduling",
+    "data-analysis"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "ASSISTANT",
+  "website_url": "https://slang.ai",
+  "documentationUrl": "https://slang-ai-knowledge-base.help.usepylon.com/",
+  "status_page_url": "https://status.slang.ai/",
+  "companyName": "Slang AI",
+  "country": "United States",
+  "founding_year": 2019,
+  "launch_date": "2019-01-01",
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "Spanish"
+  ],
+  "input_types": [
+    "Audio"
+  ],
+  "output_types": [
+    "Audio",
+    "Text"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL",
+    "PHONE",
+    "SUPPORT_TICKET",
+    "ACCOUNT_MANAGER"
+  ],
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "authCapabilities": {
+    "sso": {
+      "enabled": true
+    }
+  }
+}

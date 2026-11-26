@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "wati",
+  "name": "Wati",
+  "url": "https://intelloro.com/agents/wati",
+  "tagline": "#1 AI-powered customer engagement platform",
+  "category_id": "customer-support",
+  "taskCategories": [
+    "customer-support",
+    "marketing-general",
+    "sales-crm",
+    "ai-chatbot",
+    "automation-agents"
+  ],
+  "capabilities": [
+    "chat",
+    "automation",
+    "writing",
+    "search",
+    "data-analysis",
+    "voice",
+    "vision"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "ASSISTANT",
+  "website_url": "https://wati.io",
+  "documentationUrl": "https://docs.wati.io/reference/introduction/",
+  "status_page_url": "https://status.wati.io/",
+  "companyName": "Clare.ai Limited",
+  "country": "United States",
+  "founding_year": 2020,
+  "launch_date": "2020-01-01",
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB",
+    "MOBILE",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "Portuguese",
+    "Spanish",
+    "Chinese",
+    "Arabic"
+  ],
+  "input_types": [
+    "Text",
+    "Audio",
+    "URL"
+  ],
+  "output_types": [
+    "Text",
+    "Audio"
+  ],
+  "data_export_formats": [
+    "CSV"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "HELP_CENTER",
+    "DOCUMENTATION"
+  ],
+  "mcpServerType": "STREAMABLE_HTTP",
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://app.storylane.io/share/t1uomohewsul",
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "app_store_url": "https://apps.apple.com/us/app/wati/id1507066694",
+  "play_store_url": "https://play.google.com/store/apps/details?id=com.clareai.wati",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://docs.wati.io/reference/introduction/"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  },
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "Facebook",
+        "Apple"
+      ]
+    }
+  }
+}

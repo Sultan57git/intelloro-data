@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "talkdesk-ai",
+  "name": "Talkdesk AI",
+  "url": "https://intelloro.com/tools/talkdesk-ai",
+  "tagline": "The hybrid workforce starts here.",
+  "category_id": "customer-support",
+  "taskCategories": [
+    "customer-support",
+    "automation-agents",
+    "ai-chatbot",
+    "multi-agent-systems",
+    "orchestration-agents"
+  ],
+  "capabilities": [
+    "chat",
+    "voice",
+    "vision",
+    "automation",
+    "agent",
+    "speech-to-text",
+    "data-analysis",
+    "translation",
+    "classification",
+    "extraction"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://www.talkdesk.com",
+  "documentationUrl": "https://support.talkdesk.com/hc/en-us",
+  "changelogUrl": "https://support.talkdesk.com/hc/en-us/sections/200263245-Release-Notes",
+  "status_page_url": "https://status.talkdesk.com/",
+  "companyName": "Talkdesk, Inc.",
+  "country": "United States",
+  "founding_year": 2011,
+  "launch_date": "2023-01-01",
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB",
+    "MOBILE",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "Spanish",
+    "German",
+    "French",
+    "Italian",
+    "Portuguese"
+  ],
+  "input_types": [
+    "Text",
+    "Audio"
+  ],
+  "output_types": [
+    "Text",
+    "Audio"
+  ],
+  "support_channels": [
+    "SUPPORT_PORTAL",
+    "HELP_CENTER",
+    "DOCUMENTATION"
+  ],
+  "mcp_compatible": true,
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "worksOffline": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "app_store_url": "https://apps.apple.com/us/app/talkdesk-phone/id1554871532",
+  "play_store_url": "https://play.google.com/store/apps/details?id=com.talkdesk.ucaas.phone",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://docs.talkdesk.com/reference/api-reference"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta",
+        "Auth0",
+        "Microsoft Entra ID",
+        "OneLogin",
+        "Salesforce"
+      ],
+      "protocol": "SAML",
+      "scim": true
+    }
+  }
+}

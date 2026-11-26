@@ -1,0 +1,101 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "paradox",
+  "name": "Paradox",
+  "url": "https://intelloro.com/tools/paradox",
+  "tagline": "Conversational hiring software that gets work done for you",
+  "category_id": "hr-recruitment",
+  "taskCategories": [
+    "hr-recruiting",
+    "automation-agents"
+  ],
+  "capabilities": [
+    "chat",
+    "writing",
+    "summarization",
+    "translation",
+    "voice",
+    "vision",
+    "automation",
+    "data-analysis"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://paradox.ai",
+  "documentationUrl": "https://paradox.helpjuice.com/",
+  "status_page_url": "https://status.paradox.ai/",
+  "companyName": "Paradox, Inc.",
+  "country": "United States",
+  "founding_year": 2016,
+  "launch_date": "2016-01-01",
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB",
+    "MOBILE",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "Spanish",
+    "French",
+    "German",
+    "Italian",
+    "Dutch",
+    "Portuguese",
+    "Chinese",
+    "Japanese",
+    "Korean",
+    "Vietnamese",
+    "Thai",
+    "Turkish",
+    "Russian",
+    "Arabic",
+    "Hebrew",
+    "Hungarian",
+    "Polish",
+    "Romanian",
+    "Bulgarian",
+    "Bosnian",
+    "Croatian",
+    "Czech",
+    "Greek",
+    "Slovak",
+    "Serbian",
+    "Ukrainian",
+    "Danish",
+    "Swedish",
+    "Malay",
+    "Indonesian",
+    "Khmer"
+  ],
+  "input_types": [
+    "Text",
+    "Video"
+  ],
+  "output_types": [
+    "Text",
+    "Video"
+  ],
+  "support_channels": [
+    "EMAIL",
+    "HELP_CENTER"
+  ],
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "app_store_url": "https://apps.apple.com/us/app/olivia-by-paradox-cem/id1330936756",
+  "developerAccess": {
+    "api": {
+      "access": "ENTERPRISE",
+      "type": "REST",
+      "docsUrl": "https://readme.paradox.ai/"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "protocol": "SAML"
+    }
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "wexler-ai",
+  "name": "Wexler AI",
+  "url": "https://intelloro.com/agents/wexler-ai",
+  "tagline": "The Fact Intelligence Platform",
+  "category_id": "legal-agents",
+  "taskCategories": [
+    "legal-compliance"
+  ],
+  "capabilities": [
+    "search",
+    "data-analysis",
+    "extraction",
+    "summarization"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://www.wexler.ai",
+  "companyName": "Wexler",
+  "country": "United Kingdom",
+  "founding_year": 2023,
+  "launch_date": "2024-04-01",
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Document"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "EMAIL"
+  ],
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://www.wexler.ai/speak-to-the-wexler-team",
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "authCapabilities": {
+    "sso": {
+      "enabled": true
+    }
+  }
+}

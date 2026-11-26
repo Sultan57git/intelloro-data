@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "melibo",
+  "name": "melibo",
+  "url": "https://intelloro.com/agents/melibo",
+  "tagline": "Automate customer service with AI agents made for e-commerce.",
+  "category_id": "customer-support",
+  "taskCategories": [
+    "customer-support",
+    "ai-chatbot",
+    "automation-agents",
+    "email-communication",
+    "search-discovery"
+  ],
+  "capabilities": [
+    "chat",
+    "automation",
+    "data-analysis",
+    "search",
+    "writing",
+    "summarization",
+    "extraction",
+    "classification"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "ASSISTANT",
+  "website_url": "https://www.melibo.de",
+  "documentationUrl": "https://docs.melibo.de",
+  "changelogUrl": "https://docs.melibo.de/changelog",
+  "companyName": "melibo",
+  "country": "Germany",
+  "founding_year": 2020,
+  "launch_date": "2022-01-01",
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "German",
+    "Spanish"
+  ],
+  "input_types": [
+    "Text",
+    "PDF",
+    "URL",
+    "CSV",
+    "API"
+  ],
+  "output_types": [
+    "Text",
+    "Image",
+    "JSON"
+  ],
+  "data_export_formats": [
+    "JSON"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL",
+    "CHAT",
+    "SUPPORT_TICKET",
+    "ACCOUNT_MANAGER",
+    "HELP_CENTER",
+    "KNOWLEDGE_BASE",
+    "DOCUMENTATION"
+  ],
+  "mcpServerType": "STREAMABLE_HTTP",
+  "hasTeamFeatures": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://docs.melibo.de/api-reference/api.md"
+    }
+  }
+}

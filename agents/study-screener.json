@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "study-screener",
+  "name": "Study Screener",
+  "url": "https://intelloro.com/agents/study-screener",
+  "tagline": "Screen Thousands of Abstracts in an Afternoon",
+  "category_id": "research",
+  "taskCategories": [
+    "research-science"
+  ],
+  "capabilities": [
+    "automation",
+    "data-analysis",
+    "extraction",
+    "search",
+    "summarization"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "ASSISTANT",
+  "website_url": "https://study-screener.com",
+  "documentationUrl": "https://study-screener.com/docs",
+  "companyName": "Evidentia Systems",
+  "country": "United States",
+  "launch_date": "2026-07-10",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "CSV",
+    "Document"
+  ],
+  "output_types": [
+    "Text",
+    "CSV",
+    "Document"
+  ],
+  "data_export_formats": [
+    "RIS",
+    "CSV"
+  ],
+  "maxFileUploadSize": "30MB",
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL",
+    "SUPPORT_TICKET",
+    "HELP_CENTER",
+    "DOCUMENTATION"
+  ],
+  "hasTeamFeatures": true,
+  "maxTeamMembers": 50,
+  "hasDemo": true,
+  "demoUrl": "https://study-screener.com/demo-dashboard",
+  "noSignupRequired": true,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google"
+      ]
+    }
+  }
+}

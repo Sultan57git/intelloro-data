@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "reception-genie",
+  "name": "Reception Genie",
+  "url": "https://intelloro.com/agents/reception-genie",
+  "tagline": "AI Receptionist UK — Never Miss a Business Call",
+  "category_id": "voice-agents",
+  "taskCategories": [
+    "voice-agents",
+    "customer-support",
+    "automation-agents",
+    "sales-crm"
+  ],
+  "capabilities": [
+    "voice",
+    "automation",
+    "chat",
+    "summarization",
+    "extraction"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "ASSISTANT",
+  "website_url": "https://reception-genie.com",
+  "companyName": "Otterco Ltd",
+  "country": "United Kingdom",
+  "founding_year": 2025,
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Audio"
+  ],
+  "output_types": [
+    "Text",
+    "Audio",
+    "JSON"
+  ],
+  "data_export_formats": [
+    "CSV"
+  ],
+  "support_channels": [
+    "PHONE",
+    "EMAIL"
+  ],
+  "hasDemo": true,
+  "demoUrl": "https://reception-genie.com/#demo-section",
+  "noSignupRequired": true,
+  "requiresParentApp": false
+}

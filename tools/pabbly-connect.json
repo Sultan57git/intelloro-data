@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "pabbly-connect",
+  "name": "Pabbly Connect",
+  "url": "https://intelloro.com/tools/pabbly-connect",
+  "tagline": "Integrate apps and automate your work.",
+  "category_id": "automation",
+  "taskCategories": [
+    "automation-agents",
+    "nocode-builder"
+  ],
+  "capabilities": [
+    "automation",
+    "data-analysis",
+    "file-upload",
+    "rag"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://www.pabbly.com/connect/",
+  "documentationUrl": "https://apidocs.pabbly.com",
+  "companyName": "Magnet Brains Software Technology Pvt. Ltd.",
+  "country": "India",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "Hindi",
+    "French",
+    "Dutch",
+    "Chinese"
+  ],
+  "input_types": [
+    "Text",
+    "URL",
+    "API"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "data_export_formats": [
+    "CSV"
+  ],
+  "support_channels": [
+    "EMAIL",
+    "SUPPORT_TICKET",
+    "COMMUNITY_FORUM",
+    "HELP_CENTER",
+    "CHAT"
+  ],
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "requiresParentApp": false
+}

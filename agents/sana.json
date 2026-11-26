@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "sana",
+  "name": "Sana",
+  "url": "https://intelloro.com/agents/sana",
+  "tagline": "Superintelligence for work",
+  "category_id": "assistant",
+  "taskCategories": [
+    "automation-agents"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://sana.ai",
+  "status_page_url": "https://status.sana.ai/",
+  "companyName": "Sana Labs",
+  "country": "Sweden",
+  "founding_year": 2016,
+  "platforms": [
+    "WEB",
+    "MOBILE"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "mcp_compatible": true,
+  "hasTeamFeatures": true,
+  "maxTeamMembers": 50,
+  "noSignupRequired": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "app_store_url": "https://apps.apple.com/us/app/sana/id1211652260",
+  "developerAccess": {
+    "api": {
+      "access": "ENTERPRISE"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta",
+        "Microsoft Entra ID",
+        "Ping Identity",
+        "Google Workspace"
+      ],
+      "protocol": "SAML",
+      "scim": true
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "Apple"
+      ]
+    }
+  }
+}

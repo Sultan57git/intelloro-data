@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "crushon-ai",
+  "name": "CrushOn AI",
+  "url": "https://intelloro.com/tools/crushon-ai",
+  "tagline": "No Filter NSFW Character AI Chat - Spicy AI GF",
+  "category_id": "chatbots",
+  "taskCategories": [
+    "ai-chatbot",
+    "creative-writing"
+  ],
+  "capabilities": [
+    "chat",
+    "image-gen",
+    "writing",
+    "voice"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://crushon.ai",
+  "companyName": "TECHIEPIE LTD",
+  "country": "Cyprus",
+  "launch_date": "2023-01-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "MOBILE"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Image",
+    "Audio"
+  ],
+  "output_types": [
+    "Text",
+    "Image",
+    "Audio"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL",
+    "DISCORD"
+  ],
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "Discord"
+      ]
+    }
+  }
+}

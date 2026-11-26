@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "warp",
+  "name": "Warp",
+  "url": "https://intelloro.com/tools/warp",
+  "tagline": "The Agentic Development Environment — modern terminal & coding agent",
+  "category_id": "coding",
+  "taskCategories": [
+    "code-assistant",
+    "it-ops-agents",
+    "developer-platform",
+    "automation-agents",
+    "multi-agent-systems"
+  ],
+  "capabilities": [
+    "code",
+    "code-review",
+    "automation",
+    "agent",
+    "rag",
+    "model-eval",
+    "observability"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://warp.dev",
+  "documentationUrl": "https://docs.warp.dev/",
+  "changelogUrl": "https://docs.warp.dev/changelog",
+  "status_page_url": "https://status.warp.dev",
+  "githubUrl": "https://github.com/warpdotdev/Warp",
+  "githubStars": 65404,
+  "openSource": true,
+  "license": [
+    "AGPL-3.0"
+  ],
+  "companyName": "Warp",
+  "country": "United States",
+  "founding_year": 2020,
+  "launch_date": "2022-04-05",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "DESKTOP",
+    "CLI",
+    "WEB"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Code",
+    "Text"
+  ],
+  "output_types": [
+    "Code",
+    "Text"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL",
+    "COMMUNITY_FORUM",
+    "HELP_CENTER",
+    "DOCUMENTATION",
+    "SLACK"
+  ],
+  "mcp_compatible": true,
+  "mcpServerType": "STREAMABLE_HTTP",
+  "supportsBYOModel": true,
+  "hasTeamFeatures": true,
+  "worksOffline": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://docs.warp.dev/api"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "Python",
+        "TypeScript"
+      ],
+      "name": "warp-platform-sdk",
+      "url": "https://pypi.org/project/warp-platform-sdk/"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta",
+        "Microsoft Entra ID",
+        "Google Workspace"
+      ],
+      "protocol": "SAML",
+      "scim": true
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "GitHub"
+      ]
+    }
+  }
+}

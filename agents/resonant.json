@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "resonant",
+  "name": "resonant",
+  "url": "https://intelloro.com/agents/resonant",
+  "tagline": "An AI that becomes someone — to you.",
+  "category_id": "assistant",
+  "taskCategories": [
+    "personal-assistant",
+    "automation-agents",
+    "ai-companion"
+  ],
+  "capabilities": [
+    "memory",
+    "file-upload",
+    "data-analysis",
+    "automation",
+    "rag",
+    "voice",
+    "search"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "ASSISTANT",
+  "website_url": "https://liveresonant.com",
+  "documentationUrl": "https://github.com/nekyialabs/resonant/tree/main/docs",
+  "changelogUrl": "https://github.com/nekyialabs/resonant/releases/tag/v3.0.0",
+  "githubUrl": "https://github.com/codependentai/resonant",
+  "githubStars": 58,
+  "openSource": true,
+  "license": [
+    "Apache-2.0"
+  ],
+  "companyName": "Nekyia Labs",
+  "country": "Global",
+  "founding_year": 2026,
+  "launch_date": "2026-01-01",
+  "pricing_type": "OPEN_SOURCE",
+  "deployment_type": "SELF_HOSTED",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Audio"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "support_channels": [
+    "COMMUNITY_FORUM"
+  ],
+  "mcp_compatible": true,
+  "supportsBYOModel": true,
+  "worksOffline": false,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "sdk": {
+      "available": false
+    }
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "gorgias-ai",
+  "name": "Gorgias AI",
+  "url": "https://intelloro.com/tools/gorgias-ai",
+  "tagline": "The Conversational AI platform for Ecommerce",
+  "category_id": "customer-support",
+  "taskCategories": [
+    "customer-support",
+    "ai-chatbot",
+    "automation-agents",
+    "ecommerce",
+    "sales-crm"
+  ],
+  "capabilities": [
+    "chat",
+    "writing",
+    "automation",
+    "data-analysis",
+    "extraction"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://gorgias.com",
+  "documentationUrl": "https://docs.gorgias.com/",
+  "changelogUrl": "https://updates.gorgias.com/",
+  "status_page_url": "https://status.gorgias.com/",
+  "companyName": "Gorgias",
+  "country": "United States",
+  "founding_year": 2015,
+  "launch_date": "2024-01-01",
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB",
+    "API",
+    "MOBILE"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "URL"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "data_export_formats": [
+    "CSV"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL",
+    "ACCOUNT_MANAGER",
+    "COMMUNITY_FORUM",
+    "HELP_CENTER"
+  ],
+  "mcp_compatible": false,
+  "mcpServerType": "STREAMABLE_HTTP",
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://www.gorgias.com/demo",
+  "noSignupRequired": false,
+  "worksOffline": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "app_store_url": "https://apps.apple.com/us/app/gorgias-helpdesk/id1397660619",
+  "play_store_url": "https://play.google.com/store/apps/details?id=com.gorgias.main",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://developers.gorgias.com/reference/introduction"
+    },
+    "sdk": {
+      "available": false
+    },
+    "webhook": {
+      "enabled": true
+    },
+    "sandbox": {
+      "access": "NONE"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Google Workspace",
+        "Microsoft Entra ID",
+        "Okta",
+        "JumpCloud"
+      ],
+      "protocol": "OIDC"
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "Microsoft"
+      ]
+    }
+  }
+}

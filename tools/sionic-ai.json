@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "sionic-ai",
+  "name": "Sionic",
+  "url": "https://intelloro.com/tools/sionic-ai",
+  "tagline": "The Power of AI for Every Business",
+  "category_id": "agent-builders",
+  "taskCategories": [
+    "chatbot-builder",
+    "search-discovery",
+    "data-analytics",
+    "multi-agent-systems"
+  ],
+  "capabilities": [
+    "agent",
+    "rag",
+    "data-analysis",
+    "summarization",
+    "chat",
+    "embedding"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://sionic.ai",
+  "documentationUrl": "https://share.apidog.com/a1ad2045-38ad-446c-8db0-076a27230699/doc-1679251",
+  "companyName": "Sionic AI Inc.",
+  "country": "South Korea",
+  "founding_year": 2023,
+  "launch_date": "2023-05-01",
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "Korean",
+    "Thai"
+  ],
+  "input_types": [
+    "Text",
+    "Document"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "support_channels": [
+    "EMAIL"
+  ],
+  "mcpServerType": "STDIO",
+  "hasTeamFeatures": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://storm-apis.apidog.io"
+    }
+  }
+}

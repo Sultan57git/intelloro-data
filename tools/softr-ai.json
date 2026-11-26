@@ -1,0 +1,100 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "softr-ai",
+  "name": "Softr AI",
+  "url": "https://intelloro.com/tools/softr-ai",
+  "tagline": "Build Custom AI Business Apps, Portals & Internal Tools with No Code",
+  "category_id": "no-code",
+  "taskCategories": [
+    "nocode-builder",
+    "automation-agents",
+    "sales-crm",
+    "project-management",
+    "search-discovery"
+  ],
+  "capabilities": [
+    "chat",
+    "automation",
+    "agent",
+    "rag",
+    "data-analysis"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://softr.io",
+  "documentationUrl": "https://docs.softr.io/",
+  "changelogUrl": "https://www.softr.io/whats-new",
+  "status_page_url": "https://status.softr.io",
+  "companyName": "Softr",
+  "country": "Germany",
+  "founding_year": 2020,
+  "launch_date": "2023-10-17",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "MOBILE"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Spreadsheet",
+    "Document",
+    "API",
+    "URL"
+  ],
+  "output_types": [
+    "Text",
+    "Document",
+    "Spreadsheet"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL",
+    "COMMUNITY_FORUM",
+    "HELP_CENTER",
+    "DOCUMENTATION"
+  ],
+  "mcp_compatible": true,
+  "mcpServerType": "STREAMABLE_HTTP",
+  "functionCallingSupport": true,
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "worksOffline": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://docs.softr.io/softr-api"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta",
+        "JumpCloud",
+        "Microsoft Entra ID",
+        "OneLogin",
+        "Google Workspace",
+        "Keycloak",
+        "Auth0"
+      ],
+      "protocol": "SAML",
+      "scim": true
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google"
+      ]
+    }
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "alta",
+  "name": "Alta",
+  "url": "https://intelloro.com/agents/alta",
+  "tagline": "Book More Meetings with AI-Powered GTM Agents",
+  "category_id": "sales",
+  "taskCategories": [
+    "sales-crm",
+    "marketing-general",
+    "automation-agents",
+    "multi-agent-systems"
+  ],
+  "capabilities": [
+    "automation",
+    "data-analysis",
+    "search",
+    "writing",
+    "scheduling"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "AUTONOMOUS",
+  "website_url": "https://altahq.com",
+  "documentationUrl": "https://support.altahq.com/en",
+  "changelogUrl": "https://support.altahq.com/en/collections/19762662-what-s-new",
+  "status_page_url": "https://status.altahq.com/",
+  "companyName": "Alta AI Inc.",
+  "country": "Israel",
+  "founding_year": 2023,
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "Spanish",
+    "German",
+    "French"
+  ],
+  "input_types": [
+    "Text",
+    "API"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "EMAIL",
+    "CHAT",
+    "IN_APP_CHAT"
+  ],
+  "mcp_compatible": true,
+  "mcpServerType": "STREAMABLE_HTTP",
+  "hasTeamFeatures": true,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://docs.altahq.com/api-reference/introduction"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta"
+      ],
+      "protocol": "OIDC"
+    }
+  }
+}

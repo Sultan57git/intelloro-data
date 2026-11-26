@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "ada",
+  "name": "Ada",
+  "url": "https://intelloro.com/agents/ada",
+  "tagline": "AI customer service agents that resolve, act, and continuously improve for enterprise CX.",
+  "category_id": "customer-support",
+  "taskCategories": [
+    "customer-support",
+    "ai-chatbot",
+    "automation-agents"
+  ],
+  "capabilities": [
+    "chat",
+    "automation",
+    "voice",
+    "translation",
+    "search"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "AUTONOMOUS",
+  "website_url": "https://www.ada.cx",
+  "documentationUrl": "https://docs.ada.cx",
+  "changelogUrl": "https://docs.ada.cx/release-notes",
+  "status_page_url": "https://status.ada.support/",
+  "companyName": "Ada",
+  "country": "Canada",
+  "founding_year": 2016,
+  "launch_date": "2016-01-01",
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Audio",
+    "API"
+  ],
+  "output_types": [
+    "Text",
+    "Audio",
+    "API"
+  ],
+  "maxFileUploadSize": "30MB",
+  "responseTime": "FAST",
+  "mcp_compatible": true,
+  "mcpServerType": "STREAMABLE_HTTP",
+  "functionCallingSupport": true,
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "worksOffline": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://docs.ada.cx/reference/introduction/overview"
+    },
+    "sdk": {
+      "available": false
+    },
+    "webhook": {
+      "enabled": true
+    },
+    "sandbox": {
+      "access": "LOGIN_REQUIRED"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "protocol": "SAML",
+      "scim": false
+    },
+    "oauth": {
+      "enabled": false
+    }
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "photoroom",
+  "name": "Photoroom",
+  "url": "https://intelloro.com/tools/photoroom",
+  "tagline": "AI-Powered Photo Editor and Listing Studio for Product Photography",
+  "category_id": "image-editing",
+  "taskCategories": [
+    "image-editing",
+    "image-generation",
+    "video-generation",
+    "ecommerce"
+  ],
+  "capabilities": [
+    "image-gen",
+    "image-edit",
+    "video-gen",
+    "text-to-speech"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://www.photoroom.com",
+  "documentationUrl": "https://docs.photoroom.com/",
+  "status_page_url": "https://photoroomapi.statuspage.io",
+  "companyName": "Photoroom, Inc.",
+  "country": "France",
+  "founding_year": 2019,
+  "launch_date": "2019-01-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "MOBILE",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "Malay",
+    "Ukrainian",
+    "Indonesian",
+    "Vietnamese",
+    "Thai",
+    "Turkish",
+    "Dutch",
+    "French",
+    "Korean",
+    "Russian",
+    "Chinese",
+    "German",
+    "Spanish",
+    "Portuguese",
+    "Italian",
+    "Japanese"
+  ],
+  "input_types": [
+    "Image"
+  ],
+  "output_types": [
+    "Image",
+    "Video",
+    "Text"
+  ],
+  "data_export_formats": [
+    "PNG",
+    "JPG"
+  ],
+  "maxFileUploadSize": "50MB",
+  "responseTime": "INSTANT",
+  "support_channels": [
+    "HELP_CENTER"
+  ],
+  "mcpServerType": "STREAMABLE_HTTP",
+  "hasTeamFeatures": true,
+  "maxTeamMembers": 50,
+  "hasDemo": true,
+  "demoUrl": "https://www.photoroom.com/tools/product-page-rater",
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "app_store_url": "https://apps.apple.com/us/app/photoroom-ai-photo-video/id1455009060",
+  "play_store_url": "https://play.google.com/store/apps/details?id=com.photoroom.app&hl=en",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://docs.photoroom.com/"
+    },
+    "sandbox": {
+      "access": "LOGIN_REQUIRED"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Google Workspace"
+      ]
+    }
+  }
+}

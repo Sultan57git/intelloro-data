@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "exaforce",
+  "name": "Exaforce",
+  "url": "https://intelloro.com/agents/exaforce",
+  "tagline": "Agentic SOC and MDR",
+  "category_id": "security",
+  "taskCategories": [
+    "cybersecurity",
+    "it-ops-agents",
+    "automation-agents"
+  ],
+  "capabilities": [
+    "data-analysis",
+    "automation",
+    "threat-detection",
+    "anomaly-detection",
+    "observability"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "AUTONOMOUS",
+  "website_url": "https://exaforce.com",
+  "documentationUrl": "https://login.us.app.exaforce.io/select-tenant",
+  "status_page_url": "https://www.exaforcestatus.com/",
+  "companyName": "Exaforce Inc.",
+  "country": "United States",
+  "founding_year": 2023,
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB",
+    "MOBILE"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "Japanese"
+  ],
+  "input_types": [
+    "Text",
+    "API"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "EMAIL",
+    "SUPPORT_TICKET",
+    "ACCOUNT_MANAGER"
+  ],
+  "mcp_compatible": true,
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://exaforce.storylane.io/demo/gixcuulxodrf",
+  "noSignupRequired": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "app_store_url": "https://apps.apple.com/us/app/exago-by-exaforce/id6801074489"
+}

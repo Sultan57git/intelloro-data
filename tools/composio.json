@@ -1,0 +1,114 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "composio",
+  "name": "Composio",
+  "url": "https://intelloro.com/tools/composio",
+  "tagline": "Give Claude, Codex, or any harness secure access to 1500+ tools",
+  "category_id": "agent-builders",
+  "taskCategories": [
+    "multi-agent-systems",
+    "developer-platform",
+    "automation-agents",
+    "orchestration-agents",
+    "cybersecurity"
+  ],
+  "capabilities": [
+    "agent",
+    "automation",
+    "observability",
+    "data-analysis",
+    "code"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://composio.dev",
+  "documentationUrl": "https://docs.composio.dev/",
+  "changelogUrl": "https://docs.composio.dev/docs/changelog",
+  "status_page_url": "https://status.composio.dev/",
+  "githubUrl": "https://github.com/ComposioHQ/composio",
+  "githubStars": 29788,
+  "openSource": true,
+  "license": [
+    "MIT"
+  ],
+  "companyName": "Sampark Inc.",
+  "country": "India",
+  "founding_year": 2023,
+  "launch_date": "2023-01-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "URL",
+    "Code"
+  ],
+  "output_types": [
+    "Text",
+    "Code",
+    "Image",
+    "Video",
+    "Document",
+    "Spreadsheet",
+    "API"
+  ],
+  "data_export_formats": [
+    "CSV"
+  ],
+  "maxFileUploadSize": "5MB",
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL",
+    "SUPPORT_PORTAL"
+  ],
+  "mcp_compatible": true,
+  "functionCallingSupport": true,
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "worksOffline": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://docs.composio.dev/reference"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "Python",
+        "TypeScript"
+      ],
+      "name": "composio",
+      "url": "https://pypi.org/project/composio/"
+    },
+    "webhook": {
+      "enabled": true
+    },
+    "sandbox": {
+      "access": "PUBLIC"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta",
+        "Microsoft Entra ID",
+        "Google Workspace"
+      ],
+      "protocol": "SAML",
+      "scim": true
+    },
+    "oauth": {
+      "enabled": false
+    }
+  }
+}

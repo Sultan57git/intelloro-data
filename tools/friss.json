@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "friss",
+  "name": "FRISS",
+  "url": "https://intelloro.com/tools/friss",
+  "tagline": "Giving P&C insurers instant confidence in every decision.",
+  "category_id": "insurance-insurtech",
+  "taskCategories": [
+    "finance-accounting",
+    "legal-compliance",
+    "data-analytics"
+  ],
+  "capabilities": [
+    "data-analysis",
+    "automation",
+    "extraction",
+    "anomaly-detection",
+    "vision"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://friss.com/",
+  "documentationUrl": "https://docs.dev.frisscloud.com/",
+  "companyName": "FRISS Fraudebestrijding B.V.",
+  "country": "Netherlands",
+  "founding_year": 2006,
+  "launch_date": "2006-01-01",
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "Dutch",
+    "German",
+    "Spanish",
+    "French",
+    "Portuguese"
+  ],
+  "input_types": [
+    "Text",
+    "Image",
+    "PDF",
+    "Document"
+  ],
+  "output_types": [
+    "Text",
+    "Document"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL"
+  ],
+  "hasTeamFeatures": true,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://docs.dev.frisscloud.com/"
+    }
+  }
+}

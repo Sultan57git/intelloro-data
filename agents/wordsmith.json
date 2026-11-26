@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "wordsmith",
+  "name": "Wordsmith",
+  "url": "https://intelloro.com/agents/wordsmith",
+  "tagline": "The legal front door that does the work.",
+  "category_id": "legal-agents",
+  "taskCategories": [
+    "legal-compliance",
+    "automation-agents"
+  ],
+  "capabilities": [
+    "writing",
+    "summarization",
+    "data-analysis",
+    "automation",
+    "agent",
+    "rag",
+    "extraction"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://wordsmith.ai",
+  "documentationUrl": "https://docs.wordsmith.ai/introduction",
+  "status_page_url": "https://status.wordsmith.ai/",
+  "githubUrl": "https://github.com/wordsmith-ai",
+  "companyName": "Wordsmith AI Ltd",
+  "country": "United Kingdom",
+  "founding_year": 2023,
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "DESKTOP",
+    "API",
+    "SLACK",
+    "MICROSOFT_TEAMS",
+    "MOBILE"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "PDF",
+    "URL",
+    "CSV",
+    "JSON",
+    "Spreadsheet",
+    "Document"
+  ],
+  "output_types": [
+    "Text",
+    "PDF",
+    "Code",
+    "CSV",
+    "JSON",
+    "Spreadsheet",
+    "Document"
+  ],
+  "data_export_formats": [
+    "PDF",
+    "DOCX",
+    "XLSX"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "EMAIL",
+    "KNOWLEDGE_BASE"
+  ],
+  "mcpServerType": "STREAMABLE_HTTP",
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "app_store_url": "https://apps.apple.com/us/app/wordsmith-in-house-legal-ai/id6793190813",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://docs.wordsmith.ai/api-reference/assistants/create-question"
+    },
+    "webhook": {
+      "enabled": true
+    },
+    "sandbox": {
+      "access": "NONE"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta",
+        "Microsoft Entra ID",
+        "Google Workspace"
+      ],
+      "protocol": "SAML"
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "Microsoft",
+        "Slack"
+      ]
+    }
+  }
+}

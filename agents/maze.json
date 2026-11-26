@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "maze",
+  "name": "Maze",
+  "url": "https://intelloro.com/agents/maze",
+  "tagline": "Autonomous security for modern software",
+  "category_id": "security",
+  "taskCategories": [
+    "cybersecurity",
+    "code-assistant"
+  ],
+  "capabilities": [
+    "automation",
+    "code-review",
+    "threat-detection",
+    "anomaly-detection"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "AUTONOMOUS",
+  "website_url": "https://mazehq.com",
+  "companyName": "Maze AI Limited",
+  "country": "United Kingdom",
+  "founding_year": 2024,
+  "launch_date": "2026-01-01",
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Code",
+    "API"
+  ],
+  "output_types": [
+    "Code",
+    "Text"
+  ],
+  "support_channels": [
+    "EMAIL"
+  ],
+  "noSignupRequired": false,
+  "worksOffline": false,
+  "requiresParentApp": false,
+  "authCapabilities": {
+    "oauth": {
+      "enabled": false
+    }
+  }
+}

@@ -1,0 +1,121 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "v0",
+  "name": "v0",
+  "url": "https://intelloro.com/tools/v0",
+  "tagline": "Build full-stack web apps with AI (by Vercel)",
+  "category_id": "coding",
+  "taskCategories": [
+    "code-assistant",
+    "nocode-builder",
+    "design-graphics",
+    "data-analytics"
+  ],
+  "capabilities": [
+    "browsing",
+    "agent",
+    "code",
+    "image-gen",
+    "writing",
+    "summarization",
+    "search",
+    "file-upload",
+    "data-analysis",
+    "automation",
+    "rag",
+    "image-edit",
+    "text-to-speech",
+    "speech-to-text",
+    "3d-gen",
+    "ocr",
+    "embedding",
+    "forecasting",
+    "classification",
+    "extraction"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://v0.app",
+  "documentationUrl": "https://v0.app/docs",
+  "changelogUrl": "https://v0.app/changelog",
+  "status_page_url": "https://vercel-status.com",
+  "companyName": "Vercel",
+  "country": "United States",
+  "founding_year": 2015,
+  "launch_date": "2023-10-11",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "MOBILE",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Image",
+    "URL",
+    "Code",
+    "Document",
+    "Spreadsheet"
+  ],
+  "output_types": [
+    "Code",
+    "Text",
+    "Image",
+    "URL",
+    "Document",
+    "API"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "COMMUNITY_FORUM",
+    "DOCUMENTATION"
+  ],
+  "mcp_compatible": true,
+  "mcpServerType": "STREAMABLE_HTTP",
+  "supportsBYOModel": true,
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "worksOffline": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "app_store_url": "https://apps.apple.com/us/app/v0/id6745097949",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://v0.app/docs/api"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "TypeScript"
+      ],
+      "name": "v0",
+      "url": "https://www.npmjs.com/package/v0"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta"
+      ],
+      "protocol": "SAML",
+      "scim": true
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "GitHub"
+      ]
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "1x-technologies",
+  "name": "1X Technologies",
+  "url": "https://intelloro.com/agents/1x-technologies",
+  "tagline": "Building a world where we do more of what we love, while our humanoid companions handle the rest.",
+  "category_id": "physical-agents",
+  "taskCategories": [
+    "physical-agents"
+  ],
+  "capabilities": [
+    "robotics",
+    "automation",
+    "vision"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "AUTONOMOUS",
+  "website_url": "https://1x.tech",
+  "companyName": "1X Technologies, Inc.",
+  "country": "United States",
+  "founding_year": 2015,
+  "launch_date": "2014-01-01",
+  "pricing_type": "PAID",
+  "deployment_type": "ON_PREMISE",
+  "support_channels": [
+    "EMAIL"
+  ],
+  "requiresParentApp": false
+}

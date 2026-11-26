@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "emergence-ai",
+  "name": "Emergence AI",
+  "url": "https://intelloro.com/agents/emergence-ai",
+  "tagline": "Building verified autonomy for mission-critical enterprise systems.",
+  "category_id": "autonomous",
+  "taskCategories": [
+    "multi-agent-systems",
+    "data-analytics",
+    "automation-agents",
+    "vector-databases",
+    "developer-platform"
+  ],
+  "capabilities": [
+    "automation",
+    "data-analysis",
+    "anomaly-detection",
+    "extraction",
+    "memory",
+    "search",
+    "rag"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "AUTONOMOUS",
+  "website_url": "https://emergence.ai",
+  "documentationUrl": "https://docs.emergence.ai",
+  "changelogUrl": "https://docs.emergence.ai/releases/index.md",
+  "companyName": "Emergence AI",
+  "country": "United States",
+  "founding_year": 2024,
+  "launch_date": "2023-01-01",
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "SELF_HOSTED",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "API",
+    "Code",
+    "JSON",
+    "CSV",
+    "Document"
+  ],
+  "output_types": [
+    "Text",
+    "Code",
+    "JSON",
+    "CSV",
+    "Document"
+  ],
+  "data_export_formats": [
+    "CSV"
+  ],
+  "support_channels": [
+    "EMAIL",
+    "SUPPORT_TICKET",
+    "HELP_CENTER",
+    "KNOWLEDGE_BASE",
+    "DOCUMENTATION"
+  ],
+  "mcp_compatible": true,
+  "mcpServerType": "STREAMABLE_HTTP",
+  "functionCallingSupport": true,
+  "hasTeamFeatures": true,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://docs.emergence.ai/api-reference/introduction.md"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "Python",
+        "TypeScript"
+      ],
+      "url": "https://docs.emergence.ai/sdks/overview.md"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Microsoft Entra ID",
+        "Okta",
+        "Google Workspace",
+        "Ping Identity"
+      ],
+      "protocol": "OIDC",
+      "scim": true
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "Microsoft"
+      ]
+    }
+  }
+}

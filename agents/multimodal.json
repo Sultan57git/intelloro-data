@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "multimodal",
+  "name": "Multimodal",
+  "url": "https://intelloro.com/agents/multimodal",
+  "tagline": "Agentic AI Platform for Credit Unions, Banks & Financial Institutions",
+  "category_id": "finance-agents",
+  "taskCategories": [
+    "finance-accounting",
+    "automation-agents",
+    "legal-compliance",
+    "customer-support"
+  ],
+  "capabilities": [
+    "data-analysis",
+    "automation",
+    "rag",
+    "extraction",
+    "writing",
+    "chat"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://multimodal.dev",
+  "status_page_url": "https://status.multimodal.dev/",
+  "companyName": "Multimodal, Inc.",
+  "country": "United States",
+  "founding_year": 2023,
+  "launch_date": "2023-01-01",
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Document",
+    "Text",
+    "API"
+  ],
+  "output_types": [
+    "Text",
+    "Document"
+  ],
+  "responseTime": "SLOW",
+  "support_channels": [
+    "SUPPORT_TICKET",
+    "EMAIL"
+  ],
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "ENTERPRISE"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true
+    }
+  }
+}

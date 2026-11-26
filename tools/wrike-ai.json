@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "wrike-ai",
+  "name": "Wrike AI",
+  "url": "https://intelloro.com/tools/wrike-ai",
+  "tagline": "AI-powered work management platform for people & AI",
+  "category_id": "project-management",
+  "taskCategories": [
+    "project-management",
+    "automation-agents",
+    "data-analytics"
+  ],
+  "capabilities": [
+    "chat",
+    "writing",
+    "summarization",
+    "automation",
+    "agent",
+    "data-analysis"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://wrike.com/ai",
+  "documentationUrl": "https://developers.wrike.com/",
+  "status_page_url": "https://status.wrike.com/",
+  "companyName": "Wrike",
+  "country": "United States",
+  "founding_year": 2006,
+  "launch_date": "2006-01-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "MOBILE",
+    "DESKTOP",
+    "API",
+    "SLACK",
+    "MICROSOFT_TEAMS"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "German",
+    "English",
+    "French",
+    "Italian",
+    "Japanese",
+    "Portuguese",
+    "Spanish",
+    "Russian"
+  ],
+  "input_types": [
+    "Text",
+    "Document",
+    "URL",
+    "Spreadsheet"
+  ],
+  "output_types": [
+    "Text",
+    "Document",
+    "Spreadsheet"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "HELP_CENTER",
+    "PHONE",
+    "SUPPORT_TICKET",
+    "COMMUNITY_FORUM",
+    "CHAT"
+  ],
+  "mcpServerType": "STREAMABLE_HTTP",
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "worksOffline": true,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "chromeStoreUrl": "https://chromewebstore.google.com/detail/wrike-todo-list/eopgmefbafmikfhhbdinpdpbiicbchce",
+  "app_store_url": "https://apps.apple.com/us/app/wrike-trusted-work-delivery/id890048871",
+  "play_store_url": "https://play.google.com/store/apps/details?id=com.wrike",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://developers.wrike.com/reference"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta",
+        "OneLogin",
+        "Microsoft Entra ID",
+        "Ping Identity"
+      ],
+      "protocol": "SAML",
+      "scim": true
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google"
+      ]
+    }
+  }
+}

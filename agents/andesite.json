@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "andesite",
+  "name": "Andesite",
+  "url": "https://intelloro.com/agents/andesite",
+  "tagline": "The AI SOC That Puts Humans at the Helm",
+  "category_id": "security",
+  "taskCategories": [
+    "cybersecurity",
+    "it-ops-agents",
+    "data-analytics"
+  ],
+  "capabilities": [
+    "automation",
+    "data-analysis",
+    "search",
+    "memory",
+    "file-upload",
+    "extraction",
+    "threat-detection",
+    "anomaly-detection",
+    "observability"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://andesite.ai",
+  "companyName": "Andesite AI, Inc.",
+  "country": "United States",
+  "founding_year": 2023,
+  "launch_date": "2025-02-11",
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "PDF",
+    "URL"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "EMAIL"
+  ],
+  "mcp_compatible": true,
+  "hasTeamFeatures": true,
+  "worksOffline": true,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "authCapabilities": {
+    "sso": {
+      "enabled": true
+    }
+  }
+}

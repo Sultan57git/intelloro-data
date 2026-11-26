@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "pagerduty-ai-agents",
+  "name": "PagerDuty AI Agents",
+  "url": "https://intelloro.com/agents/pagerduty-ai-agents",
+  "tagline": "The AI-first operations platform — incident management & AIOps",
+  "category_id": "it-ops-agents",
+  "taskCategories": [
+    "it-ops-agents",
+    "automation-agents"
+  ],
+  "capabilities": [
+    "automation",
+    "chat",
+    "data-analysis",
+    "extraction",
+    "search",
+    "summarization"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "AUTONOMOUS",
+  "website_url": "https://www.pagerduty.com",
+  "documentationUrl": "https://developer.pagerduty.com/",
+  "changelogUrl": "https://www.pagerduty.com/whats-new/",
+  "status_page_url": "https://status.pagerduty.com/",
+  "companyName": "PagerDuty, Inc.",
+  "country": "United States",
+  "founding_year": 2009,
+  "launch_date": "2026-01-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "MOBILE",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "German",
+    "French",
+    "Japanese"
+  ],
+  "input_types": [
+    "Text",
+    "API"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "EMAIL",
+    "CHAT",
+    "SUPPORT_PORTAL",
+    "COMMUNITY_FORUM",
+    "KNOWLEDGE_BASE",
+    "DOCUMENTATION"
+  ],
+  "mcp_compatible": true,
+  "mcpServerType": "STREAMABLE_HTTP",
+  "functionCallingSupport": true,
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://pagerduty.navattic.com/pagerduty-advance",
+  "noSignupRequired": false,
+  "worksOffline": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://docs.pagerduty.com/developer/api/reference"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "Go",
+        "Python",
+        "JavaScript"
+      ],
+      "name": "python-pagerduty",
+      "url": "https://github.com/PagerDuty/python-pagerduty"
+    },
+    "webhook": {
+      "enabled": true
+    },
+    "sandbox": {
+      "access": "LOGIN_REQUIRED"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta",
+        "OneLogin",
+        "Ping Identity"
+      ],
+      "protocol": "SAML",
+      "scim": true
+    }
+  }
+}

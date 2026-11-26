@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "livechat",
+  "name": "LiveChat",
+  "url": "https://intelloro.com/tools/livechat",
+  "tagline": "Live chat software with AI that helps businesses connect with customers and drive sales.",
+  "category_id": "customer-support",
+  "taskCategories": [
+    "customer-support",
+    "ai-chatbot",
+    "sales-crm",
+    "automation-agents",
+    "data-analytics"
+  ],
+  "capabilities": [
+    "chat",
+    "writing",
+    "summarization",
+    "automation",
+    "agent",
+    "file-upload",
+    "data-analysis",
+    "search"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://livechat.com",
+  "documentationUrl": "https://www.text.com/docs/",
+  "status_page_url": "https://status.livechat.com/",
+  "companyName": "Text, Inc.",
+  "country": "Poland",
+  "founding_year": 2002,
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB",
+    "DESKTOP",
+    "MOBILE",
+    "API"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English",
+    "Spanish",
+    "German",
+    "French",
+    "Japanese",
+    "Portuguese",
+    "Russian",
+    "Chinese"
+  ],
+  "input_types": [
+    "Text",
+    "URL",
+    "Document"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "HELP_CENTER",
+    "EMAIL"
+  ],
+  "mcpServerType": "STREAMABLE_HTTP",
+  "hasTeamFeatures": true,
+  "maxTeamMembers": 400,
+  "noSignupRequired": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "play_store_url": "https://play.google.com/store/apps/details?id=com.livechatinc.android",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "docsUrl": "https://platform.text.com/docs/messaging/agent-chat-api"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "JavaScript"
+      ],
+      "name": "Agent App SDK",
+      "url": "https://www.npmjs.com/package/@livechat/agent-app-sdk"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta"
+      ],
+      "protocol": "SAML"
+    }
+  }
+}

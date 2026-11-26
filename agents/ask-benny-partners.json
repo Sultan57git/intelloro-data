@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "ask-benny-partners",
+  "name": "Ask Benny Partners",
+  "url": "https://intelloro.com/agents/ask-benny-partners",
+  "tagline": "Launch your own AI voice agency under your own brand",
+  "category_id": "voice-agents",
+  "taskCategories": [
+    "voice-agents",
+    "customer-support",
+    "automation-agents",
+    "personal-assistant"
+  ],
+  "capabilities": [
+    "voice",
+    "automation",
+    "scheduling",
+    "data-analysis",
+    "memory",
+    "file-upload"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "ASSISTANT",
+  "website_url": "https://askbennypartners.com",
+  "documentationUrl": "https://docs.askbennypartners.com/",
+  "companyName": "Askbenny",
+  "country": "Canada",
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "French"
+  ],
+  "input_types": [
+    "Audio",
+    "URL",
+    "Text",
+    "PDF",
+    "Document"
+  ],
+  "output_types": [
+    "Text",
+    "Audio"
+  ],
+  "maxFileUploadSize": "20 MiB",
+  "support_channels": [
+    "EMAIL",
+    "PHONE",
+    "SUPPORT_TICKET",
+    "ACCOUNT_MANAGER",
+    "SLACK"
+  ],
+  "functionCallingSupport": true,
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://docs.askbennypartners.com/"
+    },
+    "sandbox": {
+      "access": "LOGIN_REQUIRED"
+    }
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "presly",
+  "name": "Presly",
+  "url": "https://intelloro.com/tools/presly",
+  "tagline": "AI Social Media Scheduler for Local Businesses",
+  "category_id": "social-media-management",
+  "taskCategories": [
+    "social-media",
+    "general-writing",
+    "image-generation",
+    "personal-assistant",
+    "customer-support"
+  ],
+  "capabilities": [
+    "writing",
+    "image-gen",
+    "scheduling",
+    "data-analysis",
+    "automation",
+    "file-upload"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://presly.ai/",
+  "changelogUrl": "https://presly.ai/changelog",
+  "status_page_url": "https://presly.ai/uptime",
+  "companyName": "Next Renewal LLC",
+  "country": "United States",
+  "founding_year": 2025,
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "MOBILE"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "Spanish",
+    "Vietnamese"
+  ],
+  "input_types": [
+    "URL",
+    "Text",
+    "Image",
+    "Video"
+  ],
+  "output_types": [
+    "Text",
+    "Image",
+    "Video"
+  ],
+  "data_export_formats": [
+    "CSV",
+    "JSON"
+  ],
+  "maxFileUploadSize": "200MB",
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "EMAIL",
+    "PHONE"
+  ],
+  "hasTeamFeatures": true,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "Microsoft",
+        "Apple",
+        "Facebook"
+      ]
+    }
+  }
+}

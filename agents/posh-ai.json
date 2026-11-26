@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "posh-ai",
+  "name": "Posh AI",
+  "url": "https://intelloro.com/agents/posh-ai",
+  "tagline": "Service that feels human. AI that works like a teammate.",
+  "category_id": "customer-support",
+  "taskCategories": [
+    "customer-support",
+    "ai-chatbot",
+    "automation-agents",
+    "search-discovery",
+    "finance-accounting"
+  ],
+  "capabilities": [
+    "chat",
+    "search",
+    "automation",
+    "data-analysis",
+    "voice",
+    "speech-to-text",
+    "text-to-speech",
+    "rag",
+    "summarization",
+    "writing",
+    "classification"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "ASSISTANT",
+  "website_url": "https://posh.ai",
+  "changelogUrl": "https://security.posh.ai/",
+  "status_page_url": "https://poshtechnologies.statuspage.io/",
+  "companyName": "Posh AI",
+  "country": "United States",
+  "founding_year": 2018,
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Audio",
+    "URL",
+    "PDF",
+    "Document",
+    "Spreadsheet"
+  ],
+  "output_types": [
+    "Text",
+    "Audio"
+  ],
+  "support_channels": [
+    "SUPPORT_TICKET",
+    "HELP_CENTER",
+    "KNOWLEDGE_BASE",
+    "DOCUMENTATION"
+  ],
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "auditLogs": true,
+  "requiresParentApp": false
+}

@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "momentic",
+  "name": "Momentic",
+  "url": "https://intelloro.com/agents/momentic",
+  "tagline": "AI QA engineer that tests your app end to end.",
+  "category_id": "coding",
+  "taskCategories": [
+    "code-assistant",
+    "developer-platform",
+    "automation-agents"
+  ],
+  "capabilities": [
+    "automation",
+    "code",
+    "data-analysis",
+    "memory"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "AUTONOMOUS",
+  "website_url": "https://momentic.ai",
+  "documentationUrl": "https://momentic.ai/docs",
+  "changelogUrl": "https://momentic.ai/docs/changelog",
+  "status_page_url": "https://status.momentic.ai",
+  "companyName": "Momentic Inc.",
+  "country": "United States",
+  "founding_year": 2023,
+  "launch_date": "2023-01-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "MOBILE",
+    "CLI",
+    "API"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Code",
+    "URL"
+  ],
+  "output_types": [
+    "Text",
+    "Code"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "EMAIL",
+    "SUPPORT_TICKET",
+    "SLACK",
+    "HELP_CENTER",
+    "DOCUMENTATION"
+  ],
+  "mcp_compatible": true,
+  "mcpServerType": "STREAMABLE_HTTP",
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "worksOffline": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://momentic.ai/docs/api-reference/overview"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "protocol": "SAML",
+      "scim": true
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google"
+      ]
+    }
+  }
+}

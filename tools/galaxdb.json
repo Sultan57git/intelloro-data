@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "galaxdb",
+  "name": "galaxdb",
+  "url": "https://intelloro.com/tools/galaxdb",
+  "tagline": "The AI-Native Database: SQL + vector search + local embeddings in one binary.",
+  "category_id": "vector-databases",
+  "taskCategories": [
+    "data-analytics",
+    "search-discovery",
+    "mlops-training",
+    "vector-databases"
+  ],
+  "capabilities": [
+    "embedding",
+    "data-analysis",
+    "rag",
+    "extraction",
+    "automation"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://galaxdb.com",
+  "documentationUrl": "https://docs.galaxdb.com",
+  "changelogUrl": "https://galaxdb.com/changelog",
+  "githubUrl": "https://github.com/zentrix-innovative-labs/galaxdb",
+  "githubStars": 11,
+  "openSource": true,
+  "license": [
+    "Apache-2.0"
+  ],
+  "companyName": "GalaxDB Contributors",
+  "country": "Global",
+  "founding_year": 2026,
+  "pricing_type": "OPEN_SOURCE",
+  "platforms": [
+    "CLI",
+    "API",
+    "DESKTOP"
+  ],
+  "deployment_type": "SELF_HOSTED",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Code",
+    "JSON",
+    "API"
+  ],
+  "output_types": [
+    "Text",
+    "Code",
+    "JSON"
+  ],
+  "data_export_formats": [
+    "JSON",
+    "CSV"
+  ],
+  "runtimeType": [
+    "cpu"
+  ],
+  "responseTime": "INSTANT",
+  "support_channels": [
+    "EMAIL",
+    "GITHUB",
+    "DISCORD",
+    "DOCUMENTATION"
+  ],
+  "hasTeamFeatures": true,
+  "noSignupRequired": true,
+  "worksOffline": true,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC"
+    }
+  }
+}

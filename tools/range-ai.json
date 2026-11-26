@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "range-ai",
+  "name": "Range AI",
+  "url": "https://intelloro.com/tools/range-ai",
+  "tagline": "Software for Teamwork — check-ins, meetings, and goals",
+  "category_id": "project-management",
+  "taskCategories": [
+    "project-management",
+    "productivity"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://range.co",
+  "documentationUrl": "https://www.range.co/docs/api",
+  "companyName": "Range",
+  "country": "United States",
+  "founding_year": 2017,
+  "launch_date": "2018-01-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "SLACK",
+    "MICROSOFT_TEAMS"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "URL"
+  ],
+  "output_types": [
+    "Text",
+    "Document"
+  ],
+  "support_channels": [
+    "HELP_CENTER",
+    "CHAT",
+    "EMAIL"
+  ],
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "chromeStoreUrl": "https://chromewebstore.google.com/detail/range-sync-for-chrome/mbnkiifdpdcimfcdhmioinhcbjngjebo",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://www.range.co/docs/api"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "JavaScript"
+      ],
+      "name": "range-node",
+      "url": "https://github.com/range-labs/range-node"
+    },
+    "webhook": {
+      "enabled": false
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta",
+        "OneLogin"
+      ],
+      "protocol": "OIDC"
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "Microsoft",
+        "Slack"
+      ]
+    }
+  }
+}

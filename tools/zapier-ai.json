@@ -1,0 +1,114 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "zapier-ai",
+  "name": "Zapier",
+  "url": "https://intelloro.com/tools/zapier-ai",
+  "tagline": "Automate AI workflows, agents, and apps across 9,000+ apps",
+  "category_id": "automation",
+  "taskCategories": [
+    "automation-agents",
+    "chatbot-builder",
+    "data-analytics",
+    "project-management",
+    "customer-support"
+  ],
+  "capabilities": [
+    "automation",
+    "agent",
+    "rag",
+    "file-upload",
+    "data-analysis",
+    "chat",
+    "code"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://zapier.com",
+  "documentationUrl": "https://platform.zapier.com/",
+  "changelogUrl": "https://docs.zapier.com/white-label/changelog",
+  "status_page_url": "https://status.zapier.com/",
+  "githubUrl": "https://github.com/zapier",
+  "companyName": "Zapier",
+  "country": "United States",
+  "founding_year": 2011,
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "German",
+    "Spanish",
+    "French",
+    "Japanese"
+  ],
+  "input_types": [
+    "Text",
+    "URL",
+    "JSON",
+    "Spreadsheet",
+    "Document",
+    "API"
+  ],
+  "output_types": [
+    "Text",
+    "JSON",
+    "Spreadsheet",
+    "Document"
+  ],
+  "maxFileUploadSize": "25 MB",
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL",
+    "CHAT",
+    "HELP_CENTER",
+    "SUPPORT_TICKET"
+  ],
+  "mcp_compatible": true,
+  "mcpServerType": "STREAMABLE_HTTP",
+  "supportsBYOModel": true,
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "worksOffline": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "docsUrl": "https://docs.zapier.com/api-reference/overview"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "TypeScript"
+      ],
+      "name": "zapier-platform",
+      "url": "https://github.com/zapier/zapier-platform"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta",
+        "OneLogin",
+        "Google Workspace",
+        "Microsoft Entra ID",
+        "JumpCloud"
+      ],
+      "protocol": "SAML",
+      "scim": true
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google"
+      ]
+    }
+  }
+}

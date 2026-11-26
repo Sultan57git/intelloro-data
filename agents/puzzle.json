@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "puzzle",
+  "name": "Puzzle",
+  "url": "https://intelloro.com/agents/puzzle",
+  "tagline": "AI Accounting Software & Accounting Services",
+  "category_id": "finance-agents",
+  "taskCategories": [
+    "finance-accounting",
+    "automation-agents",
+    "data-analytics"
+  ],
+  "capabilities": [
+    "chat",
+    "data-analysis",
+    "automation",
+    "extraction"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "ASSISTANT",
+  "website_url": "https://puzzle.io",
+  "documentationUrl": "https://puzzle.io/api-mcp",
+  "status_page_url": "https://status.puzzle.io",
+  "companyName": "Puzzle Financial Inc.",
+  "country": "United States",
+  "founding_year": 2019,
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB",
+    "API",
+    "SLACK"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "API"
+  ],
+  "output_types": [
+    "Text",
+    "Document",
+    "Spreadsheet"
+  ],
+  "data_export_formats": [
+    "CSV"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL",
+    "HELP_CENTER"
+  ],
+  "mcpServerType": "STREAMABLE_HTTP",
+  "supportsBYOModel": true,
+  "hasTeamFeatures": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "ENTERPRISE",
+      "type": "REST",
+      "docsUrl": "https://puzzle-api.readme.io/docs/welcome"
+    },
+    "sandbox": {
+      "access": "LOGIN_REQUIRED"
+    }
+  },
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google"
+      ]
+    }
+  }
+}

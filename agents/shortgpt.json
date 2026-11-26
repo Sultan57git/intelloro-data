@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "shortgpt",
+  "name": "ShortGPT",
+  "url": "https://intelloro.com/agents/shortgpt",
+  "tagline": "Automate Content Creation with AI",
+  "category_id": "creative",
+  "taskCategories": [
+    "video-editing",
+    "automation-agents",
+    "voice-speech"
+  ],
+  "capabilities": [
+    "video-gen",
+    "audio-gen",
+    "search",
+    "browsing",
+    "automation",
+    "video-edit"
+  ],
+  "productType": "FRAMEWORK",
+  "agent_type": "AUTONOMOUS",
+  "website_url": "https://shortgpt.ai",
+  "documentationUrl": "https://shortgpt.ai/docs/how-to-install",
+  "githubUrl": "https://github.com/RayVentura/ShortGPT",
+  "githubStars": 8176,
+  "openSource": true,
+  "license": [
+    "MIT"
+  ],
+  "companyName": "ShortGPT",
+  "country": "United States",
+  "pricing_type": "OPEN_SOURCE",
+  "platforms": [
+    "CLI"
+  ],
+  "deployment_type": "SELF_HOSTED",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Image",
+    "Video",
+    "URL"
+  ],
+  "output_types": [
+    "Video",
+    "Text",
+    "Image",
+    "Audio"
+  ],
+  "support_channels": [
+    "GITHUB",
+    "DISCORD"
+  ],
+  "hasDemo": true,
+  "demoUrl": "https://colab.research.google.com/drive/1_2UKdpF6lqxCqWaAcZb3rwMVQqtbisdE?usp=sharing",
+  "requiresParentApp": false,
+  "developerAccess": {
+    "sdk": {
+      "available": false,
+      "languages": [
+        "Python"
+      ],
+      "url": "https://pypi.org/project/shortgpt/"
+    }
+  }
+}

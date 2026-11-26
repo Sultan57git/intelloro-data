@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "lingvist",
+  "name": "Lingvist",
+  "url": "https://intelloro.com/tools/lingvist",
+  "tagline": "Learn a New Language Smarter and Faster",
+  "category_id": "education",
+  "taskCategories": [
+    "education-learning"
+  ],
+  "capabilities": [
+    "writing",
+    "translation"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://lingvist.com",
+  "documentationUrl": "https://lingvist.com/help",
+  "companyName": "Lingvist",
+  "country": "Estonia",
+  "founding_year": 2013,
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB",
+    "MOBILE"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "Spanish",
+    "French",
+    "Russian",
+    "Portuguese",
+    "German",
+    "Estonian",
+    "Dutch",
+    "Italian",
+    "Chinese",
+    "Ukrainian",
+    "Polish",
+    "Japanese",
+    "Arabic"
+  ],
+  "input_types": [
+    "Text"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "data_export_formats": [
+    "JSON"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "ACCOUNT_MANAGER"
+  ],
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "app_store_url": "https://apps.apple.com/us/app/lingvist-learn-languages-fast/id969093402",
+  "play_store_url": "https://play.google.com/store/apps/details?id=io.lingvist.android"
+}

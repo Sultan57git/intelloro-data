@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "comm100-ai",
+  "name": "Comm100 AI",
+  "url": "https://intelloro.com/tools/comm100-ai",
+  "tagline": "AI-Powered Omnichannel Customer Service Platform",
+  "category_id": "customer-support",
+  "taskCategories": [
+    "customer-support",
+    "ai-chatbot",
+    "automation-agents",
+    "search-discovery",
+    "data-analytics"
+  ],
+  "capabilities": [
+    "chat",
+    "writing",
+    "summarization",
+    "data-analysis",
+    "automation",
+    "agent",
+    "fine-tuning",
+    "text-to-speech",
+    "speech-to-text",
+    "forecasting",
+    "classification",
+    "extraction",
+    "model-eval"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://comm100.com",
+  "documentationUrl": "https://developer.comm100.com/docs",
+  "changelogUrl": "https://help.comm100.com/release-notes",
+  "status_page_url": "https://dash12.status.comm100.com/",
+  "companyName": "Comm100 Network Corporation",
+  "country": "Canada",
+  "founding_year": 2009,
+  "launch_date": "2025-04-14",
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB",
+    "MOBILE",
+    "API"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Audio",
+    "Video",
+    "Document",
+    "API"
+  ],
+  "output_types": [
+    "Text",
+    "Audio",
+    "Video",
+    "Document",
+    "API"
+  ],
+  "data_export_formats": [
+    "PDF"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL",
+    "PHONE",
+    "HELP_CENTER"
+  ],
+  "mcp_compatible": true,
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "worksOffline": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "app_store_url": "https://apps.apple.com/us/app/comm100-live-chat/id468042671",
+  "play_store_url": "https://play.google.com/store/apps/details?id=com.comm100.livechat",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://developer.comm100.com/docs/server-api-reference"
+    },
+    "sdk": {
+      "available": false
+    },
+    "webhook": {
+      "enabled": true
+    },
+    "sandbox": {
+      "access": "NONE"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "scim": false
+    },
+    "oauth": {
+      "enabled": false
+    }
+  }
+}

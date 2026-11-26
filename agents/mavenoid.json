@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "mavenoid",
+  "name": "Mavenoid",
+  "url": "https://intelloro.com/agents/mavenoid",
+  "tagline": "The #1 AI agent for product support",
+  "category_id": "customer-support",
+  "taskCategories": [
+    "customer-support",
+    "voice-agents",
+    "automation-agents",
+    "data-analytics"
+  ],
+  "capabilities": [
+    "chat",
+    "voice",
+    "vision",
+    "automation",
+    "data-analysis"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "ASSISTANT",
+  "website_url": "https://mavenoid.com",
+  "documentationUrl": "https://help.mavenoid.com/en",
+  "companyName": "Mavenoid AB",
+  "country": "Sweden",
+  "founding_year": 2017,
+  "launch_date": "2017-01-01",
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Image",
+    "Video",
+    "Audio"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "HELP_CENTER",
+    "EMAIL",
+    "PHONE"
+  ],
+  "hasTeamFeatures": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "ENTERPRISE",
+      "type": "REST",
+      "docsUrl": "https://help.mavenoid.com/en/admin/Analytics-API"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "protocol": "SAML"
+    }
+  }
+}

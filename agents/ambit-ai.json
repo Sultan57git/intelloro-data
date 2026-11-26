@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "ambit-ai",
+  "name": "Ambit AI",
+  "url": "https://intelloro.com/agents/ambit-ai",
+  "tagline": "Conversations that get things done.",
+  "category_id": "customer-support",
+  "taskCategories": [
+    "customer-support",
+    "ai-chatbot",
+    "sales-crm",
+    "automation-agents"
+  ],
+  "capabilities": [
+    "chat",
+    "rag",
+    "automation",
+    "data-analysis",
+    "extraction",
+    "classification"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "ASSISTANT",
+  "website_url": "https://www.ambit.ai",
+  "companyName": "Ambit AI Powered Limited",
+  "country": "New Zealand",
+  "founding_year": 2017,
+  "launch_date": "2017-01-01",
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "input_types": [
+    "Text",
+    "PDF",
+    "URL",
+    "Document"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL"
+  ],
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://www.ambit.ai/demo.html",
+  "noSignupRequired": false,
+  "requiresParentApp": false
+}

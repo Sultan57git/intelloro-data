@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "chatlyn",
+  "name": "chatlyn",
+  "url": "https://intelloro.com/agents/chatlyn",
+  "tagline": "Hotel software that knows your guests",
+  "category_id": "customer-support",
+  "taskCategories": [
+    "customer-support",
+    "ai-chatbot",
+    "marketing-general",
+    "automation-agents",
+    "sales-crm"
+  ],
+  "capabilities": [
+    "chat",
+    "automation",
+    "memory",
+    "data-analysis",
+    "translation",
+    "extraction",
+    "rag",
+    "writing",
+    "scheduling"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "ASSISTANT",
+  "website_url": "https://www.chatlyn.com",
+  "companyName": "chatlyn GmbH",
+  "country": "Austria",
+  "founding_year": 2023,
+  "launch_date": "2022-01-01",
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB",
+    "MOBILE",
+    "BROWSER_EXTENSION"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "German",
+    "Italian",
+    "Spanish",
+    "French"
+  ],
+  "input_types": [
+    "Text",
+    "PDF",
+    "Document",
+    "URL",
+    "API"
+  ],
+  "output_types": [
+    "Text",
+    "URL"
+  ],
+  "data_export_formats": [
+    "CSV"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "EMAIL",
+    "IN_APP_CHAT",
+    "PHONE",
+    "HELP_CENTER",
+    "KNOWLEDGE_BASE",
+    "DOCUMENTATION"
+  ],
+  "mcp_compatible": true,
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://chatlyn.com/en/watch-demo/",
+  "noSignupRequired": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "chromeStoreUrl": "https://chromewebstore.google.com/detail/chatlyn-ai/cpfcngpalkplgjbaikhnflbllddmpkpf",
+  "app_store_url": "https://apps.apple.com/us/app/chatlyn/id6738500547",
+  "play_store_url": "https://play.google.com/store/apps/details?id=com.chatlyn.mobile"
+}

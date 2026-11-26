@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "anara",
+  "name": "Anara",
+  "url": "https://intelloro.com/agents/anara",
+  "tagline": "The AI researcher that shows its work.",
+  "category_id": "research",
+  "taskCategories": [
+    "research-science",
+    "data-analytics",
+    "general-writing"
+  ],
+  "capabilities": [
+    "search",
+    "browsing",
+    "memory",
+    "file-upload",
+    "data-analysis",
+    "automation",
+    "rag",
+    "ocr",
+    "extraction",
+    "writing",
+    "summarization",
+    "translation",
+    "image-edit",
+    "code"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://anara.com",
+  "documentationUrl": "https://docs.anara.com",
+  "changelogUrl": "https://anara.com/updates",
+  "status_page_url": "https://status.anara.com",
+  "companyName": "Anara Labs, Inc",
+  "country": "United States",
+  "founding_year": 2023,
+  "launch_date": "2026-07-22",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "DESKTOP",
+    "MOBILE",
+    "API",
+    "BROWSER_EXTENSION"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English",
+    "Spanish",
+    "French",
+    "German",
+    "Chinese",
+    "Japanese",
+    "Korean",
+    "Arabic",
+    "Hindi",
+    "Portuguese"
+  ],
+  "input_types": [
+    "Text",
+    "Image",
+    "PDF",
+    "Audio",
+    "Video",
+    "URL",
+    "CSV",
+    "Spreadsheet",
+    "Document",
+    "API"
+  ],
+  "output_types": [
+    "Text",
+    "Image",
+    "PDF",
+    "Spreadsheet",
+    "Document",
+    "Code",
+    "JSON",
+    "Video"
+  ],
+  "data_export_formats": [
+    "CSV",
+    "XLSX"
+  ],
+  "maxFileUploadSize": "Unlimited",
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "HELP_CENTER"
+  ],
+  "mcp_compatible": true,
+  "mcpServerType": "STREAMABLE_HTTP",
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://platform.anara.com/playground",
+  "noSignupRequired": false,
+  "worksOffline": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "chromeStoreUrl": "https://chromewebstore.google.com/detail/unriddle-ai-generated-sum/iinmigjlcpeckfihbbfajpkiilfmakff",
+  "app_store_url": "https://apps.apple.com/us/app/anara/id6800030182",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://docs.anara.com/api"
+    },
+    "sandbox": {
+      "access": "LOGIN_REQUIRED"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "protocol": "SAML",
+      "scim": true
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "Microsoft",
+        "Apple"
+      ]
+    }
+  }
+}

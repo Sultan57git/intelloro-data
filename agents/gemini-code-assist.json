@@ -1,0 +1,82 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "gemini-code-assist",
+  "name": "Gemini Code Assist",
+  "url": "https://intelloro.com/agents/gemini-code-assist",
+  "tagline": "Secure generative AI coding assistance and agents for the Software Development Lifecycle",
+  "category_id": "coding",
+  "taskCategories": [
+    "code-assistant",
+    "developer-platform",
+    "automation-agents"
+  ],
+  "capabilities": [
+    "code",
+    "code-review",
+    "chat",
+    "automation",
+    "data-analysis",
+    "search",
+    "browsing",
+    "memory"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "COPILOT",
+  "website_url": "https://codeassist.google",
+  "documentationUrl": "https://cloud.google.com/gemini/docs/codeassist/overview",
+  "changelogUrl": "https://cloud.google.com/gemini/docs/release-notes",
+  "status_page_url": "https://status.cloud.google.com/",
+  "companyName": "Google",
+  "country": "United States",
+  "founding_year": 1998,
+  "launch_date": "2024-04-09",
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB",
+    "CLI"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English",
+    "German",
+    "Spanish",
+    "French",
+    "Indonesian",
+    "Italian",
+    "Portuguese",
+    "Chinese",
+    "Japanese",
+    "Korean"
+  ],
+  "input_types": [
+    "Text",
+    "Code"
+  ],
+  "output_types": [
+    "Code",
+    "Text"
+  ],
+  "support_channels": [
+    "SUPPORT_TICKET",
+    "HELP_CENTER",
+    "KNOWLEDGE_BASE",
+    "DOCUMENTATION"
+  ],
+  "mcp_compatible": true,
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "worksOffline": false,
+  "vscodeMarketplaceUrl": "https://marketplace.visualstudio.com/items?itemName=Google.geminicodeassist",
+  "jetbrainsMarketplaceUrl": "https://plugins.jetbrains.com/plugin/24198-gemini-code-assist",
+  "developerAccess": {
+    "api": {
+      "access": "PRIVATE"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true
+    }
+  }
+}

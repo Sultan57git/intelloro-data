@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "airledger",
+  "name": "airledger",
+  "url": "https://intelloro.com/tools/airledger",
+  "category_id": "finance",
+  "taskCategories": [
+    "finance-accounting",
+    "data-analytics"
+  ],
+  "capabilities": [
+    "chat",
+    "writing",
+    "data-analysis",
+    "automation"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://www.airledger.se",
+  "githubUrl": "https://github.com/magnusfroste/airledger",
+  "githubStars": 4,
+  "openSource": true,
+  "companyName": "AirLedger",
+  "country": "Sweden",
+  "founding_year": 2025,
+  "launch_date": "2025-01-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "Swedish"
+  ],
+  "input_types": [
+    "Text",
+    "Image"
+  ],
+  "output_types": [
+    "Text",
+    "Document",
+    "Spreadsheet"
+  ],
+  "support_channels": [
+    "COMMUNITY_FORUM"
+  ],
+  "supportsBYOModel": true,
+  "noSignupRequired": false,
+  "requiresParentApp": false
+}

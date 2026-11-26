@@ -1,0 +1,101 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "parallel",
+  "name": "Parallel",
+  "url": "https://intelloro.com/agents/parallel",
+  "tagline": "Web infrastructure for AI to search, extract, monitor, and reason over the world's information.",
+  "category_id": "research",
+  "taskCategories": [
+    "search-discovery",
+    "data-analytics",
+    "research-science",
+    "sales-crm",
+    "automation-agents"
+  ],
+  "capabilities": [
+    "search",
+    "extraction",
+    "data-analysis",
+    "automation",
+    "observability",
+    "rag"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "WORKFLOW",
+  "website_url": "https://www.parallel.ai",
+  "documentationUrl": "https://docs.parallel.ai",
+  "changelogUrl": "https://docs.parallel.ai/resources/changelog",
+  "status_page_url": "https://status.parallel.ai/",
+  "companyName": "Parallel Web Systems Inc.",
+  "country": "United States",
+  "founding_year": 2023,
+  "launch_date": "2025-08-14",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "API",
+    "CLI",
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "URL",
+    "JSON",
+    "Spreadsheet"
+  ],
+  "output_types": [
+    "Text",
+    "URL",
+    "JSON",
+    "Document",
+    "Spreadsheet"
+  ],
+  "responseTime": "INSTANT",
+  "support_channels": [
+    "EMAIL"
+  ],
+  "mcp_compatible": true,
+  "mcpServerType": "STREAMABLE_HTTP",
+  "functionCallingSupport": true,
+  "hasTeamFeatures": true,
+  "noSignupRequired": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://docs.parallel.ai/api-reference"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "Python",
+        "TypeScript"
+      ],
+      "name": "parallel-web",
+      "url": "https://pypi.org/project/parallel-web/"
+    },
+    "webhook": {
+      "enabled": true
+    },
+    "sandbox": {
+      "access": "LOGIN_REQUIRED"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "protocol": "SAML"
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google"
+      ]
+    }
+  }
+}

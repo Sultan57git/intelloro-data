@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "sierra",
+  "name": "Sierra",
+  "url": "https://intelloro.com/agents/sierra",
+  "tagline": "Build and deploy long-horizon AI agents for customer service across all channels.",
+  "category_id": "customer-support",
+  "taskCategories": [
+    "customer-support",
+    "chatbot-builder",
+    "automation-agents",
+    "data-analytics",
+    "developer-platform",
+    "orchestration-agents",
+    "ai-observability"
+  ],
+  "capabilities": [
+    "chat",
+    "automation",
+    "memory",
+    "data-analysis",
+    "code",
+    "writing",
+    "voice"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "AUTONOMOUS",
+  "website_url": "https://sierra.ai",
+  "documentationUrl": "https://www.sierra.ai/trust-center",
+  "changelogUrl": "https://trust.sierra.ai/updates",
+  "companyName": "Sierra Technologies, Inc.",
+  "country": "United States",
+  "founding_year": 2023,
+  "launch_date": "2024-01-01",
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "Spanish",
+    "French",
+    "German",
+    "Japanese",
+    "Korean"
+  ],
+  "input_types": [
+    "Text",
+    "Audio",
+    "Document"
+  ],
+  "output_types": [
+    "Text",
+    "Audio"
+  ],
+  "data_export_formats": [
+    "JSON",
+    "CSV",
+    "TXT"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL"
+  ],
+  "mcp_compatible": true,
+  "functionCallingSupport": true,
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "worksOffline": false,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "sdk": {
+      "available": false
+    },
+    "webhook": {
+      "enabled": false
+    },
+    "sandbox": {
+      "access": "NONE"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": false,
+      "scim": false
+    },
+    "oauth": {
+      "enabled": false
+    }
+  }
+}

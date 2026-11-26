@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "fpt-ai",
+  "name": "FPT.AI",
+  "url": "https://intelloro.com/agents/fpt-ai",
+  "tagline": "A Region-Leading AI Platform",
+  "category_id": "conversational-interface-agents",
+  "taskCategories": [
+    "customer-support",
+    "chatbot-builder",
+    "automation-agents",
+    "text-processing",
+    "sales-crm"
+  ],
+  "capabilities": [
+    "chat",
+    "writing",
+    "summarization",
+    "voice",
+    "vision",
+    "search",
+    "data-analysis",
+    "automation",
+    "rag",
+    "extraction",
+    "classification",
+    "text-to-speech",
+    "speech-to-text"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "ASSISTANT",
+  "website_url": "https://fpt.ai",
+  "documentationUrl": "https://docs.fpt.ai/en",
+  "companyName": "FPT Smart Cloud",
+  "country": "Vietnam",
+  "founding_year": 2017,
+  "launch_date": "2017-01-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "Vietnamese",
+    "Japanese",
+    "Indonesian"
+  ],
+  "input_types": [
+    "Text",
+    "Image",
+    "Document",
+    "API"
+  ],
+  "output_types": [
+    "Text",
+    "Audio"
+  ],
+  "support_channels": [
+    "EMAIL",
+    "PHONE",
+    "HELP_CENTER",
+    "KNOWLEDGE_BASE",
+    "DOCUMENTATION"
+  ],
+  "mcp_compatible": true,
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://fpt.ai/try-for-free/",
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://docs.fpt.ai/docs/en/conversation/api/introduction"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "Java",
+        "Python"
+      ],
+      "name": "FPT AI Chat Bot SDK",
+      "url": "https://github.com/fpt-corp/fptai-chatbot-sdk"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  },
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "Facebook"
+      ]
+    }
+  }
+}

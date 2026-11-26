@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "twain",
+  "name": "Twain",
+  "url": "https://intelloro.com/agents/twain",
+  "tagline": "Outreach worth sending and replying to.",
+  "category_id": "sales",
+  "taskCategories": [
+    "sales-crm",
+    "email-communication",
+    "automation-agents",
+    "general-writing"
+  ],
+  "capabilities": [
+    "search",
+    "data-analysis",
+    "writing",
+    "automation",
+    "extraction"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "AUTONOMOUS",
+  "website_url": "https://twain.ai",
+  "documentationUrl": "https://public.api.twain.ai/v2/docs",
+  "companyName": "Twain Technology GmbH",
+  "country": "Germany",
+  "founding_year": 2021,
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB",
+    "API",
+    "BROWSER_EXTENSION"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "URL",
+    "API"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "data_export_formats": [
+    "CSV"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "EMAIL",
+    "HELP_CENTER"
+  ],
+  "mcp_compatible": true,
+  "mcpServerType": "STREAMABLE_HTTP",
+  "hasTeamFeatures": true,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://public.api.twain.ai/v2/docs#description/introduction"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  },
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "LinkedIn"
+      ]
+    }
+  }
+}

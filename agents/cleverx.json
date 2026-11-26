@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "cleverx",
+  "name": "CleverX",
+  "url": "https://intelloro.com/agents/cleverx",
+  "tagline": "AI-first research platform for designing studies, recruiting participants, and uncovering insights.",
+  "category_id": "research",
+  "taskCategories": [
+    "data-analytics",
+    "ai-evaluation",
+    "research-science"
+  ],
+  "capabilities": [
+    "data-analysis",
+    "automation",
+    "search",
+    "writing",
+    "extraction",
+    "rag"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "ASSISTANT",
+  "website_url": "https://cleverx.com",
+  "changelogUrl": "https://cleverx.com/changelog",
+  "status_page_url": "https://status.cleverx.com",
+  "companyName": "BluMatter, Inc.",
+  "country": "United States",
+  "founding_year": 2019,
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Image",
+    "Video",
+    "URL",
+    "CSV",
+    "Document",
+    "API"
+  ],
+  "output_types": [
+    "Text",
+    "PDF",
+    "CSV"
+  ],
+  "data_export_formats": [
+    "PDF",
+    "CSV"
+  ],
+  "support_channels": [
+    "CHAT",
+    "PHONE"
+  ],
+  "mcpServerType": "STREAMABLE_HTTP",
+  "hasTeamFeatures": true,
+  "maxTeamMembers": 10,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC"
+    }
+  },
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "LinkedIn",
+        "Microsoft"
+      ]
+    }
+  }
+}

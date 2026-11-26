@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "paperwise",
+  "name": "paperwise",
+  "url": "https://intelloro.com/tools/paperwise",
+  "tagline": "Self-hosted document intelligence for private PDFs.",
+  "category_id": "productivity",
+  "taskCategories": [
+    "legal-compliance",
+    "data-analytics",
+    "search-discovery"
+  ],
+  "capabilities": [
+    "ocr",
+    "extraction",
+    "data-analysis",
+    "search",
+    "rag",
+    "file-upload"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://paperwise.dev",
+  "documentationUrl": "https://paperwise.dev/docs/getting-started/",
+  "githubUrl": "https://github.com/zellux/paperwise",
+  "githubStars": 72,
+  "openSource": true,
+  "companyName": "paperwise",
+  "country": "Global",
+  "pricing_type": "OPEN_SOURCE",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "SELF_HOSTED",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "PDF",
+    "Image",
+    "Text"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "DOCUMENTATION",
+    "GITHUB"
+  ],
+  "supportsBYOModel": true,
+  "noSignupRequired": false,
+  "worksOffline": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC"
+    }
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "scispace-agent",
+  "name": "SciSpace Agent",
+  "url": "https://intelloro.com/agents/scispace-agent",
+  "tagline": "AI for Research",
+  "category_id": "research",
+  "taskCategories": [
+    "research-science",
+    "general-writing",
+    "data-analytics",
+    "text-processing",
+    "ai-detection"
+  ],
+  "capabilities": [
+    "search",
+    "writing",
+    "summarization",
+    "extraction",
+    "data-analysis",
+    "automation",
+    "chat",
+    "vision"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "ASSISTANT",
+  "website_url": "https://scispace.com/",
+  "status_page_url": "https://status.scispace.com/",
+  "companyName": "PubGenius Inc.",
+  "country": "United States",
+  "founding_year": 2016,
+  "launch_date": "2025-08-04",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "MOBILE",
+    "BROWSER_EXTENSION"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "PDF",
+    "Text",
+    "URL"
+  ],
+  "output_types": [
+    "Text",
+    "Document",
+    "Video",
+    "JSON",
+    "Spreadsheet",
+    "Code",
+    "Image"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "EMAIL"
+  ],
+  "hasTeamFeatures": true,
+  "requiresParentApp": false,
+  "chromeStoreUrl": "https://chromewebstore.google.com/detail/scispace-do-hours-of-rese/cipccbpjpemcnijhjcdjmkjhmhniiick",
+  "app_store_url": "https://apps.apple.com/us/app/scispace/id6742434138",
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "protocol": "SAML",
+      "scim": true
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google"
+      ]
+    }
+  }
+}

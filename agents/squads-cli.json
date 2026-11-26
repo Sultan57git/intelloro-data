@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "squads-cli",
+  "name": "squads-cli",
+  "url": "https://intelloro.com/agents/squads-cli",
+  "tagline": "Your AI workforce. Built to execute.",
+  "category_id": "orchestration-agents",
+  "taskCategories": [
+    "multi-agent-systems",
+    "automation-agents",
+    "developer-platform",
+    "orchestration-agents",
+    "code-assistant"
+  ],
+  "capabilities": [
+    "automation",
+    "memory",
+    "code",
+    "data-analysis",
+    "search",
+    "writing",
+    "observability"
+  ],
+  "productType": "FRAMEWORK",
+  "agent_type": "AUTONOMOUS",
+  "website_url": "https://agents-squads.com",
+  "documentationUrl": "https://docs.agents-squads.com",
+  "changelogUrl": "https://docs.agents-squads.com/changelog",
+  "githubUrl": "https://github.com/agents-squads/squads-cli",
+  "githubStars": 55,
+  "openSource": true,
+  "license": [
+    "MIT"
+  ],
+  "companyName": "Agents Squads",
+  "country": "United States",
+  "founding_year": 2025,
+  "pricing_type": "OPEN_SOURCE",
+  "platforms": [
+    "CLI",
+    "SLACK"
+  ],
+  "deployment_type": "SELF_HOSTED",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Code",
+    "URL"
+  ],
+  "output_types": [
+    "Text",
+    "Code",
+    "CSV",
+    "JSON",
+    "Document"
+  ],
+  "support_channels": [
+    "EMAIL",
+    "COMMUNITY_FORUM",
+    "DOCUMENTATION",
+    "SLACK",
+    "PHONE"
+  ],
+  "mcp_compatible": true,
+  "functionCallingSupport": true,
+  "hasTeamFeatures": true,
+  "noSignupRequired": true,
+  "worksOffline": true,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "ENTERPRISE"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "protocol": "SAML"
+    }
+  }
+}

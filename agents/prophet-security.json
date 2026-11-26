@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "prophet-security",
+  "name": "Prophet Security",
+  "url": "https://intelloro.com/agents/prophet-security",
+  "tagline": "Agentic AI SOC analyst — triage & investigation in seconds",
+  "category_id": "security",
+  "taskCategories": [
+    "cybersecurity",
+    "threat hunting",
+    "incident response",
+    "detection engineering"
+  ],
+  "capabilities": [
+    "automation",
+    "threat-detection",
+    "data-analysis",
+    "extraction"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "AUTONOMOUS",
+  "website_url": "https://prophetsecurity.ai",
+  "companyName": "Prophet Security",
+  "country": "United States",
+  "founding_year": 2024,
+  "launch_date": "2025-01-01",
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "API"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "responseTime": "SLOW",
+  "support_channels": [
+    "EMAIL"
+  ],
+  "supportsBYOModel": true,
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "webhook": {
+      "enabled": true
+    }
+  }
+}

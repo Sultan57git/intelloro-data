@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "myaskai",
+  "name": "MyAskAI",
+  "url": "https://intelloro.com/agents/myaskai",
+  "tagline": "AI Customer Service Agent for Your Helpdesk",
+  "category_id": "customer-support",
+  "taskCategories": [
+    "customer-support",
+    "ai-chatbot",
+    "automation-agents",
+    "data-analytics",
+    "general-writing"
+  ],
+  "capabilities": [
+    "chat",
+    "automation",
+    "data-analysis",
+    "extraction",
+    "translation",
+    "rag"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "ASSISTANT",
+  "website_url": "https://myaskai.com",
+  "documentationUrl": "https://support.myaskai.com/",
+  "changelogUrl": "https://myaskai.com/blog/tags/changelog-posts",
+  "status_page_url": "https://my-askai.instatus.com/",
+  "companyName": "My AskAI",
+  "country": "Global",
+  "founding_year": 2022,
+  "launch_date": "2023-01-01",
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB",
+    "BROWSER_EXTENSION",
+    "MICROSOFT_TEAMS",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "Arabic",
+    "Bangla",
+    "Chinese",
+    "Dutch",
+    "English",
+    "French",
+    "German",
+    "Hindi",
+    "Italian",
+    "Japanese",
+    "Polish",
+    "Portuguese",
+    "Russian",
+    "Spanish",
+    "Ukrainian"
+  ],
+  "input_types": [
+    "Text",
+    "Image",
+    "URL",
+    "Document",
+    "API"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "data_export_formats": [
+    "CSV"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "CHAT"
+  ],
+  "functionCallingSupport": true,
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://myaskai.com/interactive-demo",
+  "noSignupRequired": false,
+  "worksOffline": false,
+  "requiresParentApp": false,
+  "chromeStoreUrl": "https://chromewebstore.google.com/detail/my-askai-ai-customer-supp/bamboiagbocaobgfbkjehlaojipfjecf",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "docsUrl": "https://support.myaskai.com/api-documentation/api-docs-introduction"
+    }
+  },
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google"
+      ]
+    }
+  }
+}

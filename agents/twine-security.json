@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "twine-security",
+  "name": "Twine Security",
+  "url": "https://intelloro.com/agents/twine-security",
+  "tagline": "Close Your Identity Security Execution Gap",
+  "category_id": "security",
+  "taskCategories": [
+    "cybersecurity",
+    "automation-agents",
+    "legal-compliance"
+  ],
+  "capabilities": [
+    "automation",
+    "data-analysis",
+    "extraction",
+    "threat-detection"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "AUTONOMOUS",
+  "website_url": "https://twine.security",
+  "companyName": "Twine Security",
+  "country": "United States",
+  "founding_year": 2024,
+  "launch_date": "2024-11-20",
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "API"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "noSignupRequired": false,
+  "auditLogs": true,
+  "requiresParentApp": false
+}

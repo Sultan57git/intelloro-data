@@ -1,0 +1,131 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "deepl",
+  "name": "DeepL",
+  "url": "https://intelloro.com/tools/deepl",
+  "tagline": "DeepL AI Platform: Translation, Voice & API",
+  "category_id": "translation",
+  "taskCategories": [
+    "text-processing",
+    "general-writing"
+  ],
+  "capabilities": [
+    "translation",
+    "writing",
+    "voice",
+    "file-upload",
+    "image-edit"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://www.deepl.com",
+  "documentationUrl": "https://developers.deepl.com/docs",
+  "status_page_url": "https://status.deepl.com/",
+  "companyName": "DeepL SE",
+  "country": "Germany",
+  "founding_year": 2017,
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "DESKTOP",
+    "MOBILE",
+    "API",
+    "BROWSER_EXTENSION"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "German",
+    "Spanish",
+    "Japanese",
+    "French",
+    "Italian",
+    "Indonesian",
+    "Korean",
+    "Dutch",
+    "Czech",
+    "Swedish",
+    "Polish",
+    "Portuguese",
+    "Turkish",
+    "Russian",
+    "Chinese",
+    "Ukrainian",
+    "Arabic"
+  ],
+  "input_types": [
+    "Text",
+    "Document",
+    "Image",
+    "Audio",
+    "PDF",
+    "Video",
+    "URL",
+    "Spreadsheet",
+    "API"
+  ],
+  "output_types": [
+    "Text",
+    "Document",
+    "Audio",
+    "PDF",
+    "Spreadsheet"
+  ],
+  "data_export_formats": [
+    "DOCX",
+    "PDF",
+    "PPTX",
+    "XLSX"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL",
+    "SUPPORT_TICKET",
+    "HELP_CENTER",
+    "DOCUMENTATION",
+    "COMMUNITY_FORUM"
+  ],
+  "mcpServerType": "STREAMABLE_HTTP",
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://www.deepl.com/en/translator",
+  "noSignupRequired": true,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "chromeStoreUrl": "https://chromewebstore.google.com/detail/deepl-translate-reading-w/cofdbpoegempjloogbagkncekinflcnj",
+  "firefoxUrl": "https://addons.mozilla.org/en-US/firefox/addon/deepl-translate/",
+  "edgeStoreUrl": "https://microsoftedge.microsoft.com/addons/detail/deepl-translate-and-writ/fancfknaplihpclbhbpclnmmjcjanbaf",
+  "app_store_url": "https://apps.apple.com/us/app/deepl-translate/id1552407475",
+  "play_store_url": "https://play.google.com/store/apps/details?id=com.deepl.mobiletranslator",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://developers.deepl.com/api-reference/translate/request-translation"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "Python",
+        "JavaScript",
+        "Java",
+        "C#",
+        "Ruby",
+        "PHP"
+      ],
+      "name": "deepl",
+      "url": "https://pypi.org/project/deepl/"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta",
+        "Microsoft Entra ID"
+      ],
+      "protocol": "SAML",
+      "scim": true
+    }
+  }
+}

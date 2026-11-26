@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "uniimg",
+  "name": "UNIIMG",
+  "url": "https://intelloro.com/tools/uniimg",
+  "tagline": "Create production-ready AI images in seconds.",
+  "category_id": "image-generation",
+  "taskCategories": [
+    "image-generation",
+    "video-generation",
+    "design-graphics"
+  ],
+  "capabilities": [
+    "image-gen",
+    "video-gen",
+    "image-edit"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://uniimg.com/",
+  "companyName": "UNIIMG",
+  "founding_year": 2026,
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "Chinese"
+  ],
+  "input_types": [
+    "Text",
+    "Image"
+  ],
+  "output_types": [
+    "Image",
+    "Video"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "EMAIL"
+  ],
+  "hasTeamFeatures": true,
+  "maxTeamMembers": 5,
+  "noSignupRequired": false,
+  "requiresParentApp": false
+}

@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "manatal",
+  "name": "Manatal",
+  "url": "https://intelloro.com/tools/manatal",
+  "tagline": "Leading AI Recruitment Software",
+  "category_id": "hr-recruitment",
+  "taskCategories": [
+    "hr-recruiting",
+    "personal-assistant",
+    "automation-agents",
+    "data-analytics"
+  ],
+  "capabilities": [
+    "chat",
+    "writing",
+    "summarization",
+    "data-analysis",
+    "automation",
+    "agent",
+    "rag",
+    "embedding"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://manatal.com",
+  "documentationUrl": "https://developers.manatal.com/",
+  "changelogUrl": "https://www.manatal.com/changelog",
+  "status_page_url": "https://status.manatal.com/",
+  "companyName": "Manatal",
+  "country": "Thailand",
+  "founding_year": 2019,
+  "launch_date": "2019-01-01",
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB",
+    "MOBILE",
+    "API",
+    "BROWSER_EXTENSION"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "Spanish",
+    "French",
+    "German"
+  ],
+  "input_types": [
+    "Text",
+    "PDF",
+    "CSV",
+    "JSON",
+    "Document",
+    "URL"
+  ],
+  "output_types": [
+    "Text",
+    "Document",
+    "CSV",
+    "JSON"
+  ],
+  "data_export_formats": [
+    "CSV",
+    "JSON"
+  ],
+  "support_channels": [
+    "CHAT",
+    "EMAIL",
+    "DOCUMENTATION"
+  ],
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://www.manatal.com/application-interactive-tour",
+  "noSignupRequired": false,
+  "worksOffline": false,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "ENTERPRISE",
+      "type": "REST",
+      "docsUrl": "https://developers.manatal.com/reference/getting-started"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "OneLogin",
+        "Okta",
+        "Microsoft Entra ID"
+      ],
+      "protocol": "OIDC"
+    }
+  }
+}

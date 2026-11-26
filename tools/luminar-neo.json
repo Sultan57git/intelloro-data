@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "luminar-neo",
+  "name": "Luminar",
+  "url": "https://intelloro.com/tools/luminar-neo",
+  "tagline": "Easy photo editing software for Mac and PC",
+  "category_id": "image-editing",
+  "taskCategories": [
+    "image-editing",
+    "image-generation"
+  ],
+  "capabilities": [
+    "image-edit",
+    "image-gen"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://skylum.com/luminar-neo",
+  "documentationUrl": "https://support.skylum.com/",
+  "changelogUrl": "https://skylum.com/whats-new/luminar-neo",
+  "companyName": "Skylum",
+  "country": "Cyprus",
+  "founding_year": 2008,
+  "launch_date": "2022-01-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "DESKTOP",
+    "MOBILE",
+    "WEB"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English",
+    "German",
+    "Japanese",
+    "French",
+    "Spanish",
+    "Italian",
+    "Dutch",
+    "Czech",
+    "Korean",
+    "Polish",
+    "Ukrainian",
+    "Chinese",
+    "Portuguese",
+    "Swedish",
+    "Norwegian",
+    "Danish",
+    "Hindi",
+    "Indonesian",
+    "Turkish"
+  ],
+  "input_types": [
+    "Image"
+  ],
+  "output_types": [
+    "Image"
+  ],
+  "data_export_formats": [
+    "PNG",
+    "JPG"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "CHAT",
+    "KNOWLEDGE_BASE"
+  ],
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "worksOffline": true,
+  "requiresParentApp": false,
+  "app_store_url": "https://apps.apple.com/us/app/luminar-photo-editor-enhancer/id6476109261",
+  "play_store_url": "https://play.google.com/store/apps/details?id=com.skylum.luminar",
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "Facebook",
+        "Apple",
+        "Microsoft"
+      ]
+    }
+  }
+}

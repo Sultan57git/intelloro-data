@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "promptpilot",
+  "name": "promptpilot",
+  "url": "https://intelloro.com/tools/promptpilot",
+  "tagline": "Transform simple ideas into powerful, detailed AI prompts.",
+  "category_id": "prompt-engineering",
+  "taskCategories": [
+    "prompt-engineering"
+  ],
+  "capabilities": [
+    "writing",
+    "summarization"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://promptpilot.infinitylinkage.com",
+  "githubUrl": "https://github.com/Anshkaran7/promptpilot",
+  "githubStars": 20,
+  "companyName": "PromptPilot",
+  "country": "Global",
+  "founding_year": 2025,
+  "launch_date": "2026-01-01",
+  "pricing_type": "FREE",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "Hindi"
+  ],
+  "input_types": [
+    "Text"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "support_channels": [
+    "GITHUB"
+  ],
+  "hasDemo": true,
+  "demoUrl": "https://promptpilot.infinitylinkage.com",
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google"
+      ]
+    }
+  }
+}

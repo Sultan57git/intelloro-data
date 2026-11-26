@@ -1,0 +1,82 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "notebrain-ai",
+  "name": "notebrain-ai",
+  "url": "https://intelloro.com/tools/notebrain-ai",
+  "tagline": "Your second brain, now with AI.",
+  "category_id": "productivity",
+  "taskCategories": [
+    "search-discovery",
+    "productivity",
+    "personal-assistant",
+    "general-writing"
+  ],
+  "capabilities": [
+    "chat",
+    "writing",
+    "summarization",
+    "search",
+    "rag",
+    "file-upload",
+    "memory"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://notebrain.ai",
+  "githubUrl": "https://github.com/notebrain-ai/notebrain-ai",
+  "githubStars": 3,
+  "license": [
+    "NOASSERTION"
+  ],
+  "companyName": "StarObject S.A.",
+  "country": "Luxembourg",
+  "founding_year": 2000,
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "DESKTOP"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Audio"
+  ],
+  "output_types": [
+    "Text",
+    "Document",
+    "Spreadsheet"
+  ],
+  "data_export_formats": [
+    "JSON",
+    "MD",
+    "ZIP"
+  ],
+  "runtimeType": [
+    "webgpu",
+    "wasm",
+    "vulkan"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL"
+  ],
+  "mcpServerType": "STREAMABLE_HTTP",
+  "supportsBYOModel": true,
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://app.notebrain.ai",
+  "noSignupRequired": true,
+  "worksOffline": true,
+  "requiresParentApp": false,
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google"
+      ]
+    }
+  }
+}

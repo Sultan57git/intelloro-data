@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "trials-ai",
+  "name": "Trials.ai",
+  "url": "https://intelloro.com/agents/trials-ai",
+  "tagline": "AI-Powered Clinical Study Design For the Modern Research Team",
+  "category_id": "research",
+  "taskCategories": [
+    "healthcare",
+    "research-science",
+    "data-analytics",
+    "automation-agents",
+    "productivity"
+  ],
+  "capabilities": [
+    "automation",
+    "data-analysis",
+    "writing",
+    "search",
+    "extraction",
+    "recommendation"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://www.trials.ai",
+  "companyName": "Trials.ai",
+  "country": "United States",
+  "founding_year": 2016,
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Document"
+  ],
+  "output_types": [
+    "Text",
+    "Document",
+    "JSON"
+  ],
+  "data_export_formats": [
+    "DOCX",
+    "PPTX",
+    "XLSX"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "EMAIL"
+  ],
+  "mcp_compatible": true,
+  "hasTeamFeatures": true,
+  "requiresParentApp": false
+}

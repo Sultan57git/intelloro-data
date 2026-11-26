@@ -1,0 +1,84 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "coalesce-scout",
+  "name": "Coalesce Scout",
+  "url": "https://intelloro.com/tools/coalesce-scout",
+  "tagline": "Humans and agents delivering data, together — data transformation",
+  "category_id": "data-analytics",
+  "taskCategories": [
+    "data-analytics",
+    "automation-agents"
+  ],
+  "capabilities": [
+    "data-analysis",
+    "automation",
+    "data-labeling",
+    "observability"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://www.coalesce.io",
+  "documentationUrl": "https://docs.coalesce.io/",
+  "changelogUrl": "https://changes.coalesce.io/",
+  "status_page_url": "https://getsynq.statuspage.io",
+  "companyName": "Coalesce Automation, Inc.",
+  "country": "United States",
+  "founding_year": 2020,
+  "launch_date": "2025-05-21",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "API",
+    "Code",
+    "Spreadsheet"
+  ],
+  "output_types": [
+    "API",
+    "Code",
+    "Spreadsheet"
+  ],
+  "data_export_formats": [
+    "CSV",
+    "XLSX"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL",
+    "DOCUMENTATION"
+  ],
+  "mcpServerType": "STREAMABLE_HTTP",
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "worksOffline": false,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "gRPC",
+      "docsUrl": "https://docs.synq.io/api-reference/getting-started"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "Go",
+        "Python"
+      ],
+      "url": "https://buf.build/getsynq/api/sdks"
+    }
+  },
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google"
+      ]
+    }
+  }
+}

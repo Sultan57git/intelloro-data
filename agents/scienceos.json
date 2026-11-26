@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "scienceos",
+  "name": "scienceOS",
+  "url": "https://intelloro.com/agents/scienceos",
+  "tagline": "The AI research tool for scientists with high standards and little time.",
+  "category_id": "research",
+  "taskCategories": [
+    "research-science",
+    "search-discovery",
+    "ai-chatbot"
+  ],
+  "capabilities": [
+    "chat",
+    "search",
+    "browsing",
+    "file-upload",
+    "data-analysis",
+    "automation"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "ASSISTANT",
+  "website_url": "https://www.scienceos.ai",
+  "documentationUrl": "https://www.scienceos.ai/articles/",
+  "changelogUrl": "https://www.scienceos.ai/changelog/",
+  "status_page_url": "https://status.scienceos.ai/",
+  "companyName": "scienceOS UG (haftungsbeschränkt)",
+  "country": "Germany",
+  "founding_year": 2023,
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "PDF"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "maxFileUploadSize": "80 MB",
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL"
+  ],
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "worksOffline": false,
+  "requiresParentApp": false,
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "Microsoft"
+      ]
+    }
+  }
+}

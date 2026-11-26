@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "kommunicate",
+  "name": "Kommunicate",
+  "url": "https://intelloro.com/tools/kommunicate",
+  "tagline": "AI-Powered Customer Service Automation Platform",
+  "category_id": "customer-support",
+  "taskCategories": [
+    "customer-support",
+    "ai-chatbot",
+    "automation-agents",
+    "email-communication"
+  ],
+  "capabilities": [
+    "chat",
+    "writing",
+    "summarization",
+    "voice",
+    "file-upload",
+    "data-analysis",
+    "automation",
+    "agent",
+    "rag",
+    "classification",
+    "extraction"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://kommunicate.io",
+  "documentationUrl": "https://docs.kommunicate.io/",
+  "status_page_url": "https://status.kommunicate.io/",
+  "companyName": "Intentive Technologies Pvt Ltd.",
+  "country": "India",
+  "founding_year": 2020,
+  "launch_date": "2020-01-01",
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB",
+    "MOBILE",
+    "API",
+    "SLACK"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "Arabic",
+    "Spanish",
+    "French",
+    "German",
+    "Portuguese",
+    "Italian",
+    "Swedish",
+    "Russian"
+  ],
+  "input_types": [
+    "Text",
+    "URL",
+    "PDF",
+    "Document"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL",
+    "CHAT",
+    "HELP_CENTER",
+    "SUPPORT_TICKET"
+  ],
+  "mcpServerType": "STDIO",
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://www.kommunicate.io/create-ai-chatbot",
+  "noSignupRequired": true,
+  "requiresParentApp": false,
+  "app_store_url": "https://apps.apple.com/us/app/kommunicate-support-desk/id1375967776",
+  "play_store_url": "https://play.google.com/store/apps/details?id=io.kommunicate.agent",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://docs.kommunicate.io/docs/api-detail"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "JavaScript"
+      ],
+      "name": "@kommunicate/kommunicate-chatbot-plugin",
+      "url": "https://www.npmjs.com/package/@kommunicate/kommunicate-chatbot-plugin"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Microsoft Entra ID"
+      ],
+      "protocol": "SAML"
+    }
+  }
+}

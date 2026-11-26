@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "github-copilot",
+  "name": "GitHub Copilot",
+  "url": "https://intelloro.com/tools/github-copilot",
+  "tagline": "Your AI pair programmer",
+  "category_id": "coding",
+  "taskCategories": [
+    "code-assistant",
+    "developer-platform",
+    "cybersecurity"
+  ],
+  "capabilities": [
+    "code",
+    "code-review",
+    "writing",
+    "summarization",
+    "automation",
+    "agent"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://github.com/features/copilot",
+  "documentationUrl": "https://docs.github.com/en/copilot",
+  "changelogUrl": "https://github.blog/changelog",
+  "status_page_url": "https://www.githubstatus.com",
+  "companyName": "GitHub",
+  "country": "United States",
+  "founding_year": 2008,
+  "launch_date": "2022-06-21",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "MOBILE",
+    "DESKTOP",
+    "CLI"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English",
+    "Portuguese",
+    "Spanish",
+    "Japanese",
+    "Korean",
+    "French",
+    "German"
+  ],
+  "input_types": [
+    "Code",
+    "Text"
+  ],
+  "output_types": [
+    "Code",
+    "Text"
+  ],
+  "support_channels": [
+    "SUPPORT_PORTAL"
+  ],
+  "mcp_compatible": true,
+  "mcpServerType": "STREAMABLE_HTTP",
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "worksOffline": false,
+  "auditLogs": true,
+  "requiresParentApp": true,
+  "parentPlatform": "GitHub",
+  "vscodeMarketplaceUrl": "https://marketplace.visualstudio.com/items?itemName=GitHub.copilot-chat",
+  "jetbrainsMarketplaceUrl": "https://plugins.jetbrains.com/plugin/17718-github-copilot",
+  "app_store_url": "https://apps.apple.com/us/app/github/id1477376905",
+  "play_store_url": "https://play.google.com/store/apps/details?id=com.github.android",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://docs.github.com/en/rest/copilot"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "Python",
+        "TypeScript",
+        "Go",
+        "C#",
+        "Java",
+        "Rust"
+      ],
+      "name": "GitHub Copilot SDK",
+      "url": "https://github.com/github/copilot-sdk"
+    }
+  }
+}

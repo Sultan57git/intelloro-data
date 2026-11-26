@@ -1,0 +1,82 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "onlim",
+  "name": "Onlim",
+  "url": "https://intelloro.com/agents/onlim",
+  "tagline": "AI Agents for Voice and Chat. Automate customer inquiries via phone, chat, email, and WhatsApp.",
+  "category_id": "customer-support",
+  "taskCategories": [
+    "customer-support",
+    "ai-chatbot",
+    "voice-agents",
+    "automation-agents",
+    "data-analytics"
+  ],
+  "capabilities": [
+    "chat",
+    "voice",
+    "automation",
+    "rag",
+    "data-analysis"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "ASSISTANT",
+  "website_url": "https://www.onlim.com",
+  "companyName": "Onlim GmbH",
+  "country": "Austria",
+  "founding_year": 2015,
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "German",
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Audio",
+    "API"
+  ],
+  "output_types": [
+    "Text",
+    "Audio"
+  ],
+  "data_export_formats": [
+    "CSV",
+    "JSON"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL",
+    "PHONE",
+    "CHAT",
+    "SUPPORT_TICKET"
+  ],
+  "mcp_compatible": true,
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://onlim.com/chatbot-demo-vereinbaren/",
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "ENTERPRISE"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "Microsoft"
+      ]
+    }
+  }
+}

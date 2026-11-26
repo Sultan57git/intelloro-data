@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "conifers",
+  "name": "Conifers",
+  "url": "https://intelloro.com/agents/conifers",
+  "tagline": "Resilient Cyber Defense at machine speed.",
+  "category_id": "security",
+  "taskCategories": [
+    "cybersecurity",
+    "multi-agent-systems"
+  ],
+  "capabilities": [
+    "automation",
+    "data-analysis",
+    "search",
+    "threat-detection",
+    "anomaly-detection",
+    "observability"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "AUTONOMOUS",
+  "website_url": "https://conifers.ai",
+  "companyName": "Conifers, Inc.",
+  "country": "United States",
+  "founding_year": 2024,
+  "launch_date": "2025-01-29",
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "API"
+  ],
+  "output_types": [
+    "Text",
+    "Document"
+  ],
+  "responseTime": "SLOW",
+  "support_channels": [
+    "EMAIL"
+  ],
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "auditLogs": true,
+  "requiresParentApp": false
+}

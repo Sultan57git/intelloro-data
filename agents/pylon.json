@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "pylon",
+  "name": "Pylon",
+  "url": "https://intelloro.com/agents/pylon",
+  "tagline": "The Agentic Support Platform",
+  "category_id": "customer-support",
+  "taskCategories": [
+    "customer-support",
+    "automation-agents",
+    "multi-agent-systems",
+    "data-analytics",
+    "search-discovery"
+  ],
+  "capabilities": [
+    "automation",
+    "memory",
+    "data-analysis",
+    "rag",
+    "chat"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://usepylon.com",
+  "documentationUrl": "https://docs.usepylon.com/pylon-docs/",
+  "changelogUrl": "https://www.usepylon.com/changelog",
+  "status_page_url": "https://status.usepylon.com/",
+  "companyName": "Pylon Labs, Inc.",
+  "country": "United States",
+  "founding_year": 2022,
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB",
+    "API",
+    "SLACK",
+    "MICROSOFT_TEAMS",
+    "DISCORD",
+    "MOBILE"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "URL",
+    "API"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "data_export_formats": [
+    "CSV"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "SLACK",
+    "EMAIL"
+  ],
+  "mcp_compatible": true,
+  "mcpServerType": "STREAMABLE_HTTP",
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://www.usepylon.com/interactive-demos",
+  "noSignupRequired": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://docs.usepylon.com/pylon-docs/developer/api/api-reference"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "TypeScript",
+        "Python",
+        "Go"
+      ],
+      "name": "@usepylon/sdk",
+      "url": "https://www.npmjs.com/package/@usepylon/sdk"
+    },
+    "webhook": {
+      "enabled": true
+    },
+    "sandbox": {
+      "access": "LOGIN_REQUIRED"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta",
+        "Microsoft Entra ID",
+        "Google Workspace"
+      ],
+      "protocol": "SAML",
+      "scim": true
+    }
+  }
+}

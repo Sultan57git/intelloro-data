@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "shotyard",
+  "name": "Shotyard",
+  "url": "https://intelloro.com/tools/shotyard",
+  "tagline": "Your AI Creative Production Team",
+  "category_id": "image-generation",
+  "taskCategories": [
+    "image-generation",
+    "video-generation",
+    "marketing-general"
+  ],
+  "capabilities": [
+    "image-gen",
+    "video-gen",
+    "audio-gen",
+    "image-edit",
+    "video-edit"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://shotyard.ai/",
+  "companyName": "Shotyard",
+  "founding_year": 2026,
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "Spanish",
+    "German",
+    "French",
+    "Korean",
+    "Arabic",
+    "Chinese",
+    "Portuguese"
+  ],
+  "input_types": [
+    "Text",
+    "Image",
+    "Audio",
+    "Video"
+  ],
+  "output_types": [
+    "Image",
+    "Video",
+    "Audio"
+  ],
+  "data_export_formats": [
+    "PNG",
+    "JPG",
+    "WEBP",
+    "MP4"
+  ],
+  "support_channels": [
+    "EMAIL"
+  ],
+  "hasTeamFeatures": true,
+  "maxTeamMembers": 5,
+  "requiresParentApp": false
+}

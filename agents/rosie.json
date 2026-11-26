@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "rosie",
+  "name": "Rosie",
+  "url": "https://intelloro.com/agents/rosie",
+  "tagline": "The easiest AI answering service for small business",
+  "category_id": "voice-agents",
+  "taskCategories": [
+    "voice-agents",
+    "customer-support",
+    "sales-crm",
+    "personal-assistant"
+  ],
+  "capabilities": [
+    "chat",
+    "voice",
+    "automation",
+    "scheduling",
+    "summarization",
+    "extraction"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "ASSISTANT",
+  "website_url": "https://heyrosie.com",
+  "documentationUrl": "https://heyrosie.com/support",
+  "companyName": "Rally Commerce, Inc. dba Rosie",
+  "country": "United States",
+  "founding_year": 2024,
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB",
+    "MOBILE"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "Spanish"
+  ],
+  "input_types": [
+    "Audio",
+    "Text",
+    "URL"
+  ],
+  "output_types": [
+    "Text",
+    "Audio"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL",
+    "CHAT",
+    "DOCUMENTATION"
+  ],
+  "hasTeamFeatures": true,
+  "requiresParentApp": false,
+  "app_store_url": "https://apps.apple.com/us/app/rosie-ai-business-receptionist/id6757593086",
+  "play_store_url": "https://play.google.com/store/apps/details?id=com.rosie.mobile",
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google"
+      ]
+    }
+  }
+}

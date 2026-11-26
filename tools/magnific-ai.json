@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "magnific-ai",
+  "name": "Magnific AI",
+  "url": "https://intelloro.com/tools/magnific-ai",
+  "tagline": "The creative platform to direct your best work",
+  "category_id": "image-generation",
+  "taskCategories": [
+    "image-generation",
+    "video-generation",
+    "music-audio",
+    "image-editing",
+    "video-editing"
+  ],
+  "capabilities": [
+    "image-gen",
+    "video-gen",
+    "audio-gen",
+    "image-edit",
+    "video-edit",
+    "text-to-speech",
+    "automation",
+    "rag"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://magnific.ai",
+  "documentationUrl": "https://www.magnific.com/ai/docs",
+  "companyName": "Freepik Company S.L.U.",
+  "country": "Spain",
+  "founding_year": 2023,
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB",
+    "API",
+    "MOBILE",
+    "DESKTOP"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "Portuguese",
+    "Chinese",
+    "Czech",
+    "German",
+    "Danish",
+    "Spanish",
+    "Finnish",
+    "French",
+    "Indonesian",
+    "Hindi",
+    "Italian",
+    "Japanese",
+    "Korean",
+    "Dutch",
+    "Norwegian",
+    "Polish",
+    "Russian",
+    "Swedish",
+    "Thai",
+    "Turkish",
+    "Vietnamese"
+  ],
+  "input_types": [
+    "Image",
+    "Video",
+    "Text"
+  ],
+  "output_types": [
+    "Image",
+    "Video",
+    "Audio",
+    "3D"
+  ],
+  "support_channels": [
+    "SUPPORT_TICKET",
+    "HELP_CENTER",
+    "DOCUMENTATION"
+  ],
+  "mcpServerType": "STREAMABLE_HTTP",
+  "hasTeamFeatures": true,
+  "requiresParentApp": false,
+  "app_store_url": "https://apps.apple.com/us/app/magnific-ai-video-image/id1664092086",
+  "play_store_url": "https://play.google.com/store/apps/details?id=com.freepikcompany.freepik",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "docsUrl": "https://www.magnific.com/api"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "protocol": "SAML"
+    }
+  }
+}

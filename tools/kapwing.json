@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "kapwing",
+  "name": "Kapwing",
+  "url": "https://intelloro.com/tools/kapwing",
+  "tagline": "Make a Video About Anything",
+  "category_id": "video-editing",
+  "taskCategories": [
+    "video-editing",
+    "video-generation",
+    "music-audio",
+    "general-writing",
+    "social-media"
+  ],
+  "capabilities": [
+    "video-gen",
+    "video-edit",
+    "audio-edit",
+    "text-to-speech",
+    "summarization",
+    "translation",
+    "image-gen",
+    "file-upload",
+    "voice",
+    "vision",
+    "audio-gen"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://kapwing.com",
+  "documentationUrl": "https://www.kapwing.com/help",
+  "changelogUrl": "https://www.kapwing.com/help/tag/release-notes/",
+  "companyName": "Kapwing",
+  "country": "United States",
+  "founding_year": 2018,
+  "launch_date": "2017-01-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "Spanish",
+    "French",
+    "Portuguese",
+    "Japanese",
+    "Arabic",
+    "Hindi",
+    "Indonesian",
+    "Italian",
+    "Russian",
+    "Filipino",
+    "Turkish",
+    "German",
+    "Polish",
+    "Chinese",
+    "Korean",
+    "Hebrew",
+    "Dutch"
+  ],
+  "input_types": [
+    "Video",
+    "Audio",
+    "Text",
+    "Image",
+    "URL",
+    "Document"
+  ],
+  "output_types": [
+    "Video",
+    "Audio",
+    "Image",
+    "Text"
+  ],
+  "data_export_formats": [
+    "MP4",
+    "PNG",
+    "JPG",
+    "MP3",
+    "GIF",
+    "SRT",
+    "VTT"
+  ],
+  "maxFileUploadSize": "6 GB",
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "EMAIL",
+    "HELP_CENTER"
+  ],
+  "hasTeamFeatures": true,
+  "worksOffline": false,
+  "requiresParentApp": false,
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "protocol": "SAML"
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "Apple",
+        "Microsoft",
+        "Facebook"
+      ]
+    }
+  }
+}

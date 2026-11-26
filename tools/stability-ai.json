@@ -1,0 +1,100 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "stability-ai",
+  "name": "Stability AI",
+  "url": "https://intelloro.com/tools/stability-ai",
+  "tagline": "Unlock human creativity with open-source generative AI models for image, audio, video, and 3D.",
+  "category_id": "image-generation",
+  "taskCategories": [
+    "image-generation",
+    "video-generation",
+    "3d-spatial",
+    "music-audio"
+  ],
+  "capabilities": [
+    "image-gen",
+    "video-gen",
+    "audio-gen",
+    "3d-gen",
+    "image-edit"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://stability.ai",
+  "documentationUrl": "https://platform.stability.ai/docs/api-reference",
+  "changelogUrl": "https://stability.ai/news-updates",
+  "status_page_url": "https://status.stability.ai/",
+  "githubUrl": "https://github.com/Stability-AI/generative-models",
+  "githubStars": 27234,
+  "openSource": true,
+  "license": [
+    "MIT"
+  ],
+  "companyName": "Stability AI Ltd",
+  "country": "United Kingdom",
+  "founding_year": 2019,
+  "launch_date": "2022-01-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Image",
+    "Audio",
+    "API"
+  ],
+  "output_types": [
+    "Image",
+    "Audio",
+    "Video",
+    "3D",
+    "API"
+  ],
+  "runtimeType": [
+    "cpu",
+    "kleidiai"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "EMAIL"
+  ],
+  "mcp_compatible": false,
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://stableaudio.com/",
+  "noSignupRequired": false,
+  "worksOffline": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://platform.stability.ai/docs/api-reference"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "Python"
+      ],
+      "name": "stability-sdk",
+      "url": "https://github.com/Stability-AI/stability-sdk"
+    },
+    "webhook": {
+      "enabled": false
+    },
+    "sandbox": {
+      "access": "LOGIN_REQUIRED"
+    }
+  },
+  "authCapabilities": {
+    "oauth": {
+      "enabled": false
+    }
+  }
+}

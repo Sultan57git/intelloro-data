@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "atomic-agents",
+  "name": "Atomic Agents",
+  "url": "https://intelloro.com/tools/atomic-agents",
+  "tagline": "Open-source framework for building modular AI agents",
+  "category_id": "agent-builders",
+  "taskCategories": [
+    "automation-agents",
+    "developer-platform"
+  ],
+  "capabilities": [
+    "code",
+    "code-review",
+    "automation",
+    "agent"
+  ],
+  "productType": "FRAMEWORK",
+  "website_url": "https://github.com/BrainBlend-AI/atomic-agents",
+  "documentationUrl": "https://eigenwise.github.io/atomic-agents/",
+  "githubUrl": "https://github.com/BrainBlend-AI/atomic-agents",
+  "githubStars": 6185,
+  "openSource": true,
+  "license": [
+    "MIT"
+  ],
+  "companyName": "BrainBlend AI",
+  "country": "Belgium",
+  "founding_year": 2024,
+  "launch_date": "2024-06-04",
+  "pricing_type": "OPEN_SOURCE",
+  "platforms": [
+    "API",
+    "CLI"
+  ],
+  "deployment_type": "SELF_HOSTED",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Code",
+    "Text",
+    "URL"
+  ],
+  "output_types": [
+    "Code",
+    "Text"
+  ],
+  "data_export_formats": [
+    "CSV",
+    "JSON"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "DISCORD",
+    "GITHUB"
+  ],
+  "mcp_compatible": true,
+  "functionCallingSupport": true,
+  "noSignupRequired": false,
+  "worksOffline": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://eigenwise.github.io/atomic-agents/api/index.html"
+    },
+    "sdk": {
+      "available": false
+    }
+  },
+  "authCapabilities": {
+    "oauth": {
+      "enabled": false
+    }
+  }
+}

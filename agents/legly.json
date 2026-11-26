@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "legly",
+  "name": "Legly",
+  "url": "https://intelloro.com/agents/legly",
+  "tagline": "AI Contract Review and Contract Intelligence",
+  "category_id": "legal-agents",
+  "taskCategories": [
+    "legal-compliance",
+    "data-analytics"
+  ],
+  "capabilities": [
+    "data-analysis",
+    "extraction",
+    "summarization",
+    "automation"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "ASSISTANT",
+  "website_url": "https://www.legly.io/",
+  "companyName": "Legly AB",
+  "country": "Sweden",
+  "founding_year": 2016,
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "input_types": [
+    "PDF",
+    "Document"
+  ],
+  "output_types": [
+    "Text",
+    "Document"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "EMAIL",
+    "DOCUMENTATION"
+  ],
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "ENTERPRISE",
+      "type": "REST"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true
+    }
+  }
+}

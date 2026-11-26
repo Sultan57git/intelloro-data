@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "comanda",
+  "name": "comanda",
+  "url": "https://intelloro.com/agents/comanda",
+  "tagline": "Declarative AI Pipelines for the Command Line",
+  "category_id": "workflow",
+  "taskCategories": [
+    "automation-agents",
+    "code-assistant",
+    "data-analytics",
+    "cybersecurity",
+    "productivity"
+  ],
+  "capabilities": [
+    "automation",
+    "agent",
+    "code",
+    "code-review",
+    "data-analysis",
+    "search",
+    "browsing",
+    "memory"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://comanda.sh",
+  "documentationUrl": "https://comanda.sh",
+  "changelogUrl": "https://github.com/kris-hansen/comanda/releases",
+  "githubUrl": "https://github.com/kris-hansen/comanda",
+  "githubStars": 330,
+  "openSource": true,
+  "license": [
+    "MIT"
+  ],
+  "country": "Global",
+  "launch_date": "2024-01-01",
+  "pricing_type": "OPEN_SOURCE",
+  "platforms": [
+    "CLI",
+    "DESKTOP",
+    "API"
+  ],
+  "deployment_type": "SELF_HOSTED",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Image",
+    "PDF",
+    "Code",
+    "URL",
+    "CSV",
+    "JSON",
+    "Document",
+    "API"
+  ],
+  "output_types": [
+    "Text",
+    "Code",
+    "JSON",
+    "Document"
+  ],
+  "data_export_formats": [
+    "JSON",
+    "MD",
+    "TXT"
+  ],
+  "maxFileUploadSize": "Unlimited",
+  "support_channels": [
+    "GITHUB"
+  ],
+  "mcpServerType": "STDIO",
+  "functionCallingSupport": true,
+  "supportsBYOModel": true,
+  "worksOffline": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://github.com/kris-hansen/comanda/blob/main/docs/server-api.md"
+    }
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "verloop-io",
+  "name": "Verloop.io",
+  "url": "https://intelloro.com/tools/verloop-io",
+  "tagline": "AI customer service automation — chat & voice agents",
+  "category_id": "customer-support",
+  "taskCategories": [
+    "customer-support",
+    "ai-chatbot",
+    "automation-agents",
+    "data-analytics"
+  ],
+  "capabilities": [
+    "chat",
+    "voice",
+    "automation",
+    "data-analysis",
+    "agent",
+    "rag"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://verloop.io",
+  "documentationUrl": "https://docs.verloop.io",
+  "status_page_url": "https://status.verloop.io",
+  "companyName": "Verloop.io",
+  "country": "India",
+  "founding_year": 2015,
+  "launch_date": "2017-01-01",
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English",
+    "Arabic"
+  ],
+  "input_types": [
+    "Text",
+    "Audio"
+  ],
+  "output_types": [
+    "Text",
+    "Audio"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL",
+    "PHONE",
+    "HELP_CENTER",
+    "KNOWLEDGE_BASE",
+    "DOCUMENTATION"
+  ],
+  "hasTeamFeatures": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "docsUrl": "https://docs.verloop.io/outreach/campaign-api"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  }
+}

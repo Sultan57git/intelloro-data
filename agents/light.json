@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "light",
+  "name": "Light",
+  "url": "https://intelloro.com/agents/light",
+  "tagline": "Agentic ERP for multi-entity companies",
+  "category_id": "finance-agents",
+  "taskCategories": [
+    "finance-accounting",
+    "automation-agents",
+    "multi-agent-systems"
+  ],
+  "capabilities": [
+    "automation",
+    "data-analysis",
+    "memory",
+    "chat",
+    "agent"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://light.inc",
+  "documentationUrl": "https://light.inc/docs",
+  "changelogUrl": "https://light.inc/blog",
+  "status_page_url": "https://status.light.inc/",
+  "companyName": "Light Company ApS",
+  "country": "Denmark",
+  "founding_year": 2022,
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB",
+    "MOBILE",
+    "API",
+    "SLACK",
+    "MICROSOFT_TEAMS"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "French",
+    "German",
+    "Spanish",
+    "Swedish",
+    "Italian",
+    "Dutch",
+    "Danish",
+    "Norwegian"
+  ],
+  "input_types": [
+    "PDF",
+    "Text",
+    "API"
+  ],
+  "output_types": [
+    "Text",
+    "Document",
+    "Spreadsheet"
+  ],
+  "support_channels": [
+    "HELP_CENTER"
+  ],
+  "mcp_compatible": true,
+  "mcpServerType": "STREAMABLE_HTTP",
+  "functionCallingSupport": true,
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "app_store_url": "https://apps.apple.com/us/app/light-inc/id6744313804",
+  "play_store_url": "https://play.google.com/store/apps/details?id=com.anonymous.lightexpo",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://light.inc/docs"
+    },
+    "webhook": {
+      "enabled": false
+    },
+    "sandbox": {
+      "access": "LOGIN_REQUIRED"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta",
+        "Microsoft Entra ID",
+        "Google Workspace",
+        "OneLogin"
+      ],
+      "protocol": "SAML"
+    },
+    "oauth": {
+      "enabled": true
+    }
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "adcreative-ai",
+  "name": "AdCreative.ai",
+  "url": "https://intelloro.com/tools/adcreative-ai",
+  "tagline": "AI ad creative generator for high-converting ads",
+  "category_id": "marketing",
+  "taskCategories": [
+    "copywriting-marketing",
+    "image-generation",
+    "video-generation",
+    "general-writing",
+    "marketing-general"
+  ],
+  "capabilities": [
+    "image-gen",
+    "video-gen",
+    "writing",
+    "data-analysis",
+    "automation",
+    "image-edit",
+    "prompt-opt",
+    "seo-opt"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://adcreative.ai",
+  "documentationUrl": "https://help.adcreative.ai/en",
+  "status_page_url": "https://status.adcreative.ai/",
+  "companyName": "Appier",
+  "country": "France",
+  "founding_year": 2018,
+  "launch_date": "2021-11-01",
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB",
+    "MOBILE",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "French",
+    "Spanish",
+    "Portuguese",
+    "Malay",
+    "German",
+    "Italian",
+    "Swedish",
+    "Dutch",
+    "Hindi",
+    "Bangla",
+    "Polish",
+    "Indonesian",
+    "Danish",
+    "Norwegian",
+    "Turkish",
+    "Finnish",
+    "Arabic",
+    "Tamil",
+    "Hebrew"
+  ],
+  "input_types": [
+    "Image",
+    "Text",
+    "URL"
+  ],
+  "output_types": [
+    "Image",
+    "Video",
+    "Text"
+  ],
+  "data_export_formats": [
+    "JPG",
+    "PNG",
+    "MP4"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "EMAIL",
+    "CHAT",
+    "HELP_CENTER"
+  ],
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "app_store_url": "https://apps.apple.com/us/app/adcreative-ai-official-ai-ads/id6740659906",
+  "play_store_url": "https://play.google.com/store/apps/details?id=ai.adcreative.m",
+  "developerAccess": {
+    "api": {
+      "access": "ENTERPRISE"
+    }
+  },
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "Microsoft"
+      ]
+    }
+  }
+}

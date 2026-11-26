@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "gladly-ai",
+  "name": "Gladly AI",
+  "url": "https://intelloro.com/tools/gladly-ai",
+  "tagline": "Commerce AI for every customer moment",
+  "category_id": "customer-support",
+  "taskCategories": [
+    "customer-support",
+    "ai-chatbot",
+    "automation-agents"
+  ],
+  "capabilities": [
+    "chat",
+    "data-analysis",
+    "automation",
+    "voice",
+    "browsing",
+    "extraction"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://gladly.ai",
+  "documentationUrl": "https://developer.gladly.com/",
+  "changelogUrl": "https://help.gladly.com/docs/whats-new",
+  "status_page_url": "https://gladly.statuspage.io/",
+  "companyName": "Gladly Software, Inc.",
+  "country": "United States",
+  "founding_year": 2014,
+  "launch_date": "2023-07-13",
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "Spanish",
+    "German"
+  ],
+  "input_types": [
+    "Text",
+    "Audio",
+    "URL"
+  ],
+  "output_types": [
+    "Text",
+    "Audio"
+  ],
+  "data_export_formats": [
+    "CSV",
+    "JSON",
+    "PDF"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "HELP_CENTER"
+  ],
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://developer.gladly.com/rest/"
+    },
+    "webhook": {
+      "enabled": true
+    },
+    "sandbox": {
+      "access": "LOGIN_REQUIRED"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta",
+        "Ping Identity"
+      ],
+      "protocol": "SAML"
+    }
+  }
+}

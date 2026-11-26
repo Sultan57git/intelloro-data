@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "opentask",
+  "name": "opentask",
+  "url": "https://intelloro.com/tools/opentask",
+  "tagline": "Self-Hosted AI Task & Habit Manager",
+  "category_id": "project-management",
+  "taskCategories": [
+    "project-management",
+    "automation-agents",
+    "personal-assistant"
+  ],
+  "capabilities": [
+    "writing",
+    "automation",
+    "data-analysis"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://opentask.mcnitt.io",
+  "documentationUrl": "https://opentask.mcnitt.io/docs/overview",
+  "githubUrl": "https://github.com/trentmcnitt/opentask",
+  "githubStars": 13,
+  "openSource": true,
+  "license": [
+    "AGPL-3.0"
+  ],
+  "companyName": "opentask",
+  "country": "Global",
+  "pricing_type": "OPEN_SOURCE",
+  "platforms": [
+    "WEB",
+    "MOBILE",
+    "API"
+  ],
+  "deployment_type": "SELF_HOSTED",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text"
+  ],
+  "output_types": [
+    "Text",
+    "JSON",
+    "CSV"
+  ],
+  "data_export_formats": [
+    "JSON",
+    "CSV"
+  ],
+  "support_channels": [
+    "DOCUMENTATION"
+  ],
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://opentask.mcnitt.io",
+  "worksOffline": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://opentask.mcnitt.io/docs/api/"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "env0",
+  "name": "env zero",
+  "url": "https://intelloro.com/agents/env0",
+  "tagline": "The Autonomous Cloud Control Plane for the AI era.",
+  "category_id": "devops",
+  "taskCategories": [
+    "developer-platform",
+    "cybersecurity",
+    "automation-agents"
+  ],
+  "capabilities": [
+    "automation",
+    "data-analysis",
+    "observability"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "AUTONOMOUS",
+  "website_url": "https://www.envzero.com",
+  "changelogUrl": "https://www.envzero.com/resources?40845917_category_equal=New+Features",
+  "status_page_url": "https://status.env0.com/",
+  "githubUrl": "https://github.com/env0/terraform-provider-env0",
+  "githubStars": 39,
+  "openSource": true,
+  "license": [
+    "MPL-2.0"
+  ],
+  "companyName": "EnvZero Inc.",
+  "country": "United States",
+  "founding_year": 2019,
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "API",
+    "MICROSOFT_TEAMS"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Code",
+    "API"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "support_channels": [
+    "EMAIL",
+    "COMMUNITY_FORUM"
+  ],
+  "mcpServerType": "STDIO",
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://docs.envzero.com/guides/community-and-resources/support-and-help/api-access"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta",
+        "Microsoft Entra ID",
+        "OneLogin",
+        "Google Workspace",
+        "JumpCloud",
+        "Keycloak"
+      ],
+      "protocol": "SAML",
+      "scim": true
+    }
+  }
+}

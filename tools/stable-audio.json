@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "stable-audio",
+  "name": "Stable Audio",
+  "url": "https://intelloro.com/tools/stable-audio",
+  "tagline": "Generative Audio Models — Stable Audio",
+  "category_id": "audio-generation",
+  "taskCategories": [
+    "music-audio"
+  ],
+  "capabilities": [
+    "audio-gen",
+    "audio-edit"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://stability.ai/stable-audio",
+  "documentationUrl": "https://kb.stability.ai/knowledge-base",
+  "changelogUrl": "https://stability.ai/news-updates",
+  "status_page_url": "https://status.stability.ai/",
+  "githubUrl": "https://github.com/Stability-AI/stable-audio-3",
+  "companyName": "Stability AI Ltd.",
+  "country": "United Kingdom",
+  "founding_year": 2019,
+  "launch_date": "2023-09-13",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "API",
+    "DESKTOP"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Audio"
+  ],
+  "output_types": [
+    "Audio"
+  ],
+  "runtimeType": [
+    "cpu",
+    "cuda",
+    "metal"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL",
+    "SUPPORT_TICKET",
+    "KNOWLEDGE_BASE"
+  ],
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://stableaudio.com",
+  "noSignupRequired": false,
+  "worksOffline": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://docs.stability.ai/api-reference/index.md"
+    }
+  }
+}

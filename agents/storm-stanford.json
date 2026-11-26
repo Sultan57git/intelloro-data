@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "storm-stanford",
+  "name": "STORM (Stanford)",
+  "url": "https://intelloro.com/agents/storm-stanford",
+  "tagline": "Get a Wikipedia-like report on your topic with AI",
+  "category_id": "research",
+  "taskCategories": [
+    "search-discovery",
+    "research-science",
+    "multi-agent-systems"
+  ],
+  "capabilities": [
+    "search",
+    "browsing",
+    "writing",
+    "summarization",
+    "rag"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "AUTONOMOUS",
+  "website_url": "https://storm.genie.stanford.edu",
+  "documentationUrl": "https://github.com/stanford-oval/storm",
+  "githubUrl": "https://github.com/stanford-oval/storm",
+  "githubStars": 31075,
+  "openSource": true,
+  "license": [
+    "MIT"
+  ],
+  "companyName": "Stanford University",
+  "country": "United States",
+  "founding_year": 2024,
+  "launch_date": "2024-01-01",
+  "pricing_type": "OPEN_SOURCE",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "SELF_HOSTED",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "data_export_formats": [
+    "PDF",
+    "MD",
+    "JSON",
+    "CSV"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "GitHub",
+    "Email"
+  ],
+  "hasDemo": true,
+  "demoUrl": "https://storm.genie.stanford.edu",
+  "noSignupRequired": false,
+  "worksOffline": false,
+  "requiresParentApp": false
+}

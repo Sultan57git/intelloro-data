@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "maisa-ai",
+  "name": "Maisa AI",
+  "url": "https://intelloro.com/agents/maisa-ai",
+  "tagline": "Digital Workers for Regulated Industries",
+  "category_id": "workflow",
+  "taskCategories": [
+    "automation-agents",
+    "legal-compliance",
+    "finance-accounting"
+  ],
+  "capabilities": [
+    "automation",
+    "data-analysis",
+    "extraction"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "WORKFLOW",
+  "website_url": "https://maisa.ai",
+  "documentationUrl": "https://docs.maisa.ai",
+  "companyName": "Maisa Inc.",
+  "country": "United States",
+  "founding_year": 2024,
+  "launch_date": "2025-01-01",
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "Spanish"
+  ],
+  "input_types": [
+    "Text",
+    "Document"
+  ],
+  "output_types": [
+    "Text",
+    "Document",
+    "JSON"
+  ],
+  "responseTime": "SLOW",
+  "support_channels": [
+    "EMAIL"
+  ],
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "Microsoft"
+      ]
+    }
+  }
+}

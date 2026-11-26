@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "nekton",
+  "name": "Nekton",
+  "url": "https://intelloro.com/agents/nekton",
+  "tagline": "Automate your day-to-day tasks with AI",
+  "category_id": "workflow",
+  "taskCategories": [
+    "automation-agents",
+    "it-ops-agents",
+    "marketing-general",
+    "customer-support"
+  ],
+  "capabilities": [
+    "automation",
+    "code",
+    "writing",
+    "search",
+    "data-analysis"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "WORKFLOW",
+  "website_url": "https://nekton.ai",
+  "companyName": "Nekton.ai",
+  "country": "United States",
+  "founding_year": 2023,
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "API"
+  ],
+  "output_types": [
+    "Code",
+    "Text"
+  ],
+  "support_channels": [
+    "EMAIL"
+  ],
+  "worksOffline": false,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "ENTERPRISE"
+    }
+  }
+}

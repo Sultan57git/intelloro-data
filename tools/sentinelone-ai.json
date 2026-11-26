@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "sentinelone-ai",
+  "name": "SentinelOne",
+  "url": "https://intelloro.com/tools/sentinelone-ai",
+  "tagline": "AI-Powered Enterprise Cybersecurity Platform",
+  "category_id": "cybersecurity",
+  "taskCategories": [
+    "cybersecurity"
+  ],
+  "capabilities": [
+    "chat",
+    "vision",
+    "file-upload",
+    "data-analysis",
+    "automation",
+    "agent",
+    "rag",
+    "threat-detection",
+    "anomaly-detection"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://sentinelone.com",
+  "status_page_url": "https://status.sentinelone.com/",
+  "companyName": "SentinelOne",
+  "country": "United States",
+  "founding_year": 2013,
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English",
+    "German",
+    "French",
+    "Spanish",
+    "Italian",
+    "Japanese",
+    "Korean",
+    "Dutch",
+    "Chinese"
+  ],
+  "support_channels": [
+    "PHONE",
+    "SUPPORT_PORTAL",
+    "HELP_CENTER",
+    "KNOWLEDGE_BASE",
+    "DOCUMENTATION"
+  ],
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://www.sentinelone.com/tour/",
+  "worksOffline": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "type": "REST"
+    },
+    "sdk": {
+      "available": false
+    }
+  }
+}

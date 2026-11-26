@@ -1,0 +1,133 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "grok",
+  "name": "Grok",
+  "url": "https://intelloro.com/tools/grok",
+  "tagline": "Chat, search, reason, and create — all in one place.",
+  "category_id": "chatbots",
+  "taskCategories": [
+    "ai-chatbot",
+    "image-generation",
+    "video-generation",
+    "automation-agents",
+    "general-writing"
+  ],
+  "capabilities": [
+    "chat",
+    "voice",
+    "vision",
+    "browsing",
+    "agent",
+    "image-gen",
+    "video-gen",
+    "code",
+    "writing",
+    "summarization",
+    "translation",
+    "search",
+    "memory",
+    "file-upload",
+    "data-analysis",
+    "automation",
+    "image-edit",
+    "video-edit",
+    "text-to-speech",
+    "speech-to-text"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://grok.com",
+  "documentationUrl": "https://docs.x.ai/build/overview",
+  "changelogUrl": "https://grok.com/release-notes",
+  "status_page_url": "https://status.x.ai/",
+  "githubUrl": "https://github.com/xai-org/grok-1",
+  "githubStars": 52229,
+  "license": [
+    "Apache-2.0"
+  ],
+  "companyName": "SpaceXAI",
+  "country": "United States",
+  "founding_year": 2023,
+  "launch_date": "2023-11-03",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "MOBILE",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "Japanese"
+  ],
+  "input_types": [
+    "Text",
+    "Image",
+    "PDF",
+    "Audio",
+    "Video",
+    "Code",
+    "URL",
+    "CSV",
+    "Spreadsheet",
+    "Document"
+  ],
+  "output_types": [
+    "Text",
+    "Image",
+    "Video",
+    "Code",
+    "Document",
+    "Spreadsheet",
+    "PDF",
+    "Audio"
+  ],
+  "data_export_formats": [
+    "PDF"
+  ],
+  "maxFileUploadSize": "100 MB",
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL",
+    "DISCORD",
+    "HELP_CENTER"
+  ],
+  "mcp_compatible": true,
+  "mcpServerType": "STREAMABLE_HTTP",
+  "functionCallingSupport": true,
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://grok.com",
+  "noSignupRequired": true,
+  "requiresParentApp": false,
+  "app_store_url": "https://apps.apple.com/app/id6670324846",
+  "play_store_url": "https://play.google.com/store/apps/details?id=ai.x.grok",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://docs.x.ai/developers/rest-api-reference/inference"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "Python"
+      ],
+      "name": "xai-sdk",
+      "url": "https://pypi.org/project/xai-sdk/"
+    },
+    "sandbox": {
+      "access": "LOGIN_REQUIRED"
+    }
+  },
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "Apple",
+        "X"
+      ]
+    }
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "civitai",
+  "name": "Civitai",
+  "url": "https://intelloro.com/tools/civitai",
+  "tagline": "Discover and create AI art, models, and content with a vibrant community.",
+  "category_id": "image-generation",
+  "taskCategories": [
+    "image-generation",
+    "video-generation",
+    "3d-spatial"
+  ],
+  "capabilities": [
+    "image-gen",
+    "video-gen",
+    "3d-gen",
+    "fine-tuning",
+    "image-edit",
+    "model-eval"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://civitai.com",
+  "documentationUrl": "https://developer.civitai.com/",
+  "changelogUrl": "https://civitai.com/changelog",
+  "status_page_url": "https://status.civitai.com",
+  "githubUrl": "https://github.com/civitai/civitai",
+  "openSource": true,
+  "license": [
+    "Apache-2.0"
+  ],
+  "companyName": "Civitai",
+  "country": "United States",
+  "founding_year": 2022,
+  "launch_date": "2022-01-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Image",
+    "Video"
+  ],
+  "output_types": [
+    "Image",
+    "Video",
+    "3D"
+  ],
+  "data_export_formats": [
+    "CSV"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "SUPPORT_TICKET",
+    "HELP_CENTER"
+  ],
+  "mcpServerType": "STREAMABLE_HTTP",
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://developer.civitai.com/site/reference/"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  },
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true
+    }
+  }
+}

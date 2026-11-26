@@ -1,0 +1,136 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "speechify",
+  "name": "Speechify",
+  "url": "https://intelloro.com/tools/speechify",
+  "tagline": "Text to speech, voice typing & voice AI assistant",
+  "category_id": "voice-speech",
+  "taskCategories": [
+    "voice-speech",
+    "music-audio",
+    "text-processing",
+    "productivity"
+  ],
+  "capabilities": [
+    "chat",
+    "writing",
+    "summarization",
+    "translation",
+    "voice",
+    "vision",
+    "search",
+    "browsing",
+    "file-upload",
+    "data-analysis",
+    "audio-gen",
+    "text-to-speech",
+    "speech-to-text",
+    "ocr"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://speechify.com",
+  "status_page_url": "https://status.speechify.com/",
+  "companyName": "Speechify Inc.",
+  "country": "United States",
+  "founding_year": 2017,
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "MOBILE",
+    "DESKTOP",
+    "BROWSER_EXTENSION",
+    "API"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English",
+    "Arabic",
+    "Hungarian",
+    "Chinese",
+    "Czech",
+    "Danish",
+    "Dutch",
+    "French",
+    "Finnish",
+    "German",
+    "Hindi",
+    "Italian",
+    "Japanese",
+    "Korean",
+    "Norwegian Bokmål",
+    "Polish",
+    "Portuguese",
+    "Russian",
+    "Ukrainian",
+    "Spanish",
+    "Swedish",
+    "Thai",
+    "Turkish",
+    "Vietnamese",
+    "Romanian",
+    "Bulgarian",
+    "Georgian",
+    "Slovak",
+    "Slovenian",
+    "Estonian",
+    "Croatian",
+    "Greek",
+    "Lithuanian",
+    "Hebrew",
+    "Indonesian",
+    "Bangla",
+    "Catalan",
+    "Malay",
+    "Urdu"
+  ],
+  "input_types": [
+    "Text",
+    "PDF",
+    "URL",
+    "Document"
+  ],
+  "output_types": [
+    "Text",
+    "Audio"
+  ],
+  "data_export_formats": [
+    "PDF",
+    "DOCX",
+    "XLSX",
+    "TXT"
+  ],
+  "responseTime": "INSTANT",
+  "support_channels": [
+    "HELP_CENTER"
+  ],
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://speechify.com/text-to-speech-online/",
+  "noSignupRequired": true,
+  "worksOffline": true,
+  "requiresParentApp": false,
+  "chromeStoreUrl": "https://chromewebstore.google.com/detail/speechify-%E2%80%94-voice-ai-assi/ljflmlehinmoeknoonhibbjpldiijjmm",
+  "edgeStoreUrl": "https://microsoftedge.microsoft.com/addons/detail/speechify-text-to-speech-/ogapibpahpkbcdidopigillpmndjemnj",
+  "app_store_url": "https://apps.apple.com/us/app/speechify-text-to-speech/id1209815023",
+  "play_store_url": "https://play.google.com/store/apps/details?id=com.cliffweitzman.speechify2",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://docs.speechify.ai/"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "Python",
+        "TypeScript"
+      ],
+      "name": "speechify-api",
+      "url": "https://pypi.org/project/speechify-api/"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  }
+}

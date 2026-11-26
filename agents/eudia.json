@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "eudia",
+  "name": "Eudia",
+  "url": "https://intelloro.com/agents/eudia",
+  "tagline": "AI Built for Your Organization’s Most Complex Work",
+  "category_id": "legal-agents",
+  "taskCategories": [
+    "legal-compliance",
+    "automation-agents",
+    "multi-agent-systems"
+  ],
+  "capabilities": [
+    "writing",
+    "summarization",
+    "data-analysis",
+    "automation",
+    "agent",
+    "rag"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://eudia.com",
+  "documentationUrl": "https://trust.eudia.com/",
+  "changelogUrl": "https://www.eudia.com/resources/blog",
+  "companyName": "Cicero Technologies, Inc. dba Eudia",
+  "country": "United States",
+  "founding_year": 2023,
+  "launch_date": "2025-02-13",
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Document",
+    "Image",
+    "Audio",
+    "Video",
+    "URL",
+    "API"
+  ],
+  "output_types": [
+    "Text",
+    "Document"
+  ],
+  "support_channels": [
+    "EMAIL"
+  ],
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "requiresParentApp": false
+}

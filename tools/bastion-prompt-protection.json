@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "bastion-prompt-protection",
+  "name": "bastion-prompt-protection",
+  "url": "https://intelloro.com/tools/bastion-prompt-protection",
+  "tagline": "Self-hosted Prompt Injection Defence for Enterprise AI",
+  "category_id": "cybersecurity",
+  "taskCategories": [
+    "cybersecurity",
+    "ai-observability"
+  ],
+  "capabilities": [
+    "threat-detection",
+    "prompt-opt"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://bastionsoft.com",
+  "documentationUrl": "https://docs.bastionsoft.com/",
+  "githubUrl": "https://github.com/bastion-soft/bastion-prompt-protection",
+  "githubStars": 10,
+  "openSource": true,
+  "license": [
+    "AGPL-3.0"
+  ],
+  "companyName": "Bastion Soft, UAB",
+  "country": "Lithuania",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "API"
+  ],
+  "deployment_type": "SELF_HOSTED",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "runtimeType": [
+    "cpu",
+    "cuda"
+  ],
+  "responseTime": "INSTANT",
+  "support_channels": [
+    "EMAIL"
+  ],
+  "noSignupRequired": true,
+  "worksOffline": true,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://docs.bastionsoft.com/"
+    },
+    "sdk": {
+      "languages": [
+        "Python"
+      ],
+      "url": "https://pypi.org/project/bastion-prompt-protection/"
+    }
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "siemens-industrial-copilot",
+  "name": "Siemens Industrial Copilot",
+  "url": "https://intelloro.com/agents/siemens-industrial-copilot",
+  "tagline": "Generative AI copilot for industrial automation (Siemens)",
+  "category_id": "manufacturing-agents",
+  "taskCategories": [
+    "automation-agents"
+  ],
+  "capabilities": [
+    "automation",
+    "code",
+    "data-analysis",
+    "extraction",
+    "agent"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://www.siemens.com/global/en/products/automation/topic-areas/industrial-ai/industrial-copilot.html",
+  "companyName": "Siemens",
+  "country": "Germany",
+  "founding_year": 1847,
+  "launch_date": "2023-01-01",
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English",
+    "German",
+    "Czech",
+    "Danish",
+    "Estonian",
+    "Spanish",
+    "Finnish",
+    "French",
+    "Greek",
+    "Croatian",
+    "Italian",
+    "Latvian",
+    "Lithuanian",
+    "Hungarian",
+    "Dutch"
+  ],
+  "input_types": [
+    "Text",
+    "Document"
+  ],
+  "output_types": [
+    "Code",
+    "Text"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "EMAIL",
+    "CHAT"
+  ],
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://www.siemens.com/en-us/products/tia-portal/eigen-engineering-agent/",
+  "noSignupRequired": false,
+  "worksOffline": false,
+  "requiresParentApp": true
+}

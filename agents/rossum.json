@@ -1,0 +1,82 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "rossum",
+  "name": "Rossum",
+  "url": "https://intelloro.com/agents/rossum",
+  "tagline": "Offload paperwork to AI agents and focus on serving your customers.",
+  "category_id": "workflow",
+  "taskCategories": [
+    "automation-agents",
+    "data-analytics",
+    "finance-accounting",
+    "ecommerce"
+  ],
+  "capabilities": [
+    "data-analysis",
+    "extraction",
+    "automation",
+    "search"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "WORKFLOW",
+  "website_url": "https://rossum.ai",
+  "documentationUrl": "https://knowledge-base.rossum.ai/docs/faq",
+  "changelogUrl": "https://updates.rossum.ai/en",
+  "status_page_url": "https://status.rossum.ai/",
+  "githubUrl": "https://github.com/rossumai/docile",
+  "companyName": "Rossum",
+  "country": "Czech Republic",
+  "founding_year": 2017,
+  "launch_date": "2017-01-01",
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "German"
+  ],
+  "input_types": [
+    "Document",
+    "PDF",
+    "Text",
+    "API"
+  ],
+  "output_types": [
+    "Document",
+    "Text"
+  ],
+  "data_export_formats": [
+    "XML",
+    "PDF"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "EMAIL"
+  ],
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://rossum.ai/interactive-demo/",
+  "noSignupRequired": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://elis.rossum.ai/api/docs/"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "protocol": "OIDC"
+    }
+  }
+}

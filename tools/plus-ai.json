@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "plus-ai",
+  "name": "Plus AI",
+  "url": "https://intelloro.com/tools/plus-ai",
+  "tagline": "AI assistant for PowerPoint and Google Slides",
+  "category_id": "presentations",
+  "taskCategories": [
+    "design-graphics",
+    "general-writing",
+    "image-generation",
+    "automation-agents"
+  ],
+  "capabilities": [
+    "image-gen",
+    "writing",
+    "summarization",
+    "translation",
+    "automation",
+    "agent"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://plusai.com",
+  "documentationUrl": "https://plusai.com/features/powerpoint-api",
+  "status_page_url": "https://status.plusdocs.com",
+  "companyName": "Plus Docs, Inc",
+  "country": "United States",
+  "founding_year": 2021,
+  "launch_date": "2023-05-09",
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "German",
+    "Portuguese",
+    "Japanese",
+    "Spanish",
+    "Chinese"
+  ],
+  "input_types": [
+    "Text",
+    "PDF",
+    "Document"
+  ],
+  "output_types": [
+    "Text",
+    "Image",
+    "Document",
+    "PDF"
+  ],
+  "data_export_formats": [
+    "PPTX"
+  ],
+  "support_channels": [
+    "EMAIL",
+    "HELP_CENTER"
+  ],
+  "mcpServerType": "STREAMABLE_HTTP",
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://guide.plusai.com/apis-for-presentations/presentation-agent-api"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "Microsoft"
+      ]
+    }
+  }
+}

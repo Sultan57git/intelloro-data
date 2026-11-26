@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "greenly",
+  "name": "Greenly",
+  "url": "https://intelloro.com/tools/greenly",
+  "tagline": "Mesurez, déclarez et réduisez l'empreinte carbone et environnementale de votre entreprise.",
+  "category_id": "climate-esg",
+  "taskCategories": [
+    "legal-compliance",
+    "data-analytics"
+  ],
+  "capabilities": [
+    "data-analysis",
+    "forecasting",
+    "automation"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://greenly.earth/",
+  "changelogUrl": "https://greenly.earth/product-updates",
+  "status_page_url": "https://status.greenly.earth/",
+  "companyName": "Greenly",
+  "country": "France",
+  "founding_year": 2019,
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "French",
+    "German",
+    "English"
+  ],
+  "input_types": [
+    "Document",
+    "PDF"
+  ],
+  "output_types": [
+    "Document"
+  ],
+  "support_channels": [
+    "EMAIL",
+    "SUPPORT_TICKET"
+  ],
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://greenly.earth/produits/demo-steps",
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Auth0"
+      ]
+    }
+  }
+}

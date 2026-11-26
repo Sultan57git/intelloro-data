@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "blockops",
+  "name": "BlockOPs",
+  "url": "https://intelloro.com/tools/blockops",
+  "tagline": "Build AI agents that automate blockchain operations.",
+  "category_id": "agent-builders",
+  "taskCategories": [
+    "automation-agents"
+  ],
+  "capabilities": [
+    "automation",
+    "agent",
+    "file-upload"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://blockops.in",
+  "documentationUrl": "https://www.blockops.in/api-docs",
+  "githubUrl": "https://github.com/lviffy/BlockOPs",
+  "githubStars": 1,
+  "companyName": "BlockOps",
+  "country": "Global",
+  "founding_year": 2025,
+  "launch_date": "2025-01-01",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Code",
+    "API"
+  ],
+  "output_types": [
+    "Text",
+    "Code"
+  ],
+  "support_channels": [
+    "EMAIL"
+  ],
+  "hasDemo": true,
+  "demoUrl": "https://blockops.in/",
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://www.blockops.in/api-docs"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  }
+}

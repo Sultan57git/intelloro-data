@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "framer-ai",
+  "name": "Framer AI",
+  "url": "https://intelloro.com/tools/framer-ai",
+  "tagline": "The design agent for every step from idea to launch",
+  "category_id": "design",
+  "taskCategories": [
+    "design-graphics",
+    "seo-content",
+    "marketing-general",
+    "text-processing"
+  ],
+  "capabilities": [
+    "writing",
+    "code",
+    "automation",
+    "seo-opt",
+    "image-edit"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://framer.com",
+  "documentationUrl": "https://www.framer.com/developers/",
+  "changelogUrl": "https://www.framer.com/updates",
+  "status_page_url": "https://www.framerstatus.com/",
+  "companyName": "Framer B.V.",
+  "country": "Netherlands",
+  "founding_year": 2014,
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "DESKTOP",
+    "API"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English",
+    "Japanese"
+  ],
+  "input_types": [
+    "Text",
+    "Image",
+    "Code",
+    "URL",
+    "CSV",
+    "Spreadsheet"
+  ],
+  "output_types": [
+    "Text",
+    "Image",
+    "Code",
+    "URL",
+    "CSV",
+    "Document",
+    "Spreadsheet"
+  ],
+  "data_export_formats": [
+    "CSV"
+  ],
+  "maxFileUploadSize": "5 MB",
+  "support_channels": [
+    "EMAIL",
+    "SUPPORT_TICKET",
+    "HELP_CENTER"
+  ],
+  "supportsBYOModel": true,
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "WebSocket",
+      "docsUrl": "https://www.framer.com/developers/server-api-introduction"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "JavaScript"
+      ],
+      "name": "framer-api",
+      "url": "https://www.npmjs.com/package/framer-api"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Google Workspace",
+        "Microsoft Entra ID",
+        "OneLogin",
+        "Okta"
+      ],
+      "protocol": "SAML",
+      "scim": true
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google"
+      ]
+    }
+  }
+}

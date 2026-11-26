@@ -1,0 +1,123 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "activecampaign",
+  "name": "ActiveCampaign",
+  "url": "https://intelloro.com/tools/activecampaign",
+  "tagline": "Cut 13 hours of marketing busywork each week with autonomous marketing.",
+  "category_id": "marketing",
+  "taskCategories": [
+    "email-communication",
+    "sales-crm",
+    "general-writing",
+    "data-analytics",
+    "marketing-general"
+  ],
+  "capabilities": [
+    "chat",
+    "image-gen",
+    "writing",
+    "summarization",
+    "automation",
+    "rag"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://activecampaign.com",
+  "documentationUrl": "https://help.activecampaign.com/hc/en-us",
+  "changelogUrl": "https://www.activecampaign.com/product-updates",
+  "status_page_url": "https://status.activecampaign.com",
+  "githubUrl": "https://github.com/ActiveCampaign",
+  "companyName": "ActiveCampaign",
+  "country": "United States",
+  "founding_year": 2003,
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB",
+    "MOBILE",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "Czech",
+    "Dutch",
+    "English",
+    "French",
+    "German",
+    "Hungarian",
+    "Indonesian",
+    "Italian",
+    "Polish",
+    "Portuguese",
+    "Russian",
+    "Slovenian",
+    "Spanish",
+    "Danish",
+    "Finnish",
+    "Simplified Chinese",
+    "Turkish",
+    "Vietnamese"
+  ],
+  "input_types": [
+    "Text",
+    "CSV",
+    "Spreadsheet",
+    "URL",
+    "Document"
+  ],
+  "output_types": [
+    "Text",
+    "Image",
+    "Document",
+    "URL",
+    "API"
+  ],
+  "data_export_formats": [
+    "CSV",
+    "XLSX"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL",
+    "CHAT",
+    "SUPPORT_TICKET",
+    "COMMUNITY_FORUM",
+    "HELP_CENTER",
+    "KNOWLEDGE_BASE",
+    "DOCUMENTATION",
+    "PHONE",
+    "ACCOUNT_MANAGER"
+  ],
+  "mcp_compatible": true,
+  "mcpServerType": "STREAMABLE_HTTP",
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "chromeStoreUrl": "https://chromewebstore.google.com/detail/activecampaign/ilgclabmhgbhfoohngmjadlfmbagmlnf",
+  "app_store_url": "https://apps.apple.com/us/app/activecampaign/id1239908329",
+  "play_store_url": "https://play.google.com/store/apps/details?id=com.activecampaign.androidcrm",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://developers.activecampaign.com/reference/overview"
+    },
+    "webhook": {
+      "enabled": true
+    },
+    "sandbox": {
+      "access": "LOGIN_REQUIRED"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta",
+        "Auth0",
+        "Microsoft Entra ID"
+      ],
+      "protocol": "SAML",
+      "scim": false
+    }
+  }
+}

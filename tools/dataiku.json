@@ -1,0 +1,118 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "dataiku",
+  "name": "Dataiku",
+  "url": "https://intelloro.com/tools/dataiku",
+  "tagline": "The Platform for AI Success",
+  "category_id": "data-analytics",
+  "taskCategories": [
+    "data-analytics",
+    "mlops-training",
+    "automation-agents",
+    "ai-governance"
+  ],
+  "capabilities": [
+    "data-analysis",
+    "automation",
+    "agent",
+    "fine-tuning",
+    "embedding",
+    "forecasting",
+    "classification",
+    "extraction",
+    "model-eval",
+    "synthetic-data-gen",
+    "prompt-opt"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://dataiku.com",
+  "documentationUrl": "https://doc.dataiku.com/dss/latest/",
+  "changelogUrl": "https://doc.dataiku.com/dss/latest/release_notes/index.html",
+  "license": [
+    "Apache-2.0"
+  ],
+  "companyName": "Dataiku",
+  "country": "United States",
+  "founding_year": 2013,
+  "launch_date": "2014-01-01",
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Document",
+    "Spreadsheet",
+    "API"
+  ],
+  "output_types": [
+    "Text",
+    "Document",
+    "Spreadsheet",
+    "API"
+  ],
+  "data_export_formats": [
+    "CSV",
+    "XLSX",
+    "PDF",
+    "PNG",
+    "JPG"
+  ],
+  "maxFileUploadSize": "Unlimited",
+  "runtimeType": [
+    "cpu"
+  ],
+  "responseTime": "MODERATE",
+  "mcp_compatible": true,
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://www.dataiku.com/product/request-a-demo",
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "chromeStoreUrl": "https://chromewebstore.google.com/detail/kiji-privacy-proxy-extens/knnjemahdeioghdgcpeikepmlajfihin?hl=en",
+  "vscodeMarketplaceUrl": "https://marketplace.visualstudio.com/items?itemName=dataiku.dataiku-dss",
+  "jetbrainsMarketplaceUrl": "https://plugins.jetbrains.com/plugin/12511-dataiku-dss",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://doc.dataiku.com/dss/latest/publicapi/rest.html"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "Python"
+      ],
+      "name": "dataiku-api-client",
+      "url": "https://pypi.org/project/dataiku-api-client/"
+    },
+    "webhook": {
+      "enabled": false
+    },
+    "sandbox": {
+      "access": "NONE"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta",
+        "Microsoft Entra ID",
+        "Ping Identity",
+        "Google Workspace"
+      ],
+      "protocol": "SAML",
+      "scim": false
+    },
+    "oauth": {
+      "enabled": false
+    }
+  }
+}

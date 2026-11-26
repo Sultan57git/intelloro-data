@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "ctruh-studio",
+  "name": "Ctruh Studio",
+  "url": "https://intelloro.com/tools/ctruh-studio",
+  "tagline": "World’s First AI-Powered Unified XR Commerce Studio",
+  "category_id": "3d-generation",
+  "taskCategories": [
+    "3d-spatial",
+    "ecommerce"
+  ],
+  "capabilities": [
+    "3d-gen",
+    "file-upload"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://ctruh.com/",
+  "companyName": "Ctruh Technologies Pvt. Ltd.",
+  "country": "India",
+  "founding_year": 2022,
+  "launch_date": "2026-07-20",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Image",
+    "Text",
+    "Video"
+  ],
+  "output_types": [
+    "3D",
+    "Image",
+    "Video",
+    "URL"
+  ],
+  "data_export_formats": [
+    "GLB",
+    "FBX",
+    "OBJ"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "EMAIL"
+  ],
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://studio.ctruh.com",
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "ENTERPRISE"
+    },
+    "sdk": {
+      "available": false
+    }
+  },
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "Microsoft"
+      ]
+    }
+  }
+}

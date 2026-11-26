@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "ylopo",
+  "name": "Ylopo",
+  "url": "https://intelloro.com/agents/ylopo",
+  "tagline": "AI-driven digital marketing & lead gen for real estate",
+  "category_id": "real-estate-agents",
+  "taskCategories": [
+    "sales-crm",
+    "real-estate",
+    "marketing-general"
+  ],
+  "capabilities": [
+    "automation",
+    "text-to-speech",
+    "speech-to-text",
+    "writing",
+    "voice"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "AUTONOMOUS",
+  "website_url": "https://www.ylopo.com",
+  "documentationUrl": "https://www.yloposupportcenter.com/get-training",
+  "companyName": "Ylopo",
+  "country": "United States",
+  "founding_year": 2015,
+  "launch_date": "2015-01-01",
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "URL",
+    "API"
+  ],
+  "output_types": [
+    "Text",
+    "Video",
+    "URL"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL",
+    "PHONE",
+    "ACCOUNT_MANAGER",
+    "HELP_CENTER"
+  ],
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://www.ylopo.com/?demo=open",
+  "noSignupRequired": false,
+  "requiresParentApp": false
+}

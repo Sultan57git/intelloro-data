@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "perfectessaywriter",
+  "name": "Perfectessaywriter",
+  "url": "https://intelloro.com/tools/perfectessaywriter",
+  "tagline": "Write any essay in minutes with AI that understands your assignment.",
+  "category_id": "writing",
+  "taskCategories": [
+    "general-writing",
+    "text-processing",
+    "research-science"
+  ],
+  "capabilities": [
+    "writing",
+    "summarization"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://perfectessaywriter.ai",
+  "documentationUrl": "https://www.perfectessaywriter.ai/knowledge-base",
+  "companyName": "PerfectEssayWriter.ai",
+  "country": "United States",
+  "founding_year": 2023,
+  "launch_date": "2026-06-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "BROWSER_EXTENSION"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "Spanish",
+    "French",
+    "Portuguese",
+    "Vietnamese",
+    "Indonesian",
+    "Arabic",
+    "German"
+  ],
+  "input_types": [
+    "Text",
+    "Document",
+    "URL"
+  ],
+  "output_types": [
+    "Text",
+    "Document"
+  ],
+  "data_export_formats": [
+    "DOCX",
+    "PDF"
+  ],
+  "support_channels": [
+    "PHONE",
+    "EMAIL",
+    "CHAT"
+  ],
+  "hasDemo": true,
+  "demoUrl": "https://www.perfectessaywriter.ai/#",
+  "noSignupRequired": true,
+  "requiresParentApp": false,
+  "chromeStoreUrl": "https://chromewebstore.google.com/detail/perfectessaywriter-essay/jfcpgfinpplddeookahndajelddaanen"
+}

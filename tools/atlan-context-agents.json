@@ -1,0 +1,110 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "atlan-context-agents",
+  "name": "Atlan Context Agents",
+  "url": "https://intelloro.com/tools/atlan-context-agents",
+  "tagline": "The context layer for AI — enterprise data catalog & governance",
+  "category_id": "data-analytics",
+  "taskCategories": [
+    "data-analytics",
+    "prompt-engineering"
+  ],
+  "capabilities": [
+    "data-analysis",
+    "automation",
+    "agent",
+    "rag",
+    "embedding",
+    "classification",
+    "extraction",
+    "prompt-opt"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://atlan.com",
+  "documentationUrl": "https://docs.atlan.com/",
+  "status_page_url": "https://status.atlan.com",
+  "companyName": "Atlan",
+  "country": "Singapore",
+  "founding_year": 2018,
+  "launch_date": "2020-01-01",
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB",
+    "API",
+    "SLACK",
+    "MICROSOFT_TEAMS"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Code",
+    "Document",
+    "API"
+  ],
+  "output_types": [
+    "Text",
+    "Document",
+    "API"
+  ],
+  "data_export_formats": [
+    "SQL"
+  ],
+  "maxFileUploadSize": "20MB",
+  "responseTime": "FAST",
+  "support_channels": [
+    "SUPPORT_PORTAL",
+    "SUPPORT_TICKET",
+    "KNOWLEDGE_BASE",
+    "DOCUMENTATION"
+  ],
+  "mcpServerType": "STREAMABLE_HTTP",
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "worksOffline": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "chromeStoreUrl": "https://chromewebstore.google.com/detail/atlan/fipjfjlalpnbejlmmpfnmlkadjgaaheg",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://developer.atlan.com/"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "Python",
+        "Java",
+        "Kotlin",
+        "Go"
+      ],
+      "name": "pyatlan",
+      "url": "https://pypi.org/project/pyatlan/"
+    },
+    "webhook": {
+      "enabled": true
+    },
+    "sandbox": {
+      "access": "NONE"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta",
+        "Microsoft Entra ID",
+        "Google Workspace",
+        "JumpCloud",
+        "OneLogin",
+        "Ping Identity"
+      ],
+      "protocol": "SAML",
+      "scim": true
+    }
+  }
+}

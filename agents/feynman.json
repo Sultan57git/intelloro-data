@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "feynman",
+  "name": "Feynman",
+  "url": "https://intelloro.com/agents/feynman",
+  "tagline": "The open source AI research agent that reads papers, searches the web, and writes research drafts.",
+  "category_id": "research",
+  "taskCategories": [
+    "research-science"
+  ],
+  "capabilities": [
+    "search",
+    "browsing",
+    "writing",
+    "data-analysis",
+    "automation",
+    "agent",
+    "code"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://www.feynman.is/",
+  "documentationUrl": "https://www.feynman.is/docs/getting-started/installation",
+  "changelogUrl": "https://www.feynman.is/docs/reference/releases",
+  "githubUrl": "https://github.com/Companion-Inc/feynman",
+  "githubStars": 10063,
+  "openSource": true,
+  "license": [
+    "MIT"
+  ],
+  "companyName": "Companion, Inc.",
+  "country": "Global",
+  "founding_year": 2025,
+  "launch_date": "2026-03-24",
+  "pricing_type": "OPEN_SOURCE",
+  "platforms": [
+    "CLI"
+  ],
+  "deployment_type": "SELF_HOSTED",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "PDF",
+    "Code",
+    "URL"
+  ],
+  "output_types": [
+    "Text",
+    "Document",
+    "Code"
+  ],
+  "data_export_formats": [
+    "JSONL"
+  ],
+  "support_channels": [
+    "DOCUMENTATION",
+    "GITHUB"
+  ],
+  "mcp_compatible": true,
+  "supportsBYOModel": true,
+  "noSignupRequired": false,
+  "worksOffline": true,
+  "requiresParentApp": false,
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true
+    }
+  }
+}

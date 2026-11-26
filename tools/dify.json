@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "dify",
+  "name": "Dify",
+  "url": "https://intelloro.com/tools/dify",
+  "tagline": "The Platform for Production-Ready Agentic Workflows",
+  "category_id": "agent-builders",
+  "taskCategories": [
+    "multi-agent-systems",
+    "automation-agents",
+    "chatbot-builder",
+    "developer-platform",
+    "search-discovery"
+  ],
+  "capabilities": [
+    "chat",
+    "writing",
+    "summarization",
+    "rag",
+    "automation",
+    "agent",
+    "fine-tuning",
+    "embedding",
+    "classification",
+    "extraction",
+    "prompt-opt",
+    "observability"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://dify.ai",
+  "documentationUrl": "https://docs.dify.ai",
+  "status_page_url": "https://status.dify.ai/",
+  "githubUrl": "https://github.com/langgenius/dify",
+  "githubStars": 158068,
+  "openSource": true,
+  "license": [
+    "NOASSERTION"
+  ],
+  "companyName": "LangGenius, Inc.",
+  "country": "United States",
+  "founding_year": 2023,
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English",
+    "Japanese",
+    "Korean",
+    "Chinese",
+    "German"
+  ],
+  "input_types": [
+    "Text",
+    "Document",
+    "URL",
+    "API"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL",
+    "GITHUB",
+    "DISCORD",
+    "COMMUNITY_FORUM",
+    "HELP_CENTER",
+    "DOCUMENTATION"
+  ],
+  "mcp_compatible": true,
+  "functionCallingSupport": true,
+  "supportsBYOModel": true,
+  "hasTeamFeatures": true,
+  "maxTeamMembers": 50,
+  "worksOffline": true,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://docs.dify.ai/en/api-reference/guides/get-started"
+    },
+    "webhook": {
+      "enabled": false
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta",
+        "Microsoft Entra ID"
+      ],
+      "protocol": "SAML",
+      "scim": true
+    }
+  }
+}

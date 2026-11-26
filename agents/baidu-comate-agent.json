@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "baidu-comate-agent",
+  "name": "Baidu Comate Agent",
+  "url": "https://intelloro.com/agents/baidu-comate-agent",
+  "tagline": "Baidu Comate — your dedicated AI R&D partner",
+  "category_id": "coding",
+  "taskCategories": [
+    "code-assistant",
+    "automation-agents",
+    "multi-agent-systems"
+  ],
+  "capabilities": [
+    "code",
+    "writing",
+    "rag",
+    "search",
+    "browsing"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "COPILOT",
+  "website_url": "https://comate.baidu.com",
+  "documentationUrl": "https://cloud.baidu.com/doc/COMATE/s/xlnvqe047",
+  "changelogUrl": "https://comate.baidu.com/en/updateLog",
+  "companyName": "Baidu",
+  "country": "China",
+  "founding_year": 2000,
+  "launch_date": "2023-06-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "DESKTOP",
+    "WEB"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "Chinese"
+  ],
+  "input_types": [
+    "Text",
+    "Image",
+    "Document"
+  ],
+  "output_types": [
+    "Code",
+    "Text"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL",
+    "DOCUMENTATION",
+    "COMMUNITY_FORUM",
+    "HELP_CENTER"
+  ],
+  "mcp_compatible": true,
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://comate.baidu.com/zh/chat",
+  "noSignupRequired": false,
+  "worksOffline": true,
+  "requiresParentApp": false,
+  "vscodeMarketplaceUrl": "https://marketplace.visualstudio.com/items?itemName=BaiduComate.comate",
+  "jetbrainsMarketplaceUrl": "https://plugins.jetbrains.com/plugin/23475-baidu-comate",
+  "developerAccess": {
+    "api": {
+      "access": "ENTERPRISE"
+    }
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "alhena-ai",
+  "name": "Alhena AI",
+  "url": "https://intelloro.com/agents/alhena-ai",
+  "tagline": "AI-Powered Discovery, Shopping, and Support for Your E-Commerce Store",
+  "category_id": "customer-support",
+  "taskCategories": [
+    "customer-support",
+    "ecommerce",
+    "social-media",
+    "voice-agents",
+    "ai-chatbot"
+  ],
+  "capabilities": [
+    "chat",
+    "voice",
+    "search",
+    "browsing",
+    "memory",
+    "data-analysis",
+    "automation",
+    "agent",
+    "rag",
+    "extraction",
+    "prompt-opt",
+    "seo-opt"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "AUTONOMOUS",
+  "website_url": "https://alhena.ai",
+  "documentationUrl": "https://alhena.ai/docs",
+  "changelogUrl": "https://alhena.ai/blog/",
+  "status_page_url": "https://status.alhena.ai/",
+  "companyName": "Helix3 Labs, Inc.",
+  "country": "United States",
+  "founding_year": 2022,
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "Spanish",
+    "French",
+    "German",
+    "Portuguese",
+    "Italian",
+    "Hindi",
+    "Arabic",
+    "Japanese",
+    "Korean"
+  ],
+  "input_types": [
+    "Text",
+    "URL",
+    "Document",
+    "Spreadsheet",
+    "PDF",
+    "Image",
+    "Audio",
+    "API"
+  ],
+  "output_types": [
+    "Text",
+    "Audio"
+  ],
+  "maxFileUploadSize": "50MB",
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL",
+    "CHAT"
+  ],
+  "mcp_compatible": true,
+  "mcpServerType": "STREAMABLE_HTTP",
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "ENTERPRISE",
+      "type": "REST",
+      "docsUrl": "https://alhena.ai/docs/developer-reference/api"
+    },
+    "sandbox": {
+      "access": "LOGIN_REQUIRED"
+    }
+  },
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google"
+      ]
+    }
+  }
+}

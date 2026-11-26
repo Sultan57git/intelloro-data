@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "loman",
+  "name": "Loman",
+  "url": "https://intelloro.com/agents/loman",
+  "tagline": "The #1 AI Phone Answering System for Restaurants",
+  "category_id": "voice-agents",
+  "taskCategories": [
+    "voice-agents",
+    "customer-support",
+    "automation-agents"
+  ],
+  "capabilities": [
+    "voice",
+    "automation",
+    "scheduling",
+    "data-analysis"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "AUTONOMOUS",
+  "website_url": "https://loman.ai",
+  "status_page_url": "https://status.loman.ai",
+  "companyName": "Loman AI, Inc.",
+  "country": "United States",
+  "founding_year": 2024,
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Audio"
+  ],
+  "output_types": [
+    "Text",
+    "API"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL",
+    "PHONE"
+  ],
+  "worksOffline": false,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "ENTERPRISE"
+    }
+  }
+}

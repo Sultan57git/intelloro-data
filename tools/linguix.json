@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "linguix",
+  "name": "Linguix",
+  "url": "https://intelloro.com/tools/linguix",
+  "tagline": "Supercharge your written communication with AI that instantly improves efficiency.",
+  "category_id": "writing",
+  "taskCategories": [
+    "general-writing",
+    "text-processing",
+    "copywriting-marketing"
+  ],
+  "capabilities": [
+    "writing",
+    "summarization",
+    "translation",
+    "file-upload",
+    "data-analysis",
+    "automation",
+    "prompt-opt"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://linguix.com",
+  "documentationUrl": "https://linguix.com/api",
+  "companyName": "Textly Inc.",
+  "country": "United States",
+  "founding_year": 2018,
+  "launch_date": "2018-01-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "MOBILE",
+    "API",
+    "BROWSER_EXTENSION",
+    "DESKTOP",
+    "MICROSOFT_TEAMS",
+    "SLACK",
+    "DISCORD"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English",
+    "German",
+    "Spanish",
+    "French",
+    "Italian",
+    "Portuguese"
+  ],
+  "input_types": [
+    "Text",
+    "Document",
+    "API"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "HELP_CENTER"
+  ],
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://linguix.com/grammar-check",
+  "noSignupRequired": true,
+  "requiresParentApp": false,
+  "chromeStoreUrl": "https://chromewebstore.google.com/detail/linguix/ndgklmlnheedegipcohgcbjhhgddendc",
+  "firefoxUrl": "https://addons.mozilla.org/en-US/firefox/addon/linguix/",
+  "edgeStoreUrl": "https://microsoftedge.microsoft.com/addons/detail/grammar-checker-and-text-/leocnlajcoknnfjjebmkboimgaadajcm",
+  "app_store_url": "https://apps.apple.com/us/app/linguix-keyboard-grammar/id1500261276",
+  "play_store_url": "https://play.google.com/store/apps/details?id=com.linguix.keyboard.inputmethod.latin",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://help.linguix.com/docs/linguix-api/"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "JavaScript"
+      ],
+      "name": "lx-checker-sdk",
+      "url": "https://github.com/linguix/lx-checker-sdk"
+    }
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "speclip-skills",
+  "name": "speclip-skills",
+  "url": "https://intelloro.com/tools/speclip-skills",
+  "tagline": "VibeCut your videos with AI. The desktop app that turns your ideas into edits.",
+  "category_id": "video-editing",
+  "taskCategories": [
+    "video-editing",
+    "voice-speech"
+  ],
+  "capabilities": [
+    "video-edit",
+    "writing",
+    "summarization",
+    "voice",
+    "vision",
+    "file-upload",
+    "data-analysis",
+    "automation",
+    "agent",
+    "text-to-speech",
+    "speech-to-text",
+    "audio-edit"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://speclip.com",
+  "githubUrl": "https://github.com/linyqh/speclip-skills",
+  "githubStars": 110,
+  "openSource": true,
+  "companyName": "Speclip",
+  "country": "Global",
+  "founding_year": 2026,
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "DESKTOP",
+    "CLI"
+  ],
+  "deployment_type": "SELF_HOSTED",
+  "languages_supported": [
+    "English",
+    "Chinese"
+  ],
+  "input_types": [
+    "Video",
+    "Audio",
+    "Text"
+  ],
+  "output_types": [
+    "Video",
+    "Audio",
+    "Text"
+  ],
+  "data_export_formats": [
+    "MP4",
+    "MOV",
+    "AVI",
+    "MKV",
+    "WAV",
+    "MP3"
+  ],
+  "support_channels": [
+    "EMAIL",
+    "DISCORD"
+  ],
+  "supportsBYOModel": true,
+  "worksOffline": true,
+  "requiresParentApp": false
+}

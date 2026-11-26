@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "bytebot",
+  "name": "Bytebot",
+  "url": "https://intelloro.com/agents/bytebot",
+  "tagline": "Desktop agents that use computers like a human — at cloud scale.",
+  "category_id": "browser-agents",
+  "taskCategories": [
+    "automation-agents",
+    "developer-platform"
+  ],
+  "capabilities": [
+    "automation",
+    "browsing",
+    "file-upload",
+    "data-analysis",
+    "code",
+    "writing",
+    "search",
+    "memory",
+    "extraction"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "AUTONOMOUS",
+  "website_url": "https://bytebot.ai",
+  "documentationUrl": "https://docs.bytebot.ai",
+  "githubUrl": "https://github.com/bytebot-ai/bytebot",
+  "githubStars": 11071,
+  "openSource": true,
+  "license": [
+    "Apache-2.0"
+  ],
+  "companyName": "Tantl Labs, Inc.",
+  "country": "United States",
+  "founding_year": 2021,
+  "launch_date": "2025-04-17",
+  "pricing_type": "OPEN_SOURCE",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "SELF_HOSTED",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "PDF",
+    "Code",
+    "Spreadsheet",
+    "Document",
+    "API"
+  ],
+  "output_types": [
+    "Text",
+    "Code",
+    "Document",
+    "Spreadsheet"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "GITHUB",
+    "DISCORD",
+    "DOCUMENTATION"
+  ],
+  "mcpServerType": "SSE",
+  "supportsBYOModel": true,
+  "hasDemo": true,
+  "demoUrl": "https://www.bytebot.ai/#live-demos",
+  "worksOffline": true,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://docs.bytebot.ai/api-reference/introduction"
+    }
+  }
+}

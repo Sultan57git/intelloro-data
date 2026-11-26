@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "nichesss",
+  "name": "Nichesss",
+  "url": "https://intelloro.com/tools/nichesss",
+  "tagline": "Write anything 10x faster with AI that generates blog posts, ads, and social media content.",
+  "category_id": "writing",
+  "taskCategories": [
+    "general-writing",
+    "copywriting-marketing",
+    "social-media",
+    "email-communication",
+    "seo-content"
+  ],
+  "capabilities": [
+    "writing",
+    "image-gen",
+    "summarization",
+    "translation",
+    "code"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://nichesss.com",
+  "documentationUrl": "https://nichesss.com/help",
+  "companyName": "NICHESSS LLC",
+  "country": "United States",
+  "founding_year": 2020,
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text"
+  ],
+  "output_types": [
+    "Text",
+    "Image",
+    "Code",
+    "Document",
+    "URL"
+  ],
+  "support_channels": [
+    "EMAIL"
+  ],
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://nichesss.com/help/api"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  }
+}

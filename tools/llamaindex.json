@@ -1,0 +1,110 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "llamaindex",
+  "name": "LlamaIndex",
+  "url": "https://intelloro.com/tools/llamaindex",
+  "tagline": "AI Agents for Document OCR + Workflows",
+  "category_id": "agent-builders",
+  "taskCategories": [
+    "legal-compliance",
+    "automation-agents",
+    "multi-agent-systems",
+    "search-discovery"
+  ],
+  "capabilities": [
+    "ocr",
+    "extraction",
+    "rag",
+    "classification",
+    "automation",
+    "embedding"
+  ],
+  "productType": "FRAMEWORK",
+  "website_url": "https://llamaindex.ai",
+  "documentationUrl": "https://developers.llamaindex.ai/",
+  "changelogUrl": "https://www.llamaindex.ai/blog",
+  "status_page_url": "https://llamaindex.statuspage.io/",
+  "githubUrl": "https://github.com/run-llama/llama_index",
+  "githubStars": 52453,
+  "openSource": true,
+  "license": [
+    "MIT"
+  ],
+  "companyName": "LlamaIndex Inc.",
+  "country": "United States",
+  "founding_year": 2023,
+  "launch_date": "2023-01-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "API",
+    "CLI"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "PDF",
+    "Document",
+    "Image",
+    "Spreadsheet",
+    "CSV"
+  ],
+  "output_types": [
+    "Text",
+    "JSON",
+    "PDF",
+    "Spreadsheet",
+    "Document"
+  ],
+  "data_export_formats": [
+    "MD",
+    "TXT",
+    "JSON",
+    "XLSX",
+    "HTML",
+    "PDF"
+  ],
+  "support_channels": [
+    "COMMUNITY_FORUM",
+    "EMAIL",
+    "SLACK",
+    "ACCOUNT_MANAGER"
+  ],
+  "mcp_compatible": true,
+  "mcpServerType": "STREAMABLE_HTTP",
+  "hasTeamFeatures": true,
+  "maxTeamMembers": 100,
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "docsUrl": "https://developers.llamaindex.ai/"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "Python",
+        "TypeScript",
+        "Go",
+        "Java"
+      ],
+      "name": "llama-cloud",
+      "url": "https://pypi.org/project/llama-cloud/"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Microsoft Entra ID"
+      ]
+    }
+  }
+}

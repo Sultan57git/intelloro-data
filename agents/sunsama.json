@@ -1,0 +1,84 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "sunsama",
+  "name": "Sunsama",
+  "url": "https://intelloro.com/agents/sunsama",
+  "tagline": "Make work-life balance a reality.",
+  "category_id": "assistant",
+  "taskCategories": [
+    "productivity",
+    "project-management",
+    "automation-agents",
+    "personal-assistant",
+    "data-analytics"
+  ],
+  "capabilities": [
+    "automation",
+    "scheduling",
+    "data-analysis",
+    "summarization"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "ASSISTANT",
+  "website_url": "https://sunsama.com",
+  "documentationUrl": "https://help.sunsama.com/",
+  "status_page_url": "https://sunsamastatus.com/",
+  "companyName": "Summay, Inc.",
+  "country": "United States",
+  "founding_year": 2013,
+  "launch_date": "2018-01-01",
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB",
+    "MOBILE",
+    "DESKTOP"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "URL"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "data_export_formats": [
+    "JSON"
+  ],
+  "support_channels": [
+    "EMAIL",
+    "HELP_CENTER",
+    "IN_APP_CHAT",
+    "SLACK"
+  ],
+  "mcpServerType": "STREAMABLE_HTTP",
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "app_store_url": "https://apps.apple.com/us/app/sunsama/id1475755747",
+  "play_store_url": "https://play.google.com/store/apps/details?id=com.sunsama.mobile",
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "WorkOS",
+        "Okta",
+        "Google Workspace",
+        "Microsoft Entra ID"
+      ],
+      "protocol": "SAML",
+      "scim": true
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "Microsoft"
+      ]
+    }
+  }
+}

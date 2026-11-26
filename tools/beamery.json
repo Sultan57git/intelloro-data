@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "beamery",
+  "name": "Beamery",
+  "url": "https://intelloro.com/tools/beamery",
+  "tagline": "AI-powered workforce transformation platform",
+  "category_id": "hr-recruitment",
+  "taskCategories": [
+    "hr-recruiting"
+  ],
+  "capabilities": [
+    "agent",
+    "data-analysis",
+    "writing",
+    "summarization",
+    "search",
+    "automation",
+    "rag",
+    "classification",
+    "extraction"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://beamery.com",
+  "documentationUrl": "https://support.beamery.com/",
+  "status_page_url": "https://status.beamery.co",
+  "companyName": "Beamery",
+  "country": "United Kingdom",
+  "founding_year": 2013,
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB",
+    "API",
+    "BROWSER_EXTENSION"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "support_channels": [
+    "HELP_CENTER",
+    "EMAIL"
+  ],
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "chromeStoreUrl": "https://chromewebstore.google.com/detail/nmdenlkgkkgncmibclhckkhclilpfjap",
+  "edgeStoreUrl": "https://microsoftedge.microsoft.com/addons/detail/beamery-extension/jndjclannajcinejdglgpkeaifcbnina",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://frontier.beamery.com/swagger-ui/"
+    },
+    "sandbox": {
+      "access": "LOGIN_REQUIRED"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta"
+      ],
+      "protocol": "SAML"
+    }
+  }
+}

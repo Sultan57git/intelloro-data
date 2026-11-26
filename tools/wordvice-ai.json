@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "wordvice-ai",
+  "name": "Wordvice AI",
+  "url": "https://intelloro.com/tools/wordvice-ai",
+  "tagline": "Get a full suite of AI writing assistant tools for perfect and elevated writing.",
+  "category_id": "writing",
+  "taskCategories": [
+    "general-writing",
+    "text-processing",
+    "ai-detection",
+    "research-science"
+  ],
+  "capabilities": [
+    "writing",
+    "summarization",
+    "translation",
+    "search",
+    "file-upload",
+    "data-analysis"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://wordvice.ai",
+  "companyName": "Wordvice",
+  "country": "South Korea",
+  "founding_year": 2013,
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "BROWSER_EXTENSION"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "Korean",
+    "Japanese",
+    "Chinese",
+    "German",
+    "French",
+    "Spanish",
+    "Italian",
+    "Russian",
+    "Arabic",
+    "Portuguese"
+  ],
+  "input_types": [
+    "Text",
+    "PDF",
+    "URL"
+  ],
+  "output_types": [
+    "Text",
+    "Document"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "HELP_CENTER"
+  ],
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "worksOffline": false,
+  "requiresParentApp": false,
+  "chromeStoreUrl": "https://chromewebstore.google.com/detail/wordvice-ai-writing-assis/mncjlogojblmjaapdhpbihnkdbffdcgp",
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google"
+      ]
+    }
+  }
+}

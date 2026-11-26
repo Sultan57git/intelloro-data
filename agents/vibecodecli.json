@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "vibecodecli",
+  "name": "vibeCodeCLI",
+  "url": "https://intelloro.com/agents/vibecodecli",
+  "tagline": "The agentic data-engineering and coding CLI. Grounded in your real stack, raced by parallel agents, gated before anything irreversible.",
+  "category_id": "coding",
+  "taskCategories": [
+    "code-assistant",
+    "automation-agents",
+    "data-analytics"
+  ],
+  "capabilities": [
+    "code",
+    "data-analysis",
+    "automation",
+    "memory",
+    "search",
+    "browsing"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "AUTONOMOUS",
+  "website_url": "https://vibecodecli.com",
+  "documentationUrl": "https://vibecodecli.com/docs.html",
+  "changelogUrl": "https://vibecodecli.com/changelog.html",
+  "companyName": "ThinkingDBx Pvt. Ltd.",
+  "country": "India",
+  "founding_year": 2025,
+  "launch_date": "2026-01-01",
+  "pricing_type": "FREE",
+  "platforms": [
+    "CLI"
+  ],
+  "deployment_type": "SELF_HOSTED",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Code",
+    "Text",
+    "URL",
+    "API"
+  ],
+  "output_types": [
+    "Code",
+    "Text"
+  ],
+  "data_export_formats": [
+    "CSV",
+    "JSON",
+    "MD"
+  ],
+  "support_channels": [
+    "EMAIL",
+    "GITHUB",
+    "DOCUMENTATION"
+  ],
+  "mcp_compatible": true,
+  "functionCallingSupport": true,
+  "supportsBYOModel": true,
+  "noSignupRequired": true,
+  "worksOffline": true,
+  "requiresParentApp": false
+}

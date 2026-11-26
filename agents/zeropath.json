@@ -1,0 +1,123 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "zeropath",
+  "name": "ZeroPath",
+  "url": "https://intelloro.com/agents/zeropath",
+  "tagline": "Agentic AppSec for Everyone",
+  "category_id": "security",
+  "taskCategories": [
+    "code-assistant",
+    "legal-compliance",
+    "developer-platform",
+    "cybersecurity"
+  ],
+  "capabilities": [
+    "code",
+    "code-review",
+    "automation",
+    "data-analysis",
+    "extraction",
+    "threat-detection",
+    "anomaly-detection",
+    "observability",
+    "prompt-opt"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "ASSISTANT",
+  "website_url": "https://zeropath.com",
+  "documentationUrl": "https://zeropath.com/docs",
+  "changelogUrl": "https://zeropath.com/docs/changelog",
+  "status_page_url": "https://status.zeropath.com",
+  "githubUrl": "https://github.com/ZeroPathAI/zeropath-mcp-server",
+  "githubStars": 11,
+  "openSource": true,
+  "license": [
+    "MIT"
+  ],
+  "companyName": "ZeroPath Corp.",
+  "country": "United States",
+  "founding_year": 2024,
+  "launch_date": "2025-01-22",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "API",
+    "CLI",
+    "MICROSOFT_TEAMS"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Code",
+    "Text",
+    "API"
+  ],
+  "output_types": [
+    "Code",
+    "Text",
+    "JSON",
+    "Document"
+  ],
+  "data_export_formats": [
+    "JSON"
+  ],
+  "support_channels": [
+    "EMAIL",
+    "DISCORD",
+    "HELP_CENTER",
+    "KNOWLEDGE_BASE",
+    "DOCUMENTATION"
+  ],
+  "mcp_compatible": true,
+  "mcpServerType": "STREAMABLE_HTTP",
+  "supportsBYOModel": true,
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "worksOffline": true,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "vscodeMarketplaceUrl": "https://marketplace.visualstudio.com/items?itemName=ZeroPath.zeropath-security",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://zeropath.com/docs/api-reference/introduction"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "TypeScript"
+      ],
+      "name": "zeropath",
+      "url": "https://www.npmjs.com/package/zeropath"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta",
+        "Microsoft Entra ID",
+        "Google Workspace",
+        "OneLogin",
+        "JumpCloud",
+        "Ping Identity"
+      ],
+      "protocol": "SAML",
+      "scim": true
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "Microsoft"
+      ]
+    }
+  }
+}

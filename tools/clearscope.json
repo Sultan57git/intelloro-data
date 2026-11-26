@@ -1,0 +1,82 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "clearscope",
+  "name": "Clearscope",
+  "url": "https://intelloro.com/tools/clearscope",
+  "tagline": "Get Discovered on Google, ChatGPT, and What's Next",
+  "category_id": "marketing",
+  "taskCategories": [
+    "seo-content",
+    "general-writing",
+    "marketing-general"
+  ],
+  "capabilities": [
+    "writing",
+    "seo-opt",
+    "data-analysis",
+    "prompt-opt",
+    "summarization",
+    "observability"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://clearscope.io",
+  "documentationUrl": "https://www.clearscope.io/support",
+  "companyName": "Mushi Labs",
+  "country": "United States",
+  "founding_year": 2016,
+  "launch_date": "2016-01-01",
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "data_export_formats": [
+    "CSV"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL"
+  ],
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "NONE"
+    },
+    "sdk": {
+      "available": false
+    },
+    "webhook": {
+      "enabled": false
+    },
+    "sandbox": {
+      "access": "LOGIN_REQUIRED"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Google Workspace"
+      ],
+      "scim": false
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google"
+      ]
+    }
+  }
+}

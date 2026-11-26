@@ -1,0 +1,94 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "semgrep",
+  "name": "Semgrep",
+  "url": "https://intelloro.com/tools/semgrep",
+  "tagline": "AI-assisted SAST, SCA and Secrets Detection",
+  "category_id": "cybersecurity",
+  "taskCategories": [
+    "cybersecurity",
+    "code-assistant"
+  ],
+  "capabilities": [
+    "code",
+    "code-review",
+    "data-analysis",
+    "automation",
+    "agent",
+    "rag"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://semgrep.dev",
+  "documentationUrl": "https://docs.semgrep.dev",
+  "changelogUrl": "https://semgrep.dev/products/product-updates",
+  "status_page_url": "https://status.semgrep.dev",
+  "githubUrl": "https://github.com/semgrep/semgrep",
+  "githubStars": 17110,
+  "openSource": true,
+  "license": [
+    "LGPL-2.1"
+  ],
+  "companyName": "Semgrep, Inc.",
+  "country": "United States",
+  "founding_year": 2017,
+  "launch_date": "2020-01-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "CLI",
+    "API"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Code"
+  ],
+  "output_types": [
+    "Code",
+    "Text"
+  ],
+  "support_channels": [
+    "SLACK"
+  ],
+  "mcpServerType": "STDIO",
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://semgrep.dev/playground/new",
+  "noSignupRequired": true,
+  "requiresParentApp": false,
+  "vscodeMarketplaceUrl": "https://marketplace.visualstudio.com/items?itemName=semgrep.semgrep",
+  "jetbrainsMarketplaceUrl": "https://plugins.jetbrains.com/plugin/22622-semgrep",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://docs.semgrep.dev/api-reference/v1/Introduction"
+    },
+    "webhook": {
+      "enabled": true
+    },
+    "sandbox": {
+      "access": "PUBLIC"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta",
+        "Microsoft Entra ID",
+        "Google Workspace"
+      ],
+      "protocol": "OIDC"
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "GitHub"
+      ]
+    }
+  }
+}

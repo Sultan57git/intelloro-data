@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "automation-anywhere-agent",
+  "name": "Automation Anywhere",
+  "url": "https://intelloro.com/tools/automation-anywhere-agent",
+  "tagline": "The #1 provider of agentic automation — RPA & AI agents",
+  "category_id": "automation",
+  "taskCategories": [
+    "automation-agents",
+    "ai-governance",
+    "it-ops-agents",
+    "customer-support",
+    "productivity"
+  ],
+  "capabilities": [
+    "automation",
+    "agent",
+    "data-analysis"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://automationanywhere.com",
+  "documentationUrl": "https://docs.automationanywhere.com/",
+  "changelogUrl": "https://docs.automationanywhere.com/access?ft:clusterId=cloud-release-notes",
+  "status_page_url": "https://status.automationanywhere.digital/",
+  "companyName": "Automation Anywhere, Inc.",
+  "country": "United States",
+  "founding_year": 2003,
+  "launch_date": "2013-01-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "DESKTOP",
+    "API"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English",
+    "Portuguese",
+    "German",
+    "Japanese",
+    "Spanish",
+    "Korean",
+    "Chinese",
+    "French",
+    "Arabic"
+  ],
+  "input_types": [
+    "Document",
+    "Text",
+    "Image",
+    "CSV",
+    "PDF",
+    "Spreadsheet"
+  ],
+  "output_types": [
+    "Document",
+    "Text",
+    "CSV",
+    "PDF",
+    "Spreadsheet"
+  ],
+  "data_export_formats": [
+    "CSV",
+    "PDF",
+    "XLSX"
+  ],
+  "maxFileUploadSize": "200MB",
+  "responseTime": "FAST",
+  "support_channels": [
+    "PHONE",
+    "SUPPORT_PORTAL"
+  ],
+  "mcp_compatible": true,
+  "mcpServerType": "STREAMABLE_HTTP",
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "worksOffline": true,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "chromeStoreUrl": "https://chromewebstore.google.com/detail/automation-360/bboccnojhhoegfffpcllbeigipedjedf",
+  "edgeStoreUrl": "https://microsoftedge.microsoft.com/addons/detail/automation-360/fnmjcdajlonpigpcfnemeikipmolbfii",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://docs.automationanywhere.com/r/control-room-apis/cloud-control-room-apis"
+    },
+    "sdk": {
+      "available": false
+    },
+    "webhook": {
+      "enabled": true
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "JumpCloud",
+        "Okta",
+        "Microsoft Entra ID"
+      ],
+      "protocol": "SAML"
+    }
+  }
+}

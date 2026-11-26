@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "percepto",
+  "name": "Percepto",
+  "url": "https://intelloro.com/agents/percepto",
+  "tagline": "Physical AI for Mission-Critical Operations",
+  "category_id": "physical-agents",
+  "taskCategories": [
+    "physical-agents"
+  ],
+  "capabilities": [
+    "automation",
+    "vision",
+    "data-analysis",
+    "anomaly-detection"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "AUTONOMOUS",
+  "website_url": "https://percepto.co",
+  "companyName": "Percepto Ltd.",
+  "country": "Israel",
+  "founding_year": 2014,
+  "launch_date": "2026-10-27",
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Image",
+    "Video"
+  ],
+  "output_types": [
+    "Text",
+    "Image"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "EMAIL"
+  ],
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "ENTERPRISE"
+    }
+  },
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "Microsoft"
+      ]
+    }
+  }
+}

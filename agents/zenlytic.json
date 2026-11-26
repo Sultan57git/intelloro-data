@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "zenlytic",
+  "name": "Zenlytic",
+  "url": "https://intelloro.com/agents/zenlytic",
+  "tagline": "Don't just pull your data. Use it.",
+  "category_id": "agentic-analytics",
+  "taskCategories": [
+    "data-analytics",
+    "automation-agents"
+  ],
+  "capabilities": [
+    "data-analysis",
+    "automation",
+    "chat",
+    "search",
+    "browsing",
+    "memory",
+    "observability",
+    "anomaly-detection",
+    "extraction"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://zenlytic.com",
+  "documentationUrl": "https://docs.zenlytic.com/",
+  "changelogUrl": "https://news.zenlytic.com/",
+  "githubUrl": "https://github.com/Zenlytic",
+  "companyName": "Ex Quanta, Inc.",
+  "country": "United States",
+  "founding_year": 2021,
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Code",
+    "CSV",
+    "Document",
+    "URL",
+    "API"
+  ],
+  "output_types": [
+    "Text",
+    "Code",
+    "Document",
+    "Spreadsheet"
+  ],
+  "data_export_formats": [
+    "XLSX",
+    "DOCX",
+    "PPTX"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "EMAIL",
+    "SUPPORT_TICKET",
+    "HELP_CENTER",
+    "KNOWLEDGE_BASE",
+    "DOCUMENTATION"
+  ],
+  "mcp_compatible": true,
+  "mcpServerType": "STREAMABLE_HTTP",
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://app.arcade.software/share/tvbWUDY7xHI2seaPA82j",
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://docs.zenlytic.com/developers/api-reference/getting-started"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta",
+        "Microsoft Entra ID"
+      ],
+      "protocol": "SAML"
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google"
+      ]
+    }
+  }
+}

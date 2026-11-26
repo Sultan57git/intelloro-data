@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "quicksteps",
+  "name": "QuickSteps",
+  "url": "https://intelloro.com/tools/quicksteps",
+  "tagline": "Capture workflows, generate guides instantly.",
+  "category_id": "productivity",
+  "taskCategories": [
+    "productivity",
+    "general-writing"
+  ],
+  "capabilities": [
+    "writing",
+    "automation",
+    "video-gen"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://quicksteps.app/",
+  "documentationUrl": "https://quicksteps.app/en/about",
+  "companyName": "QuickSteps Inc.",
+  "founding_year": 2024,
+  "launch_date": "2024-01-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "BROWSER_EXTENSION"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "French"
+  ],
+  "input_types": [
+    "Text",
+    "Image",
+    "URL"
+  ],
+  "output_types": [
+    "Text",
+    "PDF",
+    "Video",
+    "Document"
+  ],
+  "data_export_formats": [
+    "PDF",
+    "HTML",
+    "MD",
+    "MP4",
+    "WEBM"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "EMAIL",
+    "COMMUNITY_FORUM",
+    "DOCUMENTATION"
+  ],
+  "hasTeamFeatures": true,
+  "maxTeamMembers": 10,
+  "noSignupRequired": false,
+  "requiresParentApp": true,
+  "parentPlatform": "Chrome",
+  "chromeStoreUrl": "https://chromewebstore.google.com/detail/quick-steps-automatic-sop/abjlphgcjdefhpikimjglobenjnmbbkf",
+  "developerAccess": {
+    "api": {
+      "access": "ENTERPRISE"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true
+    }
+  }
+}

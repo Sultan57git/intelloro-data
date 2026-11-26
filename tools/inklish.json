@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "inklish",
+  "name": "inklish",
+  "url": "https://intelloro.com/tools/inklish",
+  "tagline": "Practice English writing in realistic scenarios with AI feedback.",
+  "category_id": "education",
+  "taskCategories": [
+    "education-learning"
+  ],
+  "capabilities": [
+    "writing",
+    "chat"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://fahrezi.fyi/inklish",
+  "githubUrl": "https://github.com/fahreziadh/inklish",
+  "githubStars": 31,
+  "openSource": true,
+  "license": [
+    "MIT"
+  ],
+  "companyName": "Fahrezi Adha",
+  "country": "Indonesia",
+  "pricing_type": "OPEN_SOURCE",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "supportsBYOModel": true,
+  "hasDemo": true,
+  "demoUrl": "https://fahrezi.fyi/inklish",
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google"
+      ]
+    }
+  }
+}

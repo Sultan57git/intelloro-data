@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "openweb360",
+  "name": "OpenWeb360",
+  "url": "https://intelloro.com/agents/openweb360",
+  "tagline": "Your AI sales agent that never sleeps.",
+  "category_id": "sales",
+  "taskCategories": [
+    "sales-crm",
+    "email-communication"
+  ],
+  "capabilities": [
+    "automation",
+    "writing",
+    "data-analysis"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "AUTONOMOUS",
+  "website_url": "https://openweb360.eu",
+  "status_page_url": "https://www.openweb360.eu/status",
+  "companyName": "OpenWeb360 OÜ",
+  "country": "Estonia",
+  "founding_year": 2026,
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "Estonian",
+    "Russian"
+  ],
+  "input_types": [
+    "Text"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "EMAIL",
+    "SUPPORT_TICKET"
+  ],
+  "noSignupRequired": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google"
+      ]
+    }
+  }
+}

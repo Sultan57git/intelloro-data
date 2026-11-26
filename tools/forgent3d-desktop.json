@@ -1,0 +1,82 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "forgent3d-desktop",
+  "name": "forgent3d-desktop",
+  "url": "https://intelloro.com/tools/forgent3d-desktop",
+  "tagline": "Cloud AI CAD Agent and a Skill for Your AI IDE",
+  "category_id": "3d-generation",
+  "taskCategories": [
+    "3d-spatial"
+  ],
+  "capabilities": [
+    "3d-gen",
+    "code",
+    "image-gen",
+    "data-analysis"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://forgent3d.com",
+  "documentationUrl": "https://www.forgent3d.com/en/skills",
+  "changelogUrl": "https://app.forgent3d.com/changelog?lang=en",
+  "githubUrl": "https://github.com/forgent3d/forgent3d-desktop",
+  "githubStars": 257,
+  "openSource": true,
+  "license": [
+    "MIT"
+  ],
+  "companyName": "Forgent3D",
+  "country": "Global",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "CLI"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English",
+    "Chinese",
+    "German",
+    "Japanese",
+    "Spanish"
+  ],
+  "input_types": [
+    "Text",
+    "Image",
+    "Code",
+    "URL",
+    "3D"
+  ],
+  "output_types": [
+    "Code",
+    "3D"
+  ],
+  "data_export_formats": [
+    "STEP",
+    "STL",
+    "GLB"
+  ],
+  "maxFileUploadSize": "200MB",
+  "support_channels": [
+    "EMAIL"
+  ],
+  "hasDemo": true,
+  "demoUrl": "https://app.forgent3d.com/?lang=en",
+  "noSignupRequired": true,
+  "worksOffline": false,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC"
+    }
+  },
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "GitHub"
+      ]
+    }
+  }
+}

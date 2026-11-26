@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "mascotlab",
+  "name": "MascotLab",
+  "url": "https://intelloro.com/tools/mascotlab",
+  "tagline": "Your app's mascot, on-model in every pose.",
+  "category_id": "image-generation",
+  "taskCategories": [
+    "image-generation",
+    "video-generation",
+    "design-graphics"
+  ],
+  "capabilities": [
+    "image-gen",
+    "video-gen"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://mascotlab.io/",
+  "documentationUrl": "https://mascotlab.io/mascot-generator-for-claude-code",
+  "githubUrl": "https://github.com/joelmwaka/mascotlab-mcp",
+  "githubStars": 1,
+  "license": [
+    "MIT"
+  ],
+  "companyName": "MascotLab",
+  "country": "Germany",
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB",
+    "API",
+    "CLI"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text"
+  ],
+  "output_types": [
+    "Image",
+    "Video"
+  ],
+  "data_export_formats": [
+    "PNG",
+    "MP4"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "EMAIL"
+  ],
+  "mcpServerType": "STREAMABLE_HTTP",
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "docsUrl": "https://mascotlab.io/mascot-generator-for-claude-code"
+    }
+  },
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "GitHub"
+      ]
+    }
+  }
+}

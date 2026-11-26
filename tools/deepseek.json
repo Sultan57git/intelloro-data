@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "deepseek",
+  "name": "DeepSeek",
+  "url": "https://intelloro.com/tools/deepseek",
+  "tagline": "Into the Unknown",
+  "category_id": "chatbots",
+  "taskCategories": [
+    "ai-chatbot",
+    "code-assistant",
+    "general-writing"
+  ],
+  "capabilities": [
+    "chat",
+    "code",
+    "search"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://www.deepseek.com/en",
+  "documentationUrl": "https://api-docs.deepseek.com/",
+  "changelogUrl": "https://api-docs.deepseek.com/updates",
+  "status_page_url": "https://status.deepseek.com/",
+  "githubUrl": "https://github.com/deepseek-ai/DeepSeek-V3",
+  "githubStars": 104502,
+  "openSource": true,
+  "license": [
+    "MIT"
+  ],
+  "companyName": "DeepSeek",
+  "country": "China",
+  "founding_year": 2023,
+  "launch_date": "2025-01-10",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "MOBILE",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "Chinese"
+  ],
+  "input_types": [
+    "Text",
+    "API"
+  ],
+  "output_types": [
+    "Text",
+    "API"
+  ],
+  "support_channels": [
+    "EMAIL",
+    "DISCORD"
+  ],
+  "functionCallingSupport": true,
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "app_store_url": "https://apps.apple.com/cn/app/deepseek/id6737597349",
+  "play_store_url": "https://play.google.com/store/apps/details?id=com.deepseek.chat",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://api-docs.deepseek.com/api/create-chat-completion"
+    }
+  },
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Apple",
+        "Google"
+      ]
+    }
+  }
+}

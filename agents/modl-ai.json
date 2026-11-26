@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "modl-ai",
+  "name": "modl.ai",
+  "url": "https://intelloro.com/agents/modl-ai",
+  "tagline": "AI agents to find game bugs before your players do",
+  "category_id": "gaming-agents",
+  "taskCategories": [
+    "gaming",
+    "developer-platform",
+    "automation-agents"
+  ],
+  "capabilities": [
+    "automation",
+    "vision",
+    "data-analysis",
+    "extraction"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "AUTONOMOUS",
+  "website_url": "https://modl.ai",
+  "companyName": "modl.ai",
+  "country": "Denmark",
+  "founding_year": 2017,
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Image",
+    "Video"
+  ],
+  "output_types": [
+    "Text",
+    "Image",
+    "Video"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "EMAIL"
+  ],
+  "requiresParentApp": false,
+  "developerAccess": {
+    "sdk": {
+      "available": false
+    }
+  }
+}

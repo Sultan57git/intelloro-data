@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "saga-ai",
+  "name": "Saga AI",
+  "url": "https://intelloro.com/tools/saga-ai",
+  "tagline": "The AI Workspace for your team — notes, docs, and tasks",
+  "category_id": "productivity",
+  "taskCategories": [
+    "search-discovery",
+    "productivity",
+    "project-management",
+    "general-writing",
+    "text-processing"
+  ],
+  "capabilities": [
+    "chat",
+    "writing",
+    "summarization",
+    "translation",
+    "file-upload",
+    "data-analysis",
+    "rag"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://saga.so",
+  "documentationUrl": "https://saga.so/guides",
+  "changelogUrl": "https://saga.so/updates",
+  "status_page_url": "https://saga.betteruptime.com/",
+  "companyName": "Saga Labs Ltd.",
+  "country": "United Kingdom",
+  "founding_year": 2021,
+  "launch_date": "2021-02-24",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "DESKTOP"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English",
+    "French",
+    "Spanish",
+    "Portuguese",
+    "German"
+  ],
+  "input_types": [
+    "Text",
+    "Image",
+    "URL",
+    "Document"
+  ],
+  "output_types": [
+    "Text",
+    "Document"
+  ],
+  "data_export_formats": [
+    "JSON",
+    "MD"
+  ],
+  "maxFileUploadSize": "10 MB",
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL",
+    "COMMUNITY"
+  ],
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google"
+      ]
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "astribot",
+  "name": "Astribot",
+  "url": "https://intelloro.com/agents/astribot",
+  "tagline": "Create Freely, Shine Anywhere",
+  "category_id": "physical-agents",
+  "taskCategories": [
+    "physical-agents",
+    "multi-agent-systems"
+  ],
+  "capabilities": [
+    "robotics",
+    "automation"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://www.astribot.com",
+  "changelogUrl": "https://www.astribot.com/news",
+  "companyName": "Astribot Co., Ltd.",
+  "country": "China",
+  "founding_year": 2022,
+  "launch_date": "2022-01-01",
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "ON_PREMISE",
+  "languages_supported": [
+    "English",
+    "Chinese"
+  ],
+  "input_types": [
+    "Text"
+  ],
+  "output_types": [
+    "API"
+  ],
+  "support_channels": [
+    "EMAIL"
+  ],
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC"
+    }
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "brandwell",
+  "name": "Brandwell",
+  "url": "https://intelloro.com/agents/brandwell",
+  "tagline": "Hire AIMEE, Your Autonomous AI Growth Employee",
+  "category_id": "marketing",
+  "taskCategories": [
+    "marketing-general",
+    "sales-crm",
+    "seo-content",
+    "general-writing",
+    "social-media"
+  ],
+  "capabilities": [
+    "automation",
+    "search",
+    "writing",
+    "data-analysis",
+    "extraction",
+    "seo-opt"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "AUTONOMOUS",
+  "website_url": "https://brandwell.ai",
+  "companyName": "Workado LLC",
+  "country": "United States",
+  "founding_year": 2022,
+  "launch_date": "2024-06-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "DESKTOP"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "URL",
+    "Spreadsheet"
+  ],
+  "output_types": [
+    "Text",
+    "Document",
+    "Spreadsheet",
+    "URL",
+    "Code",
+    "API"
+  ],
+  "data_export_formats": [
+    "CSV",
+    "JSON",
+    "XLSX"
+  ],
+  "support_channels": [
+    "EMAIL"
+  ],
+  "mcp_compatible": true,
+  "supportsBYOModel": true,
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://brandwell.ai/interview-aimee/",
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "webhook": {
+      "enabled": false
+    }
+  }
+}

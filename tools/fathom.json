@@ -1,0 +1,125 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "fathom",
+  "name": "Fathom",
+  "url": "https://intelloro.com/tools/fathom",
+  "tagline": "AI notetaking that is out of this world",
+  "category_id": "meeting-assistants",
+  "taskCategories": [
+    "productivity",
+    "voice-speech",
+    "sales-crm",
+    "automation-agents"
+  ],
+  "capabilities": [
+    "chat",
+    "writing",
+    "summarization",
+    "translation",
+    "voice",
+    "vision",
+    "search",
+    "file-upload",
+    "data-analysis",
+    "automation",
+    "rag",
+    "extraction"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://fathom.ai",
+  "documentationUrl": "https://developers.fathom.ai/",
+  "changelogUrl": "https://www.fathom.ai/whats-new",
+  "status_page_url": "https://status.fathom.video/",
+  "companyName": "Fathom Video Inc.",
+  "country": "United States",
+  "founding_year": 2020,
+  "launch_date": "2020-01-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "DESKTOP",
+    "MOBILE",
+    "API"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English",
+    "Spanish",
+    "Dutch",
+    "French",
+    "Italian",
+    "German",
+    "Portuguese",
+    "Japanese",
+    "Korean",
+    "Arabic",
+    "Russian"
+  ],
+  "input_types": [
+    "Audio",
+    "Video",
+    "Text",
+    "URL"
+  ],
+  "output_types": [
+    "Text",
+    "Audio",
+    "Video",
+    "URL",
+    "Document",
+    "JSON"
+  ],
+  "data_export_formats": [
+    "PDF"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL",
+    "HELP_CENTER"
+  ],
+  "mcpServerType": "STREAMABLE_HTTP",
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "worksOffline": false,
+  "requiresParentApp": false,
+  "chromeStoreUrl": "https://chromewebstore.google.com/detail/nhocmlminaplaendbabmoemehbpgdemn",
+  "app_store_url": "https://apps.apple.com/us/app/fathom-ai-notetaker/id6751613402",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://developers.fathom.ai/api-overview"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "TypeScript",
+        "Python"
+      ],
+      "name": "fathom-typescript",
+      "url": "https://github.com/fathom/fathom-typescript"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta",
+        "Microsoft Entra ID"
+      ],
+      "protocol": "SAML",
+      "scim": true
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "Microsoft"
+      ]
+    }
+  }
+}

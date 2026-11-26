@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "expert-ai",
+  "name": "expert.ai",
+  "url": "https://intelloro.com/tools/expert-ai",
+  "tagline": "Understand more. Decide better.",
+  "category_id": "data-analytics",
+  "taskCategories": [
+    "data-analytics",
+    "legal-compliance",
+    "search-discovery",
+    "automation-agents",
+    "finance-accounting"
+  ],
+  "capabilities": [
+    "data-analysis",
+    "writing",
+    "summarization",
+    "extraction",
+    "automation",
+    "agent"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://expert.ai",
+  "documentationUrl": "https://docs.expert.ai/",
+  "changelogUrl": "https://docs.expert.ai/studio-core/",
+  "companyName": "Expert.ai S.p.A.",
+  "country": "Italy",
+  "founding_year": 1989,
+  "launch_date": "1989-01-01",
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English",
+    "Spanish",
+    "Italian"
+  ],
+  "input_types": [
+    "Text",
+    "URL",
+    "Document"
+  ],
+  "output_types": [
+    "Text",
+    "Document"
+  ],
+  "data_export_formats": [
+    "JSON"
+  ],
+  "maxFileUploadSize": "200 MB for .zip files, 1 MB for .txt files, 100 MB for other file types.",
+  "support_channels": [
+    "PHONE"
+  ],
+  "mcp_compatible": false,
+  "noSignupRequired": false,
+  "worksOffline": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "ENTERPRISE",
+      "type": "REST",
+      "docsUrl": "https://docs.expert.ai/ei-flow/latest/workflows-api/"
+    },
+    "sdk": {
+      "available": false
+    },
+    "webhook": {
+      "enabled": false
+    },
+    "sandbox": {
+      "access": "NONE"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": false,
+      "scim": false
+    },
+    "oauth": {
+      "enabled": false
+    }
+  }
+}

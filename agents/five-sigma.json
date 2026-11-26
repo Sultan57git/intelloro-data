@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "five-sigma",
+  "name": "Five Sigma",
+  "url": "https://intelloro.com/agents/five-sigma",
+  "tagline": "AI-native claims management — Clive multi-agent claims expert",
+  "category_id": "insurance-agents",
+  "taskCategories": [
+    "automation-agents",
+    "finance-accounting",
+    "data-analytics"
+  ],
+  "capabilities": [
+    "automation",
+    "data-analysis",
+    "extraction",
+    "forecasting"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://fivesigmalabs.com",
+  "status_page_url": "https://status.fivesigmalabs.com/",
+  "companyName": "Five Sigma",
+  "country": "Israel",
+  "founding_year": 2017,
+  "launch_date": "2024-01-01",
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "API"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "EMAIL"
+  ],
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "worksOffline": false,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta",
+        "Google Workspace",
+        "Microsoft Entra ID"
+      ],
+      "protocol": "SAML"
+    }
+  }
+}

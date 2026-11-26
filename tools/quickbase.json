@@ -1,0 +1,94 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "quickbase",
+  "name": "Quickbase",
+  "url": "https://intelloro.com/tools/quickbase",
+  "tagline": "Build custom software connected, secured, and running for your team this week.",
+  "category_id": "no-code",
+  "taskCategories": [
+    "project-management",
+    "automation-agents",
+    "nocode-builder",
+    "legal-compliance"
+  ],
+  "capabilities": [
+    "automation",
+    "data-analysis"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://www.quickbase.com",
+  "documentationUrl": "https://help.quickbase.com/",
+  "status_page_url": "https://service.quickbase.com/",
+  "companyName": "Quickbase, Inc.",
+  "country": "United States",
+  "founding_year": 1999,
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB",
+    "MOBILE",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Image",
+    "Video",
+    "URL",
+    "CSV",
+    "JSON",
+    "Spreadsheet",
+    "Document"
+  ],
+  "output_types": [
+    "Text",
+    "Document",
+    "Spreadsheet"
+  ],
+  "data_export_formats": [
+    "PDF",
+    "XLSX"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "EMAIL",
+    "CHAT",
+    "PHONE",
+    "SUPPORT_TICKET",
+    "COMMUNITY_FORUM",
+    "HELP_CENTER",
+    "DOCUMENTATION",
+    "ACCOUNT_MANAGER"
+  ],
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "worksOffline": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "app_store_url": "https://itunes.apple.com/us/app/quick-base/id1412251804?ls=1&mt=8",
+  "play_store_url": "https://play.google.com/store/apps/details?id=com.qbmobile",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://developer.quickbase.com/"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta",
+        "OneLogin"
+      ],
+      "protocol": "SAML",
+      "scim": true
+    }
+  }
+}

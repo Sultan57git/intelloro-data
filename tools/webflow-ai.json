@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "webflow-ai",
+  "name": "Webflow AI",
+  "url": "https://intelloro.com/tools/webflow-ai",
+  "tagline": "The agentic web platform for modern businesses",
+  "category_id": "no-code",
+  "taskCategories": [
+    "nocode-builder",
+    "design-graphics",
+    "general-writing",
+    "seo-content",
+    "automation-agents"
+  ],
+  "capabilities": [
+    "writing",
+    "code",
+    "seo-opt",
+    "data-analysis",
+    "automation",
+    "rag"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://webflow.com",
+  "documentationUrl": "https://developers.webflow.com",
+  "changelogUrl": "https://webflow.com/blog/webflow-conf-2026-announcements",
+  "status_page_url": "https://status.webflow.com/",
+  "companyName": "Webflow",
+  "country": "United States",
+  "founding_year": 2013,
+  "launch_date": "2013-08-05",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "French",
+    "German"
+  ],
+  "input_types": [
+    "Text",
+    "Code",
+    "URL"
+  ],
+  "output_types": [
+    "Text",
+    "Code",
+    "Image",
+    "URL",
+    "Document",
+    "API"
+  ],
+  "data_export_formats": [
+    "CSV",
+    "HTML"
+  ],
+  "maxFileUploadSize": "10 MB",
+  "support_channels": [
+    "EMAIL",
+    "SUPPORT_PORTAL",
+    "HELP_CENTER",
+    "KNOWLEDGE_BASE",
+    "COMMUNITY_FORUM",
+    "PHONE"
+  ],
+  "mcpServerType": "STREAMABLE_HTTP",
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://developers.webflow.com/data/reference/rest-introduction"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "JavaScript"
+      ],
+      "name": "webflow-api",
+      "url": "https://www.npmjs.com/package/webflow-api"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta"
+      ],
+      "protocol": "SAML",
+      "scim": true
+    }
+  }
+}

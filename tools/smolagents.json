@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "smolagents",
+  "name": "smolagents",
+  "url": "https://intelloro.com/tools/smolagents",
+  "tagline": "A minimal library to build powerful AI agents (by Hugging Face)",
+  "category_id": "agent-builders",
+  "taskCategories": [
+    "developer-platform",
+    "multi-agent-systems"
+  ],
+  "capabilities": [
+    "agent",
+    "code"
+  ],
+  "productType": "FRAMEWORK",
+  "website_url": "https://huggingface.co/docs/smolagents",
+  "documentationUrl": "https://huggingface.co/docs/smolagents",
+  "changelogUrl": "https://github.com/huggingface/smolagents/releases",
+  "status_page_url": "https://status.huggingface.co/",
+  "githubUrl": "https://github.com/huggingface/smolagents",
+  "githubStars": 29760,
+  "openSource": true,
+  "license": [
+    "Apache-2.0"
+  ],
+  "companyName": "Hugging Face",
+  "country": "United States",
+  "founding_year": 2016,
+  "launch_date": "2024-12-31",
+  "pricing_type": "OPEN_SOURCE",
+  "platforms": [
+    "CLI"
+  ],
+  "deployment_type": "SELF_HOSTED",
+  "languages_supported": [
+    "English",
+    "Hindi",
+    "Korean",
+    "Chinese"
+  ],
+  "input_types": [
+    "Code",
+    "Text"
+  ],
+  "output_types": [
+    "Code",
+    "Text"
+  ],
+  "support_channels": [
+    "EMAIL",
+    "SUPPORT_TICKET",
+    "COMMUNITY_FORUM",
+    "DOCUMENTATION"
+  ],
+  "mcp_compatible": true,
+  "functionCallingSupport": true,
+  "supportsBYOModel": true,
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "worksOffline": true,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "sdk": {
+      "available": false
+    }
+  }
+}

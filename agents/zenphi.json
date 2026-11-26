@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "zenphi",
+  "name": "Zenphi",
+  "url": "https://intelloro.com/agents/zenphi",
+  "tagline": "AI Workflows For Google Workspace",
+  "category_id": "workflow",
+  "taskCategories": [
+    "automation-agents",
+    "productivity",
+    "hr-recruiting",
+    "finance-accounting",
+    "legal-compliance"
+  ],
+  "capabilities": [
+    "automation",
+    "data-analysis",
+    "extraction",
+    "classification",
+    "chat"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "WORKFLOW",
+  "website_url": "https://zenphi.com/",
+  "documentationUrl": "https://docs.zenphi.com/docs/introduction-to-zenphi",
+  "status_page_url": "https://zenphi.statuspage.io/",
+  "companyName": "Zenphi",
+  "country": "Australia",
+  "founding_year": 2020,
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "API",
+    "SLACK",
+    "MICROSOFT_TEAMS"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "PDF",
+    "Document",
+    "API",
+    "URL"
+  ],
+  "output_types": [
+    "Text",
+    "PDF",
+    "Document",
+    "Spreadsheet",
+    "JSON"
+  ],
+  "data_export_formats": [
+    "CSV",
+    "JSON"
+  ],
+  "support_channels": [
+    "EMAIL"
+  ],
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "webhook": {
+      "enabled": true
+    }
+  },
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "Microsoft"
+      ]
+    }
+  }
+}

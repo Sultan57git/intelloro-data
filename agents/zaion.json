@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "zaion",
+  "name": "Zaion",
+  "url": "https://intelloro.com/agents/zaion",
+  "tagline": "Agentic AI for Customer Experience",
+  "category_id": "customer-support",
+  "taskCategories": [
+    "customer-support",
+    "ai-chatbot",
+    "automation-agents",
+    "multi-agent-systems"
+  ],
+  "capabilities": [
+    "automation",
+    "chat",
+    "data-analysis",
+    "extraction",
+    "summarization"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://zaion.ai",
+  "companyName": "Zaion",
+  "country": "France",
+  "founding_year": 2017,
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "Spanish",
+    "French"
+  ],
+  "input_types": [
+    "Text",
+    "Audio"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "support_channels": [
+    "EMAIL"
+  ],
+  "hasDemo": true,
+  "demoUrl": "https://zaion.ai/a-propos/contact/",
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "ENTERPRISE",
+      "type": "REST",
+      "docsUrl": "https://developers.zaion.ai/ai-agents/context-api/overview"
+    },
+    "sandbox": {
+      "access": "LOGIN_REQUIRED"
+    }
+  }
+}

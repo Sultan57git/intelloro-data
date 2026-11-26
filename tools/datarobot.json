@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "datarobot",
+  "name": "DataRobot",
+  "url": "https://intelloro.com/tools/datarobot",
+  "tagline": "Unified Agent Workforce Platform for Enterprise",
+  "category_id": "data-analytics",
+  "taskCategories": [
+    "orchestration-agents",
+    "multi-agent-systems",
+    "data-analytics",
+    "mlops-training",
+    "finance-accounting",
+    "ai-observability",
+    "ai-governance"
+  ],
+  "capabilities": [
+    "agent",
+    "data-analysis",
+    "automation",
+    "model-eval",
+    "observability",
+    "fine-tuning",
+    "forecasting",
+    "rag",
+    "code",
+    "embedding",
+    "classification",
+    "extraction",
+    "synthetic-data-gen",
+    "recommendation",
+    "moderation",
+    "prompt-opt"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://datarobot.com",
+  "documentationUrl": "https://docs.datarobot.com/",
+  "changelogUrl": "https://docs.datarobot.com/en/docs/release/cloud-history/index.html",
+  "status_page_url": "https://status.datarobot.com/",
+  "license": [
+    "NOASSERTION"
+  ],
+  "companyName": "DataRobot, Inc.",
+  "country": "United States",
+  "founding_year": 2012,
+  "launch_date": "2014-01-01",
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English",
+    "Japanese"
+  ],
+  "input_types": [
+    "Text",
+    "Image",
+    "Code",
+    "URL",
+    "CSV",
+    "JSON",
+    "Spreadsheet",
+    "Document",
+    "API"
+  ],
+  "output_types": [
+    "Text",
+    "Code",
+    "CSV",
+    "JSON",
+    "Spreadsheet",
+    "Document",
+    "API"
+  ],
+  "data_export_formats": [
+    "CSV",
+    "JSON"
+  ],
+  "maxFileUploadSize": "100GB",
+  "runtimeType": [
+    "cuda",
+    "cpu",
+    "metal"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "SUPPORT_PORTAL"
+  ],
+  "mcp_compatible": true,
+  "mcpServerType": "STREAMABLE_HTTP",
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "worksOffline": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://docs.datarobot.com/en/docs/api/index.html"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "Python"
+      ],
+      "url": "https://docs.datarobot.com/en/docs/api/dev-learning/python/py-help.html"
+    },
+    "webhook": {
+      "enabled": true
+    },
+    "sandbox": {
+      "access": "LOGIN_REQUIRED"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta",
+        "Ping Identity",
+        "Microsoft Entra ID"
+      ],
+      "protocol": "SAML",
+      "scim": true
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "GitHub"
+      ]
+    }
+  }
+}

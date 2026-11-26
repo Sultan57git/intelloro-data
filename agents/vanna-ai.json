@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "vanna-ai",
+  "name": "Vanna AI",
+  "url": "https://intelloro.com/agents/vanna-ai",
+  "tagline": "The SQL Agent",
+  "category_id": "agentic-analytics",
+  "taskCategories": [
+    "data-analytics"
+  ],
+  "capabilities": [
+    "data-analysis",
+    "automation",
+    "memory",
+    "rag",
+    "code"
+  ],
+  "productType": "FRAMEWORK",
+  "website_url": "https://vanna.ai",
+  "documentationUrl": "https://vanna.ai/docs",
+  "githubUrl": "https://github.com/vanna-ai/vanna",
+  "githubStars": 23805,
+  "openSource": true,
+  "license": [
+    "MIT"
+  ],
+  "companyName": "Vanna AI, Inc.",
+  "country": "United States",
+  "founding_year": 2023,
+  "pricing_type": "OPEN_SOURCE",
+  "platforms": [
+    "WEB",
+    "API",
+    "CLI"
+  ],
+  "deployment_type": "SELF_HOSTED",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "API"
+  ],
+  "output_types": [
+    "Code",
+    "Text"
+  ],
+  "support_channels": [
+    "EMAIL"
+  ],
+  "functionCallingSupport": true,
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://colab.research.google.com/github/vanna-ai/vanna/blob/main/notebooks/quickstart.ipynb",
+  "noSignupRequired": true,
+  "worksOffline": true,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "Python"
+      ],
+      "name": "vanna",
+      "url": "https://pypi.org/project/vanna/"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "protocol": "SAML"
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google"
+      ]
+    }
+  }
+}

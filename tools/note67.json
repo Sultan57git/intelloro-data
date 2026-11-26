@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "note67",
+  "name": "note67",
+  "url": "https://intelloro.com/tools/note67",
+  "tagline": "Capture audio, transcribe locally, and generate AI-powered summaries—all on your device.",
+  "category_id": "meeting-assistants",
+  "taskCategories": [
+    "productivity",
+    "text-processing",
+    "voice-speech"
+  ],
+  "capabilities": [
+    "writing",
+    "summarization",
+    "speech-to-text"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://note67.com",
+  "documentationUrl": "https://note67.com/ollama-setup",
+  "githubUrl": "https://github.com/ZapYap-com/note67",
+  "githubStars": 229,
+  "openSource": true,
+  "license": [
+    "AGPL-3.0"
+  ],
+  "companyName": "ZapYap-com",
+  "country": "Global",
+  "launch_date": "2025-12-28",
+  "pricing_type": "OPEN_SOURCE",
+  "platforms": [
+    "DESKTOP"
+  ],
+  "deployment_type": "SELF_HOSTED",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Audio"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "data_export_formats": [
+    "MD",
+    "PDF"
+  ],
+  "supportsBYOModel": true,
+  "noSignupRequired": true,
+  "worksOffline": true,
+  "requiresParentApp": false
+}

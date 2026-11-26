@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "smartshit",
+  "name": "smartshit",
+  "url": "https://intelloro.com/tools/smartshit",
+  "tagline": "AI spreadsheet and Excel alternative. No formulas required.",
+  "category_id": "productivity",
+  "taskCategories": [
+    "finance-accounting",
+    "data-analytics"
+  ],
+  "capabilities": [
+    "writing",
+    "summarization",
+    "translation",
+    "forecasting",
+    "classification",
+    "extraction",
+    "data-analysis"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://www.smartsht.com",
+  "documentationUrl": "https://github.com/Ocean82/smartshit/blob/main/docs/ENV.md",
+  "changelogUrl": "https://github.com/Ocean82/smartshit/blob/main/docs/project_outline/roadmap-v1.md",
+  "githubUrl": "https://github.com/Ocean82/smartshit",
+  "githubStars": 3,
+  "openSource": true,
+  "license": [
+    "MIT"
+  ],
+  "companyName": "smartsht",
+  "country": "United States",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "CSV",
+    "Spreadsheet"
+  ],
+  "output_types": [
+    "Text",
+    "CSV",
+    "Spreadsheet",
+    "PDF"
+  ],
+  "data_export_formats": [
+    "XLSX",
+    "CSV",
+    "PDF"
+  ],
+  "maxFileUploadSize": "25mb",
+  "responseTime": "INSTANT",
+  "support_channels": [
+    "EMAIL"
+  ],
+  "supportsBYOModel": true,
+  "hasDemo": true,
+  "demoUrl": "https://smartsht.com/app",
+  "noSignupRequired": true,
+  "worksOffline": true,
+  "requiresParentApp": false
+}

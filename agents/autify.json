@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "autify",
+  "name": "Autify",
+  "url": "https://intelloro.com/agents/autify",
+  "tagline": "Accelerate and simplify the entire Software Testing Lifecycle through AI",
+  "category_id": "coding",
+  "taskCategories": [
+    "developer-platform"
+  ],
+  "capabilities": [
+    "automation",
+    "code",
+    "writing",
+    "vision",
+    "browsing",
+    "data-analysis"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "AUTONOMOUS",
+  "website_url": "https://autify.com",
+  "documentationUrl": "https://helpcenter.autify.com/v1/en",
+  "status_page_url": "https://status.autify.com/",
+  "githubUrl": "https://github.com/autifyhq",
+  "companyName": "Autify Inc.",
+  "country": "United States",
+  "founding_year": 2016,
+  "launch_date": "2019-01-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "MOBILE",
+    "DESKTOP"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English",
+    "Japanese"
+  ],
+  "input_types": [
+    "Text",
+    "URL"
+  ],
+  "output_types": [
+    "Text",
+    "Code"
+  ],
+  "data_export_formats": [
+    "PDF"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "SLACK"
+  ],
+  "mcpServerType": "STDIO",
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://help.aximo.autify.com/api-reference"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  },
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google"
+      ]
+    }
+  }
+}

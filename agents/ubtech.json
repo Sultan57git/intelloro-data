@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "ubtech",
+  "name": "UBTECH",
+  "url": "https://intelloro.com/agents/ubtech",
+  "tagline": "Humanoid Robot | AI Education Robot | Commercial Robot Solutions",
+  "category_id": "physical-agents",
+  "taskCategories": [
+    "physical-agents",
+    "education-learning",
+    "healthcare",
+    "automation-agents"
+  ],
+  "capabilities": [
+    "robotics",
+    "automation"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://www.ubtrobot.com",
+  "documentationUrl": "https://www.ubtrobot.com/en/support/downloads",
+  "changelogUrl": "https://www.ubtrobot.com/en/about/news",
+  "companyName": "UBTECH ROBOTICS CORP LTD",
+  "country": "China",
+  "founding_year": 2012,
+  "launch_date": "2012-01-01",
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB",
+    "MOBILE"
+  ],
+  "languages_supported": [
+    "English",
+    "Chinese"
+  ],
+  "input_types": [
+    "Text"
+  ],
+  "support_channels": [
+    "PHONE",
+    "EMAIL"
+  ],
+  "requiresParentApp": false
+}

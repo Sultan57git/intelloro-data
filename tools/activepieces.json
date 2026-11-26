@@ -1,0 +1,121 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "activepieces",
+  "name": "Activepieces",
+  "url": "https://intelloro.com/tools/activepieces",
+  "tagline": "AI-first automation for every team — open source",
+  "category_id": "automation",
+  "taskCategories": [
+    "automation-agents",
+    "chatbot-builder",
+    "data-analytics",
+    "marketing-general",
+    "sales-crm"
+  ],
+  "capabilities": [
+    "automation",
+    "agent",
+    "chat",
+    "data-analysis"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://www.activepieces.com",
+  "documentationUrl": "https://www.activepieces.com/docs",
+  "changelogUrl": "https://github.com/activepieces/activepieces/releases",
+  "status_page_url": "https://status.activepieces.com",
+  "githubUrl": "https://github.com/activepieces/activepieces",
+  "githubStars": 25064,
+  "openSource": true,
+  "license": [
+    "MIT"
+  ],
+  "companyName": "Activepieces",
+  "country": "United States",
+  "founding_year": 2022,
+  "launch_date": "2023-02-09",
+  "pricing_type": "OPEN_SOURCE",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "Arabic",
+    "German",
+    "English",
+    "Spanish",
+    "French",
+    "Japanese",
+    "Dutch",
+    "Portuguese",
+    "Russian",
+    "Chinese"
+  ],
+  "input_types": [
+    "Text",
+    "Image",
+    "URL",
+    "CSV",
+    "JSON",
+    "Spreadsheet",
+    "Document",
+    "API"
+  ],
+  "output_types": [
+    "Text",
+    "Image",
+    "URL",
+    "CSV",
+    "JSON",
+    "Spreadsheet",
+    "Document",
+    "API"
+  ],
+  "maxFileUploadSize": "25MB",
+  "responseTime": "INSTANT",
+  "support_channels": [
+    "DISCORD",
+    "COMMUNITY_FORUM",
+    "EMAIL"
+  ],
+  "mcp_compatible": true,
+  "mcpServerType": "STREAMABLE_HTTP",
+  "supportsBYOModel": true,
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "worksOffline": true,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://www.activepieces.com/docs/endpoints/overview"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "JavaScript"
+      ],
+      "name": "Activepieces Embed SDK",
+      "url": "https://www.activepieces.com/docs/embedding/embed-builder"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Google Workspace",
+        "Okta",
+        "Microsoft Entra ID",
+        "JumpCloud"
+      ],
+      "protocol": "SAML",
+      "scim": true
+    }
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "potpie",
+  "name": "Potpie",
+  "url": "https://intelloro.com/agents/potpie",
+  "tagline": "AI-native SDLC automation for large scale engineering.",
+  "category_id": "coding",
+  "taskCategories": [
+    "code-assistant",
+    "automation-agents",
+    "multi-agent-systems"
+  ],
+  "capabilities": [
+    "code",
+    "code-review",
+    "data-analysis",
+    "automation",
+    "agent",
+    "memory",
+    "search",
+    "observability"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://potpie.ai",
+  "documentationUrl": "https://docs.potpie.ai/",
+  "changelogUrl": "https://trust.potpie.ai/updates",
+  "githubUrl": "https://github.com/potpie-ai",
+  "openSource": true,
+  "companyName": "Momenta Softwares Inc.",
+  "country": "United States",
+  "founding_year": 2024,
+  "pricing_type": "OPEN_SOURCE",
+  "platforms": [
+    "WEB",
+    "API",
+    "CLI",
+    "SLACK"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Code",
+    "Text",
+    "Document",
+    "API"
+  ],
+  "output_types": [
+    "Code",
+    "Text"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "EMAIL",
+    "DISCORD",
+    "DOCUMENTATION"
+  ],
+  "supportsBYOModel": true,
+  "hasTeamFeatures": true,
+  "noSignupRequired": true,
+  "worksOffline": true,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "vscodeMarketplaceUrl": "https://marketplace.visualstudio.com/items?itemName=PotpieAI.potpie-vscode-extension",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://docs.potpie.ai/agents/api-access"
+    }
+  },
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "Microsoft"
+      ]
+    }
+  }
+}

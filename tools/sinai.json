@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "sinai",
+  "name": "Sinai",
+  "url": "https://intelloro.com/tools/sinai",
+  "tagline": "Enterprise Carbon & Energy Management Platform",
+  "category_id": "climate-esg",
+  "taskCategories": [
+    "data-analytics"
+  ],
+  "capabilities": [
+    "data-analysis",
+    "automation",
+    "forecasting",
+    "extraction"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://sinai.com/",
+  "documentationUrl": "https://docs.sinai.com/",
+  "changelogUrl": "https://www.sinai.com/post/sinai-2026-mid-year-updates",
+  "companyName": "SINAI Technologies",
+  "country": "United States",
+  "founding_year": 2017,
+  "launch_date": "2017-01-01",
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "Portuguese",
+    "Spanish"
+  ],
+  "input_types": [
+    "Text",
+    "API",
+    "Document",
+    "Spreadsheet"
+  ],
+  "output_types": [
+    "Text",
+    "Document",
+    "Spreadsheet"
+  ],
+  "data_export_formats": [
+    "JSON"
+  ],
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://docs.sinai.com/reference/accessing-the-api.md"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta",
+        "Microsoft Entra ID",
+        "Google Workspace",
+        "OneLogin",
+        "Ping Identity"
+      ],
+      "protocol": "SAML"
+    }
+  }
+}

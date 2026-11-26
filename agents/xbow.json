@@ -1,0 +1,82 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "xbow",
+  "name": "XBOW",
+  "url": "https://intelloro.com/agents/xbow",
+  "tagline": "AI-Driven Pentesting with Real Exploit Validation",
+  "category_id": "security",
+  "taskCategories": [
+    "cybersecurity",
+    "developer-platform"
+  ],
+  "capabilities": [
+    "automation",
+    "data-analysis",
+    "extraction"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "AUTONOMOUS",
+  "website_url": "https://xbow.com",
+  "documentationUrl": "https://docs.xbow.com/",
+  "changelogUrl": "https://trust.xbow.com/updates",
+  "status_page_url": "https://status.xbow.com/",
+  "githubUrl": "https://github.com/xbow-engineering/validation-benchmarks",
+  "githubStars": 750,
+  "license": [
+    "Apache-2.0"
+  ],
+  "companyName": "XBOW USA Inc.",
+  "country": "United States",
+  "founding_year": 2024,
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "URL",
+    "API",
+    "Code",
+    "Document"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "data_export_formats": [
+    "PDF"
+  ],
+  "responseTime": "SLOW",
+  "support_channels": [
+    "DOCUMENTATION",
+    "EMAIL",
+    "SUPPORT_TICKET",
+    "HELP_CENTER",
+    "KNOWLEDGE_BASE"
+  ],
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://docs.xbow.com/api/#description/version-lifecycle"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "protocol": "SAML",
+      "scim": true
+    }
+  }
+}

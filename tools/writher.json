@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "writher",
+  "name": "writher",
+  "url": "https://intelloro.com/tools/writher",
+  "tagline": "Free offline voice dictation for Windows.",
+  "category_id": "voice-speech",
+  "taskCategories": [
+    "voice-speech",
+    "voice-agents",
+    "productivity"
+  ],
+  "capabilities": [
+    "speech-to-text",
+    "voice"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://getwrither.com/",
+  "documentationUrl": "https://github.com/benmaster82/writher#configuration",
+  "changelogUrl": "https://github.com/benmaster82/writher/releases/latest",
+  "githubUrl": "https://github.com/benmaster82/writher",
+  "githubStars": 94,
+  "openSource": true,
+  "license": [
+    "MIT"
+  ],
+  "companyName": "writher",
+  "country": "Global",
+  "launch_date": "2026-04-25",
+  "pricing_type": "OPEN_SOURCE",
+  "platforms": [
+    "DESKTOP"
+  ],
+  "deployment_type": "SELF_HOSTED",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Audio"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "runtimeType": [
+    "cpu",
+    "cuda"
+  ],
+  "support_channels": [
+    "GITHUB"
+  ],
+  "supportsBYOModel": true,
+  "hasDemo": true,
+  "demoUrl": "https://getwrither.com/#video",
+  "noSignupRequired": true,
+  "worksOffline": true,
+  "requiresParentApp": false
+}

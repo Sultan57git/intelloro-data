@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "frank-bot",
+  "name": "frank-bot",
+  "url": "https://intelloro.com/tools/frank-bot",
+  "tagline": "Your team has questions. Frank has the answers.",
+  "category_id": "chatbot-builder",
+  "taskCategories": [
+    "ai-chatbot",
+    "legal-compliance",
+    "search-discovery"
+  ],
+  "capabilities": [
+    "chat",
+    "writing",
+    "summarization",
+    "rag",
+    "file-upload"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://frankbot.lvlup.au/",
+  "githubUrl": "https://github.com/LevelUpBM/frank-bot",
+  "githubStars": 19,
+  "companyName": "LevelUp",
+  "country": "Australia",
+  "founding_year": 2018,
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Document"
+  ],
+  "output_types": [
+    "Text",
+    "Document"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL"
+  ],
+  "supportsBYOModel": true,
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://frankbot.lvlup.au/",
+  "noSignupRequired": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "ENTERPRISE"
+    }
+  }
+}

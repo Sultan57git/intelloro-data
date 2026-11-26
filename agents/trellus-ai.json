@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "trellus-ai",
+  "name": "Trellus AI",
+  "url": "https://intelloro.com/agents/trellus-ai",
+  "tagline": "Power & Parallel Dial directly inside your sales platform.",
+  "category_id": "sales",
+  "taskCategories": [
+    "sales-crm"
+  ],
+  "capabilities": [
+    "automation",
+    "voice",
+    "data-analysis",
+    "search"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "COPILOT",
+  "website_url": "https://www.trellus.ai/",
+  "documentationUrl": "https://www.trellus.ai/learning-center",
+  "companyName": "Outpost Labs Inc.",
+  "country": "United States",
+  "founding_year": 2022,
+  "launch_date": "2022-01-01",
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB",
+    "BROWSER_EXTENSION"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Audio",
+    "Spreadsheet"
+  ],
+  "output_types": [
+    "Text",
+    "Audio"
+  ],
+  "data_export_formats": [
+    "CSV"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL"
+  ],
+  "mcpServerType": "STREAMABLE_HTTP",
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://www.trellus.ai/interactive-demo",
+  "noSignupRequired": false,
+  "requiresParentApp": true,
+  "parentPlatform": "Chrome",
+  "chromeStoreUrl": "https://chromewebstore.google.com/detail/trellus/enhpjjojmnlnaokmppkkifgaonfojigl",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://www.trellus.ai/developers/api"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  },
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "Microsoft"
+      ]
+    }
+  }
+}

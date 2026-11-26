@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "thoughtly",
+  "name": "Thoughtly",
+  "url": "https://intelloro.com/agents/thoughtly",
+  "tagline": "Everyone deserves a follow up.",
+  "category_id": "voice-agents",
+  "taskCategories": [
+    "voice-agents",
+    "automation-agents",
+    "customer-support",
+    "sales-crm"
+  ],
+  "capabilities": [
+    "voice",
+    "automation",
+    "rag",
+    "memory",
+    "scheduling",
+    "data-analysis",
+    "extraction",
+    "text-to-speech",
+    "speech-to-text"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "AUTONOMOUS",
+  "website_url": "https://thoughtly.com",
+  "documentationUrl": "https://docs.thoughtly.com/",
+  "changelogUrl": "https://docs.thoughtly.com/support/changelog",
+  "status_page_url": "https://status.thoughtly.com",
+  "companyName": "Thoughtly, Inc.",
+  "country": "United States",
+  "founding_year": 2023,
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "PDF",
+    "Audio",
+    "CSV",
+    "URL",
+    "Document"
+  ],
+  "output_types": [
+    "Text",
+    "Audio",
+    "API"
+  ],
+  "responseTime": "INSTANT",
+  "support_channels": [
+    "EMAIL",
+    "SLACK",
+    "PHONE",
+    "ACCOUNT_MANAGER"
+  ],
+  "mcpServerType": "STREAMABLE_HTTP",
+  "supportsBYOModel": true,
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://docs.thoughtly.com/api-reference/agent/get-agents"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "scim": true
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google"
+      ]
+    }
+  }
+}

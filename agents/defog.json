@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "defog",
+  "name": "Defog",
+  "url": "https://intelloro.com/agents/defog",
+  "tagline": "Never wait for data again",
+  "category_id": "agentic-analytics",
+  "taskCategories": [
+    "data-analytics"
+  ],
+  "capabilities": [
+    "data-analysis",
+    "automation",
+    "search",
+    "fine-tuning",
+    "extraction"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "ASSISTANT",
+  "website_url": "https://defog.ai",
+  "documentationUrl": "https://docs.defog.ai",
+  "companyName": "Defog, Inc.",
+  "country": "Singapore",
+  "founding_year": 2023,
+  "launch_date": "2023-01-01",
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB",
+    "DESKTOP",
+    "API",
+    "SLACK"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "CSV",
+    "Spreadsheet",
+    "API"
+  ],
+  "output_types": [
+    "Text",
+    "Code",
+    "JSON"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "EMAIL"
+  ],
+  "mcp_compatible": true,
+  "mcpServerType": "STDIO",
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://defog.ai/sqlcoder-demo",
+  "noSignupRequired": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://docs.defog.ai/api-access"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "Python"
+      ],
+      "name": "defog",
+      "url": "https://pypi.org/project/defog/"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true
+    }
+  }
+}

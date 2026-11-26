@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "appsheet",
+  "name": "AppSheet",
+  "url": "https://intelloro.com/tools/appsheet",
+  "tagline": "Build apps with no code (Google AppSheet)",
+  "category_id": "no-code",
+  "taskCategories": [
+    "nocode-builder",
+    "automation-agents",
+    "data-analytics"
+  ],
+  "capabilities": [
+    "automation",
+    "data-analysis",
+    "ocr"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://about.appsheet.com",
+  "documentationUrl": "https://help.appsheet.com/en/",
+  "status_page_url": "https://www.google.com/appsstatus/dashboard",
+  "companyName": "Google",
+  "country": "United States",
+  "founding_year": 2014,
+  "launch_date": "2014-01-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "MOBILE",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Spreadsheet",
+    "Document",
+    "API"
+  ],
+  "output_types": [
+    "Document",
+    "Spreadsheet",
+    "PDF"
+  ],
+  "data_export_formats": [
+    "PDF"
+  ],
+  "maxFileUploadSize": "20MB",
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL",
+    "COMMUNITY_FORUM"
+  ],
+  "hasTeamFeatures": true,
+  "worksOffline": true,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "app_store_url": "https://apps.apple.com/us/app/appsheet/id732548900",
+  "play_store_url": "https://play.google.com/store/apps/details?id=x1Trackmaster.x1Trackmaster",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://help.appsheet.com/en/collections/378364-integrations#api"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  }
+}

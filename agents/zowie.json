@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "zowie",
+  "name": "Zowie",
+  "url": "https://intelloro.com/agents/zowie",
+  "tagline": "The AI agent platform leading enterprises run in production for customer service.",
+  "category_id": "customer-support",
+  "taskCategories": [
+    "customer-support",
+    "automation-agents",
+    "multi-agent-systems",
+    "ai-chatbot"
+  ],
+  "capabilities": [
+    "automation",
+    "chat",
+    "voice",
+    "data-analysis",
+    "observability",
+    "rag"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "WORKFLOW",
+  "website_url": "https://zowie.ai",
+  "documentationUrl": "https://getzowie.com/docs",
+  "changelogUrl": "https://getzowie.com/updates",
+  "status_page_url": "https://eu1.status.getzowie.com",
+  "companyName": "Zowie, Inc.",
+  "country": "United States",
+  "founding_year": 2019,
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Audio",
+    "API"
+  ],
+  "output_types": [
+    "Text",
+    "Audio"
+  ],
+  "data_export_formats": [
+    "CSV"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL",
+    "HELP_CENTER",
+    "DOCUMENTATION"
+  ],
+  "mcpServerType": "STREAMABLE_HTTP",
+  "supportsBYOModel": true,
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "worksOffline": true,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://docs.zowie.ai/reference"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "Swift"
+      ],
+      "name": "ZowieConversationSDK",
+      "url": "https://github.com/zowie-ai/conversation-sdk-ios"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "protocol": "SAML"
+    }
+  }
+}

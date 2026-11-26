@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "persist-chat",
+  "name": "Persist.chat",
+  "url": "https://intelloro.com/agents/persist-chat",
+  "tagline": "More customers. And the ones you have, coming back.",
+  "category_id": "sales",
+  "taskCategories": [
+    "sales-crm",
+    "email-communication",
+    "automation-agents"
+  ],
+  "capabilities": [
+    "automation",
+    "writing",
+    "search",
+    "browsing",
+    "data-analysis",
+    "memory"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://persist.chat",
+  "companyName": "persist.chat",
+  "country": "United States",
+  "founding_year": 2026,
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "URL"
+  ],
+  "output_types": [
+    "Text",
+    "URL",
+    "Document",
+    "API"
+  ],
+  "support_channels": [
+    "EMAIL"
+  ],
+  "noSignupRequired": false,
+  "requiresParentApp": false
+}

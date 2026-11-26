@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "concourse",
+  "name": "Concourse",
+  "url": "https://intelloro.com/agents/concourse",
+  "tagline": "AI transformation for finance.",
+  "category_id": "finance-agents",
+  "taskCategories": [
+    "finance-accounting",
+    "data-analytics",
+    "automation-agents",
+    "multi-agent-systems",
+    "legal-compliance"
+  ],
+  "capabilities": [
+    "automation",
+    "data-analysis",
+    "forecasting"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "AUTONOMOUS",
+  "website_url": "https://www.concourse.ai",
+  "documentationUrl": "https://docs.concourse.co",
+  "companyName": "Concourse Technologies, Inc.",
+  "country": "United States",
+  "founding_year": 2023,
+  "launch_date": "2026-01-27",
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB",
+    "MICROSOFT_TEAMS"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "CSV",
+    "Spreadsheet",
+    "Document",
+    "API"
+  ],
+  "output_types": [
+    "Text",
+    "Spreadsheet",
+    "Document"
+  ],
+  "data_export_formats": [
+    "CSV"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "EMAIL"
+  ],
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "protocol": "SAML"
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "Microsoft"
+      ]
+    }
+  }
+}

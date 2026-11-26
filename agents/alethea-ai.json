@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "alethea-ai",
+  "name": "ALETHIA AI",
+  "url": "https://intelloro.com/agents/alethea-ai",
+  "tagline": "Practice conversations that matter with Interactive Avatars trained on real-world scenarios.",
+  "category_id": "creative",
+  "taskCategories": [
+    "education-learning",
+    "voice-agents",
+    "video-generation"
+  ],
+  "capabilities": [
+    "chat",
+    "vision",
+    "voice",
+    "automation",
+    "agent"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://www.alethia.ai",
+  "companyName": "Alethea Tech Pte. Ltd.",
+  "country": "Singapore",
+  "founding_year": 2021,
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "input_types": [
+    "Text",
+    "Audio",
+    "Video"
+  ],
+  "output_types": [
+    "Text",
+    "Audio",
+    "Video"
+  ],
+  "support_channels": [
+    "DISCORD"
+  ],
+  "hasDemo": true,
+  "demoUrl": "https://form.alethia.ai",
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "ENTERPRISE"
+    }
+  }
+}

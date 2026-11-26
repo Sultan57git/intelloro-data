@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "galbot",
+  "name": "Galbot",
+  "url": "https://intelloro.com/agents/galbot",
+  "tagline": "Powering embodied intelligence to reshape real-world productivity across industries and homes.",
+  "category_id": "physical-agents",
+  "taskCategories": [
+    "physical-agents",
+    "automation-agents"
+  ],
+  "capabilities": [
+    "vision",
+    "robotics",
+    "automation",
+    "speech-to-text",
+    "text-to-speech"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "AUTONOMOUS",
+  "website_url": "https://www.galbot.com",
+  "documentationUrl": "https://developer.galbot.com/",
+  "companyName": "Beijing Galbot Co., Ltd.",
+  "country": "China",
+  "founding_year": 2023,
+  "launch_date": "2023-01-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "Chinese",
+    "English"
+  ],
+  "input_types": [
+    "Text"
+  ],
+  "output_types": [
+    "Text",
+    "Code"
+  ],
+  "support_channels": [
+    "EMAIL",
+    "COMMUNITY_FORUM"
+  ],
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "docsUrl": "https://developer.galbot.com/docs/SDK/1.10.0/g1/en/api_python_reference"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "Python"
+      ],
+      "name": "Galbot SDK",
+      "url": "https://github.com/GalaxyGeneralRobotics/GalbotSDK"
+    },
+    "sandbox": {
+      "access": "LOGIN_REQUIRED"
+    }
+  }
+}

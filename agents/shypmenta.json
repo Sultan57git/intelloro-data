@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "shypmenta",
+  "name": "Shypmenta",
+  "url": "https://intelloro.com/agents/shypmenta",
+  "tagline": "The only agent you need to control all your project's frontend, backend, and database on AWS.",
+  "category_id": "devops",
+  "taskCategories": [
+    "developer-platform",
+    "automation-agents"
+  ],
+  "capabilities": [
+    "automation"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "AUTONOMOUS",
+  "website_url": "https://shypmenta.com",
+  "documentationUrl": "https://shypmenta.com/docs",
+  "companyName": "Shypmenta",
+  "country": "India",
+  "launch_date": "2026-06-04",
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "support_channels": [
+    "EMAIL"
+  ],
+  "noSignupRequired": false,
+  "requiresParentApp": false
+}

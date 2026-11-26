@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "ello-ai",
+  "name": "Ello AI",
+  "url": "https://intelloro.com/tools/ello-ai",
+  "tagline": "An AI math & reading teacher built around your child",
+  "category_id": "education",
+  "taskCategories": [
+    "education-learning",
+    "voice-agents"
+  ],
+  "capabilities": [
+    "chat",
+    "speech-to-text",
+    "text-to-speech",
+    "writing",
+    "image-gen"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://ello.com",
+  "documentationUrl": "https://www.ello.com/how-it-works",
+  "companyName": "Ello Technology, Inc.",
+  "country": "United States",
+  "founding_year": 2013,
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "MOBILE"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Audio",
+    "Text"
+  ],
+  "output_types": [
+    "Text",
+    "Audio",
+    "Image"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL"
+  ],
+  "noSignupRequired": true,
+  "requiresParentApp": false,
+  "app_store_url": "https://apps.apple.com/us/app/ello-2-0-learn-reading-math/id6739630070",
+  "play_store_url": "https://play.google.com/store/apps/details?id=com.ellotechnology.learn"
+}

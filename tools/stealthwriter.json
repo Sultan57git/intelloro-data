@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "stealthwriter",
+  "name": "StealthWriter",
+  "url": "https://intelloro.com/tools/stealthwriter",
+  "tagline": "Humanize AI text to read naturally and pass AI detection.",
+  "category_id": "writing",
+  "taskCategories": [
+    "general-writing",
+    "text-processing",
+    "ai-detection"
+  ],
+  "capabilities": [
+    "writing",
+    "summarization",
+    "text-to-speech",
+    "speech-to-text"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://stealthwriter.ai",
+  "changelogUrl": "https://stealthwriter.ai/changelog",
+  "companyName": "AiVantage LLC",
+  "country": "United States",
+  "founding_year": 2023,
+  "launch_date": "2026-04-22",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "German",
+    "Spanish",
+    "Portuguese",
+    "French",
+    "Italian",
+    "Dutch",
+    "Chinese",
+    "Japanese"
+  ],
+  "input_types": [
+    "Text"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "EMAIL",
+    "PHONE"
+  ],
+  "functionCallingSupport": false,
+  "hasDemo": true,
+  "demoUrl": "https://stealthwriter.ai",
+  "noSignupRequired": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "NONE"
+    }
+  },
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google"
+      ]
+    }
+  }
+}

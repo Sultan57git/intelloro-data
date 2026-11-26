@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "digits",
+  "name": "Digits",
+  "url": "https://intelloro.com/agents/digits",
+  "tagline": "Accounting software that works for you.",
+  "category_id": "finance-agents",
+  "taskCategories": [
+    "finance-accounting",
+    "automation-agents"
+  ],
+  "capabilities": [
+    "automation",
+    "data-analysis"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "AUTONOMOUS",
+  "website_url": "https://digits.com",
+  "documentationUrl": "https://developer.digits.com/docs/overview",
+  "changelogUrl": "https://help.digits.com/changelog",
+  "status_page_url": "http://status.digits.com",
+  "companyName": "Digits Financial, Inc.",
+  "country": "United States",
+  "founding_year": 2018,
+  "launch_date": "2020-04-23",
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB",
+    "MOBILE",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Document",
+    "API"
+  ],
+  "output_types": [
+    "Text",
+    "Document",
+    "Spreadsheet"
+  ],
+  "data_export_formats": [
+    "XLSX"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "HELP_CENTER"
+  ],
+  "mcpServerType": "STREAMABLE_HTTP",
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://digits.com/?demo=true",
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "app_store_url": "https://apps.apple.com/us/app/id6759429236",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://developer.digits.com/reference"
+    },
+    "webhook": {
+      "enabled": true
+    },
+    "sandbox": {
+      "access": "LOGIN_REQUIRED"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "protocol": "OIDC"
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google"
+      ]
+    }
+  }
+}

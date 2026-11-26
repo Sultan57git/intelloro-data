@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "vera-health",
+  "name": "Vera Health",
+  "url": "https://intelloro.com/agents/vera-health",
+  "tagline": "Evidence-Based Clinical Answers",
+  "category_id": "research",
+  "taskCategories": [
+    "research-science",
+    "healthcare"
+  ],
+  "capabilities": [
+    "search",
+    "summarization",
+    "data-analysis",
+    "extraction"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "ASSISTANT",
+  "website_url": "https://www.verahealth.ai",
+  "documentationUrl": "https://docs.verahealth.ai",
+  "companyName": "Veracity-Health Inc.",
+  "country": "United States",
+  "founding_year": 2024,
+  "pricing_type": "FREE",
+  "platforms": [
+    "WEB",
+    "MOBILE",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "French",
+    "German",
+    "Italian",
+    "Japanese",
+    "Korean",
+    "Portuguese",
+    "Chinese",
+    "Spanish"
+  ],
+  "input_types": [
+    "Text"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "EMAIL"
+  ],
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "app_store_url": "https://apps.apple.com/us/app/vera-medical-ai-for-clinicians/id6744374898",
+  "play_store_url": "https://play.google.com/store/apps/details?id=io.vera.app",
+  "developerAccess": {
+    "api": {
+      "access": "ENTERPRISE",
+      "type": "REST",
+      "docsUrl": "https://docs.verahealth.ai"
+    }
+  }
+}

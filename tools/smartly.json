@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "smartly",
+  "name": "Smartly",
+  "url": "https://intelloro.com/tools/smartly",
+  "tagline": "AI Advertising Platform",
+  "category_id": "marketing",
+  "taskCategories": [
+    "marketing-general",
+    "seo-content",
+    "social-media",
+    "video-generation"
+  ],
+  "capabilities": [
+    "image-gen",
+    "video-gen",
+    "automation",
+    "data-analysis"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://smartly.io",
+  "documentationUrl": "https://docs.smartly.io/",
+  "changelogUrl": "https://login.smartly.io/u/login?state=hqFo2SAxRE5DTUtrWE82eDJoOXl1cjh5VmVuNURUYzRJVWt1bKFur3VuaXZlcnNhbC1sb2dpbqN0aWTZIGZzbDg0cW4zMDg0SWJodktOX1BVbzhtSVpmNWVFZFFto2NpZNkgVU14cExVczZaVjlKMjcyUWlIQ0hFTDB5R2xTaG9idW6lb3JnaWS0b3JnX3BXczNrVkdVeVFyNW5QUUKnb3JnbmFtZdkjc21hcnRseS1hcHAtdXNlcm5hbWUtcGFzc3dvcmQtbG9naW4",
+  "status_page_url": "https://smartlystatus.io/",
+  "companyName": "Smartly.io Solutions Oy",
+  "country": "Finland",
+  "founding_year": 2013,
+  "launch_date": "2013-01-01",
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Image",
+    "Video",
+    "Text",
+    "URL"
+  ],
+  "output_types": [
+    "Image",
+    "Video",
+    "Text"
+  ],
+  "support_channels": [
+    "KNOWLEDGE_BASE",
+    "SUPPORT_PORTAL",
+    "EMAIL",
+    "CHAT"
+  ],
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Microsoft Entra ID",
+        "Google Workspace"
+      ],
+      "protocol": "SAML",
+      "scim": true
+    }
+  }
+}

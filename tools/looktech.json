@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "looktech",
+  "name": "Looktech",
+  "url": "https://intelloro.com/tools/looktech",
+  "tagline": "Everyday smart glasses with hands-free AI assistance.",
+  "category_id": "ai-wearables-personal-ai",
+  "taskCategories": [
+    "personal-assistant",
+    "voice-agents"
+  ],
+  "capabilities": [
+    "chat",
+    "image-gen",
+    "video-gen",
+    "audio-gen",
+    "voice",
+    "vision",
+    "memory"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://looktech.ai/",
+  "documentationUrl": "https://help.looktech.ai/en/",
+  "companyName": "Looktech",
+  "platforms": [
+    "MOBILE"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Image",
+    "Audio"
+  ],
+  "output_types": [
+    "Text",
+    "Image",
+    "Video",
+    "Audio"
+  ],
+  "support_channels": [
+    "HELP_CENTER"
+  ],
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "app_store_url": "https://apps.apple.com/us/app/looktech-ai-glasses/id6737302234",
+  "play_store_url": "https://play.google.com/store/apps/details?id=ai.looktech.glasses.memo"
+}

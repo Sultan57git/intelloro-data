@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "kalepa",
+  "name": "Kalepa",
+  "url": "https://intelloro.com/tools/kalepa",
+  "tagline": "Professional Grade AI for Insurance",
+  "category_id": "insurance-insurtech",
+  "taskCategories": [
+    "automation-agents",
+    "data-analytics"
+  ],
+  "capabilities": [
+    "data-analysis",
+    "automation",
+    "extraction",
+    "forecasting",
+    "classification",
+    "recommendation"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://kalepa.com/",
+  "changelogUrl": "https://kalepa.com/newsroom",
+  "status_page_url": "https://status.kalepa.com/",
+  "companyName": "Kalepa",
+  "country": "United States",
+  "founding_year": 2018,
+  "launch_date": "2018-01-01",
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "input_types": [
+    "Document",
+    "Text"
+  ],
+  "output_types": [
+    "Text",
+    "Document"
+  ],
+  "responseTime": "SLOW",
+  "support_channels": [
+    "EMAIL"
+  ],
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "ENTERPRISE"
+    }
+  }
+}

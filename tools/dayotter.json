@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "dayotter",
+  "name": "dayotter",
+  "url": "https://intelloro.com/tools/dayotter",
+  "tagline": "Say it once. Otter handles the rest.",
+  "category_id": "productivity",
+  "taskCategories": [
+    "personal-assistant",
+    "automation-agents"
+  ],
+  "capabilities": [
+    "chat",
+    "writing",
+    "summarization",
+    "voice",
+    "automation",
+    "agent",
+    "file-upload"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://dayotter.com",
+  "documentationUrl": "https://dayotter.com/docs",
+  "changelogUrl": "https://dayotter.com/changelog",
+  "status_page_url": "https://dayotter.com/status",
+  "githubUrl": "https://github.com/Dayotter/dayotter",
+  "githubStars": 49,
+  "openSource": true,
+  "license": [
+    "AGPL-3.0"
+  ],
+  "companyName": "DayOtter",
+  "country": "Global",
+  "founding_year": 2026,
+  "launch_date": "2026-07-01",
+  "pricing_type": "OPEN_SOURCE",
+  "platforms": [
+    "WEB",
+    "MOBILE",
+    "API",
+    "SLACK"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "data_export_formats": [
+    "CSV"
+  ],
+  "support_channels": [
+    "EMAIL",
+    "COMMUNITY_FORUM",
+    "GITHUB",
+    "DISCORD",
+    "DOCUMENTATION"
+  ],
+  "functionCallingSupport": true,
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://dayotter.com/#demo",
+  "noSignupRequired": false,
+  "worksOffline": true,
+  "requiresParentApp": false,
+  "play_store_url": "https://play.google.com/store/apps/details?id=com.dayotter.app",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://dayotter.com/docs/developer-api"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  },
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google"
+      ]
+    }
+  }
+}

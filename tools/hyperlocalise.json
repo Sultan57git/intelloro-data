@@ -1,0 +1,122 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "hyperlocalise",
+  "name": "hyperlocalise",
+  "url": "https://intelloro.com/tools/hyperlocalise",
+  "tagline": "The AI partner for international growth.",
+  "category_id": "translation",
+  "taskCategories": [
+    "text-processing",
+    "general-writing",
+    "marketing-general",
+    "legal-compliance",
+    "seo-content"
+  ],
+  "capabilities": [
+    "translation",
+    "writing",
+    "summarization",
+    "automation",
+    "agent",
+    "rag",
+    "fine-tuning",
+    "image-gen",
+    "video-gen",
+    "audio-gen",
+    "data-analysis",
+    "prompt-opt",
+    "seo-opt",
+    "scheduling",
+    "moderation"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://hyperlocalise.com",
+  "documentationUrl": "https://hyperlocalise.dev",
+  "status_page_url": "https://status.hyperlocalise.com/",
+  "githubUrl": "https://github.com/hyperlocalise/hyperlocalise",
+  "githubStars": 20,
+  "openSource": true,
+  "license": [
+    "MIT"
+  ],
+  "companyName": "Hyperlocalise Pty Ltd",
+  "country": "Australia",
+  "founding_year": 2026,
+  "launch_date": "2026-04-17",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "CLI",
+    "SLACK"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "Danish",
+    "German",
+    "English",
+    "Filipino",
+    "French",
+    "Japanese",
+    "Korean",
+    "Dutch",
+    "Thai",
+    "Vietnamese",
+    "Chinese"
+  ],
+  "input_types": [
+    "Text",
+    "Image",
+    "Video",
+    "Code",
+    "URL",
+    "JSON",
+    "Document"
+  ],
+  "output_types": [
+    "Text",
+    "Image",
+    "Video",
+    "Code",
+    "JSON",
+    "Document"
+  ],
+  "data_export_formats": [
+    "JSON",
+    "XLIFF",
+    "MD"
+  ],
+  "support_channels": [
+    "EMAIL",
+    "HELP_CENTER",
+    "DOCUMENTATION"
+  ],
+  "mcp_compatible": true,
+  "mcpServerType": "STREAMABLE_HTTP",
+  "supportsBYOModel": true,
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://hyperlocalise.dev/api"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "protocol": "SAML"
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google"
+      ]
+    }
+  }
+}

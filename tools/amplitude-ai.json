@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "amplitude-ai",
+  "name": "Amplitude AI",
+  "url": "https://intelloro.com/tools/amplitude-ai",
+  "tagline": "AI-powered product analytics — the platform for self-improving products",
+  "category_id": "data-analytics",
+  "taskCategories": [
+    "data-analytics",
+    "marketing-general",
+    "customer-support"
+  ],
+  "capabilities": [
+    "chat",
+    "data-analysis",
+    "automation",
+    "agent",
+    "embedding",
+    "forecasting",
+    "classification",
+    "extraction",
+    "model-eval",
+    "synthetic-data-gen",
+    "recommendation",
+    "moderation",
+    "prompt-opt",
+    "seo-opt",
+    "scheduling"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://amplitude.com",
+  "documentationUrl": "https://amplitude.com/docs",
+  "changelogUrl": "https://amplitude.com/releases",
+  "status_page_url": "https://status.amplitude.com/",
+  "companyName": "Amplitude, Inc.",
+  "country": "United States",
+  "founding_year": 2014,
+  "launch_date": "2014-01-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "Japanese",
+    "Korean",
+    "Spanish",
+    "Portuguese",
+    "French",
+    "German"
+  ],
+  "input_types": [
+    "Text",
+    "API"
+  ],
+  "output_types": [
+    "Text",
+    "API"
+  ],
+  "data_export_formats": [
+    "CSV"
+  ],
+  "maxFileUploadSize": "100MB",
+  "responseTime": "FAST",
+  "support_channels": [
+    "HELP_CENTER",
+    "SUPPORT_TICKET",
+    "ACCOUNT_MANAGER"
+  ],
+  "mcp_compatible": true,
+  "mcpServerType": "STREAMABLE_HTTP",
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://analytics.amplitude.com/demo",
+  "noSignupRequired": false,
+  "worksOffline": false,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://amplitude.com/docs/apis"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "TypeScript",
+        "JavaScript",
+        "Kotlin",
+        "Swift",
+        "Python",
+        "Go",
+        "Java",
+        "PHP",
+        "Ruby"
+      ],
+      "name": "@amplitude/analytics-browser",
+      "url": "https://amplitude.com/docs/sdks"
+    },
+    "webhook": {
+      "enabled": true
+    },
+    "sandbox": {
+      "access": "NONE"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Auth0",
+        "Google Workspace",
+        "Microsoft Entra ID",
+        "Okta",
+        "OneLogin"
+      ],
+      "protocol": "SAML",
+      "scim": true
+    },
+    "oauth": {
+      "enabled": false
+    }
+  }
+}

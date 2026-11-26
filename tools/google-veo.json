@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "google-veo",
+  "name": "Google Veo",
+  "url": "https://intelloro.com/tools/google-veo",
+  "tagline": "Generate cinematic video with audio",
+  "category_id": "video-generation",
+  "taskCategories": [
+    "video-generation",
+    "video-editing"
+  ],
+  "capabilities": [
+    "video-gen",
+    "audio-gen"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://deepmind.google/technologies/veo",
+  "documentationUrl": "https://ai.google.dev/gemini-api/docs/video",
+  "changelogUrl": "https://deepmind.google/blog/",
+  "status_page_url": "https://status.cloud.google.com",
+  "companyName": "Google DeepMind",
+  "country": "United Kingdom",
+  "founding_year": 2010,
+  "launch_date": "2024-05-01",
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Image",
+    "Video"
+  ],
+  "output_types": [
+    "Video",
+    "Audio"
+  ],
+  "data_export_formats": [
+    "PDF"
+  ],
+  "responseTime": "SLOW",
+  "hasDemo": true,
+  "demoUrl": "https://deepmind.google/models/veo/prompt-guide/",
+  "noSignupRequired": false,
+  "worksOffline": false,
+  "requiresParentApp": true,
+  "parentPlatform": "GoogleWorkspace",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://docs.cloud.google.com/vertex-ai/generative-ai/docs/models/veo/generate-videos"
+    },
+    "sdk": {
+      "available": false
+    },
+    "webhook": {
+      "enabled": false
+    },
+    "sandbox": {
+      "access": "NONE"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": false,
+      "scim": false
+    },
+    "oauth": {
+      "enabled": false
+    }
+  }
+}

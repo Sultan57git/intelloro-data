@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "cflow",
+  "name": "Cflow",
+  "url": "https://intelloro.com/agents/cflow",
+  "tagline": "Automate decisions, approvals, and actions with AI agents.",
+  "category_id": "workflow",
+  "taskCategories": [
+    "automation-agents",
+    "productivity",
+    "legal-compliance",
+    "data-analytics",
+    "hr-recruiting"
+  ],
+  "capabilities": [
+    "automation",
+    "data-analysis",
+    "extraction"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "WORKFLOW",
+  "website_url": "https://www.cflowapps.com/",
+  "documentationUrl": "https://www.cflowapps.com/help/",
+  "companyName": "Cavintek Inc.",
+  "country": "United States",
+  "founding_year": 2011,
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB",
+    "MOBILE",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "Spanish"
+  ],
+  "input_types": [
+    "Text",
+    "PDF",
+    "Document",
+    "API"
+  ],
+  "output_types": [
+    "Text",
+    "Document"
+  ],
+  "data_export_formats": [
+    "PDF",
+    "DOCX"
+  ],
+  "support_channels": [
+    "EMAIL",
+    "KNOWLEDGE_BASE",
+    "SUPPORT_TICKET",
+    "PHONE"
+  ],
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://www.cflowapps.com/quick-demo/",
+  "noSignupRequired": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "app_store_url": "https://apps.apple.com/us/app/cflow-workflow-automation/id1071776578",
+  "play_store_url": "https://play.google.com/store/apps/details?id=com.cavintek.cflow",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "protocol": "SAML"
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "Microsoft"
+      ]
+    }
+  }
+}

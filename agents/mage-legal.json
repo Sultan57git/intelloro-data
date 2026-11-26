@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "mage-legal",
+  "name": "Mage Legal",
+  "url": "https://intelloro.com/agents/mage-legal",
+  "tagline": "You run the deal. Mage manages everything else.",
+  "category_id": "legal-agents",
+  "taskCategories": [
+    "legal-compliance",
+    "automation-agents",
+    "multi-agent-systems"
+  ],
+  "capabilities": [
+    "writing",
+    "summarization",
+    "data-analysis",
+    "automation",
+    "extraction",
+    "search"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://magelegal.com/",
+  "documentationUrl": "https://magelegal.com/docs",
+  "companyName": "Entori, Inc.",
+  "country": "United States",
+  "founding_year": 2024,
+  "launch_date": "2024-01-01",
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB",
+    "API",
+    "CLI"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Document"
+  ],
+  "output_types": [
+    "Document",
+    "Text"
+  ],
+  "responseTime": "SLOW",
+  "support_channels": [
+    "EMAIL"
+  ],
+  "mcpServerType": "STDIO",
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google"
+      ]
+    }
+  }
+}

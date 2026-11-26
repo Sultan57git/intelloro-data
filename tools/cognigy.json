@@ -1,0 +1,94 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "cognigy",
+  "name": "Cognigy",
+  "url": "https://intelloro.com/tools/cognigy",
+  "tagline": "Enterprise customer service AI for voice and chat",
+  "category_id": "customer-support",
+  "taskCategories": [
+    "customer-support",
+    "chatbot-builder",
+    "ai-chatbot",
+    "multi-agent-systems",
+    "automation-agents"
+  ],
+  "capabilities": [
+    "chat",
+    "voice",
+    "agent",
+    "automation",
+    "data-analysis",
+    "embedding"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://www.cognigy.com",
+  "documentationUrl": "https://docs.cognigy.com/",
+  "changelogUrl": "https://www.cognigy.com/product-updates",
+  "status_page_url": "https://status.cognigy.ai",
+  "githubUrl": "https://github.com/Cognigy",
+  "githubStars": 30,
+  "license": [
+    "MIT"
+  ],
+  "companyName": "Cognigy GmbH",
+  "country": "Germany",
+  "founding_year": 2016,
+  "launch_date": "2016-01-01",
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "German",
+    "Korean",
+    "Japanese"
+  ],
+  "input_types": [
+    "Text",
+    "Audio"
+  ],
+  "output_types": [
+    "Text",
+    "Audio"
+  ],
+  "maxFileUploadSize": "8 GB",
+  "responseTime": "FAST",
+  "support_channels": [
+    "HELP_CENTER",
+    "SUPPORT_TICKET"
+  ],
+  "mcp_compatible": true,
+  "hasDemo": true,
+  "demoUrl": "https://www.cognigy.com/ai-agent-demo",
+  "noSignupRequired": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://docs.cognigy.com/api-reference/about"
+    },
+    "webhook": {
+      "enabled": true
+    },
+    "sandbox": {
+      "access": "LOGIN_REQUIRED"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Auth0",
+        "Microsoft Entra ID",
+        "Okta",
+        "OneLogin"
+      ]
+    }
+  }
+}

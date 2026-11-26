@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "desktop-app-generate-quiz",
+  "name": "Desktop-app-generate-quiz",
+  "url": "https://intelloro.com/tools/desktop-app-generate-quiz",
+  "tagline": "Turn any document into smart quizzes in seconds with this open-source AI quiz creator.",
+  "category_id": "education",
+  "taskCategories": [
+    "education-learning"
+  ],
+  "capabilities": [
+    "writing",
+    "summarization",
+    "data-analysis"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://quizlyos.com",
+  "documentationUrl": "https://github.com/HoangLong08/Desktop-app-generate-quiz",
+  "changelogUrl": "https://github.com/HoangLong08/Desktop-app-generate-quiz/releases/latest",
+  "githubUrl": "https://github.com/HoangLong08/Desktop-app-generate-quiz",
+  "githubStars": 9,
+  "openSource": true,
+  "companyName": "Quiz Generator",
+  "country": "Global",
+  "founding_year": 2026,
+  "launch_date": "2026-03-16",
+  "pricing_type": "FREE",
+  "deployment_type": "SELF_HOSTED",
+  "languages_supported": [
+    "English",
+    "Vietnamese"
+  ],
+  "input_types": [
+    "PDF",
+    "URL",
+    "Text",
+    "Image",
+    "Document"
+  ],
+  "output_types": [
+    "Text",
+    "Document",
+    "Spreadsheet"
+  ],
+  "data_export_formats": [
+    "DOCX",
+    "XLSX"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "GITHUB"
+  ],
+  "supportsBYOModel": true,
+  "hasDemo": true,
+  "demoUrl": "https://quizlyos.com",
+  "noSignupRequired": true,
+  "requiresParentApp": false
+}

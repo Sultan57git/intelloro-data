@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "deeproute",
+  "name": "DeepRoute",
+  "url": "https://intelloro.com/agents/deeproute",
+  "tagline": "创造人人都爱的AI司机",
+  "category_id": "physical-agents",
+  "taskCategories": [
+    "physical-agents"
+  ],
+  "capabilities": [
+    "vision",
+    "automation"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://deeproute.ai",
+  "companyName": "DeepRoute.ai Ltd",
+  "country": "China",
+  "founding_year": 2019,
+  "launch_date": "2019-01-01",
+  "pricing_type": "ENTERPRISE",
+  "languages_supported": [
+    "Chinese",
+    "English",
+    "Korean",
+    "Japanese"
+  ],
+  "support_channels": [
+    "PHONE",
+    "EMAIL"
+  ],
+  "requiresParentApp": false
+}

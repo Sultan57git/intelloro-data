@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "openai-agents-sdk",
+  "name": "OpenAI Agents SDK",
+  "url": "https://intelloro.com/tools/openai-agents-sdk",
+  "tagline": "A lightweight framework for building multi-agent workflows",
+  "category_id": "agent-builders",
+  "taskCategories": [
+    "multi-agent-systems",
+    "developer-platform"
+  ],
+  "capabilities": [
+    "agent"
+  ],
+  "productType": "FRAMEWORK",
+  "website_url": "https://openai.github.io/openai-agents-python",
+  "documentationUrl": "https://openai.github.io/openai-agents-python/",
+  "changelogUrl": "https://openai.github.io/openai-agents-python/release/",
+  "githubUrl": "https://github.com/openai/openai-agents-python",
+  "githubStars": 29943,
+  "openSource": true,
+  "companyName": "OpenAI",
+  "country": "United States",
+  "founding_year": 2015,
+  "launch_date": "2025-03-11",
+  "pricing_type": "OPEN_SOURCE",
+  "platforms": [
+    "API"
+  ],
+  "deployment_type": "SELF_HOSTED",
+  "languages_supported": [
+    "English",
+    "Japanese",
+    "Korean",
+    "Chinese"
+  ],
+  "input_types": [
+    "Code"
+  ],
+  "output_types": [
+    "Code",
+    "Text"
+  ],
+  "support_channels": [
+    "DOCUMENTATION"
+  ],
+  "mcp_compatible": true,
+  "functionCallingSupport": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "sdk": {
+      "available": false
+    }
+  }
+}

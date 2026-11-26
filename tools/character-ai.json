@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "character-ai",
+  "name": "Character.ai",
+  "url": "https://intelloro.com/tools/character-ai",
+  "tagline": "AI chat, reimagined — 10M+ characters",
+  "category_id": "chatbots",
+  "taskCategories": [
+    "ai-chatbot",
+    "lifestyle",
+    "creative-writing"
+  ],
+  "capabilities": [
+    "chat",
+    "writing",
+    "image-gen",
+    "voice"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://character.ai",
+  "documentationUrl": "https://support.character.ai/hc/en-us",
+  "changelogUrl": "https://blog.character.ai/",
+  "companyName": "Character Technologies, Inc.",
+  "country": "United States",
+  "founding_year": 2021,
+  "launch_date": "2022-09-16",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "MOBILE"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Image",
+    "Video",
+    "Audio"
+  ],
+  "output_types": [
+    "Text",
+    "Image",
+    "Video",
+    "Audio"
+  ],
+  "data_export_formats": [
+    "JSON",
+    "PDF",
+    "TXT"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "HELP_CENTER"
+  ],
+  "functionCallingSupport": false,
+  "noSignupRequired": false,
+  "worksOffline": false,
+  "requiresParentApp": false,
+  "app_store_url": "https://apps.apple.com/us/app/character-ai-ai-powered-chat/id1671705818",
+  "play_store_url": "https://play.google.com/store/apps/details?id=ai.character.app&hl=en_US&gl=US",
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Facebook",
+        "Google"
+      ]
+    }
+  }
+}

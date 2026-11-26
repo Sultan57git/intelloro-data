@@ -1,0 +1,123 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "contentstudio",
+  "name": "ContentStudio",
+  "url": "https://intelloro.com/tools/contentstudio",
+  "tagline": "Unified Social Media Management Tool",
+  "category_id": "social-media-management",
+  "taskCategories": [
+    "social-media",
+    "general-writing",
+    "seo-content",
+    "data-analytics"
+  ],
+  "capabilities": [
+    "chat",
+    "image-gen",
+    "video-gen",
+    "writing",
+    "summarization",
+    "automation",
+    "agent",
+    "file-upload",
+    "data-analysis",
+    "image-edit",
+    "video-edit",
+    "text-to-speech",
+    "speech-to-text",
+    "prompt-opt",
+    "seo-opt",
+    "scheduling"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://contentstudio.io",
+  "documentationUrl": "https://docs.contentstudio.io/",
+  "changelogUrl": "https://contentstudio.frill.co/announcements",
+  "status_page_url": "https://status.contentstudio.io",
+  "companyName": "ContentStudio",
+  "country": "United States",
+  "founding_year": 2017,
+  "launch_date": "2017-01-01",
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB",
+    "MOBILE",
+    "API",
+    "BROWSER_EXTENSION",
+    "CLI"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English",
+    "French",
+    "German",
+    "Italian",
+    "Spanish",
+    "Greek",
+    "Chinese",
+    "Polish"
+  ],
+  "input_types": [
+    "Text",
+    "Image",
+    "Video",
+    "URL",
+    "CSV"
+  ],
+  "output_types": [
+    "Text",
+    "Image",
+    "Video",
+    "PDF",
+    "CSV"
+  ],
+  "data_export_formats": [
+    "PDF",
+    "CSV"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "DOCUMENTATION",
+    "EMAIL",
+    "PHONE"
+  ],
+  "mcpServerType": "STREAMABLE_HTTP",
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://contentstudio.io/quick-tour",
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "chromeStoreUrl": "https://chromewebstore.google.com/detail/contentstudio-social-medi/dmcddloohffhmjngiieikfifpfneadcc",
+  "app_store_url": "https://apps.apple.com/us/app/contentstudio-social-manager/id1439314125",
+  "play_store_url": "https://play.google.com/store/apps/details?id=com.muneeb.contentstudio",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://api.contentstudio.io/"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta",
+        "Microsoft Entra ID",
+        "Google Workspace",
+        "OneLogin",
+        "Ping Identity"
+      ],
+      "protocol": "SAML"
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google"
+      ]
+    }
+  }
+}

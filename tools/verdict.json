@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "verdict",
+  "name": "verdict",
+  "url": "https://intelloro.com/tools/verdict",
+  "tagline": "The verification layer for AI agents in production.",
+  "category_id": "ai-observability",
+  "taskCategories": [
+    "ai-observability",
+    "ai-evaluation"
+  ],
+  "capabilities": [
+    "observability",
+    "model-eval",
+    "anomaly-detection"
+  ],
+  "productType": "FRAMEWORK",
+  "website_url": "https://cognifity.ai/",
+  "documentationUrl": "https://github.com/cognifityai/verdict/tree/main/docs",
+  "githubUrl": "https://github.com/cognifityai/verdict",
+  "githubStars": 0,
+  "openSource": true,
+  "license": [
+    "Apache-2.0"
+  ],
+  "companyName": "Cognifity AI",
+  "country": "United States",
+  "pricing_type": "OPEN_SOURCE",
+  "platforms": [
+    "WEB",
+    "CLI"
+  ],
+  "deployment_type": "SELF_HOSTED",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Code",
+    "API"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "support_channels": [
+    "EMAIL",
+    "GITHUB"
+  ],
+  "supportsBYOModel": true,
+  "hasDemo": true,
+  "demoUrl": "https://cognifity.ai/demo",
+  "worksOffline": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "sdk": {
+      "available": true,
+      "languages": [
+        "Python"
+      ],
+      "name": "cognifity-verdict",
+      "url": "https://github.com/cognifityai/verdict"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": false
+    }
+  }
+}

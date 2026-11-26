@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "invideo-ai",
+  "name": "InVideo AI",
+  "url": "https://intelloro.com/tools/invideo-ai",
+  "tagline": "The AI video platform for serious creatives",
+  "category_id": "video-generation",
+  "productType": "STANDALONE",
+  "website_url": "https://invideo.io",
+  "documentationUrl": "https://help.invideo.io/",
+  "status_page_url": "https://status.invideo.io",
+  "companyName": "InVideo",
+  "country": "India",
+  "founding_year": 2017,
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB",
+    "MOBILE"
+  ],
+  "deployment_type": "CLOUD",
+  "support_channels": [
+    "EMAIL",
+    "CHAT"
+  ],
+  "mcpServerType": "STREAMABLE_HTTP",
+  "hasTeamFeatures": true,
+  "maxTeamMembers": 20,
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "app_store_url": "https://apps.apple.com/us/app/invideo-ai-video-editor/id6471394316",
+  "play_store_url": "https://play.google.com/store/apps/details?id=io.invideo.ai",
+  "authCapabilities": {
+    "sso": {
+      "enabled": true
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "Apple"
+      ]
+    }
+  }
+}

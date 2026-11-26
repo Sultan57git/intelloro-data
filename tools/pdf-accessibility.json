@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "pdf-accessibility",
+  "name": "PDF_Accessibility",
+  "url": "https://intelloro.com/tools/pdf-accessibility",
+  "tagline": "Remediate PDF documents to meet WCAG 2.1 Level AA standards with AI-powered alt-text generation.",
+  "category_id": "ai-accessibility",
+  "taskCategories": [
+    "ai-accessibility"
+  ],
+  "capabilities": [
+    "writing",
+    "image-gen"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://www.remediate-pdf.com/",
+  "documentationUrl": "https://github.com/ASUCICREPO/PDF_Accessibility",
+  "githubUrl": "https://github.com/ASUCICREPO/PDF_Accessibility",
+  "githubStars": 138,
+  "openSource": true,
+  "license": [
+    "MIT"
+  ],
+  "companyName": "Arizona State University Artificial Intelligence Cloud Innovation Center",
+  "country": "United States",
+  "founding_year": 2023,
+  "launch_date": "2024-04-01",
+  "pricing_type": "OPEN_SOURCE",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "PDF"
+  ],
+  "output_types": [
+    "PDF"
+  ],
+  "data_export_formats": [
+    "PDF"
+  ],
+  "responseTime": "SLOW",
+  "support_channels": [
+    "EMAIL",
+    "DOCUMENTATION"
+  ],
+  "noSignupRequired": false,
+  "requiresParentApp": false
+}

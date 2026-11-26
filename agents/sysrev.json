@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "sysrev",
+  "name": "Sysrev",
+  "url": "https://intelloro.com/agents/sysrev",
+  "tagline": "Accelerate data extraction with AI-powered document review.",
+  "category_id": "research",
+  "taskCategories": [
+    "data-analytics",
+    "research-science",
+    "automation-agents"
+  ],
+  "capabilities": [
+    "extraction",
+    "automation",
+    "search",
+    "data-analysis"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://sysrev.com",
+  "documentationUrl": "https://help.sysrev.com/en",
+  "changelogUrl": "https://help.sysrev.com/en/article/january-2026",
+  "companyName": "Insilica LLC",
+  "country": "United States",
+  "founding_year": 2017,
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "input_types": [
+    "PDF",
+    "Text",
+    "JSON"
+  ],
+  "output_types": [
+    "Text",
+    "JSON",
+    "CSV"
+  ],
+  "data_export_formats": [
+    "XML",
+    "XLSX",
+    "PARQUET"
+  ],
+  "support_channels": [
+    "EMAIL",
+    "HELP_CENTER"
+  ],
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://www.sysrev.com/#contact-us",
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://www.sysrev.com/api/v2/ui/index.html"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google"
+      ]
+    }
+  }
+}

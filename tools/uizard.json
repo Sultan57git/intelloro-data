@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "uizard",
+  "name": "Uizard",
+  "url": "https://intelloro.com/tools/uizard",
+  "tagline": "AI-powered UI design — wireframes to prototypes in minutes",
+  "category_id": "design",
+  "taskCategories": [
+    "design-graphics",
+    "image-generation",
+    "general-writing"
+  ],
+  "capabilities": [
+    "image-gen",
+    "text-to-speech",
+    "image-edit",
+    "writing",
+    "chat"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://uizard.io",
+  "documentationUrl": "https://uizard.io/solutions/developers/",
+  "changelogUrl": "https://updates.uizard.io/",
+  "companyName": "Uizard",
+  "country": "Denmark",
+  "founding_year": 2018,
+  "launch_date": "2021-02-10",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Image"
+  ],
+  "output_types": [
+    "Image",
+    "Code",
+    "PDF"
+  ],
+  "data_export_formats": [
+    "JPG",
+    "PNG",
+    "PDF"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "HELP_CENTER"
+  ],
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "authCapabilities": {
+    "sso": {
+      "enabled": true
+    }
+  }
+}

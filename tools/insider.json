@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "insider",
+  "name": "Insider One",
+  "url": "https://intelloro.com/tools/insider",
+  "tagline": "#1 Platform for AI-Powered Customer Engagement",
+  "category_id": "marketing",
+  "taskCategories": [
+    "marketing-general",
+    "customer-support",
+    "automation-agents",
+    "data-analytics"
+  ],
+  "capabilities": [
+    "chat",
+    "automation",
+    "data-analysis",
+    "agent",
+    "recommendation",
+    "classification",
+    "forecasting"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://insiderone.com",
+  "documentationUrl": "https://useinsiderhelp.zendesk.com/hc/en-us",
+  "companyName": "Insider One",
+  "country": "United States",
+  "founding_year": 2012,
+  "launch_date": "2012-01-01",
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB",
+    "MOBILE",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "Japanese",
+    "Turkish",
+    "Korean",
+    "Chinese",
+    "Vietnamese",
+    "Portuguese"
+  ],
+  "input_types": [
+    "Text",
+    "URL",
+    "API"
+  ],
+  "output_types": [
+    "Text",
+    "Image",
+    "API"
+  ],
+  "data_export_formats": [
+    "CSV",
+    "PARQUET",
+    "JSON"
+  ],
+  "responseTime": "FAST",
+  "mcp_compatible": true,
+  "mcpServerType": "STREAMABLE_HTTP",
+  "functionCallingSupport": true,
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://insiderone.com/product-demo-hub/",
+  "worksOffline": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://academy.insiderone.com/docs/api-reference-welcome"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "JavaScript",
+        "Swift",
+        "Java"
+      ],
+      "name": "react-native-insider",
+      "url": "https://www.npmjs.com/package/react-native-insider"
+    },
+    "webhook": {
+      "enabled": true
+    },
+    "sandbox": {
+      "access": "PUBLIC"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta",
+        "JumpCloud",
+        "OneLogin",
+        "Microsoft Entra ID"
+      ],
+      "protocol": "SAML",
+      "scim": true
+    },
+    "oauth": {
+      "enabled": false
+    }
+  }
+}

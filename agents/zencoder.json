@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "zencoder",
+  "name": "Zencoder",
+  "url": "https://intelloro.com/agents/zencoder",
+  "tagline": "AI orchestration for code and work",
+  "category_id": "coding",
+  "taskCategories": [
+    "code-assistant",
+    "automation-agents",
+    "multi-agent-systems",
+    "developer-platform",
+    "productivity"
+  ],
+  "capabilities": [
+    "code",
+    "code-review",
+    "automation",
+    "agent",
+    "memory",
+    "data-analysis",
+    "search",
+    "writing"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "AUTONOMOUS",
+  "website_url": "https://zencoder.ai",
+  "documentationUrl": "https://docs.zencoder.ai/",
+  "changelogUrl": "https://docs.zencoder.ai/changelog/home",
+  "status_page_url": "https://status.zencoder.ai/",
+  "companyName": "For Good AI Inc.",
+  "country": "United States",
+  "founding_year": 2023,
+  "launch_date": "2024-10-24",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "DESKTOP",
+    "CLI",
+    "SLACK"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Code",
+    "URL",
+    "Document",
+    "Spreadsheet",
+    "PDF",
+    "API"
+  ],
+  "output_types": [
+    "Text",
+    "Code",
+    "Document",
+    "Spreadsheet",
+    "PDF",
+    "URL",
+    "JSON"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "DISCORD",
+    "DOCUMENTATION"
+  ],
+  "mcp_compatible": true,
+  "supportsBYOModel": true,
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "worksOffline": true,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "vscodeMarketplaceUrl": "https://marketplace.visualstudio.com/items?itemName=ZencoderAI.zencoder",
+  "jetbrainsMarketplaceUrl": "https://plugins.jetbrains.com/plugin/24782-zencoder-your-mindful-ai-coding-agent",
+  "developerAccess": {
+    "api": {
+      "access": "ENTERPRISE",
+      "type": "REST",
+      "docsUrl": "https://docs.zencoder.ai/features/analytics-api"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta",
+        "Google Workspace",
+        "Microsoft Entra ID"
+      ],
+      "protocol": "SAML",
+      "scim": true
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Slack"
+      ]
+    }
+  }
+}

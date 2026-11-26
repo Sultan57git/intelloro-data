@@ -1,0 +1,96 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "hex-magic",
+  "name": "Hex Agent",
+  "url": "https://intelloro.com/agents/hex-magic",
+  "tagline": "The AI analytics platform where trust meets insight",
+  "category_id": "agentic-analytics",
+  "taskCategories": [
+    "data-analytics",
+    "multi-agent-systems",
+    "ai-chatbot",
+    "automation-agents"
+  ],
+  "capabilities": [
+    "data-analysis",
+    "automation",
+    "chat",
+    "search",
+    "embedding",
+    "extraction",
+    "model-eval",
+    "observability"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "ASSISTANT",
+  "website_url": "https://hex.tech",
+  "documentationUrl": "https://learn.hex.tech",
+  "changelogUrl": "https://learn.hex.tech/changelog",
+  "status_page_url": "https://status.hex.tech",
+  "companyName": "Hex Technologies Inc.",
+  "country": "United States",
+  "founding_year": 2019,
+  "launch_date": "2023-02-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "API",
+    "CLI"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Code",
+    "API"
+  ],
+  "output_types": [
+    "Text",
+    "Code",
+    "Spreadsheet",
+    "Document"
+  ],
+  "maxFileUploadSize": "2 GB",
+  "responseTime": "SLOW",
+  "support_channels": [
+    "EMAIL",
+    "SLACK"
+  ],
+  "mcp_compatible": true,
+  "mcpServerType": "STREAMABLE_HTTP",
+  "supportsBYOModel": true,
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "worksOffline": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://learn.hex.tech/docs/api-integrations/api/reference"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta",
+        "Microsoft Entra ID",
+        "Google Workspace"
+      ],
+      "protocol": "OIDC",
+      "scim": true
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "Microsoft"
+      ]
+    }
+  }
+}

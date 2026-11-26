@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "vicena",
+  "name": "Vicena",
+  "url": "https://intelloro.com/agents/vicena",
+  "tagline": "AI for real science. Your entire R&D lab. One prompt away.",
+  "category_id": "research",
+  "taskCategories": [
+    "research-science",
+    "data-analytics",
+    "automation-agents"
+  ],
+  "capabilities": [
+    "chat",
+    "data-analysis",
+    "automation",
+    "search",
+    "browsing",
+    "memory",
+    "file-upload",
+    "code",
+    "writing",
+    "vision"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "AUTONOMOUS",
+  "website_url": "https://vicena.ai",
+  "changelogUrl": "https://vicena.ai/changelog",
+  "companyName": "Scitodate B.V.",
+  "country": "Netherlands",
+  "founding_year": 2017,
+  "launch_date": "2023-01-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "Spanish",
+    "Chinese"
+  ],
+  "input_types": [
+    "Text",
+    "PDF",
+    "Image",
+    "CSV",
+    "Code",
+    "URL"
+  ],
+  "output_types": [
+    "Text",
+    "Code",
+    "Document",
+    "Image",
+    "Spreadsheet",
+    "JSON"
+  ],
+  "data_export_formats": [
+    "CSV",
+    "PDF",
+    "PNG"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "EMAIL"
+  ],
+  "functionCallingSupport": true,
+  "supportsBYOModel": true,
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://vicena.ai/agent",
+  "noSignupRequired": true,
+  "requiresParentApp": false
+}

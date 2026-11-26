@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "reviewgo-showcase",
+  "name": "reviewgo-showcase",
+  "url": "https://intelloro.com/tools/reviewgo-showcase",
+  "tagline": "The smart system that manages Google reviews by your rules.",
+  "category_id": "marketing",
+  "taskCategories": [
+    "marketing-general",
+    "customer-support",
+    "text-processing",
+    "general-writing",
+    "data-analytics"
+  ],
+  "capabilities": [
+    "writing",
+    "summarization",
+    "data-analysis",
+    "automation"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://reviewgo.app",
+  "githubUrl": "https://github.com/mert-sayar/reviewgo-showcase",
+  "githubStars": 1,
+  "openSource": true,
+  "license": [
+    "MIT"
+  ],
+  "companyName": "ReviewGo",
+  "country": "Türkiye",
+  "founding_year": 2024,
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "Turkish"
+  ],
+  "input_types": [
+    "Text"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL",
+    "SUPPORT_TICKET"
+  ],
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "requiresParentApp": false
+}

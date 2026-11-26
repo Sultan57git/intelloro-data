@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "h-company",
+  "name": "H Company",
+  "url": "https://intelloro.com/agents/h-company",
+  "tagline": "Operational intelligence for the enterprise",
+  "category_id": "autonomous",
+  "taskCategories": [
+    "automation-agents",
+    "computer-vision",
+    "legal-compliance",
+    "multi-agent-systems"
+  ],
+  "capabilities": [
+    "automation",
+    "vision",
+    "data-analysis",
+    "extraction",
+    "ocr"
+  ],
+  "productType": "INFERENCE_API",
+  "website_url": "https://hcompany.ai",
+  "documentationUrl": "https://hub.hcompany.ai/",
+  "changelogUrl": "https://hcompany.ai/newsroom",
+  "openSource": true,
+  "companyName": "H Company",
+  "country": "France",
+  "founding_year": 2023,
+  "launch_date": "2026-07-16",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "DESKTOP",
+    "API",
+    "CLI",
+    "BROWSER_EXTENSION"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Image",
+    "Document",
+    "API"
+  ],
+  "output_types": [
+    "Text",
+    "Image",
+    "Document",
+    "Code",
+    "API"
+  ],
+  "support_channels": [
+    "EMAIL",
+    "SUPPORT_TICKET",
+    "SUPPORT_PORTAL"
+  ],
+  "mcp_compatible": true,
+  "mcpServerType": "STREAMABLE_HTTP",
+  "functionCallingSupport": true,
+  "supportsBYOModel": true,
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "worksOffline": true,
+  "requiresParentApp": false,
+  "chromeStoreUrl": "https://chromewebstore.google.com/detail/holotab/hlaoiikljjgcjdhkakedfngifaopbcop",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://hub.hcompany.ai/models-api/api-reference"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "Python",
+        "TypeScript"
+      ],
+      "name": "hai-agents",
+      "url": "https://pypi.org/project/hai-agents/"
+    },
+    "webhook": {
+      "enabled": true
+    },
+    "sandbox": {
+      "access": "LOGIN_REQUIRED"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google"
+      ]
+    }
+  }
+}

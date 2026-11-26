@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "pmmockr",
+  "name": "PMMockr",
+  "url": "https://intelloro.com/tools/pmmockr",
+  "tagline": "Ace your next Product Manager interview with your AI interviewer.",
+  "category_id": "education",
+  "taskCategories": [
+    "hr-recruiting",
+    "education-learning"
+  ],
+  "capabilities": [
+    "chat",
+    "writing",
+    "summarization",
+    "speech-to-text"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://pmmockr.com/",
+  "documentationUrl": "https://www.pmmockr.com/product-manager",
+  "changelogUrl": "https://www.pmmockr.com/changelog",
+  "companyName": "PMMockr Group",
+  "country": "India",
+  "founding_year": 2026,
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Audio"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "support_channels": [
+    "EMAIL"
+  ],
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://www.pmmockr.com/product-manager-interview-practice#practice-demo",
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google"
+      ]
+    }
+  }
+}

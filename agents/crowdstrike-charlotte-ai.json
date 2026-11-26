@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "crowdstrike-charlotte-ai",
+  "name": "CrowdStrike Charlotte AI",
+  "url": "https://intelloro.com/agents/crowdstrike-charlotte-ai",
+  "tagline": "Charlotte AI — the brain of the agentic SOC (CrowdStrike)",
+  "category_id": "security",
+  "taskCategories": [
+    "cybersecurity"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://www.crowdstrike.com/platform/charlotte-ai/",
+  "companyName": "CrowdStrike",
+  "country": "United States",
+  "founding_year": 2011,
+  "launch_date": "2023-01-01",
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "mcp_compatible": true,
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "auditLogs": true,
+  "requiresParentApp": true
+}

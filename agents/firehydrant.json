@@ -1,0 +1,100 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "firehydrant",
+  "name": "FireHydrant",
+  "url": "https://intelloro.com/agents/firehydrant",
+  "tagline": "All-in-One Alerting, On-Call, and Incident Management",
+  "category_id": "it-ops-agents",
+  "taskCategories": [
+    "it-ops-agents",
+    "automation-agents"
+  ],
+  "capabilities": [
+    "automation",
+    "search",
+    "data-analysis",
+    "writing",
+    "summarization",
+    "speech-to-text",
+    "observability"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://firehydrant.com",
+  "documentationUrl": "https://docs.firehydrant.com",
+  "changelogUrl": "https://firehydrant.com/changelog/",
+  "status_page_url": "https://status.firehydrant.com/",
+  "companyName": "FireHydrant, Inc.",
+  "country": "United States",
+  "founding_year": 2018,
+  "launch_date": "2018-01-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "API",
+    "CLI",
+    "SLACK",
+    "MICROSOFT_TEAMS",
+    "MOBILE"
+  ],
+  "deployment_type": "CLOUD",
+  "input_types": [
+    "Text",
+    "API"
+  ],
+  "output_types": [
+    "Text",
+    "PDF"
+  ],
+  "data_export_formats": [
+    "PDF",
+    "CSV",
+    "JSON",
+    "MD"
+  ],
+  "support_channels": [
+    "EMAIL",
+    "SUPPORT_TICKET",
+    "HELP_CENTER",
+    "KNOWLEDGE_BASE",
+    "DOCUMENTATION"
+  ],
+  "mcpServerType": "STREAMABLE_HTTP",
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "app_store_url": "https://apps.apple.com/us/app/firehydrant/id6473452572",
+  "play_store_url": "https://play.google.com/store/apps/details?id=com.firehydrant.radio",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://docs.firehydrant.com/reference/"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "TypeScript",
+        "Go"
+      ],
+      "name": "firehydrant-typescript-sdk",
+      "url": "https://github.com/freshworks-oss/firehydrant-typescript-sdk"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta",
+        "Microsoft Entra ID",
+        "Google Workspace"
+      ],
+      "protocol": "SAML",
+      "scim": true
+    }
+  }
+}

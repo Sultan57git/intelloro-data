@@ -1,0 +1,113 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "julius-ai",
+  "name": "Julius",
+  "url": "https://intelloro.com/tools/julius-ai",
+  "tagline": "The most powerful AI tools for knowledge workers",
+  "category_id": "data-analytics",
+  "taskCategories": [
+    "data-analytics",
+    "research-science",
+    "design-graphics",
+    "nocode-builder",
+    "image-generation"
+  ],
+  "capabilities": [
+    "chat",
+    "agent",
+    "vision",
+    "browsing",
+    "image-gen",
+    "video-gen",
+    "audio-gen",
+    "code",
+    "writing",
+    "summarization",
+    "data-analysis",
+    "automation",
+    "rag",
+    "search",
+    "memory",
+    "file-upload",
+    "image-edit",
+    "video-edit",
+    "text-to-speech",
+    "speech-to-text"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://julius.ai",
+  "documentationUrl": "https://julius.ai/docs",
+  "changelogUrl": "https://julius.ai/changelog",
+  "status_page_url": "https://status.julius.ai",
+  "companyName": "Caesar Labs, Inc.",
+  "country": "United States",
+  "founding_year": 2022,
+  "launch_date": "2023-07-11",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "MOBILE"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Image",
+    "PDF",
+    "Video",
+    "Code",
+    "URL",
+    "CSV",
+    "Spreadsheet",
+    "Document"
+  ],
+  "output_types": [
+    "Text",
+    "Image",
+    "Video",
+    "Audio",
+    "Code",
+    "PDF",
+    "CSV",
+    "Spreadsheet",
+    "Document",
+    "API"
+  ],
+  "data_export_formats": [
+    "CSV",
+    "XLSX"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL",
+    "COMMUNITY_FORUM",
+    "HELP_CENTER",
+    "CHAT"
+  ],
+  "hasTeamFeatures": true,
+  "maxTeamMembers": 50,
+  "noSignupRequired": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "app_store_url": "https://apps.apple.com/us/app/julius-ai-data-math-helper/id6471871771",
+  "developerAccess": {
+    "api": {
+      "access": "NONE"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "Apple"
+      ]
+    }
+  }
+}

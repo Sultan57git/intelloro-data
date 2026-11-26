@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "super-tutor",
+  "name": "Super Tutor",
+  "url": "https://intelloro.com/tools/super-tutor",
+  "tagline": "Your AI tutor for GUJCET",
+  "category_id": "education",
+  "taskCategories": [
+    "education-learning",
+    "text-processing"
+  ],
+  "capabilities": [
+    "chat",
+    "summarization",
+    "data-analysis",
+    "forecasting"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://supertutor.in/",
+  "documentationUrl": "https://supertutor.in/help-center/",
+  "companyName": "Super Tutor",
+  "country": "India",
+  "founding_year": 2023,
+  "launch_date": "2025-09-10",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "MOBILE"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Image",
+    "Audio"
+  ],
+  "output_types": [
+    "Text",
+    "Document"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL"
+  ],
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "app_store_url": "https://apps.apple.com/in/app/super-tutor/id6745257614?ct=home_hero&mt=8",
+  "play_store_url": "https://play.google.com/store/apps/details?id=com.supertutor&utm_source=stw&utm_medium=website&utm_campaign=home_hero",
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Facebook",
+        "Google"
+      ]
+    }
+  }
+}

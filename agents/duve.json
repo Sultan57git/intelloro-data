@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "duve",
+  "name": "Duve",
+  "url": "https://intelloro.com/agents/duve",
+  "tagline": "Personalized hospitality, at scale.",
+  "category_id": "customer-support",
+  "taskCategories": [
+    "customer-support",
+    "email-communication",
+    "automation-agents",
+    "data-analytics",
+    "marketing-general"
+  ],
+  "capabilities": [
+    "chat",
+    "automation",
+    "data-analysis",
+    "writing",
+    "recommendation"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "ASSISTANT",
+  "website_url": "https://www.duve.com",
+  "documentationUrl": "https://helpcenter.duve.com/hc/en-us",
+  "changelogUrl": "https://trust.duve.com/updates",
+  "companyName": "Duve",
+  "country": "Israel",
+  "founding_year": 2016,
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB",
+    "MOBILE"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "French"
+  ],
+  "input_types": [
+    "Text",
+    "URL"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "EMAIL"
+  ],
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://duve.com/sandbox/",
+  "noSignupRequired": false,
+  "worksOffline": false,
+  "requiresParentApp": false,
+  "app_store_url": "https://apps.apple.com/us/app/guest-app/id1542204972",
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "protocol": "SAML"
+    }
+  }
+}

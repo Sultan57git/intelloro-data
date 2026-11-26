@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "ocoya",
+  "name": "Ocoya",
+  "url": "https://intelloro.com/tools/ocoya",
+  "tagline": "Social media management. Using AI.",
+  "category_id": "social-media-management",
+  "taskCategories": [
+    "social-media",
+    "general-writing",
+    "automation-agents",
+    "image-generation"
+  ],
+  "capabilities": [
+    "chat",
+    "image-gen",
+    "video-gen",
+    "writing",
+    "automation",
+    "agent"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://ocoya.com",
+  "documentationUrl": "https://docs.ocoya.com/",
+  "status_page_url": "https://status.ocoya.com",
+  "companyName": "Ocoya",
+  "country": "Lithuania",
+  "founding_year": 2021,
+  "launch_date": "2022-11-20",
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "Spanish",
+    "Portuguese",
+    "German",
+    "French",
+    "Italian",
+    "Polish",
+    "Lithuanian"
+  ],
+  "input_types": [
+    "Text",
+    "URL"
+  ],
+  "output_types": [
+    "Text",
+    "Image",
+    "Video",
+    "API"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL",
+    "HELP_CENTER",
+    "DOCUMENTATION",
+    "COMMUNITY_FORUM"
+  ],
+  "mcpServerType": "STREAMABLE_HTTP",
+  "hasTeamFeatures": true,
+  "maxTeamMembers": 20,
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://docs.ocoya.com/api-reference"
+    },
+    "webhook": {
+      "enabled": true
+    },
+    "sandbox": {
+      "access": "LOGIN_REQUIRED"
+    }
+  },
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google"
+      ]
+    }
+  }
+}

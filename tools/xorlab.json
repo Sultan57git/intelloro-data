@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "xorlab",
+  "name": "xorlab",
+  "url": "https://intelloro.com/tools/xorlab",
+  "tagline": "Behavioral AI email security — made in Europe",
+  "category_id": "cybersecurity",
+  "taskCategories": [
+    "cybersecurity",
+    "automation-agents"
+  ],
+  "capabilities": [
+    "vision",
+    "data-analysis",
+    "automation",
+    "threat-detection",
+    "anomaly-detection"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://xorlab.com",
+  "documentationUrl": "https://docs.xorlab.com/",
+  "changelogUrl": "https://docs.xorlab.com/changelog",
+  "status_page_url": "https://status.xorlab.com",
+  "companyName": "xorlab AG",
+  "country": "Switzerland",
+  "founding_year": 2015,
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English",
+    "German"
+  ],
+  "input_types": [
+    "Text"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "support_channels": [
+    "EMAIL"
+  ],
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://docs.xorlab.com/latest/api-rule-list-management"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Microsoft Entra ID"
+      ],
+      "protocol": "SAML"
+    }
+  }
+}

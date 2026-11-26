@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "korbit",
+  "name": "Korbit",
+  "url": "https://intelloro.com/agents/korbit",
+  "tagline": "Deliver better code faster with AI-powered code reviews.",
+  "category_id": "coding",
+  "taskCategories": [
+    "code-assistant",
+    "developer-platform",
+    "data-analytics"
+  ],
+  "capabilities": [
+    "code-review",
+    "code",
+    "data-analysis",
+    "summarization"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://korbit.ai",
+  "companyName": "Korbit Technologies Inc.",
+  "country": "Canada",
+  "founding_year": 2019,
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "French"
+  ],
+  "input_types": [
+    "Code"
+  ],
+  "output_types": [
+    "Code",
+    "Text"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL"
+  ],
+  "hasTeamFeatures": true,
+  "noSignupRequired": false
+}

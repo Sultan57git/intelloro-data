@@ -1,0 +1,94 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "harpa-ai",
+  "name": "HARPA AI",
+  "url": "https://intelloro.com/agents/harpa-ai",
+  "tagline": "Summarize YouTube videos, blogs, PDFs in seconds, answer emails, proofread, generate articles, extract data and automate your work with contextual & practical AI.",
+  "category_id": "browser-agents",
+  "taskCategories": [
+    "search-discovery",
+    "automation-agents",
+    "general-writing",
+    "seo-content",
+    "email-communication"
+  ],
+  "capabilities": [
+    "summarization",
+    "writing",
+    "search",
+    "browsing",
+    "data-analysis",
+    "automation",
+    "image-gen",
+    "code"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "COPILOT",
+  "website_url": "https://harpa.ai",
+  "documentationUrl": "https://harpa.ai/guides",
+  "companyName": "HARPA AI Technologies LLC",
+  "country": "Finland",
+  "founding_year": 2021,
+  "launch_date": "2021-01-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "BROWSER_EXTENSION",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "PDF",
+    "Image",
+    "URL",
+    "Document",
+    "Spreadsheet",
+    "CSV",
+    "JSON"
+  ],
+  "output_types": [
+    "Text",
+    "Code",
+    "Image",
+    "Document",
+    "Spreadsheet",
+    "JSON"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL",
+    "DISCORD",
+    "HELP_CENTER",
+    "KNOWLEDGE_BASE"
+  ],
+  "mcp_compatible": true,
+  "functionCallingSupport": true,
+  "supportsBYOModel": true,
+  "hasTeamFeatures": true,
+  "noSignupRequired": true,
+  "requiresParentApp": true,
+  "parentPlatform": "Chrome",
+  "chromeStoreUrl": "https://chromewebstore.google.com/detail/harpa-ai-automation-agent/eanggfilgoajaocelnaflolkadkeghjp",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://harpa.ai/grid/grid-rest-api-reference"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  },
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google"
+      ]
+    }
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "meetflow",
+  "name": "MeetFlow",
+  "url": "https://intelloro.com/tools/meetflow",
+  "tagline": "Turn Meetings Into Action Automatically",
+  "category_id": "meeting-assistants",
+  "taskCategories": [
+    "productivity",
+    "text-processing",
+    "search-discovery"
+  ],
+  "capabilities": [
+    "chat",
+    "writing",
+    "summarization",
+    "search",
+    "rag",
+    "file-upload",
+    "data-analysis"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://ai-team-brain-178791196437.asia-southeast1.run.app",
+  "githubUrl": "https://github.com/RoHITKumar3456256/MeetFlow",
+  "githubStars": 1,
+  "companyName": "MeetFlow",
+  "country": "Global",
+  "founding_year": 2026,
+  "launch_date": "2026-01-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "SLACK",
+    "MICROSOFT_TEAMS"
+  ],
+  "deployment_type": "CLOUD",
+  "input_types": [
+    "Audio",
+    "Text"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "responseTime": "MODERATE",
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://ai-team-brain-178791196437.asia-southeast1.run.app/#demo",
+  "noSignupRequired": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "sandbox": {
+      "access": "PUBLIC"
+    }
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "blackline-agent",
+  "name": "BlackLine Agent",
+  "url": "https://intelloro.com/agents/blackline-agent",
+  "tagline": "The Agentic Financial Operations Platform™",
+  "category_id": "finance-agents",
+  "taskCategories": [
+    "finance-accounting",
+    "automation-agents",
+    "data-analytics",
+    "legal-compliance"
+  ],
+  "capabilities": [
+    "automation",
+    "data-analysis",
+    "forecasting",
+    "extraction",
+    "classification"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "AUTONOMOUS",
+  "website_url": "https://blackline.com",
+  "changelogUrl": "https://trust.blackline.com/history",
+  "status_page_url": "https://trust.blackline.com/",
+  "companyName": "BlackLine Inc.",
+  "country": "United States",
+  "founding_year": 2001,
+  "launch_date": "2001-01-01",
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB",
+    "MOBILE"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "Japanese"
+  ],
+  "input_types": [
+    "Text",
+    "Document",
+    "Spreadsheet",
+    "API"
+  ],
+  "output_types": [
+    "Text",
+    "Document",
+    "Spreadsheet"
+  ],
+  "support_channels": [
+    "SUPPORT_PORTAL"
+  ],
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "app_store_url": "https://apps.apple.com/us/app/blackline/id1609332076",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "docsUrl": "https://developer.blackline.com/apis"
+    }
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "layla",
+  "name": "Layla",
+  "url": "https://intelloro.com/agents/layla",
+  "tagline": "Your offline AI companion who never leaves your phone.",
+  "category_id": "assistant",
+  "taskCategories": [
+    "personal-assistant",
+    "ai-chatbot",
+    "image-generation",
+    "automation-agents"
+  ],
+  "capabilities": [
+    "chat",
+    "image-gen",
+    "voice",
+    "memory",
+    "automation",
+    "agent",
+    "code"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "ASSISTANT",
+  "website_url": "https://layla-network.ai",
+  "documentationUrl": "https://help.layla-network.ai",
+  "changelogUrl": "https://changelog.layla-cloud.com/",
+  "companyName": "Layla Network",
+  "country": "Australia",
+  "founding_year": 2023,
+  "launch_date": "2023-01-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "MOBILE"
+  ],
+  "deployment_type": "SELF_HOSTED",
+  "languages_supported": [
+    "English",
+    "French",
+    "German",
+    "Italian",
+    "Japanese",
+    "Korean"
+  ],
+  "input_types": [
+    "Text",
+    "Code"
+  ],
+  "output_types": [
+    "Text",
+    "Image",
+    "Audio",
+    "3D"
+  ],
+  "support_channels": [
+    "EMAIL",
+    "DISCORD"
+  ],
+  "mcp_compatible": true,
+  "functionCallingSupport": true,
+  "supportsBYOModel": true,
+  "noSignupRequired": true,
+  "worksOffline": true,
+  "requiresParentApp": false,
+  "app_store_url": "https://apps.apple.com/us/app/layla-cloud/id6764344419",
+  "play_store_url": "https://play.google.com/store/apps/details?id=com.laylacloud",
+  "developerAccess": {
+    "sdk": {
+      "available": true,
+      "languages": [
+        "TypeScript",
+        "JavaScript"
+      ],
+      "name": "@layla-network/sdk",
+      "url": "https://github.com/l3utterfly/layla-sdk"
+    }
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "morning-consult-ai-agents",
+  "name": "Morning Consult AI Agents",
+  "url": "https://intelloro.com/agents/morning-consult-ai-agents",
+  "tagline": "Instant Insight With AI Agents",
+  "category_id": "research",
+  "taskCategories": [
+    "marketing-general",
+    "data-analytics"
+  ],
+  "capabilities": [
+    "data-analysis",
+    "automation",
+    "search"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "WORKFLOW",
+  "website_url": "https://morningconsult.com/products/ai-agents",
+  "documentationUrl": "https://api.morningconsult.com/docs/",
+  "companyName": "The Morning Consult LLC",
+  "country": "United States",
+  "founding_year": 2014,
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text"
+  ],
+  "output_types": [
+    "Text",
+    "Document"
+  ],
+  "responseTime": "SLOW",
+  "support_channels": [
+    "EMAIL"
+  ],
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "worksOffline": false,
+  "developerAccess": {
+    "api": {
+      "access": "ENTERPRISE",
+      "type": "REST",
+      "docsUrl": "https://api.morningconsult.com/docs/"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "protocol": "SAML"
+    },
+    "oauth": {
+      "enabled": true
+    }
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "deepset-haystack",
+  "name": "Haystack",
+  "url": "https://intelloro.com/tools/deepset-haystack",
+  "tagline": "Build custom AI agents and RAG applications with open AI orchestration",
+  "category_id": "agent-builders",
+  "taskCategories": [
+    "multi-agent-systems",
+    "search-discovery",
+    "ai-chatbot"
+  ],
+  "capabilities": [
+    "agent",
+    "rag",
+    "automation",
+    "memory",
+    "data-analysis",
+    "embedding",
+    "extraction",
+    "observability",
+    "model-eval",
+    "chat"
+  ],
+  "productType": "FRAMEWORK",
+  "website_url": "https://haystack.deepset.ai",
+  "documentationUrl": "https://docs.haystack.deepset.ai/docs",
+  "changelogUrl": "https://haystack.deepset.ai/release-notes",
+  "status_page_url": "https://status.deepset.ai/",
+  "githubUrl": "https://github.com/deepset-ai/haystack",
+  "githubStars": 26259,
+  "openSource": true,
+  "license": [
+    "Apache-2.0"
+  ],
+  "companyName": "deepset GmbH",
+  "country": "Germany",
+  "founding_year": 2018,
+  "launch_date": "2020-01-01",
+  "pricing_type": "OPEN_SOURCE",
+  "platforms": [
+    "API"
+  ],
+  "deployment_type": "SELF_HOSTED",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Image",
+    "Audio",
+    "Document",
+    "PDF",
+    "URL",
+    "API"
+  ],
+  "output_types": [
+    "Text",
+    "Image",
+    "Audio",
+    "Document",
+    "API"
+  ],
+  "maxFileUploadSize": "200MB",
+  "support_channels": [
+    "DISCORD",
+    "GITHUB"
+  ],
+  "mcp_compatible": true,
+  "functionCallingSupport": true,
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://haystack.deepset.ai/overview/demo",
+  "noSignupRequired": true,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "docsUrl": "https://docs.haystack.deepset.ai/reference/"
+    },
+    "sdk": {
+      "available": false
+    },
+    "webhook": {
+      "enabled": false
+    },
+    "sandbox": {
+      "access": "NONE"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Microsoft Entra ID"
+      ]
+    }
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "abnormal-security",
+  "name": "Abnormal Security",
+  "url": "https://intelloro.com/tools/abnormal-security",
+  "tagline": "Behavioral AI email security platform",
+  "category_id": "cybersecurity",
+  "taskCategories": [
+    "cybersecurity",
+    "ai-governance",
+    "automation-agents"
+  ],
+  "capabilities": [
+    "chat",
+    "vision",
+    "data-analysis",
+    "automation",
+    "agent",
+    "threat-detection",
+    "anomaly-detection"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://abnormal.ai",
+  "companyName": "Abnormal AI, Inc.",
+  "country": "United States",
+  "founding_year": 2018,
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "API"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "SUPPORT_PORTAL"
+  ],
+  "hasTeamFeatures": true,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://app.swaggerhub.com/apis/abnormal-security/abx/1.4.1"
+    }
+  }
+}

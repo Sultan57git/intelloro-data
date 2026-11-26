@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "seo-writing-ai",
+  "name": "SEO Writing AI",
+  "url": "https://intelloro.com/tools/seo-writing-ai",
+  "tagline": "Generate 1-click SEO articles optimized for traditional search and AI answers.",
+  "category_id": "writing",
+  "taskCategories": [
+    "general-writing",
+    "seo-content"
+  ],
+  "capabilities": [
+    "writing",
+    "summarization",
+    "image-gen",
+    "seo-opt"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://seowriting.ai",
+  "documentationUrl": "https://docs.seowriting.ai/",
+  "companyName": "Cybereter FZ-LLC",
+  "country": "United Arab Emirates",
+  "founding_year": 2022,
+  "launch_date": "2021-01-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "URL"
+  ],
+  "output_types": [
+    "Text",
+    "Image",
+    "Document"
+  ],
+  "responseTime": "SLOW",
+  "support_channels": [
+    "EMAIL"
+  ],
+  "supportsBYOModel": true,
+  "hasDemo": true,
+  "demoUrl": "https://seowriting.ai/signup/try-it-free",
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google"
+      ]
+    }
+  }
+}

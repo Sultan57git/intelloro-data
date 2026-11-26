@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "replit-agent",
+  "name": "Replit Agent",
+  "url": "https://intelloro.com/agents/replit-agent",
+  "tagline": "The best AI agent for building production-ready apps",
+  "category_id": "coding",
+  "taskCategories": [
+    "nocode-builder",
+    "code-assistant",
+    "automation-agents"
+  ],
+  "capabilities": [
+    "code",
+    "automation",
+    "data-analysis",
+    "search",
+    "browsing",
+    "memory"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "AUTONOMOUS",
+  "website_url": "https://replit.com/products/agent",
+  "documentationUrl": "https://docs.replit.com/getting-started/intro-replit",
+  "status_page_url": "https://status.replit.com/",
+  "companyName": "Replit, Inc.",
+  "country": "United States",
+  "founding_year": 2016,
+  "launch_date": "2024-09-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "MOBILE",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Code",
+    "Image",
+    "PDF"
+  ],
+  "output_types": [
+    "Code",
+    "Text",
+    "Video",
+    "Document",
+    "Image",
+    "API"
+  ],
+  "data_export_formats": [
+    "PDF",
+    "CSV"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "HELP_CENTER",
+    "COMMUNITY_FORUM",
+    "DOCUMENTATION"
+  ],
+  "mcp_compatible": true,
+  "mcpServerType": "STREAMABLE_HTTP",
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "worksOffline": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "app_store_url": "https://apps.apple.com/us/app/replit-vibe-code-with-ai-fast/id1614022293",
+  "play_store_url": "https://play.google.com/store/apps/details?id=com.replit.app",
+  "developerAccess": {
+    "api": {
+      "access": "ENTERPRISE",
+      "type": "REST",
+      "docsUrl": "https://api.replit.com/docs"
+    },
+    "sdk": {
+      "available": false
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta",
+        "Microsoft Entra ID",
+        "Google Workspace"
+      ],
+      "protocol": "SAML",
+      "scim": true
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "GitHub",
+        "X",
+        "Apple"
+      ]
+    }
+  }
+}

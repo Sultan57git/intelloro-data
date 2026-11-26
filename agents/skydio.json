@@ -1,0 +1,82 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "skydio",
+  "name": "Skydio",
+  "url": "https://intelloro.com/agents/skydio",
+  "tagline": "Autonomous drones for DFR, inspection, and national security.",
+  "category_id": "physical-agents",
+  "taskCategories": [
+    "physical-agents"
+  ],
+  "capabilities": [
+    "vision",
+    "automation",
+    "search",
+    "data-analysis"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "AUTONOMOUS",
+  "website_url": "https://skydio.com",
+  "documentationUrl": "https://apidocs.skydio.com/reference/introduction",
+  "status_page_url": "https://www.skydio.com/platform/reliability-dashboard",
+  "githubUrl": "https://github.com/Skydio",
+  "companyName": "Skydio, Inc.",
+  "country": "United States",
+  "founding_year": 2014,
+  "launch_date": "2014-01-01",
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB",
+    "API",
+    "MOBILE"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "Japanese"
+  ],
+  "input_types": [
+    "Image",
+    "Video",
+    "API"
+  ],
+  "output_types": [
+    "Image",
+    "Video",
+    "Document"
+  ],
+  "support_channels": [
+    "SUPPORT_PORTAL",
+    "HELP_CENTER",
+    "KNOWLEDGE_BASE"
+  ],
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "worksOffline": true,
+  "requiresParentApp": false,
+  "app_store_url": "https://apps.apple.com/us/app/skydio/id1463672502",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://apidocs.skydio.com/reference/introduction"
+    },
+    "webhook": {
+      "enabled": true
+    },
+    "sandbox": {
+      "access": "LOGIN_REQUIRED"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta",
+        "Microsoft Entra ID"
+      ],
+      "protocol": "SAML"
+    }
+  }
+}

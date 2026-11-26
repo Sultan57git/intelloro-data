@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "vocca",
+  "name": "Vocca",
+  "url": "https://intelloro.com/agents/vocca",
+  "tagline": "The AI assistant for healthcare providers",
+  "category_id": "voice-agents",
+  "taskCategories": [
+    "voice-agents",
+    "customer-support",
+    "personal-assistant",
+    "automation-agents",
+    "healthcare"
+  ],
+  "capabilities": [
+    "voice",
+    "automation",
+    "scheduling"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "ASSISTANT",
+  "website_url": "https://vocca.com",
+  "companyName": "Vocca",
+  "country": "France",
+  "founding_year": 2024,
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "French"
+  ],
+  "input_types": [
+    "Audio",
+    "Text"
+  ],
+  "output_types": [
+    "Audio",
+    "Text"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL"
+  ],
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "requiresParentApp": false
+}

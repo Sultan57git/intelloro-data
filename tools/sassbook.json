@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "sassbook",
+  "name": "Sassbook",
+  "url": "https://intelloro.com/tools/sassbook",
+  "tagline": "Automate content workflows with AI writing, summarizing, paraphrasing, and headline generation tools.",
+  "category_id": "writing",
+  "taskCategories": [
+    "general-writing",
+    "text-processing",
+    "creative-writing",
+    "copywriting-marketing"
+  ],
+  "capabilities": [
+    "writing",
+    "summarization",
+    "code",
+    "text-to-speech"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://sassbook.com",
+  "documentationUrl": "https://sassbook.com/developer-api",
+  "companyName": "Sassbook AI Pte. Ltd.",
+  "country": "Singapore",
+  "founding_year": 2020,
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "support_channels": [
+    "EMAIL"
+  ],
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://sassbook.com/ai-writer",
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "docsUrl": "https://github.com/sassbookai/api-docs/blob/master/writer/apidoc.md"
+    }
+  }
+}

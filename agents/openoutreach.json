@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "openoutreach",
+  "name": "OpenOutreach",
+  "url": "https://intelloro.com/agents/openoutreach",
+  "tagline": "Open-Source AI Lead Finder That Tells You Why Each Lead Fits",
+  "category_id": "sales",
+  "taskCategories": [
+    "sales-crm",
+    "marketing automation"
+  ],
+  "capabilities": [
+    "search",
+    "data-analysis",
+    "automation",
+    "extraction"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "ASSISTANT",
+  "website_url": "https://openoutreach.app",
+  "documentationUrl": "https://github.com/eracle/OpenOutFind",
+  "githubUrl": "https://github.com/eracle/openoutreach",
+  "githubStars": 3199,
+  "openSource": true,
+  "license": [
+    "GPL-3.0"
+  ],
+  "companyName": "OpenOutreach",
+  "country": "United States",
+  "pricing_type": "OPEN_SOURCE",
+  "platforms": [
+    "WEB",
+    "CLI"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text"
+  ],
+  "output_types": [
+    "Text",
+    "CSV"
+  ],
+  "data_export_formats": [
+    "CSV"
+  ],
+  "support_channels": [
+    "EMAIL"
+  ],
+  "supportsBYOModel": true,
+  "noSignupRequired": true,
+  "worksOffline": false,
+  "requiresParentApp": false
+}

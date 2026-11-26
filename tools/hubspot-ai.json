@@ -1,0 +1,137 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "hubspot-ai",
+  "name": "HubSpot",
+  "url": "https://intelloro.com/tools/hubspot-ai",
+  "tagline": "The HubSpot Customer Platform — software & tools for your business",
+  "category_id": "marketing",
+  "taskCategories": [
+    "marketing-general",
+    "sales-crm",
+    "customer-support",
+    "automation-agents",
+    "general-writing"
+  ],
+  "capabilities": [
+    "chat",
+    "writing",
+    "summarization",
+    "automation",
+    "agent",
+    "data-analysis",
+    "embedding",
+    "forecasting",
+    "classification",
+    "extraction",
+    "recommendation",
+    "moderation",
+    "prompt-opt",
+    "seo-opt",
+    "scheduling"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://hubspot.com",
+  "documentationUrl": "https://knowledge.hubspot.com/",
+  "changelogUrl": "https://www.hubspot.com/new",
+  "status_page_url": "https://status.hubspot.com",
+  "companyName": "HubSpot, Inc.",
+  "country": "United States",
+  "founding_year": 2006,
+  "launch_date": "2006-01-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "MOBILE",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "Japanese",
+    "German",
+    "Spanish",
+    "Portuguese",
+    "French",
+    "Dutch",
+    "Italian",
+    "Polish",
+    "Swedish",
+    "Finnish",
+    "Chinese",
+    "Danish",
+    "Norwegian",
+    "Korean",
+    "Thai"
+  ],
+  "input_types": [
+    "Text",
+    "Document",
+    "URL",
+    "API"
+  ],
+  "output_types": [
+    "Text",
+    "Document",
+    "URL",
+    "API"
+  ],
+  "data_export_formats": [
+    "CSV"
+  ],
+  "maxFileUploadSize": "2 GB",
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL",
+    "CHAT",
+    "PHONE"
+  ],
+  "mcp_compatible": true,
+  "mcpServerType": "STREAMABLE_HTTP",
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "worksOffline": false,
+  "requiresParentApp": false,
+  "vscodeMarketplaceUrl": "https://marketplace.visualstudio.com/items?itemName=hubspot.hubl",
+  "app_store_url": "https://apps.apple.com/us/app/hubspot/id1107711722",
+  "play_store_url": "https://play.google.com/store/apps/details?id=com.hubspot.android&hl=en_US",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "docsUrl": "https://developers.hubspot.com/docs/api/overview"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "JavaScript",
+        "Python"
+      ],
+      "name": "@hubspot/api-client",
+      "url": "https://github.com/HubSpot/hubspot-api-nodejs"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta",
+        "OneLogin",
+        "Microsoft Entra ID",
+        "Google Workspace"
+      ],
+      "protocol": "SAML",
+      "scim": false
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "Microsoft",
+        "Apple"
+      ]
+    }
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "microsoft-security-copilot",
+  "name": "Microsoft Security Copilot",
+  "url": "https://intelloro.com/agents/microsoft-security-copilot",
+  "tagline": "AI-first defense — Security Copilot agents (Microsoft)",
+  "category_id": "security",
+  "taskCategories": [
+    "cybersecurity",
+    "it-ops-agents"
+  ],
+  "capabilities": [
+    "automation",
+    "data-analysis",
+    "threat-detection",
+    "chat"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "COPILOT",
+  "website_url": "https://www.microsoft.com/en-us/security/business/ai-machine-learning/microsoft-security-copilot",
+  "documentationUrl": "https://learn.microsoft.com/en-us/security/",
+  "changelogUrl": "https://developer.microsoft.com/en-us/changelog",
+  "companyName": "Microsoft",
+  "country": "United States",
+  "founding_year": 1975,
+  "launch_date": "2024-04-01",
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB",
+    "API",
+    "MICROSOFT_TEAMS"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "Spanish",
+    "Japanese",
+    "French",
+    "German",
+    "Portuguese",
+    "Italian",
+    "Chinese",
+    "Korean",
+    "Dutch",
+    "Swedish",
+    "Polish",
+    "Norwegian",
+    "Turkish",
+    "Danish",
+    "Finnish",
+    "Arabic",
+    "Thai",
+    "Hebrew",
+    "Czech",
+    "Hungarian",
+    "Ukrainian",
+    "Russian"
+  ],
+  "input_types": [
+    "Text"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "support_channels": [
+    "SUPPORT_TICKET",
+    "HELP_CENTER",
+    "KNOWLEDGE_BASE",
+    "DOCUMENTATION",
+    "COMMUNITY_FORUM"
+  ],
+  "mcp_compatible": true,
+  "functionCallingSupport": true,
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://learn.microsoft.com/en-us/copilot/security/activity-export-api"
+    }
+  }
+}

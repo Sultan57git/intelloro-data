@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "gooddata-agentic-analytics-platform",
+  "name": "GoodData (Agentic Analytics Platform)",
+  "url": "https://intelloro.com/agents/gooddata-agentic-analytics-platform",
+  "tagline": "Analytics, AI, and agents on one data serving plane.",
+  "category_id": "agentic-analytics",
+  "taskCategories": [
+    "multi-agent-systems",
+    "data-analytics",
+    "ai-governance",
+    "ai-observability"
+  ],
+  "capabilities": [
+    "automation",
+    "data-analysis",
+    "forecasting",
+    "observability",
+    "anomaly-detection",
+    "embedding",
+    "extraction",
+    "chat"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "AUTONOMOUS",
+  "website_url": "https://www.gooddata.ai/platform/agentic-analytics/",
+  "documentationUrl": "https://www.gooddata.ai/docs/cloud/",
+  "changelogUrl": "https://www.gooddata.ai/docs/cloud/whats-new-cloud/",
+  "status_page_url": "https://support.gooddata.com/hc/en-us?status=cloud",
+  "companyName": "GoodData Corporation",
+  "country": "United States",
+  "founding_year": 2007,
+  "launch_date": "2025-09-24",
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB",
+    "API",
+    "CLI"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "Chinese",
+    "Dutch",
+    "French",
+    "English",
+    "German",
+    "Japanese",
+    "Portuguese (Brazil)",
+    "Portuguese (Portugal)",
+    "Russian",
+    "Spanish"
+  ],
+  "input_types": [
+    "API"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "SLACK",
+    "SUPPORT_PORTAL",
+    "COMMUNITY_FORUM"
+  ],
+  "mcpServerType": "STREAMABLE_HTTP",
+  "supportsBYOModel": true,
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://gooddata.storylane.io/demo/ivdunsgtztws",
+  "noSignupRequired": false,
+  "worksOffline": true,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "vscodeMarketplaceUrl": "https://marketplace.visualstudio.com/items?itemName=GoodData.gooddata-vscode",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://www.gooddata.ai/docs/cloud/api-and-sdk/api/api_reference_all/"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "Python",
+        "TypeScript"
+      ],
+      "name": "GoodData Python SDK",
+      "url": "https://pypi.org/project/gooddata-sdk/"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta",
+        "Auth0",
+        "AWS Cognito",
+        "Microsoft Entra ID",
+        "Keycloak",
+        "Ping Identity"
+      ],
+      "protocol": "OIDC"
+    }
+  }
+}

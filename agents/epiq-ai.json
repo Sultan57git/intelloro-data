@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "epiq-ai",
+  "name": "Epiq AI",
+  "url": "https://intelloro.com/agents/epiq-ai",
+  "tagline": "Improve productivity, risk mitigation, and cost control with the latest AI and technology innovations.",
+  "category_id": "legal-agents",
+  "taskCategories": [
+    "legal-compliance"
+  ],
+  "capabilities": [
+    "data-analysis",
+    "automation"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://www.epiqglobal.com/en-us/technologies/epiq-ai",
+  "companyName": "Epiq",
+  "country": "United States",
+  "launch_date": "2025-01-14",
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "Portuguese",
+    "Chinese",
+    "French",
+    "German",
+    "Japanese",
+    "Korean"
+  ],
+  "input_types": [
+    "Document",
+    "Text"
+  ],
+  "output_types": [
+    "Document",
+    "Text"
+  ],
+  "support_channels": [
+    "EMAIL",
+    "PHONE"
+  ],
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta"
+      ]
+    }
+  }
+}

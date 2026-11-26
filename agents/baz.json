@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "baz",
+  "name": "Baz",
+  "url": "https://intelloro.com/agents/baz",
+  "tagline": "AI code review, from plan to production",
+  "category_id": "coding",
+  "taskCategories": [
+    "code-assistant",
+    "cybersecurity",
+    "developer-platform",
+    "automation-agents"
+  ],
+  "capabilities": [
+    "code",
+    "code-review",
+    "automation",
+    "data-analysis",
+    "anomaly-detection",
+    "extraction"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "AUTONOMOUS",
+  "website_url": "https://baz.co",
+  "documentationUrl": "https://baz.ai/docs",
+  "changelogUrl": "https://baz.ai/changelog",
+  "status_page_url": "https://baz.ai/status",
+  "companyName": "Baz Technologies, Inc.",
+  "country": "United States",
+  "founding_year": 2023,
+  "launch_date": "2025-01-01",
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB",
+    "API",
+    "CLI"
+  ],
+  "deployment_type": "HYBRID",
+  "input_types": [
+    "Code",
+    "URL"
+  ],
+  "output_types": [
+    "Code",
+    "Text"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "EMAIL",
+    "HELP_CENTER",
+    "DOCUMENTATION"
+  ],
+  "mcpServerType": "STREAMABLE_HTTP",
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://baz.ai/docs/account/api-keys"
+    },
+    "sandbox": {
+      "access": "LOGIN_REQUIRED"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "protocol": "SAML"
+    }
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "qa-wolf",
+  "name": "QA Wolf",
+  "url": "https://intelloro.com/agents/qa-wolf",
+  "tagline": "AI Testing Platform for Fast, Fearless Releases",
+  "category_id": "coding",
+  "taskCategories": [
+    "code-assistant",
+    "developer-platform",
+    "automation-agents",
+    "multi-agent-systems"
+  ],
+  "capabilities": [
+    "automation",
+    "code",
+    "data-analysis",
+    "search",
+    "browsing",
+    "vision",
+    "file-upload"
+  ],
+  "productType": "MCP_SERVER",
+  "agent_type": "AUTONOMOUS",
+  "website_url": "https://qawolf.com",
+  "documentationUrl": "https://docs.qawolf.com/",
+  "changelogUrl": "https://www.qawolf.com/changelog",
+  "status_page_url": "https://status.qawolf.com/",
+  "githubUrl": "https://github.com/qawolf",
+  "companyName": "QA Wolf",
+  "country": "United States",
+  "founding_year": 2019,
+  "launch_date": "2019-01-01",
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB",
+    "DESKTOP",
+    "MOBILE",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "URL",
+    "API"
+  ],
+  "output_types": [
+    "Code",
+    "Text"
+  ],
+  "data_export_formats": [
+    "CSV"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "EMAIL",
+    "SUPPORT_TICKET",
+    "HELP_CENTER",
+    "DOCUMENTATION"
+  ],
+  "mcp_compatible": true,
+  "mcpServerType": "STREAMABLE_HTTP",
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://docs.qawolf.com/rest-overview"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "TypeScript"
+      ],
+      "name": "@qawolf/ci-sdk",
+      "url": "https://www.npmjs.com/package/@qawolf/ci-sdk"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta",
+        "Microsoft Entra ID",
+        "OneLogin"
+      ],
+      "protocol": "SAML"
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google"
+      ]
+    }
+  }
+}

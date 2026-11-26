@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "denser-ai",
+  "name": "Denser AI",
+  "url": "https://intelloro.com/agents/denser-ai",
+  "tagline": "AI agents for customer support that build, test and fix themselves.",
+  "category_id": "customer-support",
+  "taskCategories": [
+    "customer-support",
+    "chatbot-builder",
+    "automation-agents",
+    "search-discovery",
+    "sales-crm"
+  ],
+  "capabilities": [
+    "chat",
+    "voice",
+    "automation",
+    "rag",
+    "search",
+    "data-analysis"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "ASSISTANT",
+  "website_url": "https://denser.ai",
+  "documentationUrl": "https://denser.ai/docs",
+  "changelogUrl": "https://denser.ai/changelog/",
+  "githubUrl": "https://github.com/denser-org",
+  "companyName": "DenserAI",
+  "country": "United States",
+  "founding_year": 2023,
+  "launch_date": "2026-08-11",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "API",
+    "SLACK"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "URL",
+    "PDF",
+    "Document",
+    "API"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "maxFileUploadSize": "25 GB",
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL"
+  ],
+  "mcpServerType": "STREAMABLE_HTTP",
+  "hasTeamFeatures": true,
+  "maxTeamMembers": 50,
+  "hasDemo": true,
+  "demoUrl": "https://denser.ai/demo/",
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://denser.ai/docs/api/chat/"
+    }
+  },
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google"
+      ]
+    }
+  }
+}

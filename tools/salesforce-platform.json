@@ -1,0 +1,113 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "salesforce-platform",
+  "name": "Salesforce Platform",
+  "url": "https://intelloro.com/tools/salesforce-platform",
+  "tagline": "The #1 AI CRM platform for sales, service, marketing, and IT.",
+  "category_id": "no-code",
+  "taskCategories": [
+    "sales-crm",
+    "automation-agents",
+    "customer-support",
+    "marketing-general",
+    "data-analytics"
+  ],
+  "capabilities": [
+    "chat",
+    "writing",
+    "summarization",
+    "automation",
+    "agent",
+    "data-analysis",
+    "file-upload",
+    "rag",
+    "embedding",
+    "forecasting",
+    "classification",
+    "extraction",
+    "moderation"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://www.salesforce.com/platform/",
+  "documentationUrl": "https://developer.salesforce.com/docs/apis",
+  "changelogUrl": "https://architect.salesforce.com/docs/architect/well-architected/guide/change-log.html",
+  "status_page_url": "https://status.salesforce.com",
+  "companyName": "Salesforce, Inc.",
+  "country": "United States",
+  "founding_year": 1999,
+  "launch_date": "2007-01-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "MOBILE",
+    "API",
+    "SLACK",
+    "MICROSOFT_TEAMS"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "French",
+    "German",
+    "Italian",
+    "Japanese",
+    "Spanish",
+    "Korean",
+    "Russian",
+    "Portuguese",
+    "Finnish",
+    "Danish",
+    "Swedish",
+    "Dutch",
+    "Norwegian"
+  ],
+  "input_types": [
+    "Text",
+    "Document",
+    "URL",
+    "API"
+  ],
+  "output_types": [
+    "Text",
+    "Document"
+  ],
+  "data_export_formats": [
+    "CSV"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "PHONE",
+    "SUPPORT_PORTAL",
+    "HELP_CENTER",
+    "DOCUMENTATION"
+  ],
+  "mcp_compatible": true,
+  "mcpServerType": "STREAMABLE_HTTP",
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://www.salesforce.com/small-business/demos/smb-overview/?d=pb",
+  "worksOffline": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "vscodeMarketplaceUrl": "https://marketplace.visualstudio.com/items?itemName=salesforce.salesforcedx-vscode",
+  "app_store_url": "https://apps.apple.com/us/app/salesforce/id404249815",
+  "play_store_url": "https://play.google.com/store/apps/details?id=com.salesforce.chatter",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://developer.salesforce.com/docs/atlas.en-us.api_rest.meta/api_rest/intro_rest.htm"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "protocol": "SAML",
+      "scim": true
+    }
+  }
+}

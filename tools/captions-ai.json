@@ -1,0 +1,112 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "captions-ai",
+  "name": "Captions AI",
+  "url": "https://intelloro.com/tools/captions-ai",
+  "tagline": "AI that edits like a professional editor",
+  "category_id": "video-editing",
+  "taskCategories": [
+    "video-editing",
+    "video-generation",
+    "general-writing",
+    "social-media",
+    "text-processing"
+  ],
+  "capabilities": [
+    "video-edit",
+    "video-gen",
+    "audio-gen",
+    "translation",
+    "voice",
+    "vision",
+    "file-upload",
+    "image-edit",
+    "text-to-speech",
+    "speech-to-text",
+    "voice-cloning"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://captions.ai",
+  "documentationUrl": "https://captions.ai/help/",
+  "companyName": "NOCAP, Inc.",
+  "country": "United States",
+  "founding_year": 2021,
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "MOBILE",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "Arabic",
+    "Czech",
+    "Danish",
+    "Dutch",
+    "English",
+    "Finnish",
+    "French",
+    "German",
+    "Greek",
+    "Hebrew",
+    "Hindi",
+    "Hungarian",
+    "Indonesian",
+    "Italian",
+    "Japanese",
+    "Korean",
+    "Lithuanian",
+    "Malay",
+    "Norwegian",
+    "Polish",
+    "Portuguese",
+    "Romanian",
+    "Russian",
+    "Serbian",
+    "Chinese",
+    "Slovak",
+    "Slovenian",
+    "Spanish",
+    "Swedish",
+    "Thai",
+    "Turkish",
+    "Ukrainian"
+  ],
+  "input_types": [
+    "Video",
+    "Text",
+    "Audio",
+    "Image"
+  ],
+  "output_types": [
+    "Video",
+    "Text",
+    "Audio",
+    "Image"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "HELP_CENTER"
+  ],
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "app_store_url": "https://apps.apple.com/us/app/captions-ai-edits-your-video/id1541407007",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://captions.ai/help/api-reference"
+    }
+  },
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "Apple"
+      ]
+    }
+  }
+}

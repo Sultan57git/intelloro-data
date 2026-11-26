@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "google-adk",
+  "name": "Google ADK",
+  "url": "https://intelloro.com/tools/google-adk",
+  "tagline": "Build production agents, not prototypes.",
+  "category_id": "agent-builders",
+  "taskCategories": [
+    "multi-agent-systems",
+    "developer-platform",
+    "automation-agents"
+  ],
+  "capabilities": [
+    "code",
+    "automation",
+    "agent",
+    "rag",
+    "fine-tuning",
+    "observability"
+  ],
+  "productType": "FRAMEWORK",
+  "website_url": "https://adk.dev/",
+  "documentationUrl": "https://adk.dev/",
+  "changelogUrl": "https://adk.dev/release-notes/",
+  "githubUrl": "https://github.com/google/adk-python",
+  "githubStars": 21761,
+  "openSource": true,
+  "companyName": "Google",
+  "country": "United States",
+  "founding_year": 1998,
+  "launch_date": "2025-04-09",
+  "pricing_type": "OPEN_SOURCE",
+  "platforms": [
+    "API",
+    "CLI"
+  ],
+  "deployment_type": "SELF_HOSTED",
+  "languages_supported": [
+    "English",
+    "Chinese",
+    "Korean",
+    "Japanese",
+    "Spanish"
+  ],
+  "input_types": [
+    "Code",
+    "Text",
+    "API"
+  ],
+  "output_types": [
+    "Code",
+    "Text"
+  ],
+  "runtimeType": [
+    "cpu"
+  ],
+  "support_channels": [
+    "COMMUNITY_FORUM",
+    "DOCUMENTATION"
+  ],
+  "mcp_compatible": true,
+  "functionCallingSupport": true,
+  "supportsBYOModel": true,
+  "hasDemo": true,
+  "demoUrl": "https://adk.dev/visual-builder/",
+  "worksOffline": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://adk.dev/api-reference/rest/"
+    },
+    "sdk": {
+      "available": false
+    }
+  }
+}

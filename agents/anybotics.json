@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "anybotics",
+  "name": "ANYbotics",
+  "url": "https://intelloro.com/agents/anybotics",
+  "tagline": "Autonomous robotic inspection solutions for industrial facilities.",
+  "category_id": "physical-agents",
+  "taskCategories": [
+    "physical-agents",
+    "automation-agents"
+  ],
+  "capabilities": [
+    "automation",
+    "vision",
+    "data-analysis",
+    "robotics"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "AUTONOMOUS",
+  "website_url": "https://anybotics.com",
+  "changelogUrl": "https://www.anybotics.com/news/category/product-updates/",
+  "githubUrl": "https://github.com/ANYbotics",
+  "companyName": "ANYbotics",
+  "country": "Switzerland",
+  "founding_year": 2016,
+  "launch_date": "2016-01-01",
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "support_channels": [
+    "SUPPORT_TICKET",
+    "KNOWLEDGE_BASE",
+    "DOCUMENTATION"
+  ],
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://www.anybotics.com/robot-demo/",
+  "worksOffline": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "ENTERPRISE",
+      "type": "REST"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true
+    }
+  }
+}

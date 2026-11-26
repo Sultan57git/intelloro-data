@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "outplay",
+  "name": "Outplay",
+  "url": "https://intelloro.com/agents/outplay",
+  "tagline": "3x your outbound output with the team you already have.",
+  "category_id": "sales",
+  "taskCategories": [
+    "sales-crm",
+    "email-communication",
+    "automation-agents",
+    "data-analytics"
+  ],
+  "capabilities": [
+    "automation",
+    "writing",
+    "search",
+    "data-analysis",
+    "chat",
+    "voice",
+    "vision"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "WORKFLOW",
+  "website_url": "https://outplay.ai",
+  "documentationUrl": "https://support.outplay.ai/",
+  "companyName": "Appvirality Inc",
+  "country": "United States",
+  "founding_year": 2019,
+  "launch_date": "2019-01-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "MOBILE",
+    "API",
+    "BROWSER_EXTENSION"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "URL",
+    "CSV",
+    "API"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "CHAT"
+  ],
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "worksOffline": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "chromeStoreUrl": "https://chromewebstore.google.com/detail/outplay-connect/jfjbcckhglfamaagobaibpjmnibmooko",
+  "app_store_url": "https://apps.apple.com/us/app/outplay-app/id6743756550",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://documenter.getpostman.com/view/16947449/TzsikPV1"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta"
+      ],
+      "protocol": "SAML"
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google"
+      ]
+    }
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "warmly",
+  "name": "Warmly",
+  "url": "https://intelloro.com/agents/warmly",
+  "tagline": "Autonomous Revenue Agents for B2B GTM",
+  "category_id": "sales",
+  "taskCategories": [
+    "sales-crm",
+    "marketing-general",
+    "customer-support",
+    "automation-agents"
+  ],
+  "capabilities": [
+    "automation",
+    "chat",
+    "data-analysis",
+    "extraction",
+    "search",
+    "rag"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "AUTONOMOUS",
+  "website_url": "https://warmly.ai",
+  "documentationUrl": "https://help.warmly.ai/",
+  "changelogUrl": "https://www.warmly.ai/p/resources/launches",
+  "companyName": "Warmly, Inc.",
+  "country": "United States",
+  "founding_year": 2020,
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "input_types": [
+    "Text",
+    "URL",
+    "API"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "HELP_CENTER",
+    "EMAIL"
+  ],
+  "mcpServerType": "STREAMABLE_HTTP",
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://warmly-knowledge-base.help.usepylon.com/articles/9641856032-warmly-technical-documentation-rest-api"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  },
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "Microsoft"
+      ]
+    }
+  }
+}

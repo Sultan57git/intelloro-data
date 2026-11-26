@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "chatcops",
+  "name": "chatcops",
+  "url": "https://intelloro.com/tools/chatcops",
+  "tagline": "Drop-in AI chatbot that connects to Claude, OpenAI, or Gemini.",
+  "category_id": "chatbot-builder",
+  "taskCategories": [
+    "chatbot-builder",
+    "customer-support"
+  ],
+  "capabilities": [
+    "chat",
+    "rag"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://chat.codercops.com",
+  "documentationUrl": "https://chat.codercops.com/getting-started/quick-start",
+  "githubUrl": "https://github.com/codercops/chatcops",
+  "githubStars": 14,
+  "openSource": true,
+  "license": [
+    "MIT"
+  ],
+  "companyName": "CODERCOPS",
+  "country": "India",
+  "founding_year": 2024,
+  "launch_date": "2026-01-01",
+  "pricing_type": "OPEN_SOURCE",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "SELF_HOSTED",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "GITHUB",
+    "DOCUMENTATION"
+  ],
+  "functionCallingSupport": true,
+  "supportsBYOModel": true,
+  "hasDemo": true,
+  "demoUrl": "https://chat.codercops.com/",
+  "noSignupRequired": true,
+  "worksOffline": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "docsUrl": "https://chat.codercops.com/widget/api"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  }
+}

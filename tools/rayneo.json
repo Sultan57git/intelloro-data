@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "rayneo",
+  "name": "RayNeo",
+  "url": "https://intelloro.com/tools/rayneo",
+  "tagline": "Experience the future with AR and AI smart glasses for personal cinema, immersive gaming, and enhanced productivity.",
+  "category_id": "ai-wearables-personal-ai",
+  "taskCategories": [
+    "ai-wearables",
+    "lifestyle",
+    "text-processing"
+  ],
+  "capabilities": [
+    "vision",
+    "voice",
+    "translation",
+    "browsing",
+    "file-upload",
+    "data-analysis"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://rayneo.com/",
+  "documentationUrl": "https://rayneo.com/pages/how-to-use",
+  "companyName": "RayNeo, Inc.",
+  "country": "China",
+  "founding_year": 2021,
+  "launch_date": "2022-01-01",
+  "pricing_type": "PAID",
+  "platforms": [
+    "MOBILE"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English",
+    "German",
+    "French",
+    "Spanish",
+    "Japanese"
+  ],
+  "input_types": [
+    "Video",
+    "Audio",
+    "Text"
+  ],
+  "output_types": [
+    "Video",
+    "Image",
+    "Text"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "EMAIL",
+    "CHAT",
+    "HELP_CENTER",
+    "KNOWLEDGE_BASE",
+    "DOCUMENTATION",
+    "COMMUNITY_FORUM"
+  ],
+  "noSignupRequired": false,
+  "worksOffline": true,
+  "requiresParentApp": false,
+  "app_store_url": "https://apps.apple.com/us/app/rayneo-ai/id6757910500",
+  "play_store_url": "https://play.google.com/store/apps/details?id=com.rayneo.venus.pub",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC"
+    }
+  }
+}

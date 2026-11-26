@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "greptile",
+  "name": "Greptile",
+  "url": "https://intelloro.com/agents/greptile",
+  "tagline": "Merge 4X Faster, Catch 3X More Bugs",
+  "category_id": "coding",
+  "taskCategories": [
+    "code-assistant",
+    "cybersecurity",
+    "automation-agents",
+    "developer-platform"
+  ],
+  "capabilities": [
+    "code-review",
+    "automation",
+    "memory",
+    "data-analysis"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "AUTONOMOUS",
+  "website_url": "https://greptile.com",
+  "documentationUrl": "https://www.greptile.com/docs/introduction",
+  "changelogUrl": "https://www.greptile.com/changelog",
+  "status_page_url": "https://status.greptile.com/",
+  "githubUrl": "https://github.com/greptileai",
+  "companyName": "Tabnam, Inc.",
+  "country": "United States",
+  "founding_year": 2024,
+  "launch_date": "2025-09-15",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "CLI"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Code",
+    "URL"
+  ],
+  "output_types": [
+    "Code",
+    "Text"
+  ],
+  "responseTime": "SLOW",
+  "support_channels": [
+    "SLACK"
+  ],
+  "mcpServerType": "STREAMABLE_HTTP",
+  "supportsBYOModel": true,
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "worksOffline": true,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta",
+        "Microsoft Entra ID",
+        "Google Workspace",
+        "OneLogin",
+        "JumpCloud"
+      ],
+      "protocol": "SAML",
+      "scim": true
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "GitHub",
+        "Google"
+      ]
+    }
+  }
+}

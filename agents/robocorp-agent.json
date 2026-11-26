@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "robocorp-agent",
+  "name": "Sema4.ai",
+  "url": "https://intelloro.com/agents/robocorp-agent",
+  "tagline": "The enterprise AI agent company — SAFE agents for back-office",
+  "category_id": "workflow",
+  "taskCategories": [
+    "automation-agents",
+    "multi-agent-systems",
+    "legal-compliance",
+    "data-analytics"
+  ],
+  "capabilities": [
+    "automation",
+    "agent",
+    "observability",
+    "chat",
+    "extraction"
+  ],
+  "productType": "FRAMEWORK",
+  "agent_type": "WORKFLOW",
+  "website_url": "https://sema4.ai",
+  "documentationUrl": "https://sema4.ai/docs/",
+  "changelogUrl": "https://sema4.ai/docs/release-notes",
+  "status_page_url": "https://status.sema4.ai",
+  "openSource": true,
+  "companyName": "Sema4.ai",
+  "country": "United States",
+  "founding_year": 2024,
+  "launch_date": "2024-11-14",
+  "pricing_type": "OPEN_SOURCE",
+  "platforms": [
+    "WEB",
+    "API",
+    "CLI"
+  ],
+  "deployment_type": "SELF_HOSTED",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Document",
+    "PDF",
+    "Spreadsheet",
+    "API"
+  ],
+  "output_types": [
+    "Text",
+    "Document",
+    "Spreadsheet",
+    "API"
+  ],
+  "data_export_formats": [
+    "CSV",
+    "XLSX"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "SLACK",
+    "DOCUMENTATION"
+  ],
+  "mcp_compatible": true,
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "vscodeMarketplaceUrl": "https://marketplace.visualstudio.com/items?itemName=sema4ai.sema4ai",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://sema4.ai/docs/v2/api"
+    },
+    "sdk": {
+      "available": false
+    },
+    "webhook": {
+      "enabled": true
+    },
+    "sandbox": {
+      "access": "NONE"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Microsoft Entra ID",
+        "Auth0",
+        "Okta"
+      ],
+      "protocol": "OIDC"
+    }
+  }
+}

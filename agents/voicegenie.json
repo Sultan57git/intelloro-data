@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "voicegenie",
+  "name": "VoiceGenie",
+  "url": "https://intelloro.com/agents/voicegenie",
+  "tagline": "Voice AI agents that sound human — sales & support automation",
+  "category_id": "voice-agents",
+  "taskCategories": [
+    "voice-speech",
+    "automation-agents",
+    "customer-support",
+    "sales-crm",
+    "personal-assistant"
+  ],
+  "capabilities": [
+    "voice",
+    "automation",
+    "data-analysis",
+    "search",
+    "scheduling"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "WORKFLOW",
+  "website_url": "https://voicegenie.ai",
+  "documentationUrl": "https://voicegenie.gitbook.io/voicegenie-ai",
+  "companyName": "Ori Labs Ltd.",
+  "country": "India",
+  "founding_year": 2023,
+  "launch_date": "2023-01-01",
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Audio",
+    "Text",
+    "API"
+  ],
+  "output_types": [
+    "Audio",
+    "Text"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL",
+    "SUPPORT_TICKET",
+    "ACCOUNT_MANAGER",
+    "LIVE_CHAT"
+  ],
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://voicegenie.ai/enterprise/talk-to-eva",
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://voicegenie.gitbook.io/voicegenie-ai/integrations/public-api-integration"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  }
+}

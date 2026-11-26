@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "aidbase",
+  "name": "Aidbase",
+  "url": "https://intelloro.com/agents/aidbase",
+  "tagline": "AI-Powered support for your SaaS startup and marketplace.",
+  "category_id": "customer-support",
+  "taskCategories": [
+    "customer-support",
+    "ai-chatbot",
+    "email-communication",
+    "search-discovery",
+    "automation-agents"
+  ],
+  "capabilities": [
+    "chat",
+    "automation",
+    "memory",
+    "rag",
+    "data-analysis",
+    "writing"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "ASSISTANT",
+  "website_url": "https://aidbase.ai",
+  "documentationUrl": "https://docs.aidbase.ai/",
+  "companyName": "Highware Solutions (Highware GmbH)",
+  "country": "Switzerland",
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "PDF",
+    "Video",
+    "URL"
+  ],
+  "output_types": [
+    "Text",
+    "Image",
+    "URL",
+    "API"
+  ],
+  "data_export_formats": [
+    "JSON"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL",
+    "SUPPORT_TICKET"
+  ],
+  "supportsBYOModel": true,
+  "hasTeamFeatures": true,
+  "maxTeamMembers": 100,
+  "hasDemo": true,
+  "demoUrl": "https://www.aidbase.ai/",
+  "noSignupRequired": false,
+  "worksOffline": false,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://docs.aidbase.ai/apis/introduction/"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "JavaScript"
+      ],
+      "name": "@aidbase/chat",
+      "url": "https://www.npmjs.com/package/@aidbase/chat"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  },
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google"
+      ]
+    }
+  }
+}

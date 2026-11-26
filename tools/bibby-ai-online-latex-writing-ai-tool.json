@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "bibby-ai-online-latex-writing-ai-tool",
+  "name": "Bibby-AI---Online-LateX-Writing-AI-Tool-",
+  "url": "https://intelloro.com/tools/bibby-ai-online-latex-writing-ai-tool",
+  "tagline": "Write research papers 10x faster with an intelligent LaTeX editor.",
+  "category_id": "writing",
+  "taskCategories": [
+    "general-writing",
+    "research-science",
+    "design-graphics"
+  ],
+  "capabilities": [
+    "writing",
+    "summarization",
+    "translation",
+    "image-gen",
+    "data-analysis",
+    "rag",
+    "fine-tuning",
+    "image-edit",
+    "plagiarism-detection"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://trybibby.com/",
+  "documentationUrl": "https://trybibby.com/learn",
+  "changelogUrl": "https://trybibby.com/changelog",
+  "githubUrl": "https://github.com/NileshArnaiya/Bibby-AI---Online-LateX-Writing-AI-Tool-",
+  "githubStars": 9,
+  "companyName": "Bibby",
+  "country": "Global",
+  "founding_year": 2023,
+  "launch_date": "2026-02-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "BROWSER_EXTENSION"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "Chinese",
+    "Hindi"
+  ],
+  "input_types": [
+    "Text",
+    "Image",
+    "PDF",
+    "URL",
+    "CSV",
+    "Document"
+  ],
+  "output_types": [
+    "Text",
+    "Image",
+    "PDF",
+    "Document",
+    "Code"
+  ],
+  "data_export_formats": [
+    "PDF",
+    "DOCX",
+    "HTML",
+    "MD",
+    "SVG",
+    "PNG"
+  ],
+  "support_channels": [
+    "EMAIL",
+    "SUPPORT_TICKET"
+  ],
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://trybibby.com/demo",
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "chromeStoreUrl": "https://chromewebstore.google.com/detail/lbobdkgnlnmnadkinhlicfnnpekaoknb",
+  "developerAccess": {
+    "api": {
+      "access": "ENTERPRISE"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "protocol": "SAML"
+    }
+  }
+}

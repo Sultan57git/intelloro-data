@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "scholarpath-ai",
+  "name": "ScholarPath AI",
+  "url": "https://intelloro.com/tools/scholarpath-ai",
+  "tagline": "Your College Counselor. Powered by AI.",
+  "category_id": "education",
+  "capabilities": [
+    "writing",
+    "search"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://scholarpathai.academy/",
+  "companyName": "ScholarPath AI",
+  "country": "United States",
+  "launch_date": "2026-08-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "COMMUNITY_FORUM"
+  ],
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google"
+      ]
+    }
+  }
+}

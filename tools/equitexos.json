@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "equitexos",
+  "name": "Equitexos",
+  "url": "https://intelloro.com/tools/equitexos",
+  "tagline": "Invest Smarter With AI Precision.",
+  "category_id": "finance",
+  "taskCategories": [
+    "finance-accounting",
+    "data-analytics"
+  ],
+  "capabilities": [
+    "summarization",
+    "search",
+    "data-analysis"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://equitexos.com/",
+  "documentationUrl": "https://www.equitexos.com/docs",
+  "changelogUrl": "https://www.equitexos.com/changelog",
+  "companyName": "Equitexos Inc.",
+  "country": "United States",
+  "founding_year": 2024,
+  "launch_date": "2024-01-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text"
+  ],
+  "output_types": [
+    "Text",
+    "CSV",
+    "Spreadsheet"
+  ],
+  "data_export_formats": [
+    "CSV",
+    "XLSX"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL",
+    "DISCORD"
+  ],
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google"
+      ]
+    }
+  }
+}

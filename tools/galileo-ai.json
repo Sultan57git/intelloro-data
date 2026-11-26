@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "galileo-ai",
+  "name": "Stitch",
+  "url": "https://intelloro.com/tools/galileo-ai",
+  "tagline": "Generate high-fidelity UI designs and frontend code from natural language prompts, sketches, and mood-based adjectives.",
+  "category_id": "design",
+  "taskCategories": [
+    "design-graphics"
+  ],
+  "capabilities": [
+    "image-gen",
+    "code",
+    "writing"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://stitch.withgoogle.com",
+  "companyName": "Google",
+  "country": "United States",
+  "founding_year": 2023,
+  "launch_date": "2025-05-20",
+  "pricing_type": "FREE",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "input_types": [
+    "Text",
+    "Image"
+  ],
+  "output_types": [
+    "Code",
+    "Text"
+  ],
+  "support_channels": [
+    "DOCUMENTATION"
+  ],
+  "requiresParentApp": false
+}

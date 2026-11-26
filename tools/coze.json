@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "coze",
+  "name": "Coze",
+  "url": "https://intelloro.com/tools/coze",
+  "tagline": "Next-Gen AI App Developing Platform — build your agents without code",
+  "category_id": "agent-builders",
+  "taskCategories": [
+    "developer-platform",
+    "multi-agent-systems",
+    "chatbot-builder",
+    "nocode-builder",
+    "automation-agents"
+  ],
+  "capabilities": [
+    "chat",
+    "rag"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://www.coze.com",
+  "documentationUrl": "https://www.coze.com/open/docs/guides",
+  "githubUrl": "https://github.com/coze-dev/coze-studio",
+  "githubStars": 21697,
+  "openSource": true,
+  "license": [
+    "Apache-2.0"
+  ],
+  "companyName": "SPRING (SG) PTE. LTD.",
+  "country": "Singapore",
+  "founding_year": 2012,
+  "launch_date": "2024-02-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "API",
+    "SLACK",
+    "DISCORD"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Code",
+    "Document"
+  ],
+  "output_types": [
+    "Text",
+    "Code"
+  ],
+  "support_channels": [
+    "EMAIL"
+  ],
+  "functionCallingSupport": true,
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://www.coze.com/open/docs/developer_guides/coze_api_overview"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "Python",
+        "Java",
+        "Go"
+      ],
+      "name": "cozepy",
+      "url": "https://github.com/coze-dev/coze-py"
+    },
+    "webhook": {
+      "enabled": true
+    },
+    "sandbox": {
+      "access": "LOGIN_REQUIRED"
+    }
+  },
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google"
+      ]
+    }
+  }
+}

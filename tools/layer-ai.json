@@ -1,0 +1,118 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "layer-ai",
+  "name": "Layer AI",
+  "url": "https://intelloro.com/tools/layer-ai",
+  "tagline": "The AI Operating System for Creative Teams",
+  "category_id": "design",
+  "taskCategories": [
+    "image-generation",
+    "video-generation",
+    "3d-spatial",
+    "music-audio",
+    "automation-agents"
+  ],
+  "capabilities": [
+    "image-gen",
+    "image-edit",
+    "video-gen",
+    "video-edit",
+    "3d-gen",
+    "audio-gen",
+    "text-to-speech",
+    "voice-cloning",
+    "fine-tuning",
+    "automation",
+    "agent",
+    "rag"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://layer.ai",
+  "documentationUrl": "https://layer.ai/docs",
+  "changelogUrl": "https://layer.ai/changelog",
+  "status_page_url": "https://status.layer.ai/",
+  "githubUrl": "https://github.com/layerai",
+  "companyName": "Layer AI, Inc.",
+  "country": "United States",
+  "founding_year": 2023,
+  "launch_date": "2023-07-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "API",
+    "BROWSER_EXTENSION",
+    "CLI"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Image",
+    "Text",
+    "URL"
+  ],
+  "output_types": [
+    "Image",
+    "Video",
+    "Audio",
+    "3D",
+    "Code"
+  ],
+  "data_export_formats": [
+    "PNG",
+    "JPG",
+    "WEBP",
+    "SVG",
+    "OBJ",
+    "GLB",
+    "FBX"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "SUPPORT_PORTAL",
+    "EMAIL"
+  ],
+  "mcpServerType": "STREAMABLE_HTTP",
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "worksOffline": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "chromeStoreUrl": "https://chromewebstore.google.com/detail/layer-reference-collector/ikjmnmdncnlhmnpebmknejoppmigilaf",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://layer.ai/docs/v2/rest-api"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "JavaScript",
+        "TypeScript"
+      ],
+      "name": "@layer_ai/sdk",
+      "url": "https://www.npmjs.com/package/@layer_ai/sdk"
+    },
+    "webhook": {
+      "enabled": true
+    },
+    "sandbox": {
+      "access": "NONE"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Google Workspace",
+        "Microsoft Entra ID",
+        "Okta"
+      ],
+      "protocol": "SAML",
+      "scim": true
+    }
+  }
+}

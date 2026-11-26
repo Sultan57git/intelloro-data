@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "twin",
+  "name": "Twin",
+  "url": "https://intelloro.com/agents/twin",
+  "tagline": "AI Agents That Run Your Business",
+  "category_id": "autonomous",
+  "taskCategories": [
+    "automation-agents",
+    "marketing-general",
+    "sales-crm",
+    "general-writing",
+    "social-media"
+  ],
+  "capabilities": [
+    "automation",
+    "search",
+    "browsing",
+    "data-analysis",
+    "writing",
+    "image-gen",
+    "video-gen",
+    "extraction"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "AUTONOMOUS",
+  "website_url": "https://twin.so",
+  "documentationUrl": "https://docs.twin.so/welcome",
+  "changelogUrl": "https://twin.so/updates/",
+  "status_page_url": "https://status.twin.so/",
+  "companyName": "Twin Labs SAS",
+  "country": "France",
+  "founding_year": 2023,
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB",
+    "SLACK"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "French",
+    "Spanish",
+    "Chinese"
+  ],
+  "input_types": [
+    "Text",
+    "Image",
+    "URL",
+    "Document",
+    "Spreadsheet",
+    "API"
+  ],
+  "output_types": [
+    "Text",
+    "Image",
+    "Video",
+    "Document",
+    "Spreadsheet",
+    "URL",
+    "JSON",
+    "Code",
+    "PDF"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "EMAIL",
+    "CHAT",
+    "SUPPORT_TICKET",
+    "COMMUNITY_FORUM"
+  ],
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://twin.so/#demo",
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://docs.twin.so/rest-api"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  },
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "Microsoft"
+      ]
+    }
+  }
+}

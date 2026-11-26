@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "cohesive-ai",
+  "name": "Cohesive AI",
+  "url": "https://intelloro.com/tools/cohesive-ai",
+  "tagline": "Create, refine, edit, and publish content seamlessly with the most powerful AI editor.",
+  "category_id": "writing",
+  "taskCategories": [
+    "general-writing",
+    "image-generation",
+    "music-audio",
+    "social-media",
+    "email-communication"
+  ],
+  "capabilities": [
+    "writing",
+    "image-gen",
+    "text-to-speech",
+    "summarization",
+    "translation"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://cohesive.so",
+  "changelogUrl": "https://cohesive.so/changelog",
+  "githubUrl": "https://github.com/CohesiveAI",
+  "companyName": "Unacademy Inc.",
+  "country": "United States",
+  "founding_year": 2023,
+  "launch_date": "2023-01-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "Spanish",
+    "German",
+    "French",
+    "Italian",
+    "Hindi",
+    "Japanese"
+  ],
+  "input_types": [
+    "Text"
+  ],
+  "output_types": [
+    "Text",
+    "Image",
+    "Audio",
+    "Document",
+    "PDF",
+    "Video",
+    "URL",
+    "Spreadsheet",
+    "Code"
+  ],
+  "data_export_formats": [
+    "MP3",
+    "PDF"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL"
+  ],
+  "hasTeamFeatures": true,
+  "requiresParentApp": false
+}

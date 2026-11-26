@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "hypermeme-ai",
+  "name": "HyperMeme AI",
+  "url": "https://intelloro.com/tools/hypermeme-ai",
+  "tagline": "Forge Your Memes With Pure AI",
+  "category_id": "image-generation",
+  "taskCategories": [
+    "image-generation",
+    "social-media"
+  ],
+  "capabilities": [
+    "image-gen",
+    "writing",
+    "image-edit"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://hypermemeai.com/",
+  "companyName": "Aethrion Technologies",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "German",
+    "Spanish",
+    "French",
+    "Italian",
+    "Japanese",
+    "Portuguese"
+  ],
+  "input_types": [
+    "Text"
+  ],
+  "output_types": [
+    "Image"
+  ],
+  "responseTime": "MODERATE",
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google"
+      ]
+    }
+  }
+}

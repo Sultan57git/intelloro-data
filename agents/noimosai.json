@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "noimosai",
+  "name": "NoimosAI",
+  "url": "https://intelloro.com/agents/noimosai",
+  "tagline": "Your personal AI marketing team, taking initiative 24/7",
+  "category_id": "marketing",
+  "taskCategories": [
+    "marketing-general",
+    "social-media",
+    "general-writing",
+    "seo-content",
+    "data-analytics"
+  ],
+  "capabilities": [
+    "chat",
+    "writing",
+    "summarization",
+    "search",
+    "browsing",
+    "memory",
+    "file-upload",
+    "data-analysis",
+    "automation",
+    "agent",
+    "rag",
+    "image-gen",
+    "video-gen",
+    "audio-gen"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "AUTONOMOUS",
+  "website_url": "https://noimosai.com",
+  "documentationUrl": "https://docs.noimosai.com",
+  "changelogUrl": "https://docs.noimosai.com/help-center/whats-new",
+  "companyName": "AGOS LABS TECHNOLOGIES LTD",
+  "country": "United States",
+  "founding_year": 2025,
+  "launch_date": "2026-04-26",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English",
+    "Japanese",
+    "Spanish",
+    "French",
+    "German",
+    "Portuguese",
+    "Korean",
+    "Italian",
+    "Polish",
+    "Swedish",
+    "Hindi"
+  ],
+  "input_types": [
+    "Text",
+    "Image",
+    "Video",
+    "URL",
+    "Document",
+    "API"
+  ],
+  "output_types": [
+    "Text",
+    "Image",
+    "Video",
+    "Document",
+    "URL"
+  ],
+  "data_export_formats": [
+    "PDF"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "EMAIL",
+    "CHAT",
+    "SUPPORT_TICKET",
+    "HELP_CENTER",
+    "DOCUMENTATION"
+  ],
+  "mcpServerType": "STREAMABLE_HTTP",
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://app.arcade.software/share/JLmpr9TJyP2HOvMce2Q5",
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://docs.noimosai.com/developers/api/reference.md"
+    }
+  }
+}

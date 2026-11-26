@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "waymo-agent",
+  "name": "Waymo Agent",
+  "url": "https://intelloro.com/agents/waymo-agent",
+  "tagline": "A driver that never gets tired, angry, or distracted.",
+  "category_id": "physical-agents",
+  "taskCategories": [
+    "physical-agents"
+  ],
+  "capabilities": [
+    "automation",
+    "vision",
+    "robotics"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "AUTONOMOUS",
+  "website_url": "https://waymo.com",
+  "documentationUrl": "https://support.google.com/waymo",
+  "changelogUrl": "https://waymo.com/updates/",
+  "companyName": "Waymo LLC",
+  "country": "United States",
+  "founding_year": 2009,
+  "launch_date": "2018-02-20",
+  "pricing_type": "PAID",
+  "platforms": [
+    "MOBILE"
+  ],
+  "languages_supported": [
+    "English",
+    "Spanish",
+    "Filipino",
+    "Japanese",
+    "Chinese"
+  ],
+  "input_types": [
+    "Text"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "data_export_formats": [
+    "JSON"
+  ],
+  "support_channels": [
+    "EMAIL",
+    "PHONE",
+    "HELP_CENTER"
+  ],
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "app_store_url": "https://apps.apple.com/us/app/waymo/id1343524838",
+  "play_store_url": "https://play.google.com/store/apps/details?id=com.waymo.carapp",
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google"
+      ]
+    }
+  }
+}

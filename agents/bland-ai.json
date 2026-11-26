@@ -1,0 +1,120 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "bland-ai",
+  "name": "Bland AI",
+  "url": "https://intelloro.com/agents/bland-ai",
+  "tagline": "Enterprise voice AI platform for phone agents",
+  "category_id": "voice-agents",
+  "taskCategories": [
+    "voice-agents",
+    "customer-support",
+    "automation-agents"
+  ],
+  "capabilities": [
+    "voice",
+    "automation",
+    "memory",
+    "data-analysis",
+    "search",
+    "translation",
+    "text-to-speech",
+    "speech-to-text",
+    "extraction",
+    "observability"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "AUTONOMOUS",
+  "website_url": "https://www.bland.ai",
+  "documentationUrl": "https://www.bland.ai/docs",
+  "changelogUrl": "https://www.bland.ai/changelog",
+  "status_page_url": "https://status.bland.ai",
+  "githubUrl": "https://github.com/Bland-AI/Bland-AI-Cookbooks",
+  "githubStars": 84,
+  "companyName": "Bland AI",
+  "country": "United States",
+  "founding_year": 2023,
+  "launch_date": "2023-01-01",
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB",
+    "API",
+    "CLI"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Audio",
+    "API"
+  ],
+  "output_types": [
+    "Text",
+    "Audio",
+    "PDF",
+    "Spreadsheet",
+    "Document"
+  ],
+  "data_export_formats": [
+    "CSV",
+    "JSON"
+  ],
+  "responseTime": "INSTANT",
+  "support_channels": [
+    "EMAIL",
+    "DISCORD",
+    "SUPPORT_TICKET",
+    "DOCUMENTATION"
+  ],
+  "mcpServerType": "STREAMABLE_HTTP",
+  "functionCallingSupport": true,
+  "supportsBYOModel": false,
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://www.bland.ai",
+  "noSignupRequired": true,
+  "worksOffline": true,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://docs.bland.ai/api-v1/post/calls"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "JavaScript"
+      ],
+      "name": "@blandsdk/client",
+      "url": "https://www.npmjs.com/package/@blandsdk/client"
+    },
+    "webhook": {
+      "enabled": true
+    },
+    "sandbox": {
+      "access": "LOGIN_REQUIRED"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta",
+        "Microsoft Entra ID",
+        "Google Workspace",
+        "Auth0"
+      ],
+      "protocol": "SAML"
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google"
+      ]
+    }
+  }
+}

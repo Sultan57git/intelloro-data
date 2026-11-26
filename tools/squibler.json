@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "squibler",
+  "name": "Squibler",
+  "url": "https://intelloro.com/tools/squibler",
+  "tagline": "Turn your idea into a story, book, novel, or screenplay by chatting with AI.",
+  "category_id": "writing",
+  "taskCategories": [
+    "general-writing",
+    "creative-writing",
+    "image-generation"
+  ],
+  "capabilities": [
+    "writing",
+    "image-gen",
+    "summarization",
+    "chat",
+    "file-upload"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://www.squibler.io",
+  "documentationUrl": "https://www.squibler.io/knowledge-center/",
+  "changelogUrl": "https://www.squibler.io/whats-new/",
+  "companyName": "Squibler, Inc.",
+  "country": "United States",
+  "launch_date": "2024-12-18",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "PDF",
+    "Document"
+  ],
+  "output_types": [
+    "Text",
+    "Image",
+    "Video",
+    "PDF",
+    "Document"
+  ],
+  "data_export_formats": [
+    "PDF",
+    "DOCX"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL",
+    "DISCORD"
+  ],
+  "hasTeamFeatures": true,
+  "requiresParentApp": false,
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "Facebook"
+      ]
+    }
+  }
+}

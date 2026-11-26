@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "ai-security-gateway",
+  "name": "ai-security-gateway",
+  "url": "https://intelloro.com/tools/ai-security-gateway",
+  "tagline": "A security gateway for your AI infrastructure.",
+  "category_id": "ai-gateways",
+  "taskCategories": [
+    "ai-governance",
+    "cybersecurity",
+    "ai-observability",
+    "multi-agent-systems"
+  ],
+  "capabilities": [
+    "chat",
+    "observability",
+    "automation",
+    "rag",
+    "data-analysis",
+    "prompt-opt",
+    "moderation",
+    "anomaly-detection",
+    "threat-detection",
+    "agent",
+    "fine-tuning",
+    "embedding",
+    "extraction",
+    "model-eval"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://aisecgateway.com/",
+  "documentationUrl": "https://docs.aisecgateway.com/",
+  "changelogUrl": "https://docs.aisecgateway.com/changelog-2026.8.1.html",
+  "githubUrl": "https://github.com/syphon1c/ai-security-gateway",
+  "githubStars": 11,
+  "openSource": true,
+  "license": [
+    "MIT"
+  ],
+  "companyName": "AI Security Gateway",
+  "launch_date": "2026-08-01",
+  "pricing_type": "FREE",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "SELF_HOSTED",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "API"
+  ],
+  "output_types": [
+    "Text",
+    "JSON"
+  ],
+  "support_channels": [
+    "DOCUMENTATION",
+    "GITHUB"
+  ],
+  "mcp_compatible": true,
+  "mcpServerType": "STREAMABLE_HTTP",
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://aisecgateway.com/#quickstart",
+  "noSignupRequired": true,
+  "worksOffline": true,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://docs.aisecgateway.com/api-usage/proxy-api.html"
+    },
+    "webhook": {
+      "enabled": true
+    },
+    "sandbox": {
+      "access": "LOGIN_REQUIRED"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta",
+        "Auth0",
+        "Microsoft Entra ID",
+        "Keycloak"
+      ],
+      "protocol": "OIDC"
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "GitHub"
+      ]
+    }
+  }
+}

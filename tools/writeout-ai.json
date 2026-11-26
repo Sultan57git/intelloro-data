@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "writeout-ai",
+  "name": "writeout.ai",
+  "url": "https://intelloro.com/tools/writeout-ai",
+  "tagline": "Transcribe and translate any audio file quickly and accurately.",
+  "category_id": "voice-speech",
+  "taskCategories": [
+    "voice-speech",
+    "text-processing"
+  ],
+  "capabilities": [
+    "speech-to-text",
+    "translation"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://writeout.ai",
+  "githubUrl": "https://github.com/beyondcode/writeout.ai",
+  "githubStars": 1525,
+  "openSource": true,
+  "license": [
+    "MIT"
+  ],
+  "companyName": "Beyond Code GmbH",
+  "country": "Germany",
+  "founding_year": 2017,
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Audio"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "support_channels": [
+    "EMAIL"
+  ],
+  "noSignupRequired": false,
+  "requiresParentApp": false
+}

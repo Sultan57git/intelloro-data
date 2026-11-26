@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "alexa-ai-agent",
+  "name": "Alexa AI Agent",
+  "url": "https://intelloro.com/agents/alexa-ai-agent",
+  "tagline": "Amazon Alexa — voice AI assistant & skills platform",
+  "category_id": "assistant",
+  "taskCategories": [
+    "voice-speech",
+    "chatbot-builder"
+  ],
+  "capabilities": [
+    "chat",
+    "voice",
+    "automation"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "ASSISTANT",
+  "website_url": "https://developer.amazon.com/alexa",
+  "documentationUrl": "https://developer.amazon.com/alexa/alexa-developer-documentation-welcome",
+  "changelogUrl": "https://developer.amazon.com/alexa-skills-kit/new",
+  "companyName": "Amazon",
+  "country": "United States",
+  "founding_year": 1994,
+  "launch_date": "2014-01-01",
+  "pricing_type": "FREE",
+  "platforms": [
+    "MOBILE",
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "Chinese",
+    "Japanese",
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Code"
+  ],
+  "output_types": [
+    "Text",
+    "Code"
+  ],
+  "responseTime": "FAST",
+  "mcp_compatible": true,
+  "noSignupRequired": false,
+  "worksOffline": false,
+  "requiresParentApp": false,
+  "app_store_url": "https://apps.apple.com/us/app/amazon-alexa/id944011620",
+  "play_store_url": "https://play.google.com/store/apps/details?id=com.amazon.dee.app",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://developer.amazon.com/en-US/docs/alexa/documentation-home.html"
+    },
+    "sdk": {
+      "available": false
+    }
+  }
+}

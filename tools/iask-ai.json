@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "iask-ai",
+  "name": "iAsk AI",
+  "url": "https://intelloro.com/tools/iask-ai",
+  "tagline": "The Ask AI search engine built for students and researchers",
+  "category_id": "search",
+  "taskCategories": [
+    "search-discovery",
+    "education-learning",
+    "text-processing",
+    "legal-compliance"
+  ],
+  "capabilities": [
+    "search",
+    "summarization",
+    "writing",
+    "image-gen"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://iask.ai",
+  "documentationUrl": "https://iask.ai/how_does_this_work",
+  "companyName": "Ai Search Inc.",
+  "country": "United States",
+  "founding_year": 2013,
+  "launch_date": "2023-01-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "MOBILE",
+    "API",
+    "BROWSER_EXTENSION"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "Spanish"
+  ],
+  "input_types": [
+    "Text",
+    "URL",
+    "PDF",
+    "Document"
+  ],
+  "output_types": [
+    "Text",
+    "Image"
+  ],
+  "responseTime": "FAST",
+  "requiresParentApp": false,
+  "chromeStoreUrl": "https://chromewebstore.google.com/detail/iask-search/mffancafpblpbeocjmjafjkgcpneiioc",
+  "app_store_url": "https://apps.apple.com/us/app/iask-ai-unlimited/id6449653022",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://docs.iask.ai/reference"
+    }
+  },
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "Apple"
+      ]
+    }
+  }
+}

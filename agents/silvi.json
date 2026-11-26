@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "silvi",
+  "name": "Silvi",
+  "url": "https://intelloro.com/agents/silvi",
+  "tagline": "Know what science knows",
+  "category_id": "research",
+  "taskCategories": [
+    "research-science",
+    "data-analytics"
+  ],
+  "capabilities": [
+    "search",
+    "data-analysis",
+    "extraction",
+    "automation"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://silvi.ai",
+  "documentationUrl": "https://silvi.ai/docs",
+  "changelogUrl": "https://silvi.ai/news",
+  "companyName": "Silvi.ai ApS",
+  "country": "Denmark",
+  "founding_year": 2018,
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "BROWSER_EXTENSION"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "PDF"
+  ],
+  "output_types": [
+    "Text",
+    "Spreadsheet"
+  ],
+  "data_export_formats": [
+    "XLSX",
+    "CSV"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "EMAIL",
+    "IN_APP_CHAT"
+  ],
+  "hasTeamFeatures": true,
+  "maxTeamMembers": 5,
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "chromeStoreUrl": "https://chromewebstore.google.com/detail/save-to-silvi/balabkncloagbigdkchgkfaaeoimahna"
+}

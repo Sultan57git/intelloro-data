@@ -1,0 +1,110 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "vyond",
+  "name": "Vyond",
+  "url": "https://intelloro.com/tools/vyond",
+  "tagline": "AI video creation that turns knowledge into results.",
+  "category_id": "video-generation",
+  "taskCategories": [
+    "video-generation",
+    "video-editing",
+    "text-processing",
+    "general-writing",
+    "education-learning"
+  ],
+  "capabilities": [
+    "video-gen",
+    "text-to-speech",
+    "voice",
+    "image-gen",
+    "translation",
+    "file-upload",
+    "data-analysis",
+    "chat",
+    "image-edit",
+    "video-edit"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://vyond.com",
+  "documentationUrl": "https://help.vyond.com/hc/en-us",
+  "changelogUrl": "https://product.vyond.com/",
+  "companyName": "GoAnimate, Inc. (dba Vyond)",
+  "country": "United States",
+  "founding_year": 2007,
+  "launch_date": "2007-01-01",
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB",
+    "MOBILE"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "PDF",
+    "URL",
+    "Document",
+    "Image",
+    "Audio",
+    "Video"
+  ],
+  "output_types": [
+    "Video",
+    "Text",
+    "Audio",
+    "Image",
+    "PDF"
+  ],
+  "data_export_formats": [
+    "GIF",
+    "MP3",
+    "MP4",
+    "SRT",
+    "VTT",
+    "PNG",
+    "PPTX",
+    "WEBM"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "EMAIL",
+    "CHAT",
+    "PHONE",
+    "HELP_CENTER",
+    "COMMUNITY_FORUM"
+  ],
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://think.vyond.com/salesinquiry",
+  "noSignupRequired": false,
+  "worksOffline": false,
+  "requiresParentApp": false,
+  "app_store_url": "https://apps.apple.com/hk/app/vyond-animated-video-creation/id6547844205",
+  "play_store_url": "https://play.google.com/store/apps/details?id=com.vyond.ma",
+  "developerAccess": {
+    "api": {
+      "access": "ENTERPRISE",
+      "docsUrl": "https://api.vyond.com/doc/"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Google Workspace"
+      ],
+      "protocol": "SAML",
+      "scim": true
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "Microsoft"
+      ]
+    }
+  }
+}

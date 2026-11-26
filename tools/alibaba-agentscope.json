@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "alibaba-agentscope",
+  "name": "Alibaba AgentScope",
+  "url": "https://intelloro.com/tools/alibaba-agentscope",
+  "tagline": "The open-source stack for developing, hosting & evolving agents",
+  "category_id": "agent-builders",
+  "taskCategories": [
+    "multi-agent-systems",
+    "automation-agents",
+    "ai-evaluation",
+    "mlops-training",
+    "developer-platform"
+  ],
+  "capabilities": [
+    "agent",
+    "memory",
+    "fine-tuning",
+    "rag"
+  ],
+  "productType": "FRAMEWORK",
+  "website_url": "https://agentscope.io",
+  "documentationUrl": "https://docs.agentscope.io/",
+  "changelogUrl": "https://docs.agentscope.io/versions/2.0.7dev/en/others/change-log",
+  "githubUrl": "https://github.com/agentscope-ai/agentscope",
+  "githubStars": 28992,
+  "openSource": true,
+  "license": [
+    "Apache-2.0"
+  ],
+  "companyName": "Alibaba",
+  "country": "China",
+  "founding_year": 1999,
+  "launch_date": "2024-02-21",
+  "pricing_type": "OPEN_SOURCE",
+  "platforms": [
+    "CLI",
+    "WEB"
+  ],
+  "deployment_type": "SELF_HOSTED",
+  "languages_supported": [
+    "English",
+    "Chinese"
+  ],
+  "input_types": [
+    "Code",
+    "Text",
+    "Image",
+    "URL"
+  ],
+  "output_types": [
+    "Code",
+    "Text",
+    "Image"
+  ],
+  "support_channels": [
+    "DISCORD",
+    "GITHUB"
+  ],
+  "mcp_compatible": true,
+  "functionCallingSupport": true,
+  "hasTeamFeatures": true,
+  "noSignupRequired": true,
+  "worksOffline": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://docs.agentscope.io/api-reference/sessions/create-a-new-session"
+    },
+    "sdk": {
+      "available": false
+    }
+  }
+}

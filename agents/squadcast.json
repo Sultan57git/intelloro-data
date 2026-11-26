@@ -1,0 +1,100 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "squadcast",
+  "name": "SolarWinds Incident Response",
+  "url": "https://intelloro.com/agents/squadcast",
+  "tagline": "Build operational resilience and keep your systems online with AI-powered incident response.",
+  "category_id": "it-ops-agents",
+  "taskCategories": [
+    "it-ops-agents",
+    "ai-observability"
+  ],
+  "capabilities": [
+    "automation",
+    "data-analysis",
+    "anomaly-detection",
+    "forecasting",
+    "extraction",
+    "observability",
+    "threat-detection"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "AUTONOMOUS",
+  "website_url": "https://www.solarwinds.com/it-incident-response-software",
+  "documentationUrl": "https://documentation.solarwinds.com/",
+  "status_page_url": "https://status.incidents.cloud.solarwinds.com/",
+  "githubUrl": "https://github.com/SquadcastHub/developers.squadcast.com",
+  "githubStars": 0,
+  "license": [
+    "NOASSERTION"
+  ],
+  "companyName": "SolarWinds Worldwide, LLC.",
+  "country": "United States",
+  "founding_year": 1999,
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB",
+    "MOBILE"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "API"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "support_channels": [
+    "EMAIL",
+    "SUPPORT_TICKET",
+    "SUPPORT_PORTAL",
+    "ACCOUNT_MANAGER",
+    "COMMUNITY_FORUM",
+    "HELP_CENTER",
+    "KNOWLEDGE_BASE",
+    "DOCUMENTATION"
+  ],
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://www.solarwinds.com/interactive-demos",
+  "noSignupRequired": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "app_store_url": "https://apps.apple.com/us/app/incident-response-squadcast/id1501689101",
+  "play_store_url": "https://play.google.com/store/apps/details?id=com.squadcast.incidents",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://developers.incidents.cloud.solarwinds.com/api-reference"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "Python",
+        "Go",
+        "TypeScript"
+      ],
+      "name": "squadcast_sdk",
+      "url": "https://github.com/solarwinds/squadcast-sdk-python"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta",
+        "Microsoft Entra ID",
+        "Google Workspace"
+      ],
+      "protocol": "SAML"
+    }
+  }
+}

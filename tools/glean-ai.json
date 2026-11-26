@@ -1,0 +1,126 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "glean-ai",
+  "name": "Glean",
+  "url": "https://intelloro.com/tools/glean-ai",
+  "tagline": "Work AI that Works — Agents, Assistant & Search",
+  "category_id": "search",
+  "taskCategories": [
+    "search-discovery",
+    "personal-assistant",
+    "multi-agent-systems",
+    "general-writing",
+    "data-analytics"
+  ],
+  "capabilities": [
+    "search",
+    "chat",
+    "agent",
+    "data-analysis",
+    "automation",
+    "rag",
+    "model-eval"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://glean.com",
+  "documentationUrl": "https://docs.glean.com/",
+  "status_page_url": "https://status.glean.com/",
+  "companyName": "Glean Technologies, Inc.",
+  "country": "United States",
+  "founding_year": 2019,
+  "launch_date": "2021-01-01",
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB",
+    "API",
+    "SLACK",
+    "MOBILE",
+    "DESKTOP",
+    "BROWSER_EXTENSION",
+    "MICROSOFT_TEAMS"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English",
+    "German",
+    "Japanese",
+    "Portuguese",
+    "Spanish",
+    "Croatian",
+    "Czech",
+    "Greek",
+    "Hungarian",
+    "Slovak",
+    "French",
+    "Dutch",
+    "Italian",
+    "Chinese",
+    "Korean"
+  ],
+  "input_types": [
+    "Text",
+    "Document",
+    "Code",
+    "Spreadsheet",
+    "URL"
+  ],
+  "output_types": [
+    "Text",
+    "Document",
+    "Code",
+    "Spreadsheet"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "HELP_CENTER",
+    "COMMUNITY_FORUM"
+  ],
+  "mcp_compatible": true,
+  "mcpServerType": "STREAMABLE_HTTP",
+  "supportsBYOModel": true,
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "worksOffline": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "chromeStoreUrl": "https://chromewebstore.google.com/detail/glean/cfpdompphcacgpjfbonkdokgjhgabpij",
+  "firefoxUrl": "https://addons.mozilla.org/en-US/firefox/addon/glean/",
+  "edgeStoreUrl": "https://microsoftedge.microsoft.com/addons/detail/glean/lkhkfgdfpoijiiinpjgcgacdkgjeieak",
+  "app_store_url": "https://apps.apple.com/us/app/glean-work/id1582892407",
+  "play_store_url": "https://play.google.com/store/apps/details?id=com.glean.app",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://developers.glean.com/"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "Python",
+        "TypeScript",
+        "Java",
+        "Go"
+      ],
+      "name": "glean-api-client",
+      "url": "https://github.com/gleanwork/api-client-python"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta",
+        "Microsoft Entra ID",
+        "Google Workspace",
+        "OneLogin",
+        "Keycloak"
+      ],
+      "protocol": "OIDC"
+    }
+  }
+}

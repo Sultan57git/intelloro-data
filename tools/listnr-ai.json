@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "listnr-ai",
+  "name": "Listnr AI",
+  "url": "https://intelloro.com/tools/listnr-ai",
+  "tagline": "Ultra-realistic AI Voice Generator, Text to Speech & Voice Over",
+  "category_id": "voice-speech",
+  "taskCategories": [
+    "music-audio",
+    "voice-speech",
+    "text-processing"
+  ],
+  "capabilities": [
+    "text-to-speech",
+    "voice-cloning",
+    "translation",
+    "audio-gen",
+    "file-upload",
+    "data-analysis",
+    "speech-to-text"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://listnr.ai",
+  "documentationUrl": "https://listnr.ai/developers",
+  "githubUrl": "https://github.com/team-listnr",
+  "companyName": "Listnr Software Private Limited",
+  "country": "India",
+  "founding_year": 2020,
+  "launch_date": "2020-01-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Audio",
+    "Video"
+  ],
+  "output_types": [
+    "Audio"
+  ],
+  "data_export_formats": [
+    "MP3",
+    "WAV",
+    "MP4"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL",
+    "SUPPORT_TICKET",
+    "ACCOUNT_MANAGER",
+    "HELP_CENTER",
+    "KNOWLEDGE_BASE",
+    "DOCUMENTATION"
+  ],
+  "mcpServerType": "STREAMABLE_HTTP",
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://listnr.ai/text-to-speech-online",
+  "noSignupRequired": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://github.com/team-listnr/text-to-speech-api"
+    },
+    "sandbox": {
+      "access": "NONE"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google"
+      ]
+    }
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "google-antigravity",
+  "name": "Google Antigravity",
+  "url": "https://intelloro.com/tools/google-antigravity",
+  "tagline": "Experience liftoff with the next-gen agent platform",
+  "category_id": "coding",
+  "taskCategories": [
+    "multi-agent-systems",
+    "code-assistant",
+    "developer-platform",
+    "automation-agents"
+  ],
+  "capabilities": [
+    "agent",
+    "voice",
+    "code",
+    "code-review",
+    "automation",
+    "data-analysis",
+    "file-upload",
+    "memory",
+    "search",
+    "rag",
+    "fine-tuning",
+    "image-gen",
+    "image-edit",
+    "text-to-speech",
+    "speech-to-text",
+    "embedding",
+    "forecasting",
+    "classification",
+    "extraction",
+    "model-eval"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://antigravity.google",
+  "documentationUrl": "https://antigravity.google/docs/getting-started",
+  "changelogUrl": "https://antigravity.google/docs/changelog",
+  "companyName": "Google",
+  "country": "United States",
+  "founding_year": 1998,
+  "launch_date": "2025-11-18",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "DESKTOP",
+    "CLI",
+    "API",
+    "WEB",
+    "MOBILE"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Image",
+    "PDF",
+    "Audio",
+    "Code",
+    "URL",
+    "CSV",
+    "JSON",
+    "Document"
+  ],
+  "output_types": [
+    "Text",
+    "Code",
+    "Image",
+    "Document"
+  ],
+  "data_export_formats": [
+    "PDF",
+    "CSV"
+  ],
+  "runtimeType": [
+    "cuda",
+    "metal"
+  ],
+  "support_channels": [
+    "HELP_CENTER",
+    "COMMUNITY_FORUM"
+  ],
+  "mcp_compatible": true,
+  "functionCallingSupport": true,
+  "supportsBYOModel": true,
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "vscodeMarketplaceUrl": "https://marketplace.visualstudio.com/items?itemName=Google.google-antigravity",
+  "play_store_url": "https://play.google.com/store/apps/details?id=com.google.android.apps.antigravity",
+  "developerAccess": {
+    "api": {
+      "access": "ENTERPRISE"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "Python"
+      ],
+      "name": "google-antigravity",
+      "url": "https://pypi.org/project/google-antigravity/"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta"
+      ]
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google"
+      ]
+    }
+  }
+}

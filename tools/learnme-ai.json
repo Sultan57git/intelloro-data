@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "learnme-ai",
+  "name": "LearnMe AI",
+  "url": "https://intelloro.com/tools/learnme-ai",
+  "tagline": "Chat with your sources, get cited answers, publish the result.",
+  "category_id": "education",
+  "taskCategories": [
+    "research-science",
+    "search-discovery",
+    "general-writing",
+    "chatbot-builder"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://learn-me.ai/",
+  "companyName": "Komraz LLC",
+  "country": "United States",
+  "founding_year": 2026,
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "MOBILE",
+    "API"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "PDF",
+    "Audio",
+    "URL",
+    "Text",
+    "Video"
+  ],
+  "output_types": [
+    "Text",
+    "Document",
+    "API"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL"
+  ],
+  "functionCallingSupport": true,
+  "hasTeamFeatures": true,
+  "noSignupRequired": true,
+  "requiresParentApp": false,
+  "app_store_url": "https://apps.apple.com/us/app/learn-me-ai/id6759724297",
+  "play_store_url": "https://play.google.com/store/apps/details?id=com.learnme.app",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC"
+    }
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "lumen5",
+  "name": "Lumen5",
+  "url": "https://intelloro.com/tools/lumen5",
+  "tagline": "Generate videos from text online with AI.",
+  "category_id": "video-generation",
+  "taskCategories": [
+    "video-generation",
+    "video-editing",
+    "general-writing",
+    "education-learning"
+  ],
+  "capabilities": [
+    "video-gen",
+    "audio-gen",
+    "image-gen",
+    "writing",
+    "translation",
+    "video-edit",
+    "text-to-speech"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://lumen5.com",
+  "documentationUrl": "https://help.lumen5.com/en/",
+  "changelogUrl": "https://lumen5.com/updates/",
+  "status_page_url": "https://status.lumen5.com/",
+  "companyName": "Lumen5",
+  "country": "Canada",
+  "founding_year": 2015,
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "URL",
+    "PDF",
+    "Video"
+  ],
+  "output_types": [
+    "Video"
+  ],
+  "responseTime": "SLOW",
+  "support_channels": [
+    "HELP_CENTER",
+    "LIVE_CHAT"
+  ],
+  "mcpServerType": "STREAMABLE_HTTP",
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://lumen5.com/demo/",
+  "noSignupRequired": false,
+  "worksOffline": false,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://lumen5.com/developers/api/"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta",
+        "Microsoft Entra ID"
+      ],
+      "protocol": "SAML"
+    }
+  }
+}

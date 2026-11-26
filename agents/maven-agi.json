@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "maven-agi",
+  "name": "Maven AGI",
+  "url": "https://intelloro.com/agents/maven-agi",
+  "tagline": "AI agents customers actually want to talk to.",
+  "category_id": "customer-support",
+  "taskCategories": [
+    "customer-support",
+    "automation-agents",
+    "ai-chatbot",
+    "sales-crm"
+  ],
+  "capabilities": [
+    "automation",
+    "chat",
+    "voice",
+    "memory",
+    "data-analysis",
+    "rag",
+    "extraction"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "AUTONOMOUS",
+  "website_url": "https://mavenagi.com",
+  "documentationUrl": "https://help.mavenagi.com/",
+  "changelogUrl": "https://mavenagi.featurebase.app/changelog",
+  "status_page_url": "https://status.mavenagi.com/",
+  "companyName": "Maven AGI",
+  "country": "United States",
+  "founding_year": 2023,
+  "launch_date": "2023-01-01",
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB",
+    "API",
+    "SLACK"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Audio",
+    "URL"
+  ],
+  "output_types": [
+    "Text",
+    "Audio"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL",
+    "SUPPORT_TICKET",
+    "HELP_CENTER",
+    "KNOWLEDGE_BASE",
+    "DOCUMENTATION"
+  ],
+  "mcp_compatible": true,
+  "hasTeamFeatures": true,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "docsUrl": "https://developers.mavenagi.com/api-reference/api-reference/conversation/ask"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta",
+        "Microsoft Entra ID"
+      ],
+      "protocol": "SAML"
+    }
+  }
+}

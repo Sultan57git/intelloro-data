@@ -1,0 +1,84 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "fyxer-ai",
+  "name": "Fyxer AI",
+  "url": "https://intelloro.com/agents/fyxer-ai",
+  "tagline": "Get ahead of your inbox",
+  "category_id": "assistant",
+  "taskCategories": [
+    "email-communication",
+    "productivity",
+    "personal-assistant",
+    "ai-chatbot"
+  ],
+  "capabilities": [
+    "chat",
+    "writing",
+    "scheduling",
+    "automation",
+    "memory",
+    "search"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "ASSISTANT",
+  "website_url": "https://www.fyxer.com",
+  "documentationUrl": "https://docs.fyxer.com/",
+  "changelogUrl": "https://www.fyxer.com/changelog",
+  "status_page_url": "https://status.fyxer.com/",
+  "companyName": "Fyxer AI Limited",
+  "country": "United Kingdom",
+  "founding_year": 2023,
+  "launch_date": "2024-01-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "MICROSOFT_TEAMS"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text"
+  ],
+  "output_types": [
+    "Text",
+    "Document",
+    "Spreadsheet",
+    "API"
+  ],
+  "support_channels": [
+    "HELP_CENTER",
+    "EMAIL"
+  ],
+  "mcpServerType": "STREAMABLE_HTTP",
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "auditLogs": true,
+  "developerAccess": {
+    "api": {
+      "access": "ENTERPRISE"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta",
+        "Microsoft Entra ID",
+        "Google Workspace",
+        "OneLogin",
+        "Ping Identity"
+      ],
+      "scim": true
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "Microsoft"
+      ]
+    }
+  }
+}

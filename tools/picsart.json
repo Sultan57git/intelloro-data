@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "picsart",
+  "name": "Picsart",
+  "url": "https://intelloro.com/tools/picsart",
+  "tagline": "The AI Creative Platform for 100M+ creators",
+  "category_id": "image-generation",
+  "productType": "STANDALONE",
+  "website_url": "https://picsart.com",
+  "documentationUrl": "https://support.picsart.com/hc/en-us",
+  "status_page_url": "https://status.picsart.com/",
+  "companyName": "Picsart, Inc.",
+  "country": "United States",
+  "founding_year": 2011,
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "MOBILE",
+    "DESKTOP",
+    "API",
+    "CLI"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "Arabic",
+    "Bangla",
+    "Czech",
+    "German",
+    "Greek",
+    "English",
+    "Spanish",
+    "Persian",
+    "French",
+    "Hebrew",
+    "Hindi",
+    "Croatian",
+    "Hungarian",
+    "Indonesian",
+    "Italian",
+    "Japanese",
+    "Korean",
+    "Macedonian",
+    "Marathi",
+    "Dutch",
+    "Polish",
+    "Portuguese",
+    "Romanian",
+    "Russian",
+    "Slovak",
+    "Swedish",
+    "Tamil",
+    "Telugu",
+    "Thai",
+    "Turkish",
+    "Ukrainian",
+    "Urdu",
+    "Vietnamese",
+    "Chinese"
+  ],
+  "data_export_formats": [
+    "PNG",
+    "PDF"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "HELP_CENTER",
+    "SUPPORT_TICKET"
+  ],
+  "mcpServerType": "STREAMABLE_HTTP",
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://picsart.com/ai-playground/",
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "chromeStoreUrl": "https://chromewebstore.google.com/detail/picsart-capture-create/diljcljcbabbaimdaapchljaljhndgph",
+  "firefoxUrl": "https://addons.mozilla.org/en-US/firefox/addon/picsart-capture-create/",
+  "app_store_url": "https://apps.apple.com/us/app/picsart-ai-photo-editor-video/id587366035",
+  "play_store_url": "https://play.google.com/store/apps/details?id=com.picsart.studio",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://docs.picsart.io/"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "TypeScript",
+        "Java",
+        "Python"
+      ],
+      "name": "Picsart Creative APIs SDK",
+      "url": "https://github.com/PicsArt/picsart-creative-apis-ts-sdk"
+    }
+  }
+}

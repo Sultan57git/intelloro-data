@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "kestra",
+  "name": "Kestra",
+  "url": "https://intelloro.com/tools/kestra",
+  "tagline": "One orchestrator for every workflow, from data to AI.",
+  "category_id": "automation",
+  "taskCategories": [
+    "automation-agents",
+    "multi-agent-systems",
+    "developer-platform",
+    "mlops-training",
+    "data-analytics"
+  ],
+  "capabilities": [
+    "automation",
+    "data-analysis",
+    "agent",
+    "rag",
+    "file-upload",
+    "code",
+    "observability"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://kestra.io",
+  "documentationUrl": "https://kestra.io/docs",
+  "changelogUrl": "https://kestra.io/docs/changelog",
+  "githubUrl": "https://github.com/kestra-io/kestra",
+  "githubStars": 29438,
+  "openSource": true,
+  "license": [
+    "Apache-2.0"
+  ],
+  "companyName": "Kestra Technologies",
+  "country": "France",
+  "founding_year": 2021,
+  "pricing_type": "OPEN_SOURCE",
+  "platforms": [
+    "WEB",
+    "API",
+    "CLI"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Code",
+    "Text",
+    "API",
+    "URL",
+    "CSV",
+    "JSON",
+    "Document",
+    "Spreadsheet"
+  ],
+  "output_types": [
+    "Code",
+    "Text",
+    "CSV",
+    "JSON",
+    "Document",
+    "Spreadsheet"
+  ],
+  "runtimeType": [
+    "cpu"
+  ],
+  "support_channels": [
+    "EMAIL",
+    "SLACK",
+    "GITHUB",
+    "DOCUMENTATION",
+    "HELP_CENTER",
+    "COMMUNITY_FORUM"
+  ],
+  "mcp_compatible": true,
+  "mcpServerType": "STREAMABLE_HTTP",
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://demo.arcade.software/VTwayBOgKm17CfAySNbR",
+  "worksOffline": true,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "vscodeMarketplaceUrl": "https://marketplace.visualstudio.com/items?itemName=kestra-io.kestra",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://kestra.io/docs/api-reference"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "Java",
+        "Python",
+        "JavaScript",
+        "Go"
+      ],
+      "name": "Kestra SDK",
+      "url": "https://github.com/kestra-io/client-sdk"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Microsoft Entra ID",
+        "Okta",
+        "Keycloak",
+        "Google Workspace"
+      ],
+      "protocol": "OIDC",
+      "scim": true
+    }
+  }
+}

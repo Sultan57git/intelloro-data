@@ -1,0 +1,113 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "semrush",
+  "name": "Semrush",
+  "url": "https://intelloro.com/tools/semrush",
+  "tagline": "Your Unfair Advantage for Growing Brand Visibility",
+  "category_id": "marketing",
+  "taskCategories": [
+    "seo-content",
+    "marketing-general",
+    "social-media"
+  ],
+  "capabilities": [
+    "chat",
+    "writing",
+    "summarization",
+    "search",
+    "browsing",
+    "file-upload",
+    "data-analysis",
+    "automation",
+    "rag",
+    "prompt-opt",
+    "seo-opt"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://semrush.com",
+  "documentationUrl": "https://developer.semrush.com/api/",
+  "changelogUrl": "https://developer.semrush.com/api/v4/introduction/release-notes",
+  "companyName": "Semrush Holdings",
+  "country": "United States",
+  "founding_year": 2008,
+  "launch_date": "2009-01-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "API",
+    "MOBILE"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "German",
+    "Spanish",
+    "French",
+    "Italian",
+    "Dutch",
+    "Polish",
+    "Portuguese",
+    "Swedish",
+    "Vietnamese",
+    "Turkish",
+    "Chinese",
+    "Japanese",
+    "Korean"
+  ],
+  "input_types": [
+    "URL",
+    "Text",
+    "API"
+  ],
+  "output_types": [
+    "Text",
+    "Document",
+    "CSV",
+    "JSON"
+  ],
+  "data_export_formats": [
+    "PDF",
+    "XLSX"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL",
+    "PHONE",
+    "HELP_CENTER",
+    "KNOWLEDGE_BASE",
+    "DOCUMENTATION"
+  ],
+  "mcpServerType": "STREAMABLE_HTTP",
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://www.semrush.com/free-tools/",
+  "noSignupRequired": true,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "chromeStoreUrl": "https://chromewebstore.google.com/detail/semrush-ai-writer-and-edi/dfajcklndiadlfmiabpohgpbcohchhop",
+  "app_store_url": "https://apps.apple.com/us/app/semrush/id1458602050",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "docsUrl": "https://developer.semrush.com/api/v4/"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta"
+      ],
+      "protocol": "SAML"
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "Facebook",
+        "LinkedIn"
+      ]
+    }
+  }
+}

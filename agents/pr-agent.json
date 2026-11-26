@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "pr-agent",
+  "name": "PR-Agent",
+  "url": "https://intelloro.com/agents/pr-agent",
+  "tagline": "Open-source, AI-powered code review agent",
+  "category_id": "coding",
+  "taskCategories": [
+    "code-assistant",
+    "developer-platform"
+  ],
+  "capabilities": [
+    "code-review",
+    "code",
+    "automation"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://pr-agent.ai",
+  "documentationUrl": "https://docs.pr-agent.ai/",
+  "githubUrl": "https://github.com/the-pr-agent/pr-agent",
+  "githubStars": 13306,
+  "openSource": true,
+  "license": [
+    "MIT"
+  ],
+  "companyName": "PR-Agent",
+  "launch_date": "2023-01-01",
+  "pricing_type": "OPEN_SOURCE",
+  "platforms": [
+    "CLI"
+  ],
+  "deployment_type": "SELF_HOSTED",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Code",
+    "Text"
+  ],
+  "output_types": [
+    "Code",
+    "Text"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "GITHUB",
+    "DOCUMENTATION"
+  ],
+  "supportsBYOModel": true,
+  "worksOffline": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "sdk": {
+      "available": false
+    },
+    "webhook": {
+      "enabled": true
+    }
+  }
+}

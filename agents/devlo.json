@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "devlo",
+  "name": "Devlo",
+  "url": "https://intelloro.com/agents/devlo",
+  "tagline": "Autonomous AI Software Agent",
+  "category_id": "coding",
+  "taskCategories": [
+    "code-assistant",
+    "automation-agents",
+    "developer-platform",
+    "data-analytics",
+    "productivity"
+  ],
+  "capabilities": [
+    "code",
+    "code-review",
+    "automation",
+    "data-analysis",
+    "observability"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "AUTONOMOUS",
+  "website_url": "https://devlo.ai",
+  "companyName": "devlo Inc.",
+  "country": "United States",
+  "founding_year": 2024,
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Code",
+    "Text"
+  ],
+  "output_types": [
+    "Code",
+    "Text"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "EMAIL",
+    "SUPPORT_TICKET"
+  ],
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "NONE"
+    },
+    "webhook": {
+      "enabled": false
+    }
+  },
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "GitHub",
+        "Google"
+      ]
+    }
+  }
+}

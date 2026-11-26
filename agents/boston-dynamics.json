@@ -1,0 +1,82 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "boston-dynamics",
+  "name": "Boston Dynamics",
+  "url": "https://intelloro.com/agents/boston-dynamics",
+  "tagline": "Changing your idea of what robots can do.",
+  "category_id": "physical-agents",
+  "taskCategories": [
+    "physical-agents",
+    "automation-agents"
+  ],
+  "capabilities": [
+    "automation",
+    "vision",
+    "robotics",
+    "data-analysis",
+    "search"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "AUTONOMOUS",
+  "website_url": "https://bostondynamics.com",
+  "documentationUrl": "https://dev.bostondynamics.com/",
+  "companyName": "Boston Dynamics",
+  "country": "United States",
+  "founding_year": 1992,
+  "launch_date": "1992-01-01",
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Image",
+    "Audio",
+    "Video",
+    "Text"
+  ],
+  "output_types": [
+    "Text",
+    "Image",
+    "Video"
+  ],
+  "support_channels": [
+    "SUPPORT_PORTAL",
+    "DOCUMENTATION",
+    "HELP_CENTER",
+    "KNOWLEDGE_BASE",
+    "EMAIL"
+  ],
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "worksOffline": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "gRPC",
+      "docsUrl": "https://dev.bostondynamics.com/protos/bosdyn/api/proto_reference.html"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "Python"
+      ],
+      "name": "Spot SDK",
+      "url": "https://github.com/boston-dynamics/spot-sdk"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "protocol": "SAML"
+    }
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "cassidy-ai",
+  "name": "Cassidy AI",
+  "url": "https://intelloro.com/agents/cassidy-ai",
+  "tagline": "Build AI agents that handle your most complex work",
+  "category_id": "workflow",
+  "taskCategories": [
+    "automation-agents",
+    "multi-agent-systems",
+    "search-discovery",
+    "customer-support",
+    "marketing-general"
+  ],
+  "capabilities": [
+    "automation",
+    "agent",
+    "rag",
+    "data-analysis",
+    "writing",
+    "summarization",
+    "search",
+    "extraction",
+    "scheduling"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "WORKFLOW",
+  "website_url": "https://cassidy.ai",
+  "documentationUrl": "https://docs.cassidyai.com/en/",
+  "companyName": "Cassidy Inc.",
+  "country": "United States",
+  "founding_year": 2021,
+  "launch_date": "2023-01-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "BROWSER_EXTENSION",
+    "SLACK",
+    "MICROSOFT_TEAMS"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "PDF",
+    "Document",
+    "Spreadsheet",
+    "URL",
+    "API"
+  ],
+  "output_types": [
+    "Text",
+    "Document",
+    "Spreadsheet",
+    "API"
+  ],
+  "data_export_formats": [
+    "CSV"
+  ],
+  "support_channels": [
+    "EMAIL",
+    "IN_APP_CHAT",
+    "HELP_CENTER",
+    "ACCOUNT_MANAGER"
+  ],
+  "mcp_compatible": true,
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "chromeStoreUrl": "https://chromewebstore.google.com/detail/cassidyai/kmkfkldjbchieogojgcbalncifahjogg",
+  "developerAccess": {
+    "api": {
+      "access": "ENTERPRISE",
+      "docsUrl": "https://app.cassidyai.com/api-docs"
+    },
+    "sdk": {
+      "available": false
+    },
+    "webhook": {
+      "enabled": false
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta",
+        "Microsoft Entra ID",
+        "Google Workspace"
+      ],
+      "protocol": "SAML"
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google"
+      ]
+    }
+  }
+}

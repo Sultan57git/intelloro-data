@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "legalmation",
+  "name": "LegalMation",
+  "url": "https://intelloro.com/agents/legalmation",
+  "tagline": "The Complete Automation Platform for High-Volume Litigation and Claims",
+  "category_id": "legal-agents",
+  "taskCategories": [
+    "legal-compliance",
+    "automation-agents",
+    "data-analytics"
+  ],
+  "capabilities": [
+    "writing",
+    "summarization",
+    "data-analysis",
+    "automation",
+    "extraction"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "WORKFLOW",
+  "website_url": "https://legalmation.com",
+  "companyName": "LegalMation, Inc.",
+  "country": "United States",
+  "founding_year": 2016,
+  "launch_date": "2017-06-19",
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Document"
+  ],
+  "output_types": [
+    "Document",
+    "Text"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "EMAIL",
+    "PHONE"
+  ],
+  "noSignupRequired": false,
+  "requiresParentApp": false
+}

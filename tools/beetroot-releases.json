@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "beetroot-releases",
+  "name": "beetroot-releases",
+  "url": "https://intelloro.com/tools/beetroot-releases",
+  "tagline": "A local-first clipboard environment for preserving workflow context on Windows.",
+  "category_id": "productivity",
+  "taskCategories": [
+    "productivity"
+  ],
+  "capabilities": [
+    "ocr"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://max.nardit.com/beetroot",
+  "changelogUrl": "https://github.com/mnardit/beetroot-releases/releases",
+  "githubUrl": "https://github.com/mnardit/beetroot-releases",
+  "githubStars": 208,
+  "openSource": true,
+  "license": [
+    "Apache-2.0"
+  ],
+  "companyName": "Max Nardit",
+  "country": "Austria",
+  "launch_date": "2026-02-09",
+  "pricing_type": "OPEN_SOURCE",
+  "platforms": [
+    "DESKTOP"
+  ],
+  "deployment_type": "SELF_HOSTED",
+  "languages_supported": [
+    "English",
+    "German",
+    "Japanese"
+  ],
+  "input_types": [
+    "Text",
+    "Image"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "support_channels": [
+    "EMAIL"
+  ],
+  "noSignupRequired": true,
+  "worksOffline": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "sdk": {
+      "available": false
+    }
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "jeeva",
+  "name": "Jeeva",
+  "url": "https://intelloro.com/agents/jeeva",
+  "tagline": "Deploy autonomous workers across revenue, IT, service, and operations.",
+  "category_id": "autonomous",
+  "taskCategories": [
+    "automation-agents",
+    "sales-crm",
+    "marketing-general",
+    "customer-support",
+    "it-ops-agents"
+  ],
+  "capabilities": [
+    "automation",
+    "data-analysis",
+    "extraction",
+    "search",
+    "writing"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "AUTONOMOUS",
+  "website_url": "https://jeeva.ai",
+  "status_page_url": "https://www.jeeva.ai/system-status",
+  "companyName": "Jeeva AI, Inc.",
+  "country": "United States",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "BROWSER_EXTENSION"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Document",
+    "Spreadsheet",
+    "URL",
+    "API"
+  ],
+  "output_types": [
+    "Text",
+    "Document",
+    "Spreadsheet"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "EMAIL"
+  ],
+  "hasTeamFeatures": true,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "chromeStoreUrl": "https://chromewebstore.google.com/detail/jeeva-ai-agent/cdigpamakgpjojeggfmnjfgpbakfmmai",
+  "developerAccess": {
+    "api": {
+      "access": "ENTERPRISE"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta",
+        "Microsoft Entra ID"
+      ],
+      "scim": true
+    }
+  }
+}

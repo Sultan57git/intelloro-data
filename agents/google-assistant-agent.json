@@ -1,0 +1,84 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "google-assistant-agent",
+  "name": "Google Assistant Agent",
+  "url": "https://intelloro.com/agents/google-assistant-agent",
+  "tagline": "Google Assistant — your personal Google",
+  "category_id": "assistant",
+  "taskCategories": [
+    "personal-assistant",
+    "voice-speech",
+    "automation-agents",
+    "lifestyle"
+  ],
+  "capabilities": [
+    "chat",
+    "voice",
+    "search",
+    "browsing",
+    "automation",
+    "memory"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "ASSISTANT",
+  "website_url": "https://assistant.google.com",
+  "documentationUrl": "https://developers.google.com/actions/",
+  "companyName": "Google",
+  "country": "United States",
+  "founding_year": 1998,
+  "launch_date": "2016-01-01",
+  "pricing_type": "FREE",
+  "platforms": [
+    "MOBILE"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "German",
+    "French",
+    "Japanese"
+  ],
+  "input_types": [
+    "Text",
+    "Audio"
+  ],
+  "output_types": [
+    "Text",
+    "Audio",
+    "Video"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL"
+  ],
+  "mcp_compatible": false,
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "app_store_url": "https://apps.apple.com/us/app/google-assistant/id1220976145",
+  "play_store_url": "https://play.google.com/store/apps/details?id=com.google.android.apps.googleassistant",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "docsUrl": "https://developers.google.com/actions/"
+    },
+    "sdk": {
+      "available": false
+    },
+    "webhook": {
+      "enabled": false
+    },
+    "sandbox": {
+      "access": "NONE"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": false,
+      "scim": false
+    },
+    "oauth": {
+      "enabled": false
+    }
+  }
+}

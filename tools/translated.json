@@ -1,0 +1,128 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "translated",
+  "name": "Translated",
+  "url": "https://intelloro.com/tools/translated",
+  "tagline": "Professional translation powered by AI — 200+ languages",
+  "category_id": "translation",
+  "taskCategories": [
+    "text-processing"
+  ],
+  "capabilities": [
+    "translation",
+    "voice",
+    "audio-gen",
+    "text-to-speech",
+    "speech-to-text"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://translated.com",
+  "documentationUrl": "https://translated.com/developers",
+  "status_page_url": "https://status.translated.com/",
+  "companyName": "Translated",
+  "country": "Italy",
+  "founding_year": 1999,
+  "launch_date": "1999-01-01",
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "Chinese",
+    "Turkish",
+    "Swedish",
+    "Russian",
+    "Romanian",
+    "Portuguese",
+    "Polish",
+    "Norwegian",
+    "Dutch",
+    "Korean",
+    "Japanese",
+    "Italian",
+    "Hungarian",
+    "Hebrew",
+    "French",
+    "Finnish",
+    "Spanish",
+    "English",
+    "Greek",
+    "German",
+    "Danish",
+    "Arabic"
+  ],
+  "input_types": [
+    "Text",
+    "Audio",
+    "Video",
+    "Document",
+    "API"
+  ],
+  "output_types": [
+    "Text",
+    "Audio",
+    "Video",
+    "Document"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL",
+    "PHONE",
+    "ACCOUNT_MANAGER"
+  ],
+  "mcpServerType": "STREAMABLE_HTTP",
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://laratranslate.com/translate",
+  "noSignupRequired": true,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://api.translated.com/v2"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "Python",
+        "JavaScript",
+        "TypeScript",
+        "Java",
+        "PHP",
+        "Go",
+        "C#",
+        "Swift"
+      ],
+      "name": "Lara SDK",
+      "url": "https://www.npmjs.com/package/@translated/lara"
+    },
+    "webhook": {
+      "enabled": true
+    },
+    "sandbox": {
+      "access": "LOGIN_REQUIRED"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta",
+        "Microsoft Entra ID"
+      ],
+      "protocol": "SAML"
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "Microsoft"
+      ]
+    }
+  }
+}

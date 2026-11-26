@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "asapp",
+  "name": "ASAPP",
+  "url": "https://intelloro.com/agents/asapp",
+  "tagline": "AI Agents for Enterprise Contact Centers",
+  "category_id": "customer-support",
+  "taskCategories": [
+    "customer-support",
+    "automation-agents",
+    "multi-agent-systems",
+    "ai-observability"
+  ],
+  "capabilities": [
+    "automation",
+    "chat",
+    "voice",
+    "memory",
+    "data-analysis",
+    "observability",
+    "extraction",
+    "rag"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "AUTONOMOUS",
+  "website_url": "https://www.asapp.com",
+  "documentationUrl": "https://docs.asapp.com/welcome",
+  "changelogUrl": "https://docs.asapp.com/releases/overview",
+  "companyName": "ASAPP, Inc.",
+  "country": "United States",
+  "founding_year": 2014,
+  "launch_date": "2015-01-01",
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Audio",
+    "API"
+  ],
+  "output_types": [
+    "Text",
+    "Audio"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL",
+    "SUPPORT_TICKET",
+    "HELP_CENTER",
+    "KNOWLEDGE_BASE",
+    "DOCUMENTATION"
+  ],
+  "mcp_compatible": true,
+  "functionCallingSupport": true,
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://www.asapp.com/product-tours/generativeagent",
+  "noSignupRequired": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://docs.asapp.com/apis/overview"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "JavaScript"
+      ],
+      "name": "ASAPP Web SDK",
+      "url": "https://docs.asapp.com/generativeagent/integrate/web-sdk"
+    },
+    "webhook": {
+      "enabled": true
+    },
+    "sandbox": {
+      "access": "LOGIN_REQUIRED"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "protocol": "SAML"
+    }
+  }
+}

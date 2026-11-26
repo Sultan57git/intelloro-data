@@ -1,0 +1,112 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "kiro",
+  "name": "Kiro",
+  "url": "https://intelloro.com/agents/kiro",
+  "tagline": "Move beyond AI coding to agentic engineering",
+  "category_id": "coding",
+  "taskCategories": [
+    "code-assistant",
+    "multi-agent-systems",
+    "developer-platform",
+    "automation-agents"
+  ],
+  "capabilities": [
+    "code",
+    "code-review",
+    "automation",
+    "agent",
+    "memory",
+    "search",
+    "browsing",
+    "data-analysis"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "AUTONOMOUS",
+  "website_url": "https://kiro.dev",
+  "documentationUrl": "https://kiro.dev/docs/",
+  "changelogUrl": "https://kiro.dev/changelog/",
+  "githubUrl": "https://github.com/kirodotdev/Kiro",
+  "githubStars": 4195,
+  "companyName": "Amazon Web Services",
+  "country": "United States",
+  "launch_date": "2025-07-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "DESKTOP",
+    "CLI"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English",
+    "French"
+  ],
+  "input_types": [
+    "Text",
+    "Code",
+    "Image",
+    "URL",
+    "PDF"
+  ],
+  "output_types": [
+    "Code",
+    "Text",
+    "PDF",
+    "Document"
+  ],
+  "data_export_formats": [
+    "MD"
+  ],
+  "maxFileUploadSize": "250KB",
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "COMMUNITY_FORUM",
+    "DOCUMENTATION",
+    "DISCORD",
+    "GITHUB"
+  ],
+  "mcp_compatible": true,
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "worksOffline": false,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST"
+    },
+    "sdk": {
+      "available": false,
+      "languages": [
+        "TypeScript",
+        "Python"
+      ]
+    },
+    "webhook": {
+      "enabled": false
+    },
+    "sandbox": {
+      "access": "LOGIN_REQUIRED"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta",
+        "Microsoft Entra ID",
+        "AWS Cognito"
+      ],
+      "protocol": "SAML",
+      "scim": true
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "GitHub",
+        "Google"
+      ]
+    }
+  }
+}

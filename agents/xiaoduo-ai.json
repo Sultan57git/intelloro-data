@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "xiaoduo-ai",
+  "name": "Xiaoduo AI",
+  "url": "https://intelloro.com/agents/xiaoduo-ai",
+  "tagline": "电商智能客服领航者",
+  "category_id": "customer-support",
+  "taskCategories": [
+    "customer-support",
+    "ai-chatbot",
+    "marketing-general",
+    "data-analytics"
+  ],
+  "capabilities": [
+    "chat",
+    "data-analysis",
+    "automation",
+    "agent"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://www.xiaoduoai.com",
+  "documentationUrl": "https://www.xiaoduoai.com/doc-center",
+  "companyName": "晓多科技",
+  "country": "China",
+  "founding_year": 2014,
+  "launch_date": "2014-01-01",
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "Chinese",
+    "English"
+  ],
+  "input_types": [
+    "Text"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "HELP_CENTER",
+    "COMMUNITY_FORUM"
+  ],
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://training.xiaoduoai.com/experience",
+  "requiresParentApp": false,
+  "developerAccess": {
+    "webhook": {
+      "enabled": true
+    }
+  },
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google"
+      ]
+    }
+  }
+}

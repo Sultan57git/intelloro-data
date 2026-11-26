@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "causaly-agentic-research",
+  "name": "Causaly (Agentic Research)",
+  "url": "https://intelloro.com/agents/causaly-agentic-research",
+  "tagline": "The Agentic AI Platform For Life Sciences",
+  "category_id": "research",
+  "taskCategories": [
+    "research-science",
+    "automation-agents",
+    "data-analytics"
+  ],
+  "capabilities": [
+    "data-analysis",
+    "automation",
+    "rag",
+    "summarization",
+    "extraction",
+    "search",
+    "chat",
+    "memory"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "AUTONOMOUS",
+  "website_url": "https://www.causaly.com/products/agentic-research",
+  "status_page_url": "https://status.causaly.com/",
+  "companyName": "Causaly",
+  "country": "United Kingdom",
+  "founding_year": 2018,
+  "launch_date": "2025-01-01",
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Document",
+    "API"
+  ],
+  "output_types": [
+    "Text",
+    "Document",
+    "Spreadsheet"
+  ],
+  "data_export_formats": [
+    "PDF",
+    "DOCX",
+    "PPTX"
+  ],
+  "support_channels": [
+    "EMAIL",
+    "CHAT"
+  ],
+  "mcp_compatible": true,
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "worksOffline": false,
+  "requiresParentApp": false,
+  "chromeStoreUrl": "https://chromewebstore.google.com/detail/causaly/pjkeomnaobplhadednoalllboelbhinb",
+  "edgeStoreUrl": "https://microsoftedge.microsoft.com/addons/detail/causaly/pikogmajibjnlpmiipnoabcjfjpcbbpl",
+  "developerAccess": {
+    "api": {
+      "access": "ENTERPRISE"
+    }
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "qodo",
+  "name": "Qodo",
+  "url": "https://intelloro.com/tools/qodo",
+  "tagline": "AI Code Review — deploy with confidence",
+  "category_id": "coding",
+  "taskCategories": [
+    "code-assistant",
+    "developer-platform",
+    "multi-agent-systems"
+  ],
+  "capabilities": [
+    "code-review",
+    "code",
+    "agent",
+    "data-analysis"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://www.qodo.ai",
+  "documentationUrl": "https://docs.qodo.ai/qodo-documentation",
+  "changelogUrl": "https://docs.qodo.ai/whats-new",
+  "status_page_url": "https://status.qodo.ai",
+  "githubUrl": "https://github.com/qodo-ai/qodo-cover",
+  "githubStars": 5658,
+  "license": [
+    "AGPL-3.0"
+  ],
+  "companyName": "Qodo",
+  "country": "Israel",
+  "founding_year": 2022,
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB",
+    "CLI"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Code"
+  ],
+  "output_types": [
+    "Code",
+    "Text"
+  ],
+  "support_channels": [
+    "DOCUMENTATION",
+    "SUPPORT_TICKET"
+  ],
+  "mcpServerType": "STREAMABLE_HTTP",
+  "supportsBYOModel": true,
+  "hasTeamFeatures": true,
+  "maxTeamMembers": 30,
+  "noSignupRequired": false,
+  "worksOffline": true,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "vscodeMarketplaceUrl": "https://marketplace.visualstudio.com/items?itemName=Codium.codium",
+  "jetbrainsMarketplaceUrl": "https://plugins.jetbrains.com/plugin/21206-qodo",
+  "developerAccess": {
+    "api": {
+      "access": "ENTERPRISE",
+      "type": "REST",
+      "docsUrl": "https://docs.qodo.ai/account-management/user-management-api"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta",
+        "Auth0",
+        "Microsoft Entra ID",
+        "OneLogin",
+        "Ping Identity",
+        "Google Workspace",
+        "JumpCloud",
+        "Duo",
+        "Salesforce",
+        "Keycloak"
+      ],
+      "protocol": "SAML"
+    }
+  }
+}

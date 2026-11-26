@@ -1,0 +1,94 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "letsfg",
+  "name": "LetsFG",
+  "url": "https://intelloro.com/agents/letsfg",
+  "tagline": "Book Flights & Hotels in Seconds",
+  "category_id": "assistant",
+  "taskCategories": [
+    "lifestyle",
+    "search-discovery"
+  ],
+  "capabilities": [
+    "search",
+    "automation"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "ASSISTANT",
+  "website_url": "https://letsfg.co",
+  "documentationUrl": "https://letsfg.co/developers/api/docs",
+  "githubUrl": "https://github.com/LetsFG/LetsFG",
+  "githubStars": 2125,
+  "openSource": true,
+  "license": [
+    "MIT"
+  ],
+  "companyName": "Mental Balance Sp. z o.o.",
+  "country": "Poland",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "Polish",
+    "German",
+    "Spanish",
+    "French",
+    "Italian",
+    "Portuguese",
+    "Dutch",
+    "Albanian",
+    "Croatian",
+    "Swedish",
+    "Japanese",
+    "Chinese",
+    "Czech",
+    "Arabic"
+  ],
+  "input_types": [
+    "Text",
+    "URL",
+    "JSON"
+  ],
+  "output_types": [
+    "Text",
+    "JSON"
+  ],
+  "responseTime": "SLOW",
+  "support_channels": [
+    "EMAIL"
+  ],
+  "mcpServerType": "STREAMABLE_HTTP",
+  "hasDemo": true,
+  "demoUrl": "https://letsfg.co/en/developers#portal",
+  "noSignupRequired": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://letsfg.co/developers/api/docs"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "Python",
+        "JavaScript"
+      ],
+      "name": "letsfg",
+      "url": "https://github.com/LetsFG/LetsFG"
+    },
+    "sandbox": {
+      "access": "PUBLIC"
+    }
+  },
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true
+    }
+  }
+}

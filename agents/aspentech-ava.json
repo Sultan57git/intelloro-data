@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "aspentech-ava",
+  "name": "AspenTech AVA",
+  "url": "https://intelloro.com/agents/aspentech-ava",
+  "tagline": "AVA — your industrial AI platform (AspenTech)",
+  "category_id": "manufacturing-agents",
+  "taskCategories": [
+    "data-analytics",
+    "automation-agents"
+  ],
+  "capabilities": [
+    "automation",
+    "data-analysis"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "AUTONOMOUS",
+  "website_url": "https://www.aspentech.com/en/insights/industrial-ai-from-aspentech",
+  "companyName": "AspenTech",
+  "country": "United States",
+  "founding_year": 1981,
+  "launch_date": "2026-05-11",
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English",
+    "Japanese",
+    "Chinese"
+  ],
+  "input_types": [
+    "Text",
+    "API"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "support_channels": [
+    "EMAIL",
+    "PHONE",
+    "SUPPORT_PORTAL",
+    "HELP_CENTER",
+    "KNOWLEDGE_BASE"
+  ],
+  "hasDemo": true,
+  "demoUrl": "https://aspentech.ai/",
+  "requiresParentApp": true
+}

@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "directual",
+  "name": "Directual",
+  "url": "https://intelloro.com/tools/directual",
+  "tagline": "Pro-level no-code designed to scale",
+  "category_id": "no-code",
+  "taskCategories": [
+    "nocode-builder",
+    "automation-agents",
+    "chatbot-builder"
+  ],
+  "capabilities": [
+    "chat",
+    "data-analysis",
+    "automation",
+    "agent",
+    "embedding"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://directual.com",
+  "documentationUrl": "https://readme.directual.com/",
+  "companyName": "Directual",
+  "country": "Portugal",
+  "founding_year": 2014,
+  "launch_date": "2014-01-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "API"
+  ],
+  "output_types": [
+    "API",
+    "Text"
+  ],
+  "data_export_formats": [
+    "XLSX",
+    "CSV"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL",
+    "DISCORD",
+    "COMMUNITY_FORUM",
+    "DOCUMENTATION"
+  ],
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "worksOffline": false,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "docsUrl": "https://readme.directual.com/api-integrations/api-endpoints-security-layer"
+    },
+    "sdk": {
+      "available": false
+    },
+    "webhook": {
+      "enabled": false
+    },
+    "sandbox": {
+      "access": "LOGIN_REQUIRED"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": false,
+      "scim": false
+    },
+    "oauth": {
+      "enabled": false
+    }
+  }
+}

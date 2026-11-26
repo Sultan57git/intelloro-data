@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "sapphire",
+  "name": "sapphire",
+  "url": "https://intelloro.com/agents/sapphire",
+  "tagline": "Sapphire is an agentic framework.",
+  "category_id": "assistant",
+  "taskCategories": [
+    "multi-agent-systems",
+    "automation-agents",
+    "personal-assistant",
+    "ai-chatbot"
+  ],
+  "capabilities": [
+    "chat",
+    "memory",
+    "voice",
+    "vision",
+    "search",
+    "browsing",
+    "file-upload",
+    "data-analysis",
+    "automation",
+    "agent",
+    "rag",
+    "text-to-speech",
+    "speech-to-text",
+    "image-gen",
+    "code"
+  ],
+  "productType": "FRAMEWORK",
+  "agent_type": "AUTONOMOUS",
+  "website_url": "https://sapphireblue.dev",
+  "documentationUrl": "https://sapphireblue.dev/app/help-guide/",
+  "changelogUrl": "https://sapphireblue.dev/latest/dev-log/",
+  "githubUrl": "https://github.com/ddxfish/sapphire",
+  "githubStars": 294,
+  "openSource": true,
+  "license": [
+    "AGPL-3.0"
+  ],
+  "companyName": "Sapphire Blue AI LLC",
+  "country": "United States",
+  "launch_date": "2025-01-21",
+  "pricing_type": "OPEN_SOURCE",
+  "platforms": [
+    "DESKTOP",
+    "API",
+    "DISCORD"
+  ],
+  "deployment_type": "SELF_HOSTED",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Image",
+    "Audio",
+    "URL"
+  ],
+  "output_types": [
+    "Text",
+    "Image",
+    "Audio",
+    "Code",
+    "URL",
+    "JSON",
+    "API"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "EMAIL",
+    "PHONE",
+    "DISCORD",
+    "GITHUB",
+    "HELP_CENTER"
+  ],
+  "mcp_compatible": true,
+  "functionCallingSupport": true,
+  "supportsBYOModel": true,
+  "noSignupRequired": false,
+  "worksOffline": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://github.com/ddxfish/sapphire/blob/main/docs/API.md"
+    },
+    "webhook": {
+      "enabled": false
+    }
+  }
+}

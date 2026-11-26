@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "agibot",
+  "name": "Agibot",
+  "url": "https://intelloro.com/agents/agibot",
+  "tagline": "Building a Competitive Full-Stack Product Portfolio with Three Intelligences in One",
+  "category_id": "physical-agents",
+  "taskCategories": [
+    "physical-agents",
+    "automation-agents"
+  ],
+  "capabilities": [
+    "robotics",
+    "automation",
+    "vision"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "AUTONOMOUS",
+  "website_url": "https://www.agibot.com",
+  "documentationUrl": "https://www.agibot.com/DOCS/OS",
+  "companyName": "AGIBOT Innovation (Shanghai) Technology Co., Ltd.",
+  "country": "China",
+  "founding_year": 2023,
+  "launch_date": "2023-01-01",
+  "platforms": [
+    "CLI",
+    "MOBILE"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English",
+    "Japanese",
+    "Chinese"
+  ],
+  "input_types": [
+    "API"
+  ],
+  "data_export_formats": [
+    "ZIP"
+  ],
+  "support_channels": [
+    "EMAIL"
+  ],
+  "requiresParentApp": false,
+  "app_store_url": "https://apps.apple.com/us/app/agibot-go/id6745000316",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "docsUrl": "https://www.agibot.com/DOCS/OS%20%22Open%20Source%22"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "Python"
+      ],
+      "name": "agillink_omnihand_sdk",
+      "url": "https://github.com/AgibotTech/agillink_omnihand_sdk"
+    }
+  }
+}

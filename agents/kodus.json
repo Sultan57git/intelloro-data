@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "kodus",
+  "name": "Kodus",
+  "url": "https://intelloro.com/agents/kodus",
+  "tagline": "The open source alternative to CodeRabbit",
+  "category_id": "coding",
+  "taskCategories": [
+    "code-assistant",
+    "developer-platform",
+    "automation-agents"
+  ],
+  "capabilities": [
+    "code",
+    "code-review",
+    "automation",
+    "memory",
+    "data-analysis"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://kodus.io",
+  "documentationUrl": "https://docs.kodus.io/changelog",
+  "changelogUrl": "https://docs.kodus.io/changelog",
+  "status_page_url": "https://status.kodus.io/",
+  "githubUrl": "https://github.com/kodustech",
+  "openSource": true,
+  "companyName": "Kodus LLC",
+  "country": "United States",
+  "founding_year": 2023,
+  "launch_date": "2026-01-01",
+  "pricing_type": "OPEN_SOURCE",
+  "platforms": [
+    "WEB",
+    "CLI"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English",
+    "Spanish",
+    "Portuguese",
+    "Japanese",
+    "Chinese"
+  ],
+  "input_types": [
+    "Code",
+    "Text",
+    "Document",
+    "URL"
+  ],
+  "output_types": [
+    "Code",
+    "Text"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "DISCORD",
+    "EMAIL"
+  ],
+  "mcp_compatible": true,
+  "supportsBYOModel": true,
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://app.kodus.io/sign-up",
+  "worksOffline": true,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "protocol": "SAML"
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "GitHub"
+      ]
+    }
+  }
+}

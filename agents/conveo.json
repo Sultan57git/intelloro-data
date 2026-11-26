@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "conveo",
+  "name": "Conveo",
+  "url": "https://intelloro.com/agents/conveo",
+  "tagline": "Confident decisions in days with AI-led interviews.",
+  "category_id": "research",
+  "taskCategories": [
+    "research-science",
+    "marketing-general",
+    "data-analytics",
+    "text-processing"
+  ],
+  "capabilities": [
+    "data-analysis",
+    "automation",
+    "extraction",
+    "summarization",
+    "vision",
+    "memory"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "ASSISTANT",
+  "website_url": "https://www.conveo.ai",
+  "documentationUrl": "https://conveo.ai/docs/get-started",
+  "changelogUrl": "https://conveo.ai/changelog",
+  "status_page_url": "https://status.conveo.ai/",
+  "companyName": "Conveo",
+  "country": "United States",
+  "founding_year": 2024,
+  "launch_date": "2024-09-10",
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB",
+    "MOBILE"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "Czech"
+  ],
+  "input_types": [
+    "Text",
+    "Video",
+    "Image",
+    "URL",
+    "CSV",
+    "Document",
+    "API"
+  ],
+  "output_types": [
+    "Text",
+    "Video",
+    "Image",
+    "CSV",
+    "JSON",
+    "Document",
+    "Spreadsheet"
+  ],
+  "data_export_formats": [
+    "PDF",
+    "DOCX",
+    "PPTX",
+    "CSV",
+    "XLSX",
+    "PNG",
+    "MP4"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "EMAIL",
+    "SUPPORT_TICKET",
+    "HELP_CENTER",
+    "KNOWLEDGE_BASE",
+    "DOCUMENTATION"
+  ],
+  "mcpServerType": "STREAMABLE_HTTP",
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://conveo.ai/book-a-demo",
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "app_store_url": "https://apps.apple.com/us/app/conveo-interview/id6770904397",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://conveo.ai/docs/api-reference"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "Microsoft"
+      ]
+    }
+  }
+}

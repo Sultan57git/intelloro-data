@@ -1,0 +1,116 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "superhuman",
+  "name": "Superhuman",
+  "url": "https://intelloro.com/tools/superhuman",
+  "tagline": "Mail, Docs, and AI that works everywhere",
+  "category_id": "productivity",
+  "taskCategories": [
+    "general-writing",
+    "email-communication",
+    "productivity",
+    "project-management",
+    "search-discovery"
+  ],
+  "capabilities": [
+    "chat",
+    "writing",
+    "summarization",
+    "automation",
+    "agent",
+    "file-upload",
+    "data-analysis",
+    "code-review",
+    "image-edit",
+    "text-to-speech",
+    "speech-to-text",
+    "embedding",
+    "forecasting",
+    "classification",
+    "extraction",
+    "moderation",
+    "prompt-opt",
+    "seo-opt",
+    "scheduling"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://superhuman.com",
+  "documentationUrl": "https://docs.superhuman.com/",
+  "changelogUrl": "https://superhuman.com/products/whats-new",
+  "status_page_url": "https://status.superhuman.com/",
+  "companyName": "Superhuman",
+  "country": "United States",
+  "founding_year": 2015,
+  "launch_date": "2025-10-29",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "DESKTOP",
+    "MOBILE"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Document",
+    "URL",
+    "PDF",
+    "Image",
+    "CSV",
+    "Spreadsheet"
+  ],
+  "output_types": [
+    "Text",
+    "Document",
+    "Spreadsheet",
+    "Image",
+    "PDF"
+  ],
+  "maxFileUploadSize": "Unlimited",
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL",
+    "HELP_CENTER",
+    "SUPPORT_PORTAL",
+    "COMMUNITY_FORUM",
+    "CHAT"
+  ],
+  "mcp_compatible": true,
+  "supportsBYOModel": true,
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "worksOffline": true,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "chromeStoreUrl": "https://chromewebstore.google.com/detail/superhuman/dcgcnpooblobhncpnddnhoendgbnglpn",
+  "edgeStoreUrl": "https://microsoftedge.microsoft.com/addons/detail/superhuman-go-ai-assista/pomkljejojcgechkiimaggeocndnliol",
+  "app_store_url": "https://apps.apple.com/us/app/superhuman-go/id6775573226",
+  "play_store_url": "https://play.google.com/store/apps/details?id=com.superhuman.go",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://coda.io/developers/apis/v1"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta"
+      ],
+      "protocol": "SAML",
+      "scim": true
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "Microsoft"
+      ]
+    }
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "lumina-reviewer",
+  "name": "Lumina Reviewer",
+  "url": "https://intelloro.com/agents/lumina-reviewer",
+  "tagline": "Screen thousands of papers in hours, not weeks.",
+  "category_id": "research",
+  "taskCategories": [
+    "research-science",
+    "productivity"
+  ],
+  "capabilities": [
+    "search",
+    "data-analysis",
+    "automation",
+    "rag",
+    "extraction",
+    "summarization"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "ASSISTANT",
+  "website_url": "https://luminareviewer.com",
+  "documentationUrl": "https://luminareviewer.com/docs/",
+  "companyName": "Lumina",
+  "country": "Germany",
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "Dutch",
+    "German",
+    "French",
+    "Spanish"
+  ],
+  "input_types": [
+    "CSV",
+    "Document",
+    "PDF",
+    "Text"
+  ],
+  "output_types": [
+    "CSV",
+    "Document",
+    "PDF",
+    "Text"
+  ],
+  "data_export_formats": [
+    "CSV",
+    "RIS",
+    "BIBTEX"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "EMAIL"
+  ],
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://luminareviewer.com/demo/",
+  "noSignupRequired": true,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google"
+      ]
+    }
+  }
+}

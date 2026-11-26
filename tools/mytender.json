@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "mytender",
+  "name": "Mytender",
+  "url": "https://intelloro.com/tools/mytender",
+  "tagline": "The easiest way to write winning tenders",
+  "category_id": "ai-proposal-generator",
+  "taskCategories": [
+    "general-writing",
+    "project-management",
+    "data-analytics",
+    "proposal writing"
+  ],
+  "capabilities": [
+    "writing",
+    "summarization",
+    "data-analysis",
+    "automation",
+    "rag"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://mytender.io/",
+  "companyName": "MYTENDER.IO LTD",
+  "country": "United Kingdom",
+  "founding_year": 2023,
+  "launch_date": "2021-01-01",
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Document",
+    "PDF"
+  ],
+  "output_types": [
+    "Document",
+    "Text"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "EMAIL",
+    "PHONE"
+  ],
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://app.storylane.io/share/plfr9kmwzni1",
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "authCapabilities": {
+    "sso": {
+      "enabled": true
+    }
+  }
+}

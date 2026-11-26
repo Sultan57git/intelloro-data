@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "kagi",
+  "name": "Kagi",
+  "url": "https://intelloro.com/tools/kagi",
+  "tagline": "Reclaim the web, restore your privacy — ad-free private search",
+  "category_id": "search",
+  "productType": "STANDALONE",
+  "website_url": "https://kagi.com",
+  "documentationUrl": "https://kagi.com/api/docs/openapi",
+  "changelogUrl": "https://kagi.com/changelog",
+  "status_page_url": "https://status.kagi.com/",
+  "companyName": "Kagi Inc.",
+  "country": "United States",
+  "founding_year": 2018,
+  "launch_date": "2022-06-01",
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB",
+    "MOBILE",
+    "BROWSER_EXTENSION",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "support_channels": [
+    "EMAIL",
+    "DISCORD",
+    "COMMUNITY_FORUM"
+  ],
+  "mcpServerType": "STREAMABLE_HTTP",
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "chromeStoreUrl": "https://chromewebstore.google.com/detail/kagi-search-for-chrome/cdglnehniifkbagbbombnjghhcihifij",
+  "firefoxUrl": "https://addons.mozilla.org/en-US/firefox/addon/kagi-search-for-firefox/",
+  "app_store_url": "https://apps.apple.com/us/app/kagi-for-safari/id1622835804",
+  "play_store_url": "https://play.google.com/store/apps/details?id=com.kagi.search",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://kagi.com/api/docs/openapi"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "Python",
+        "Go",
+        "Rust",
+        "TypeScript"
+      ],
+      "url": "https://github.com/kagisearch/kagi-api-python"
+    },
+    "sandbox": {
+      "access": "LOGIN_REQUIRED"
+    }
+  },
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Apple",
+        "Google",
+        "Microsoft",
+        "GitHub"
+      ]
+    }
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "visionstory",
+  "name": "VisionStory",
+  "url": "https://intelloro.com/tools/visionstory",
+  "tagline": "Turn any idea into an AI video worth watching.",
+  "category_id": "video-generation",
+  "taskCategories": [
+    "video-generation",
+    "image-generation",
+    "voice-speech",
+    "video-editing",
+    "music-audio"
+  ],
+  "capabilities": [
+    "video-gen",
+    "audio-gen",
+    "image-gen",
+    "voice",
+    "vision",
+    "translation",
+    "text-to-speech",
+    "speech-to-text",
+    "image-edit",
+    "video-edit",
+    "voice-cloning",
+    "data-analysis",
+    "extraction"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://visionstory.ai",
+  "documentationUrl": "https://developers.visionstory.ai/",
+  "changelogUrl": "https://visionstory.ai/updates",
+  "companyName": "VisionStory",
+  "country": "United States",
+  "launch_date": "2023-09-08",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "API",
+    "CLI",
+    "MOBILE"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English",
+    "Spanish",
+    "Chinese",
+    "Japanese",
+    "German",
+    "French",
+    "Portuguese",
+    "Arabic",
+    "Korean",
+    "Italian",
+    "Russian",
+    "Dutch",
+    "Ukrainian",
+    "Polish",
+    "Czech",
+    "Hungarian"
+  ],
+  "input_types": [
+    "Text",
+    "Image",
+    "Audio",
+    "Video",
+    "URL",
+    "PDF",
+    "Document"
+  ],
+  "output_types": [
+    "Video",
+    "Audio",
+    "Text",
+    "Image"
+  ],
+  "data_export_formats": [
+    "MP4",
+    "SRT",
+    "MP3"
+  ],
+  "responseTime": "SLOW",
+  "support_channels": [
+    "EMAIL",
+    "HELP_CENTER",
+    "DOCUMENTATION"
+  ],
+  "mcpServerType": "STDIO",
+  "hasDemo": true,
+  "demoUrl": "https://app.visionstory.ai",
+  "noSignupRequired": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://developers.visionstory.ai/reference"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "Python"
+      ],
+      "name": "visionstory",
+      "url": "https://pypi.org/project/visionstory/"
+    }
+  },
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "Facebook",
+        "Apple"
+      ]
+    }
+  }
+}

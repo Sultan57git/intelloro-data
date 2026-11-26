@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "cxwizard-v2",
+  "name": "CXWizard",
+  "url": "https://intelloro.com/agents/cxwizard-v2",
+  "tagline": "AI Agents for Sales & Customer Support",
+  "category_id": "sales",
+  "taskCategories": [
+    "customer-support",
+    "sales-crm",
+    "automation-agents",
+    "ai-chatbot",
+    "social-media"
+  ],
+  "capabilities": [
+    "chat",
+    "automation",
+    "agent",
+    "rag",
+    "search",
+    "browsing",
+    "writing",
+    "translation",
+    "vision",
+    "file-upload"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "ASSISTANT",
+  "website_url": "https://cxwizard.app",
+  "companyName": "CXWizard LLC",
+  "country": "United States",
+  "founding_year": 2025,
+  "launch_date": "2025-09-01",
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "Hindi",
+    "Spanish",
+    "Portuguese"
+  ],
+  "input_types": [
+    "Text",
+    "Image",
+    "Audio",
+    "Document"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "data_export_formats": [
+    "CSV",
+    "JSON"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "EMAIL",
+    "SUPPORT_TICKET",
+    "HELP_CENTER",
+    "DOCUMENTATION"
+  ],
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google"
+      ]
+    }
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "cbot",
+  "name": "CBOT",
+  "url": "https://intelloro.com/agents/cbot",
+  "tagline": "The leading agentic AI platform with an actual workforce.",
+  "category_id": "customer-support",
+  "taskCategories": [
+    "customer-support",
+    "automation-agents",
+    "multi-agent-systems",
+    "ai-governance"
+  ],
+  "capabilities": [
+    "chat",
+    "voice",
+    "vision",
+    "search",
+    "browsing",
+    "memory",
+    "data-analysis",
+    "automation",
+    "agent",
+    "rag",
+    "fine-tuning",
+    "text-to-speech",
+    "speech-to-text",
+    "extraction",
+    "classification",
+    "observability"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "AUTONOMOUS",
+  "website_url": "https://www.cbot.ai",
+  "documentationUrl": "https://www.cbot.ai/resources/documentation/",
+  "companyName": "Semantik Araştırma Geliştirme ve Bilişim Hizmetleri A.Ş.",
+  "country": "Türkiye",
+  "founding_year": 2017,
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB",
+    "MOBILE"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English",
+    "Turkish"
+  ],
+  "input_types": [
+    "Text",
+    "Audio",
+    "URL",
+    "API"
+  ],
+  "output_types": [
+    "Text",
+    "Audio"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL",
+    "PHONE",
+    "SUPPORT_TICKET",
+    "HELP_CENTER",
+    "KNOWLEDGE_BASE",
+    "DOCUMENTATION"
+  ],
+  "mcp_compatible": true,
+  "functionCallingSupport": true,
+  "supportsBYOModel": true,
+  "hasTeamFeatures": true,
+  "worksOffline": true,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "ENTERPRISE"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true
+    }
+  }
+}

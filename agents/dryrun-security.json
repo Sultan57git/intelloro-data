@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "dryrun-security",
+  "name": "DryRun Security",
+  "url": "https://intelloro.com/agents/dryrun-security",
+  "tagline": "Your paved road to trusting AI code.",
+  "category_id": "security",
+  "taskCategories": [
+    "code-assistant",
+    "cybersecurity",
+    "ai-governance"
+  ],
+  "capabilities": [
+    "code",
+    "code-review",
+    "automation",
+    "data-analysis",
+    "extraction",
+    "observability"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "ASSISTANT",
+  "website_url": "https://dryrun.security",
+  "documentationUrl": "https://docs.dryrun.security",
+  "companyName": "DryRun Security Co.",
+  "country": "United States",
+  "founding_year": 2023,
+  "launch_date": "2023-12-14",
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Code",
+    "API"
+  ],
+  "output_types": [
+    "Text",
+    "Code"
+  ],
+  "responseTime": "SLOW",
+  "support_channels": [
+    "EMAIL",
+    "DOCUMENTATION"
+  ],
+  "mcpServerType": "STREAMABLE_HTTP",
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "requiresParentApp": true,
+  "parentPlatform": "GitHub",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://docs.dryrun.security/dryrun-api"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  },
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "GitHub"
+      ]
+    }
+  }
+}

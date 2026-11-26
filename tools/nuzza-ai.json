@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "nuzza-ai",
+  "name": "Nuzza AI",
+  "url": "https://intelloro.com/tools/nuzza-ai",
+  "tagline": "Turn photos into videos with AI that makes the latest trends your own.",
+  "category_id": "video-generation",
+  "taskCategories": [
+    "video-generation",
+    "image-generation",
+    "video-editing",
+    "image-editing",
+    "social-media"
+  ],
+  "capabilities": [
+    "video-gen",
+    "image-edit",
+    "video-edit",
+    "image-gen"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://nuzza.ai/",
+  "documentationUrl": "https://nuzza.ai/blogs",
+  "companyName": "Nuzza",
+  "founding_year": 2026,
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Image",
+    "Video",
+    "Audio",
+    "Text"
+  ],
+  "output_types": [
+    "Video",
+    "Image"
+  ],
+  "data_export_formats": [
+    "MP4"
+  ],
+  "responseTime": "SLOW",
+  "support_channels": [
+    "EMAIL"
+  ],
+  "hasDemo": true,
+  "demoUrl": "https://nuzza.ai/studio",
+  "noSignupRequired": false,
+  "requiresParentApp": false
+}

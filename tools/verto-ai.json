@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "verto-ai",
+  "name": "verto.ai",
+  "url": "https://intelloro.com/tools/verto-ai",
+  "tagline": "Generate professional, investor-ready decks from your documents in seconds.",
+  "category_id": "presentations",
+  "taskCategories": [
+    "design-graphics",
+    "general-writing"
+  ],
+  "capabilities": [
+    "writing",
+    "image-gen",
+    "data-analysis"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://verto.ai.aditya-deokar.me",
+  "documentationUrl": "https://verto.ai.aditya-deokar.me/docs/mcp/04-usage-guide",
+  "githubUrl": "https://github.com/aditya-deokar/verto.ai",
+  "githubStars": 1,
+  "companyName": "Verto AI Inc.",
+  "country": "Global",
+  "founding_year": 2025,
+  "launch_date": "2025-01-01",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "input_types": [
+    "Text",
+    "Document"
+  ],
+  "output_types": [
+    "Document",
+    "PDF",
+    "Image"
+  ],
+  "data_export_formats": [
+    "PPTX",
+    "PDF",
+    "HTML"
+  ],
+  "mcpServerType": "STREAMABLE_HTTP",
+  "hasDemo": true,
+  "demoUrl": "https://verto.ai.aditya-deokar.me",
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "JSON-RPC",
+      "docsUrl": "https://verto.ai.aditya-deokar.me/docs/mcp/04-usage-guide"
+    }
+  }
+}

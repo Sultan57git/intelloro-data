@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "craiyon",
+  "name": "Craiyon",
+  "url": "https://intelloro.com/tools/craiyon",
+  "tagline": "Free AI image generator",
+  "category_id": "image-generation",
+  "taskCategories": [
+    "image-generation",
+    "design-graphics"
+  ],
+  "capabilities": [
+    "image-gen",
+    "image-edit"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://craiyon.com",
+  "documentationUrl": "https://www.craiyon.com/en/tutorial",
+  "companyName": "Craiyon LLC",
+  "country": "United States",
+  "founding_year": 2022,
+  "launch_date": "2021-01-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text"
+  ],
+  "output_types": [
+    "Image"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "EMAIL",
+    "DISCORD"
+  ],
+  "functionCallingSupport": false,
+  "hasDemo": true,
+  "demoUrl": "https://craiyon.com",
+  "noSignupRequired": false,
+  "worksOffline": false,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "NONE"
+    },
+    "sandbox": {
+      "access": "NONE"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": false,
+      "scim": false
+    },
+    "oauth": {
+      "enabled": false
+    }
+  }
+}

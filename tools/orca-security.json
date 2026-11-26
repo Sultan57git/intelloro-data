@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "orca-security",
+  "name": "Orca Security",
+  "url": "https://intelloro.com/tools/orca-security",
+  "tagline": "AI-Powered Cloud Security Platform & CNAPP",
+  "category_id": "cybersecurity",
+  "taskCategories": [
+    "ai-governance",
+    "legal-compliance",
+    "cybersecurity"
+  ],
+  "capabilities": [
+    "vision",
+    "data-analysis",
+    "automation",
+    "agent",
+    "rag",
+    "threat-detection",
+    "anomaly-detection"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://orca.security",
+  "status_page_url": "https://status.orcasecurity.io/",
+  "githubUrl": "https://github.com/orcasecurity/shiftleft-iac-action",
+  "githubStars": 17,
+  "license": [
+    "Apache-2.0"
+  ],
+  "companyName": "Orca Security Ltd.",
+  "country": "Israel",
+  "founding_year": 2019,
+  "launch_date": "2019-01-01",
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "Portuguese",
+    "German",
+    "Japanese",
+    "French"
+  ],
+  "support_channels": [
+    "DOCUMENTATION",
+    "HELP_CENTER"
+  ],
+  "mcpServerType": "STREAMABLE_HTTP",
+  "hasTeamFeatures": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "ENTERPRISE"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Microsoft Entra ID",
+        "Okta",
+        "OneLogin",
+        "Google Workspace",
+        "JumpCloud",
+        "Ping Identity"
+      ],
+      "protocol": "SAML"
+    }
+  }
+}

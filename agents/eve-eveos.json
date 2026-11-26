@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "eve-eveos",
+  "name": "Eve (EveOS)",
+  "url": "https://intelloro.com/agents/eve-eveos",
+  "tagline": "Legal AI Software for Plaintiff Law Firms",
+  "category_id": "legal-agents",
+  "taskCategories": [
+    "legal-compliance",
+    "general-writing",
+    "automation-agents"
+  ],
+  "capabilities": [
+    "chat",
+    "writing",
+    "summarization",
+    "voice",
+    "search",
+    "browsing",
+    "memory",
+    "file-upload",
+    "data-analysis",
+    "automation",
+    "rag",
+    "extraction"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://www.eve.legal/",
+  "companyName": "Butler Labs, Inc.",
+  "country": "United States",
+  "launch_date": "2023-01-01",
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "PDF",
+    "Document",
+    "URL",
+    "Audio"
+  ],
+  "output_types": [
+    "Text",
+    "Document",
+    "PDF",
+    "Spreadsheet",
+    "Code",
+    "URL",
+    "JSON",
+    "API",
+    "Audio",
+    "Image"
+  ],
+  "support_channels": [
+    "EMAIL"
+  ],
+  "mcp_compatible": true,
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google"
+      ]
+    }
+  }
+}

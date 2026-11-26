@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "pickle-robot",
+  "name": "Pickle Robot",
+  "url": "https://intelloro.com/agents/pickle-robot",
+  "tagline": "Physical AI for supply chain automation — Dill Autonomy Engine",
+  "category_id": "physical-agents",
+  "taskCategories": [
+    "physical-agents",
+    "automation-agents",
+    "data-analytics"
+  ],
+  "capabilities": [
+    "automation",
+    "robotics",
+    "data-analysis"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://www.picklerobot.com",
+  "changelogUrl": "https://www.picklerobot.com/news",
+  "companyName": "Pickle Robot",
+  "country": "United States",
+  "founding_year": 2018,
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "ON_PREMISE",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Image"
+  ],
+  "output_types": [
+    "Text",
+    "API"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "EMAIL"
+  ],
+  "hasDemo": true,
+  "demoUrl": "https://www.picklerobot.com/#",
+  "requiresParentApp": false
+}

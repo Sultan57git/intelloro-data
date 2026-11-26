@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "koda",
+  "name": "koda",
+  "url": "https://intelloro.com/tools/koda",
+  "tagline": "Create high-quality AI images, videos, and storyboards with a node-based engine.",
+  "category_id": "image-generation",
+  "taskCategories": [
+    "image-generation",
+    "video-generation",
+    "music-audio",
+    "design-graphics"
+  ],
+  "capabilities": [
+    "image-gen",
+    "video-gen",
+    "audio-gen"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://koda.video",
+  "githubUrl": "https://github.com/realaman90/koda",
+  "githubStars": 15,
+  "companyName": "Koda Inc.",
+  "founding_year": 2026,
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Image"
+  ],
+  "output_types": [
+    "Image",
+    "Video",
+    "Audio",
+    "Text",
+    "3D"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "DOCUMENTATION"
+  ],
+  "noSignupRequired": false,
+  "requiresParentApp": false
+}

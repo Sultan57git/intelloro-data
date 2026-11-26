@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "stealthgpt",
+  "name": "StealthGPT",
+  "url": "https://intelloro.com/tools/stealthgpt",
+  "tagline": "Bypass AI detection and humanize AI-generated content.",
+  "category_id": "writing",
+  "taskCategories": [
+    "general-writing",
+    "text-processing"
+  ],
+  "capabilities": [
+    "writing",
+    "summarization",
+    "translation",
+    "search",
+    "browsing",
+    "file-upload",
+    "data-analysis",
+    "agent",
+    "image-edit",
+    "text-to-speech"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://stealthgpt.ai",
+  "documentationUrl": "https://docs.stealthgpt.ai/",
+  "changelogUrl": "https://docs.stealthgpt.ai/api-reference/changelog",
+  "status_page_url": "https://stealthgpt.betteruptime.com",
+  "companyName": "XYZ AI, Inc.",
+  "country": "United States",
+  "founding_year": 2023,
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "MOBILE",
+    "API",
+    "BROWSER_EXTENSION"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "Spanish",
+    "Portuguese",
+    "French",
+    "German",
+    "Dutch",
+    "Russian",
+    "Hindi",
+    "Chinese"
+  ],
+  "input_types": [
+    "Text",
+    "PDF",
+    "Image"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "data_export_formats": [
+    "DOCX",
+    "TXT",
+    "PDF",
+    "JPG",
+    "PNG",
+    "WEBP"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL",
+    "SUPPORT_TICKET",
+    "DISCORD",
+    "HELP_CENTER"
+  ],
+  "mcpServerType": "STREAMABLE_HTTP",
+  "hasTeamFeatures": true,
+  "maxTeamMembers": 5,
+  "hasDemo": true,
+  "demoUrl": "https://www.stealthgpt.ai/free-ai-detector",
+  "noSignupRequired": true,
+  "requiresParentApp": false,
+  "chromeStoreUrl": "https://chromewebstore.google.com/detail/stealthgpt/cgbeoilpeagnpjjhfoomncafmnebikmb?hl=en",
+  "app_store_url": "https://apps.apple.com/app/stealthgpt/id6739302300",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://docs.stealthgpt.ai/api-reference/introduction"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  },
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true
+    }
+  }
+}

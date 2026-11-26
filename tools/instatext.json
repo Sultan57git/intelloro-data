@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "instatext",
+  "name": "InstaText",
+  "url": "https://intelloro.com/tools/instatext",
+  "tagline": "Your writing, perfected.",
+  "category_id": "writing",
+  "taskCategories": [
+    "general-writing",
+    "text-processing",
+    "email-communication"
+  ],
+  "capabilities": [
+    "writing",
+    "summarization"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://instatext.io",
+  "documentationUrl": "https://instatext.io/howto/",
+  "companyName": "InstaText d.o.o.",
+  "country": "Slovenia",
+  "founding_year": 2019,
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "BROWSER_EXTENSION"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "Spanish",
+    "French",
+    "German",
+    "Italian",
+    "Portuguese",
+    "Slovenian"
+  ],
+  "input_types": [
+    "Text"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL",
+    "SUPPORT_TICKET"
+  ],
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://instatext.io/editor/",
+  "requiresParentApp": false,
+  "chromeStoreUrl": "https://chromewebstore.google.com/detail/instatext/immpagioobbjjlckfakmgpnbhheamcbi",
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "Facebook"
+      ]
+    }
+  }
+}

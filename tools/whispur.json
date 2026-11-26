@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "whispur",
+  "name": "whispur",
+  "url": "https://intelloro.com/tools/whispur",
+  "tagline": "Dictate text into any Mac app with local or cloud speech recognition.",
+  "category_id": "voice-speech",
+  "taskCategories": [
+    "voice-speech"
+  ],
+  "capabilities": [
+    "speech-to-text",
+    "writing",
+    "summarization"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://whispur.app",
+  "documentationUrl": "https://whispur.app/llms.txt",
+  "changelogUrl": "https://whispur.app/changelog",
+  "githubUrl": "https://github.com/sophiie-ai/whispur",
+  "githubStars": 8,
+  "openSource": true,
+  "license": [
+    "MIT"
+  ],
+  "companyName": "Sophiie AI Pty Ltd",
+  "country": "Australia",
+  "founding_year": 2024,
+  "launch_date": "2026-04-12",
+  "pricing_type": "FREE",
+  "platforms": [
+    "DESKTOP"
+  ],
+  "deployment_type": "SELF_HOSTED",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Audio"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "data_export_formats": [
+    "JSON"
+  ],
+  "runtimeType": [
+    "metal"
+  ],
+  "support_channels": [
+    "GITHUB"
+  ],
+  "supportsBYOModel": true,
+  "hasDemo": true,
+  "demoUrl": "https://whispur.app/#features",
+  "noSignupRequired": true,
+  "worksOffline": true,
+  "requiresParentApp": false
+}

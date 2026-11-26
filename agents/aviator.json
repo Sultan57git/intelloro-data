@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "aviator",
+  "name": "Aviator",
+  "url": "https://intelloro.com/agents/aviator",
+  "tagline": "Ship AI-generated code at a velocity you trust",
+  "category_id": "coding",
+  "taskCategories": [
+    "code-assistant",
+    "developer-platform",
+    "automation-agents",
+    "orchestration-agents"
+  ],
+  "capabilities": [
+    "code",
+    "code-review",
+    "automation",
+    "data-analysis"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "WORKFLOW",
+  "website_url": "https://aviator.co",
+  "documentationUrl": "https://docs.aviator.co",
+  "changelogUrl": "https://www.aviator.co/releases",
+  "status_page_url": "https://status.aviator.co/",
+  "githubUrl": "https://github.com/aviator-co",
+  "openSource": true,
+  "companyName": "Aviator Inc.",
+  "country": "United States",
+  "founding_year": 2021,
+  "launch_date": "2022-05-23",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "CLI",
+    "BROWSER_EXTENSION",
+    "SLACK"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Code",
+    "URL"
+  ],
+  "output_types": [
+    "Code",
+    "Text"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "DISCORD",
+    "EMAIL",
+    "SLACK"
+  ],
+  "mcp_compatible": true,
+  "supportsBYOModel": true,
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "worksOffline": true,
+  "auditLogs": true,
+  "requiresParentApp": true,
+  "parentPlatform": "GitHub",
+  "chromeStoreUrl": "https://chromewebstore.google.com/detail/aviator-chrome-extension/inoabloekooadaolcncfmpgafkgbgnif",
+  "firefoxUrl": "https://addons.mozilla.org/en-US/firefox/addon/aviator/",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://docs.aviator.co/api/reference/json-api.md"
+    },
+    "webhook": {
+      "enabled": true
+    },
+    "sandbox": {
+      "access": "LOGIN_REQUIRED"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta"
+      ],
+      "protocol": "SAML",
+      "scim": true
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "GitHub"
+      ]
+    }
+  }
+}

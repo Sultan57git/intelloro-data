@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "oh-my-ppt",
+  "name": "oh-my-ppt",
+  "url": "https://intelloro.com/tools/oh-my-ppt",
+  "tagline": "Open-source AI PPT desktop client for editable HTML presentations.",
+  "category_id": "presentations",
+  "taskCategories": [
+    "design-graphics",
+    "general-writing",
+    "image-generation",
+    "text-processing"
+  ],
+  "capabilities": [
+    "writing",
+    "image-gen",
+    "data-analysis",
+    "automation",
+    "file-upload"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "http://www.ohmyppt.cc",
+  "documentationUrl": "https://www.ohmyppt.cc/help",
+  "changelogUrl": "https://www.ohmyppt.cc/changelog",
+  "githubUrl": "https://github.com/arcsin1/oh-my-ppt",
+  "githubStars": 2530,
+  "openSource": true,
+  "license": [
+    "Apache-2.0"
+  ],
+  "companyName": "arcsin1",
+  "country": "China",
+  "founding_year": 2026,
+  "launch_date": "2026-04-26",
+  "pricing_type": "OPEN_SOURCE",
+  "platforms": [
+    "DESKTOP"
+  ],
+  "deployment_type": "SELF_HOSTED",
+  "languages_supported": [
+    "Chinese",
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Image",
+    "PDF",
+    "URL",
+    "CSV",
+    "Document"
+  ],
+  "output_types": [
+    "Text",
+    "Image",
+    "PDF",
+    "Video",
+    "Document"
+  ],
+  "data_export_formats": [
+    "PDF",
+    "PNG",
+    "PPTX",
+    "MP4"
+  ],
+  "maxFileUploadSize": "500MB",
+  "support_channels": [
+    "GITHUB"
+  ],
+  "noSignupRequired": true,
+  "worksOffline": true,
+  "requiresParentApp": false
+}

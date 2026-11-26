@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "pixee",
+  "name": "Pixee",
+  "url": "https://intelloro.com/agents/pixee",
+  "tagline": "Secure Software Factories | Prevent, Triage, Fix at Machine Speed",
+  "category_id": "security",
+  "taskCategories": [
+    "cybersecurity",
+    "code-assistant",
+    "developer-platform"
+  ],
+  "capabilities": [
+    "code",
+    "code-review",
+    "automation",
+    "threat-detection",
+    "anomaly-detection",
+    "observability"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "WORKFLOW",
+  "website_url": "https://pixee.ai",
+  "documentationUrl": "https://docs.pixee.ai/",
+  "githubUrl": "https://github.com/pixee/pixee-cli",
+  "githubStars": 31,
+  "license": [
+    "Apache-2.0"
+  ],
+  "companyName": "Pixee Inc.",
+  "country": "United States",
+  "founding_year": 2022,
+  "launch_date": "2023-01-01",
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB",
+    "API",
+    "CLI"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Code",
+    "API"
+  ],
+  "output_types": [
+    "Code",
+    "Text"
+  ],
+  "data_export_formats": [
+    "JSON"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "ACCOUNT_MANAGER",
+    "SLACK",
+    "DOCUMENTATION",
+    "EMAIL",
+    "SUPPORT_TICKET",
+    "HELP_CENTER"
+  ],
+  "supportsBYOModel": true,
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "worksOffline": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://docs.pixee.ai/api/overview"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Google Workspace",
+        "Microsoft Entra ID",
+        "Okta"
+      ],
+      "protocol": "OIDC"
+    }
+  }
+}

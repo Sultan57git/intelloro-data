@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "nooks",
+  "name": "Nooks",
+  "url": "https://intelloro.com/agents/nooks",
+  "tagline": "Revenue infrastructure for reps and agents",
+  "category_id": "sales",
+  "taskCategories": [
+    "sales-crm",
+    "automation-agents",
+    "personal-assistant",
+    "email-communication"
+  ],
+  "capabilities": [
+    "automation",
+    "data-analysis",
+    "writing",
+    "search",
+    "voice",
+    "forecasting"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://nooks.ai",
+  "documentationUrl": "https://support.nooks.ai/",
+  "status_page_url": "https://status.nooks.in/",
+  "companyName": "Nooks Communications, Inc.",
+  "country": "United States",
+  "founding_year": 2020,
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB",
+    "BROWSER_EXTENSION"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Audio",
+    "CSV",
+    "API"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL"
+  ],
+  "mcp_compatible": true,
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "chromeStoreUrl": "https://chromewebstore.google.com/detail/nooks/kbbdibmbjngifdgbmlleelghocpeimhe",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://developer.nooks.in/"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta",
+        "Microsoft Entra ID"
+      ],
+      "protocol": "SAML",
+      "scim": true
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "Microsoft"
+      ]
+    }
+  }
+}

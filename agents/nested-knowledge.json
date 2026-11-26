@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "nested-knowledge",
+  "name": "Nested Knowledge",
+  "url": "https://intelloro.com/agents/nested-knowledge",
+  "tagline": "Powerful evidence synthesis tools for medical researchers.",
+  "category_id": "research",
+  "taskCategories": [
+    "research-science",
+    "data-analytics"
+  ],
+  "capabilities": [
+    "search",
+    "data-analysis",
+    "automation",
+    "extraction",
+    "summarization",
+    "writing",
+    "chat"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "ASSISTANT",
+  "website_url": "https://nested-knowledge.com",
+  "documentationUrl": "https://about.nested-knowledge.com/docs",
+  "changelogUrl": "https://docs.nested-knowledge.com/releases/releases.md",
+  "companyName": "Nested Knowledge, Inc.",
+  "country": "United States",
+  "founding_year": 2018,
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "PDF"
+  ],
+  "output_types": [
+    "Text",
+    "Document",
+    "Spreadsheet"
+  ],
+  "data_export_formats": [
+    "CSV"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "EMAIL"
+  ],
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "authCapabilities": {
+    "sso": {
+      "enabled": true
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google"
+      ]
+    }
+  }
+}

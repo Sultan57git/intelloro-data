@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "unbabel",
+  "name": "Unbabel",
+  "url": "https://intelloro.com/tools/unbabel",
+  "tagline": "AI-powered multilingual customer service & LangOps",
+  "category_id": "translation",
+  "taskCategories": [
+    "text-processing",
+    "customer-support"
+  ],
+  "capabilities": [
+    "translation",
+    "data-analysis"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://unbabel.com",
+  "documentationUrl": "https://help.unbabel.com/hc/en-us",
+  "status_page_url": "https://status.unbabel.com/",
+  "companyName": "Unbabel",
+  "country": "Portugal",
+  "founding_year": 2013,
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL",
+    "SUPPORT_TICKET",
+    "HELP_CENTER",
+    "COMMUNITY_FORUM"
+  ],
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://unbabel.com/tour-the-product/",
+  "worksOffline": false,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "ENTERPRISE",
+      "type": "REST",
+      "docsUrl": "https://developers.unbabel.com/docs/api-reference"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true
+    }
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "opintell",
+  "name": "Opintell",
+  "url": "https://intelloro.com/tools/opintell",
+  "tagline": "Bilingual Manufacturing AI Assistant (English & தமிழ்)",
+  "category_id": "manufacturing-industrial",
+  "taskCategories": [
+    "search-discovery"
+  ],
+  "capabilities": [
+    "chat",
+    "writing",
+    "summarization",
+    "search",
+    "rag",
+    "data-analysis",
+    "automation",
+    "file-upload",
+    "ocr",
+    "extraction"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://opintell.com/",
+  "companyName": "Opintell",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "Tamil"
+  ],
+  "input_types": [
+    "PDF",
+    "Document",
+    "Text",
+    "Image"
+  ],
+  "output_types": [
+    "Text",
+    "Document"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL",
+    "COMMUNITY_FORUM"
+  ],
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://www.opintell.com/demo",
+  "noSignupRequired": false,
+  "worksOffline": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "ENTERPRISE"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Microsoft Entra ID",
+        "Okta"
+      ],
+      "protocol": "SAML"
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google"
+      ]
+    }
+  }
+}

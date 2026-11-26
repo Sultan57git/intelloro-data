@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "cubic",
+  "name": "Cubic",
+  "url": "https://intelloro.com/agents/cubic",
+  "tagline": "AI code reviews for complex codebases that find hard-to-find bugs.",
+  "category_id": "coding",
+  "taskCategories": [
+    "code-assistant",
+    "developer-platform",
+    "automation-agents"
+  ],
+  "capabilities": [
+    "code-review",
+    "automation",
+    "code",
+    "search",
+    "memory",
+    "data-analysis",
+    "chat",
+    "extraction"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "COPILOT",
+  "website_url": "https://cubic.dev",
+  "documentationUrl": "https://docs.cubic.dev/changelog/changelog",
+  "changelogUrl": "https://docs.cubic.dev/changelog",
+  "status_page_url": "https://status.cubic.dev/",
+  "companyName": "cubic",
+  "country": "United States",
+  "founding_year": 2025,
+  "launch_date": "2025-11-14",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "DESKTOP",
+    "API",
+    "CLI",
+    "SLACK"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Code",
+    "URL"
+  ],
+  "output_types": [
+    "Code",
+    "Text"
+  ],
+  "data_export_formats": [
+    "CSV"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "SLACK"
+  ],
+  "mcp_compatible": true,
+  "mcpServerType": "STREAMABLE_HTTP",
+  "supportsBYOModel": true,
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "auditLogs": true,
+  "requiresParentApp": true,
+  "parentPlatform": "GitHub",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://docs.cubic.dev/api-reference/overview"
+    },
+    "sandbox": {
+      "access": "LOGIN_REQUIRED"
+    }
+  },
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "GitHub"
+      ]
+    }
+  }
+}

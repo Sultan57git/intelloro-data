@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "migma-ai",
+  "name": "Migma AI",
+  "url": "https://intelloro.com/tools/migma-ai",
+  "tagline": "AI that designs and delivers campaigns that actually convert.",
+  "category_id": "email-marketing",
+  "taskCategories": [
+    "email-communication",
+    "general-writing",
+    "marketing-general",
+    "design-graphics",
+    "image-generation"
+  ],
+  "capabilities": [
+    "writing",
+    "image-gen",
+    "image-edit",
+    "summarization",
+    "automation",
+    "agent",
+    "file-upload",
+    "data-analysis"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://migma.ai/",
+  "documentationUrl": "https://docs.migma.ai/get-started/introduction",
+  "changelogUrl": "https://docs.migma.ai/changelog",
+  "companyName": "MigmaAI, Inc.",
+  "country": "United States",
+  "founding_year": 2025,
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "API",
+    "CLI",
+    "SLACK",
+    "DISCORD"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Image",
+    "URL",
+    "Code",
+    "Document"
+  ],
+  "output_types": [
+    "Text",
+    "Image",
+    "PDF",
+    "Code",
+    "Document"
+  ],
+  "data_export_formats": [
+    "HTML",
+    "PDF",
+    "PNG"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "EMAIL",
+    "HELP_CENTER",
+    "DOCUMENTATION",
+    "DISCORD"
+  ],
+  "mcp_compatible": true,
+  "mcpServerType": "STREAMABLE_HTTP",
+  "hasTeamFeatures": true,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://docs.migma.ai/api-reference/introduction"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "TypeScript"
+      ],
+      "name": "migma",
+      "url": "https://www.npmjs.com/package/migma"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google"
+      ]
+    }
+  }
+}

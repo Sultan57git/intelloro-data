@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "chimera-frontend",
+  "name": "chimera-frontend",
+  "url": "https://intelloro.com/tools/chimera-frontend",
+  "tagline": "Create intelligent companions with advanced LLM, voice cloning, and image generation.",
+  "category_id": "chatbots",
+  "taskCategories": [
+    "ai-chatbot",
+    "personal-assistant",
+    "voice-speech",
+    "image-generation",
+    "code-assistant"
+  ],
+  "capabilities": [
+    "chat",
+    "voice",
+    "image-gen",
+    "writing",
+    "code"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://trychimera.xyz",
+  "githubUrl": "https://github.com/Chimera-Platform/chimera-frontend",
+  "githubStars": 2,
+  "openSource": true,
+  "license": [
+    "MIT"
+  ],
+  "companyName": "Chimera",
+  "country": "Global",
+  "founding_year": 2026,
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Audio",
+    "Image",
+    "Code"
+  ],
+  "output_types": [
+    "Text",
+    "Image",
+    "Audio",
+    "Code"
+  ],
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "ENTERPRISE"
+    }
+  }
+}

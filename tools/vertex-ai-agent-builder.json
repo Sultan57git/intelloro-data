@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "vertex-ai-agent-builder",
+  "name": "Gemini Enterprise Agent Platform",
+  "url": "https://intelloro.com/tools/vertex-ai-agent-builder",
+  "tagline": "Enterprise platform to build, deploy & manage AI agents (Google Cloud)",
+  "category_id": "agent-builders",
+  "taskCategories": [
+    "developer-platform",
+    "multi-agent-systems",
+    "mlops-training",
+    "data-analytics"
+  ],
+  "capabilities": [
+    "agent",
+    "automation",
+    "data-analysis",
+    "image-gen",
+    "translation",
+    "speech-to-text",
+    "text-to-speech",
+    "vision"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://cloud.google.com/products/gemini-enterprise-agent-platform",
+  "documentationUrl": "https://docs.cloud.google.com/gemini-enterprise-agent-platform",
+  "changelogUrl": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/release-notes",
+  "status_page_url": "https://status.cloud.google.com",
+  "companyName": "Google",
+  "country": "United States",
+  "founding_year": 1998,
+  "launch_date": "2024-01-01",
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "German",
+    "Spanish",
+    "French",
+    "Indonesian",
+    "Italian",
+    "Portuguese",
+    "Chinese",
+    "Japanese",
+    "Korean"
+  ],
+  "support_channels": [
+    "SUPPORT_PORTAL",
+    "PHONE"
+  ],
+  "mcp_compatible": true,
+  "mcpServerType": "STREAMABLE_HTTP",
+  "functionCallingSupport": true,
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "worksOffline": false,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/apis"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "Python",
+        "Go",
+        "Java",
+        "C#"
+      ],
+      "name": "Google Gen AI SDK",
+      "url": "https://googleapis.github.io/python-genai/"
+    }
+  }
+}

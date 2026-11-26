@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "deep-instinct",
+  "name": "Deep Instinct",
+  "url": "https://intelloro.com/tools/deep-instinct",
+  "tagline": "Preemptive Data Security Deep Learning Solution",
+  "category_id": "cybersecurity",
+  "taskCategories": [
+    "cybersecurity"
+  ],
+  "capabilities": [
+    "vision",
+    "threat-detection",
+    "anomaly-detection"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://deepinstinct.com",
+  "companyName": "Deep Instinct",
+  "country": "United States",
+  "founding_year": 2015,
+  "launch_date": "2015-01-01",
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "SELF_HOSTED",
+  "languages_supported": [
+    "English",
+    "Japanese"
+  ],
+  "responseTime": "INSTANT",
+  "support_channels": [
+    "EMAIL"
+  ],
+  "worksOffline": true,
+  "requiresParentApp": false,
+  "authCapabilities": {
+    "sso": {
+      "enabled": true
+    },
+    "oauth": {
+      "enabled": false
+    }
+  }
+}

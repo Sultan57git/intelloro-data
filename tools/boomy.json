@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "boomy",
+  "name": "Boomy",
+  "url": "https://intelloro.com/tools/boomy",
+  "tagline": "Make generative music with AI",
+  "category_id": "audio-generation",
+  "taskCategories": [
+    "music-audio"
+  ],
+  "capabilities": [
+    "music-gen"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://boomy.com",
+  "documentationUrl": "https://support.boomy.com/hc/en-us",
+  "status_page_url": "https://status.boomy.com/",
+  "companyName": "Boomy Corporation",
+  "country": "United States",
+  "founding_year": 2018,
+  "launch_date": "2021-05-12",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "output_types": [
+    "Audio"
+  ],
+  "data_export_formats": [
+    "WAV"
+  ],
+  "support_channels": [
+    "EMAIL",
+    "SUPPORT_TICKET",
+    "DISCORD",
+    "HELP_CENTER"
+  ],
+  "requiresParentApp": false,
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "Facebook",
+        "Apple"
+      ]
+    }
+  }
+}

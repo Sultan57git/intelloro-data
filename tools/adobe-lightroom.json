@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "adobe-lightroom",
+  "name": "Adobe Lightroom",
+  "url": "https://intelloro.com/tools/adobe-lightroom",
+  "tagline": "AI photo editing & organizing for desktop, web & mobile",
+  "category_id": "image-editing",
+  "taskCategories": [
+    "image-editing"
+  ],
+  "capabilities": [
+    "image-edit"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://www.adobe.com/products/photoshop-lightroom.html",
+  "documentationUrl": "https://helpx.adobe.com/support.html",
+  "status_page_url": "https://status.adobe.com/",
+  "companyName": "Adobe Inc.",
+  "country": "United States",
+  "founding_year": 1982,
+  "launch_date": "2007-02-19",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "MOBILE",
+    "DESKTOP"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English",
+    "German",
+    "French",
+    "Japanese",
+    "Italian",
+    "Spanish",
+    "Portuguese",
+    "Korean",
+    "Polish",
+    "Czech",
+    "Finnish",
+    "Danish",
+    "Swedish",
+    "Norwegian",
+    "Dutch",
+    "Turkish",
+    "Russian",
+    "Thai",
+    "Simplified Chinese",
+    "Traditional Chinese",
+    "Filipino",
+    "Hindi",
+    "Indonesian",
+    "Malay",
+    "Ukrainian",
+    "Vietnamese"
+  ],
+  "input_types": [
+    "Image"
+  ],
+  "output_types": [
+    "Image"
+  ],
+  "support_channels": [
+    "HELP_CENTER",
+    "COMMUNITY_FORUM",
+    "EMAIL",
+    "CHAT"
+  ],
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "worksOffline": true,
+  "requiresParentApp": false,
+  "app_store_url": "https://apps.apple.com/us/app/lightroom-photo-editor-video/id878783582",
+  "play_store_url": "https://play.google.com/store/apps/details?id=com.adobe.lrmobile",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://developer.adobe.com/lightroom/lightroom-api-docs/api/"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "JavaScript",
+        "TypeScript"
+      ],
+      "name": "Firefly Services SDK",
+      "url": "https://github.com/Firefly-Services/firefly-services-sdk-js"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  }
+}

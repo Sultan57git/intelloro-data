@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "predis-ai",
+  "name": "Predis.ai",
+  "url": "https://intelloro.com/tools/predis-ai",
+  "tagline": "AI Ad Generator — make AI ads & ad videos that win",
+  "category_id": "marketing",
+  "taskCategories": [
+    "copywriting-marketing",
+    "image-generation",
+    "video-generation",
+    "social-media",
+    "general-writing"
+  ],
+  "capabilities": [
+    "image-gen",
+    "video-gen",
+    "writing",
+    "summarization",
+    "data-analysis",
+    "automation",
+    "image-edit",
+    "video-edit",
+    "text-to-speech",
+    "prompt-opt",
+    "seo-opt",
+    "scheduling"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://predis.ai",
+  "documentationUrl": "https://predis.ai/developers/docs/intro/",
+  "companyName": "EZML Technologies Pvt. Ltd.",
+  "country": "India",
+  "founding_year": 2020,
+  "launch_date": "2020-01-01",
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB",
+    "API",
+    "MOBILE"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "Spanish",
+    "German",
+    "Italian",
+    "French",
+    "Portuguese"
+  ],
+  "input_types": [
+    "Text",
+    "Image",
+    "URL"
+  ],
+  "output_types": [
+    "Text",
+    "Image",
+    "Video",
+    "API"
+  ],
+  "data_export_formats": [
+    "MP4",
+    "PNG",
+    "JPG"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL",
+    "CHAT"
+  ],
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "app_store_url": "https://apps.apple.com/us/app/predis-ai-video-ad-maker-ugc/id6450264767",
+  "play_store_url": "https://play.google.com/store/apps/details?id=com.predis.app",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://predis.ai/developers/docs/predis-api/API%20reference/create-content-api/"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "JavaScript"
+      ],
+      "name": "Predis.ai SDK",
+      "url": "https://predis.ai/developers/docs/predis-sdk/quick-start/"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  },
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "LinkedIn",
+        "Microsoft",
+        "Facebook",
+        "Google"
+      ]
+    }
+  }
+}

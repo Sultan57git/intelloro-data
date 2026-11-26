@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "fetchply",
+  "name": "Fetchply",
+  "url": "https://intelloro.com/agents/fetchply",
+  "tagline": "AI Agents that resolve support and sales conversations, not just reply.",
+  "category_id": "customer-support",
+  "taskCategories": [
+    "customer-support",
+    "ai-chatbot",
+    "automation-agents",
+    "sales-crm"
+  ],
+  "capabilities": [
+    "chat",
+    "search",
+    "browsing",
+    "memory",
+    "file-upload",
+    "data-analysis",
+    "automation",
+    "agent",
+    "rag",
+    "extraction"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "ASSISTANT",
+  "website_url": "https://fetchply.com",
+  "documentationUrl": "https://fetchply.com/docs",
+  "changelogUrl": "https://fetchply.com/changelog",
+  "companyName": "Fetchply",
+  "country": "Global",
+  "founding_year": 2017,
+  "launch_date": "2026-01-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "API",
+    "SLACK",
+    "DISCORD"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "URL",
+    "PDF",
+    "Document"
+  ],
+  "output_types": [
+    "Text",
+    "API"
+  ],
+  "data_export_formats": [
+    "CSV"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL",
+    "CHAT",
+    "SUPPORT_TICKET",
+    "SUPPORT_PORTAL",
+    "HELP_CENTER",
+    "KNOWLEDGE_BASE",
+    "DOCUMENTATION"
+  ],
+  "mcpServerType": "STREAMABLE_HTTP",
+  "functionCallingSupport": true,
+  "hasTeamFeatures": true,
+  "maxTeamMembers": 20,
+  "noSignupRequired": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://fetchply.com/docs/api-reference"
+    },
+    "webhook": {
+      "enabled": true
+    },
+    "sandbox": {
+      "access": "LOGIN_REQUIRED"
+    }
+  },
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "Facebook"
+      ]
+    }
+  }
+}

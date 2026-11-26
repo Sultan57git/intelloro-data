@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "syllo-litigation-agent",
+  "name": "Syllo Litigation Agent",
+  "url": "https://intelloro.com/agents/syllo-litigation-agent",
+  "tagline": "Litigation AI for complex commercial litigation portfolios",
+  "category_id": "legal-agents",
+  "taskCategories": [
+    "legal-compliance",
+    "automation-agents"
+  ],
+  "capabilities": [
+    "automation",
+    "data-analysis",
+    "extraction",
+    "summarization",
+    "writing",
+    "memory",
+    "search"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://syllo.ai/the-litigation-agent/",
+  "companyName": "TLATech Inc.",
+  "country": "United States",
+  "founding_year": 2019,
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Document",
+    "Text"
+  ],
+  "output_types": [
+    "Document",
+    "Text"
+  ],
+  "support_channels": [
+    "EMAIL"
+  ],
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "protocol": "SAML"
+    }
+  }
+}

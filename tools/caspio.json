@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "caspio",
+  "name": "Caspio",
+  "url": "https://intelloro.com/tools/caspio",
+  "tagline": "The AI Platform for Custom Business Applications",
+  "category_id": "no-code",
+  "taskCategories": [
+    "nocode-builder",
+    "automation-agents",
+    "sales-crm",
+    "project-management"
+  ],
+  "capabilities": [
+    "chat",
+    "writing",
+    "data-analysis",
+    "automation",
+    "agent",
+    "rag",
+    "embedding",
+    "classification",
+    "extraction"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://www.caspio.com",
+  "documentationUrl": "https://howto.caspio.com/",
+  "changelogUrl": "https://howto.caspio.com/release-notes/",
+  "status_page_url": "https://status.caspio.com/",
+  "companyName": "Caspio, Inc.",
+  "country": "United States",
+  "founding_year": 2000,
+  "launch_date": "2000-01-01",
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Spreadsheet",
+    "Document",
+    "URL",
+    "API"
+  ],
+  "output_types": [
+    "Text",
+    "Document"
+  ],
+  "support_channels": [
+    "CHAT",
+    "PHONE",
+    "SUPPORT_TICKET",
+    "COMMUNITY_FORUM",
+    "HELP_CENTER"
+  ],
+  "mcpServerType": "STREAMABLE_HTTP",
+  "supportsBYOModel": true,
+  "hasTeamFeatures": true,
+  "worksOffline": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://howto.caspio.com/integrate-your-apps/web-services-api/"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Microsoft Entra ID",
+        "Okta",
+        "OneLogin"
+      ],
+      "protocol": "SAML"
+    }
+  }
+}

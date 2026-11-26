@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "nosto",
+  "name": "Nosto",
+  "url": "https://intelloro.com/tools/nosto",
+  "tagline": "AI-powered ecommerce personalization",
+  "category_id": "e-commerce",
+  "taskCategories": [
+    "ecommerce",
+    "data-analytics",
+    "marketing-general"
+  ],
+  "capabilities": [
+    "recommendation",
+    "search",
+    "data-analysis",
+    "automation",
+    "agent"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://nosto.com",
+  "documentationUrl": "https://docs.nosto.com/",
+  "changelogUrl": "https://www.nosto.com/resources/blog/blog-product-updates/",
+  "status_page_url": "https://status.nosto.com/",
+  "companyName": "Nosto",
+  "country": "Finland",
+  "founding_year": 2013,
+  "launch_date": "2013-01-01",
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "German",
+    "French"
+  ],
+  "input_types": [
+    "URL"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "responseTime": "INSTANT",
+  "support_channels": [
+    "HELP_CENTER",
+    "SUPPORT_TICKET",
+    "ACCOUNT_MANAGER"
+  ],
+  "mcpServerType": "STREAMABLE_HTTP",
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "GraphQL",
+      "docsUrl": "https://docs.nosto.com/techdocs/apis/graphql-an-introduction"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "PHP"
+      ],
+      "name": "PHP-SDK",
+      "url": "https://docs.nosto.com/php-sdk"
+    },
+    "sandbox": {
+      "access": "LOGIN_REQUIRED"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta",
+        "Google Workspace",
+        "Salesforce"
+      ],
+      "protocol": "SAML"
+    }
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "duck-ai",
+  "name": "Duck.ai",
+  "url": "https://intelloro.com/tools/duck-ai",
+  "tagline": "Private AI chat. Free.",
+  "category_id": "chatbots",
+  "taskCategories": [
+    "ai-chatbot"
+  ],
+  "capabilities": [
+    "chat",
+    "file-upload",
+    "image-gen",
+    "voice"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://duck.ai",
+  "documentationUrl": "https://duckduckgo.com/duckduckgo-help-pages/duckai",
+  "companyName": "DuckDuckGo",
+  "country": "United States",
+  "founding_year": 2008,
+  "launch_date": "2024-06-06",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "input_types": [
+    "Image",
+    "PDF"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "noSignupRequired": true,
+  "requiresParentApp": false
+}

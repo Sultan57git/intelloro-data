@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "akool",
+  "name": "AKOOL",
+  "url": "https://intelloro.com/tools/akool",
+  "tagline": "Premium AI Video Suite",
+  "category_id": "video-generation",
+  "taskCategories": [
+    "video-generation",
+    "image-generation",
+    "video-editing",
+    "text-processing"
+  ],
+  "capabilities": [
+    "video-gen",
+    "image-gen",
+    "translation",
+    "voice",
+    "voice-cloning",
+    "text-to-speech",
+    "speech-to-text",
+    "image-edit",
+    "video-edit",
+    "moderation",
+    "chat"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://akool.com",
+  "documentationUrl": "https://help.akool.com/",
+  "changelogUrl": "https://docs.akool.com/changelog.md",
+  "githubUrl": "https://github.com/AKOOL-Official",
+  "companyName": "AKOOL",
+  "country": "United States",
+  "founding_year": 2022,
+  "launch_date": "2023-01-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "API",
+    "CLI",
+    "MOBILE"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English",
+    "Spanish",
+    "French",
+    "Japanese",
+    "Russian",
+    "German",
+    "Chinese",
+    "Korean",
+    "Indonesian",
+    "Portuguese"
+  ],
+  "input_types": [
+    "Text",
+    "Image",
+    "Video",
+    "Audio",
+    "PDF"
+  ],
+  "output_types": [
+    "Video",
+    "Image",
+    "Audio",
+    "Text"
+  ],
+  "maxFileUploadSize": "1GB and 15mins",
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "EMAIL"
+  ],
+  "mcpServerType": "STREAMABLE_HTTP",
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://akool.com/apps/video-generator/edit?model=doubao%2Fseedance-2-5%2Fimage-to-video",
+  "worksOffline": true,
+  "requiresParentApp": false,
+  "app_store_url": "https://apps.apple.com/us/app/akool-ai-video-generator/id6744886059",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "docsUrl": "https://docs.akool.com/authentication/usage"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "JavaScript"
+      ],
+      "name": "akool-streaming-avatar-sdk",
+      "url": "https://www.npmjs.com/package/akool-streaming-avatar-sdk"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true
+    }
+  }
+}

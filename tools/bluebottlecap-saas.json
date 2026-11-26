@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "bluebottlecap-saas",
+  "name": "BlueBottleCap-Saas",
+  "url": "https://intelloro.com/tools/bluebottlecap-saas",
+  "tagline": "AI exam prep for JEE, B.Tech & Engineering students and coaching institutes.",
+  "category_id": "education",
+  "taskCategories": [
+    "education-learning",
+    "text-processing",
+    "flashcard maker"
+  ],
+  "capabilities": [
+    "chat",
+    "summarization",
+    "file-upload"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://bluebottlecap.com/",
+  "githubUrl": "https://github.com/divyanshus2404/BlueBottleCap-Saas",
+  "githubStars": 1,
+  "openSource": true,
+  "license": [
+    "MIT"
+  ],
+  "companyName": "BlueBottleCap",
+  "country": "India",
+  "launch_date": "2026-01-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "PDF",
+    "Image",
+    "Text"
+  ],
+  "output_types": [
+    "Text",
+    "PDF",
+    "Image"
+  ],
+  "data_export_formats": [
+    "PDF"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL"
+  ],
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://bluebottlecap.com/for-institutes",
+  "noSignupRequired": true,
+  "worksOffline": true,
+  "requiresParentApp": false
+}

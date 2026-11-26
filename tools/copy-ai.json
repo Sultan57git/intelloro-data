@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "copy-ai",
+  "name": "Copy.ai",
+  "url": "https://intelloro.com/tools/copy-ai",
+  "tagline": "Infuse AI across your go-to-market engine with a single platform.",
+  "category_id": "marketing",
+  "taskCategories": [
+    "general-writing",
+    "copywriting-marketing",
+    "sales-crm",
+    "text-processing"
+  ],
+  "capabilities": [
+    "writing",
+    "summarization",
+    "translation",
+    "chat",
+    "automation",
+    "agent",
+    "rag",
+    "prompt-opt"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://copy.ai",
+  "documentationUrl": "https://support.fullcast.com/copy-ai",
+  "changelogUrl": "https://www.copy.ai/changelog",
+  "status_page_url": "https://status.copy.ai/",
+  "companyName": "CopyAI, Inc.",
+  "country": "United States",
+  "founding_year": 2018,
+  "launch_date": "2020-01-01",
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "input_types": [
+    "Text"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "HELP_CENTER",
+    "EMAIL"
+  ],
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "ENTERPRISE",
+      "type": "REST",
+      "docsUrl": "https://support.fullcast.com/api-docs/apidocs"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google"
+      ]
+    }
+  }
+}

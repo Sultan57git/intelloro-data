@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "ayora",
+  "name": "Ayora",
+  "url": "https://intelloro.com/agents/ayora",
+  "tagline": "Data and Agents for law firm revenue growth",
+  "category_id": "legal-agents",
+  "taskCategories": [
+    "legal-compliance",
+    "data-analytics",
+    "automation-agents"
+  ],
+  "capabilities": [
+    "automation",
+    "data-analysis",
+    "extraction",
+    "forecasting"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://ayora.ai",
+  "changelogUrl": "https://www.ayora.ai/updates",
+  "companyName": "Ayora Technologies Limited",
+  "country": "United Kingdom",
+  "founding_year": 2022,
+  "launch_date": "2023-01-01",
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Document",
+    "Spreadsheet"
+  ],
+  "output_types": [
+    "Text",
+    "Document",
+    "Spreadsheet"
+  ],
+  "support_channels": [
+    "EMAIL",
+    "CHAT"
+  ],
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "type": "REST"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true
+    }
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "enago-read",
+  "name": "Enago Read",
+  "url": "https://intelloro.com/agents/enago-read",
+  "tagline": "AI-Powered Literature Review: Faster, Deeper, Smarter",
+  "category_id": "research",
+  "taskCategories": [
+    "research-science",
+    "text-processing",
+    "search-discovery"
+  ],
+  "capabilities": [
+    "chat",
+    "summarization",
+    "search",
+    "memory",
+    "data-analysis"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "ASSISTANT",
+  "website_url": "https://www.read.enago.com",
+  "documentationUrl": "https://www.read.enago.com/faq/",
+  "changelogUrl": "https://www.notion.so/RAx-release-notes-fc57e2aa31e049fb81441653cafc3f99",
+  "companyName": "Crimson AI Pvt. Ltd.",
+  "country": "India",
+  "founding_year": 2015,
+  "launch_date": "2017-01-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "Japanese"
+  ],
+  "input_types": [
+    "PDF"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "EMAIL"
+  ],
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "requiresParentApp": false
+}

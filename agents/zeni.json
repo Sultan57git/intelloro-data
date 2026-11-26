@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "zeni",
+  "name": "Zeni",
+  "url": "https://intelloro.com/agents/zeni",
+  "tagline": "AI Bookkeeping & AI Accounting. Done Right.",
+  "category_id": "finance-agents",
+  "taskCategories": [
+    "finance-accounting",
+    "hr-recruiting"
+  ],
+  "capabilities": [
+    "automation",
+    "data-analysis",
+    "forecasting"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://zeni.ai",
+  "companyName": "Zeni Inc.",
+  "country": "United States",
+  "founding_year": 2019,
+  "launch_date": "2021-03-09",
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Image",
+    "Document",
+    "API"
+  ],
+  "output_types": [
+    "Text",
+    "Document",
+    "Spreadsheet"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "EMAIL",
+    "PHONE",
+    "SUPPORT_TICKET"
+  ],
+  "hasTeamFeatures": true,
+  "noSignupRequired": false
+}

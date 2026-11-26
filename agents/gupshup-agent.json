@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "gupshup-agent",
+  "name": "Gupshup Agent",
+  "url": "https://intelloro.com/agents/gupshup-agent",
+  "tagline": "Autonomous AI Agents for Sales, Marketing & Customer Support",
+  "category_id": "conversational-interface-agents",
+  "taskCategories": [
+    "ai-chatbot",
+    "customer-support",
+    "marketing-general",
+    "sales-crm",
+    "chatbot-builder"
+  ],
+  "capabilities": [
+    "chat",
+    "voice",
+    "automation",
+    "writing",
+    "summarization",
+    "search",
+    "browsing",
+    "data-analysis",
+    "recommendation",
+    "rag"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "ASSISTANT",
+  "website_url": "https://gupshup.io",
+  "documentationUrl": "https://docs.gupshup.io/",
+  "changelogUrl": "https://docs.gupshup.io/changelog",
+  "status_page_url": "https://status.gupshup.io",
+  "companyName": "Gupshup",
+  "country": "United States",
+  "founding_year": 2004,
+  "launch_date": "2026-04-15",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "Portuguese",
+    "Spanish"
+  ],
+  "input_types": [
+    "Text",
+    "Image",
+    "Document",
+    "Audio",
+    "Video",
+    "URL",
+    "API"
+  ],
+  "output_types": [
+    "Text",
+    "Image",
+    "Document",
+    "Audio",
+    "Video"
+  ],
+  "support_channels": [
+    "EMAIL",
+    "ACCOUNT_MANAGER",
+    "DOCUMENTATION"
+  ],
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://concierge.gupshup.io",
+  "noSignupRequired": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "docsUrl": "https://docs.gupshup.io/reference"
+    },
+    "webhook": {
+      "enabled": true
+    },
+    "sandbox": {
+      "access": "LOGIN_REQUIRED"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true
+    }
+  }
+}

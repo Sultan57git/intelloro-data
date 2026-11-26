@@ -1,0 +1,124 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "turing-ce",
+  "name": "turing-ce",
+  "url": "https://intelloro.com/tools/turing-ce",
+  "tagline": "Enterprise search, cited RAG and AI agents over your own content.",
+  "category_id": "search",
+  "taskCategories": [
+    "search-discovery",
+    "automation-agents",
+    "vector-databases"
+  ],
+  "capabilities": [
+    "search",
+    "rag",
+    "chat",
+    "agent",
+    "code",
+    "data-analysis",
+    "embedding",
+    "automation",
+    "observability",
+    "extraction"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://turing.viglet.org",
+  "documentationUrl": "https://turing.viglet.org/docs/",
+  "changelogUrl": "https://www.viglet.org/turing/release-notes/",
+  "githubUrl": "https://github.com/openviglet/turing",
+  "githubStars": 24,
+  "openSource": true,
+  "license": [
+    "Apache-2.0"
+  ],
+  "companyName": "Viglet Turing",
+  "country": "Global",
+  "founding_year": 2017,
+  "launch_date": "2018-01-01",
+  "pricing_type": "OPEN_SOURCE",
+  "platforms": [
+    "WEB",
+    "API",
+    "CLI"
+  ],
+  "deployment_type": "SELF_HOSTED",
+  "input_types": [
+    "Text",
+    "URL",
+    "JSON",
+    "Document",
+    "API"
+  ],
+  "output_types": [
+    "Text",
+    "Code",
+    "JSON",
+    "Document"
+  ],
+  "data_export_formats": [
+    "ZIP"
+  ],
+  "support_channels": [
+    "DOCUMENTATION",
+    "GITHUB"
+  ],
+  "mcp_compatible": true,
+  "mcpServerType": "STREAMABLE_HTTP",
+  "functionCallingSupport": true,
+  "supportsBYOModel": true,
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://turing.viglet.org/#playground",
+  "noSignupRequired": true,
+  "worksOffline": true,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://turing.viglet.org/docs/rest-api/"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "JavaScript",
+        "TypeScript",
+        "Java"
+      ],
+      "name": "@viglet/turing-react-sdk",
+      "url": "https://www.npmjs.com/package/@viglet/turing-react-sdk"
+    },
+    "webhook": {
+      "enabled": true
+    },
+    "sandbox": {
+      "access": "PUBLIC"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Keycloak",
+        "Microsoft Entra ID",
+        "Google Workspace",
+        "Okta",
+        "Auth0",
+        "Ping Identity",
+        "OneLogin"
+      ],
+      "protocol": "OIDC"
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "GitHub",
+        "Microsoft"
+      ]
+    }
+  }
+}

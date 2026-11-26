@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "paperpal",
+  "name": "Paperpal",
+  "url": "https://intelloro.com/agents/paperpal",
+  "tagline": "The only AI workspace you need from search to submission",
+  "category_id": "research",
+  "taskCategories": [
+    "research-science",
+    "general-writing",
+    "text-processing"
+  ],
+  "capabilities": [
+    "writing",
+    "summarization",
+    "translation",
+    "search",
+    "browsing",
+    "file-upload",
+    "data-analysis",
+    "image-gen",
+    "extraction"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "ASSISTANT",
+  "website_url": "https://www.paperpal.com",
+  "documentationUrl": "https://support.paperpal.com/support/solutions",
+  "changelogUrl": "https://paperpal.com/productchangelog",
+  "companyName": "Cactus Communications Services Pte Ltd",
+  "country": "Singapore",
+  "founding_year": 2020,
+  "launch_date": "2020-10-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "BROWSER_EXTENSION"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "PDF",
+    "Document",
+    "URL"
+  ],
+  "output_types": [
+    "Text",
+    "Document",
+    "Image"
+  ],
+  "data_export_formats": [
+    "PNG",
+    "SVG"
+  ],
+  "maxFileUploadSize": "25 MB",
+  "responseTime": "FAST",
+  "support_channels": [
+    "HELP_CENTER",
+    "KNOWLEDGE_BASE"
+  ],
+  "hasTeamFeatures": true,
+  "maxTeamMembers": 5,
+  "hasDemo": true,
+  "demoUrl": "https://edit.paperpal.com/library",
+  "requiresParentApp": false,
+  "chromeStoreUrl": "https://chromewebstore.google.com/detail/paperpal-free-grammar-che/mhpjgcccinlocgiklkfllehilgmcnimp",
+  "edgeStoreUrl": "https://microsoftedge.microsoft.com/addons/detail/paperpal-free-grammar-ch/bklfadmbfhfklnhmgndegeooghjbdkpi",
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google"
+      ]
+    }
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "hotbot",
+  "name": "HotBot",
+  "url": "https://intelloro.com/tools/hotbot",
+  "tagline": "Your virtual assistant for instant answers and solutions.",
+  "category_id": "chatbots",
+  "taskCategories": [
+    "ai-chatbot",
+    "general-writing",
+    "image-generation",
+    "search-discovery"
+  ],
+  "capabilities": [
+    "chat",
+    "image-gen",
+    "writing",
+    "summarization",
+    "data-analysis",
+    "browsing",
+    "file-upload",
+    "voice"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://hotbot.com",
+  "documentationUrl": "https://www.hotbot.com/help",
+  "companyName": "Hotbot Services LLC",
+  "country": "Canada",
+  "launch_date": "2023-01-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "MOBILE"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Image",
+    "PDF",
+    "Audio"
+  ],
+  "output_types": [
+    "Text",
+    "Image"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "HELP_CENTER",
+    "EMAIL"
+  ],
+  "hasDemo": true,
+  "demoUrl": "https://hotbot.com/",
+  "noSignupRequired": true,
+  "worksOffline": false,
+  "requiresParentApp": false,
+  "firefoxUrl": "https://addons.mozilla.org/en-US/firefox/addon/hotbot-search-with-ai/",
+  "edgeStoreUrl": "https://microsoftedge.microsoft.com/addons/detail/hotbot-ai-with-search/cccmcmmjaiopdjpofenpgcjfhlihnfla",
+  "app_store_url": "https://apps.apple.com/us/app/hotbot-ai-chat-assistant/id6737478660",
+  "play_store_url": "https://play.google.com/store/apps/details?id=com.hotbotai",
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "Apple",
+        "Facebook",
+        "Microsoft"
+      ]
+    }
+  }
+}

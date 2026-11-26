@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "attentive",
+  "name": "Attentive",
+  "url": "https://intelloro.com/tools/attentive",
+  "tagline": "One platform for personalized marketing across SMS, email, RCS, and push.",
+  "category_id": "marketing",
+  "taskCategories": [
+    "marketing-general",
+    "email-communication",
+    "social-media",
+    "data-analytics"
+  ],
+  "capabilities": [
+    "writing",
+    "automation",
+    "data-analysis"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://www.attentive.com",
+  "documentationUrl": "https://docs.attentive.com/",
+  "changelogUrl": "https://www.attentive.com/release-notes",
+  "status_page_url": "https://attentive.statuspage.io/",
+  "companyName": "Attentive Mobile Inc.",
+  "country": "United States",
+  "founding_year": 2016,
+  "launch_date": "2017-04-25",
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "URL"
+  ],
+  "output_types": [
+    "Text",
+    "URL"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL",
+    "PHONE",
+    "HELP_CENTER",
+    "SUPPORT_PORTAL",
+    "DOCUMENTATION",
+    "ACCOUNT_MANAGER"
+  ],
+  "mcpServerType": "STREAMABLE_HTTP",
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://docs.attentive.com/"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "Swift",
+        "Kotlin"
+      ],
+      "name": "Attentive iOS SDK",
+      "url": "https://github.com/attentive-mobile/attentive-ios-sdk"
+    },
+    "webhook": {
+      "enabled": true
+    },
+    "sandbox": {
+      "access": "LOGIN_REQUIRED"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "protocol": "SAML"
+    }
+  }
+}

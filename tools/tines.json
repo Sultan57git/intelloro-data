@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "tines",
+  "name": "Tines",
+  "url": "https://intelloro.com/tools/tines",
+  "tagline": "The secure environment for AI agents, apps and automation",
+  "category_id": "automation",
+  "taskCategories": [
+    "automation-agents",
+    "cybersecurity",
+    "ai-governance"
+  ],
+  "capabilities": [
+    "automation",
+    "agent",
+    "rag",
+    "data-analysis"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://tines.com",
+  "documentationUrl": "https://docs.3b.tines.com/",
+  "changelogUrl": "https://www.tines.com/stories/whats-new/",
+  "status_page_url": "https://status.tines.com/",
+  "companyName": "Tines",
+  "country": "Ireland",
+  "founding_year": 2018,
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English"
+  ],
+  "support_channels": [
+    "EMAIL",
+    "COMMUNITY_FORUM",
+    "HELP_CENTER",
+    "DOCUMENTATION"
+  ],
+  "mcp_compatible": true,
+  "mcpServerType": "STREAMABLE_HTTP",
+  "supportsBYOModel": true,
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "worksOffline": true,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://www.tines.com/stories/docs/api/welcome/"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta"
+      ],
+      "protocol": "SAML",
+      "scim": true
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "Microsoft"
+      ]
+    }
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "cartesia-ai",
+  "name": "Cartesia AI",
+  "url": "https://intelloro.com/tools/cartesia-ai",
+  "tagline": "Real-time speech & transcription models for voice agents",
+  "category_id": "voice-speech",
+  "taskCategories": [
+    "voice-speech",
+    "music-audio",
+    "customer-support"
+  ],
+  "capabilities": [
+    "text-to-speech",
+    "speech-to-text",
+    "voice-cloning",
+    "voice"
+  ],
+  "productType": "INFERENCE_API",
+  "website_url": "https://cartesia.ai",
+  "documentationUrl": "https://docs.cartesia.ai",
+  "status_page_url": "https://status.cartesia.ai/",
+  "companyName": "Cartesia AI, Inc.",
+  "country": "United States",
+  "founding_year": 2023,
+  "launch_date": "2024-05-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English",
+    "Spanish",
+    "Japanese",
+    "French",
+    "Korean",
+    "Portuguese",
+    "Italian"
+  ],
+  "input_types": [
+    "Text",
+    "Audio"
+  ],
+  "output_types": [
+    "Audio"
+  ],
+  "data_export_formats": [
+    "WAV",
+    "MP3"
+  ],
+  "responseTime": "INSTANT",
+  "support_channels": [
+    "EMAIL",
+    "SLACK"
+  ],
+  "mcpServerType": "STREAMABLE_HTTP",
+  "functionCallingSupport": true,
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "worksOffline": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://docs.cartesia.ai/use-the-api/api-conventions"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "Python",
+        "JavaScript"
+      ],
+      "url": "https://docs.cartesia.ai/tools/client-libraries"
+    },
+    "webhook": {
+      "enabled": true
+    },
+    "sandbox": {
+      "access": "LOGIN_REQUIRED"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta",
+        "Microsoft Entra ID",
+        "Google Workspace"
+      ],
+      "protocol": "SAML"
+    }
+  }
+}

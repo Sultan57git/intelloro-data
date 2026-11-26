@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "inkeep",
+  "name": "Inkeep",
+  "url": "https://intelloro.com/agents/inkeep",
+  "tagline": "Add AI Teammates to your customer experience team",
+  "category_id": "customer-support",
+  "taskCategories": [
+    "customer-support",
+    "productivity",
+    "automation-agents",
+    "multi-agent-systems",
+    "general-writing"
+  ],
+  "capabilities": [
+    "chat",
+    "search",
+    "browsing",
+    "memory",
+    "data-analysis",
+    "automation",
+    "agent",
+    "rag",
+    "writing",
+    "code"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "AUTONOMOUS",
+  "website_url": "https://inkeep.com",
+  "documentationUrl": "https://docs.inkeep.com/",
+  "status_page_url": "https://status.inkeep.com/",
+  "githubUrl": "https://github.com/inkeep",
+  "companyName": "Inkeep",
+  "country": "United States",
+  "founding_year": 2023,
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB",
+    "API",
+    "SLACK",
+    "DISCORD",
+    "MICROSOFT_TEAMS"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "URL",
+    "API"
+  ],
+  "output_types": [
+    "Text",
+    "Code",
+    "Document"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "EMAIL",
+    "SUPPORT_TICKET",
+    "SUPPORT_PORTAL",
+    "ACCOUNT_MANAGER",
+    "DISCORD",
+    "SLACK",
+    "GITHUB",
+    "HELP_CENTER",
+    "KNOWLEDGE_BASE",
+    "DOCUMENTATION"
+  ],
+  "mcp_compatible": true,
+  "mcpServerType": "STREAMABLE_HTTP",
+  "functionCallingSupport": true,
+  "supportsBYOModel": true,
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://inkeep.com/demo",
+  "noSignupRequired": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "docsUrl": "https://docs.inkeep.com/api-reference"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "TypeScript"
+      ],
+      "name": "@inkeep/agents-sdk",
+      "url": "https://go.inkeep.com/dev_hero"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta",
+        "Microsoft Entra ID",
+        "Google Workspace"
+      ],
+      "protocol": "SAML"
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "Microsoft"
+      ]
+    }
+  }
+}

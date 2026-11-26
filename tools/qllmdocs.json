@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "qllmdocs",
+  "name": "QllmDocs",
+  "url": "https://intelloro.com/tools/qllmdocs",
+  "tagline": "The AI Document & Knowledge Management Platform for Enterprise Teams",
+  "category_id": "productivity",
+  "taskCategories": [
+    "productivity",
+    "data-analytics",
+    "search-discovery"
+  ],
+  "capabilities": [
+    "search",
+    "file-upload",
+    "data-analysis",
+    "automation",
+    "extraction"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://qllmdocs.com/",
+  "companyName": "QllmSoft",
+  "country": "Pakistan",
+  "founding_year": 2015,
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Document"
+  ],
+  "output_types": [
+    "Document",
+    "CSV",
+    "Spreadsheet"
+  ],
+  "data_export_formats": [
+    "XLSX",
+    "CSV"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL",
+    "PHONE",
+    "CHAT"
+  ],
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://qllmdocs.com/Account/Register",
+  "noSignupRequired": false,
+  "requiresParentApp": false
+}

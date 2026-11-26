@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "openhands",
+  "name": "OpenHands",
+  "url": "https://intelloro.com/agents/openhands",
+  "tagline": "The open platform for cloud coding agents",
+  "category_id": "coding",
+  "taskCategories": [
+    "code-assistant",
+    "automation-agents",
+    "developer-platform",
+    "orchestration-agents"
+  ],
+  "capabilities": [
+    "code",
+    "code-review",
+    "automation",
+    "agent",
+    "memory",
+    "search",
+    "browsing"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "AUTONOMOUS",
+  "website_url": "https://www.openhands.dev",
+  "documentationUrl": "https://docs.openhands.dev/",
+  "changelogUrl": "https://github.com/OpenHands/OpenHands/releases",
+  "githubUrl": "https://github.com/OpenHands/OpenHands",
+  "githubStars": 84461,
+  "openSource": true,
+  "license": [
+    "MIT"
+  ],
+  "companyName": "All Hands AI",
+  "country": "United States",
+  "founding_year": 2024,
+  "launch_date": "2024-03-12",
+  "pricing_type": "OPEN_SOURCE",
+  "platforms": [
+    "WEB",
+    "CLI",
+    "API"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English",
+    "Spanish",
+    "French",
+    "Japanese",
+    "Korean",
+    "Portuguese",
+    "Russian",
+    "Chinese",
+    "German"
+  ],
+  "input_types": [
+    "Text",
+    "Code",
+    "API"
+  ],
+  "output_types": [
+    "Code",
+    "Text",
+    "API"
+  ],
+  "responseTime": "MODERATE",
+  "mcp_compatible": true,
+  "functionCallingSupport": true,
+  "hasTeamFeatures": true,
+  "worksOffline": true,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://docs.openhands.dev/openhands/usage/cloud/cloud-api"
+    },
+    "sdk": {
+      "available": false
+    },
+    "webhook": {
+      "enabled": true
+    },
+    "sandbox": {
+      "access": "LOGIN_REQUIRED"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta",
+        "Microsoft Entra ID",
+        "Google Workspace"
+      ],
+      "protocol": "SAML"
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "GitHub"
+      ]
+    }
+  }
+}

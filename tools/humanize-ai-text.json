@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "humanize-ai-text",
+  "name": "Humanize AI Text",
+  "url": "https://intelloro.com/tools/humanize-ai-text",
+  "tagline": "Humanize AI-generated text into natural, human-tone content that gets maximum engagement.",
+  "category_id": "writing",
+  "taskCategories": [
+    "general-writing",
+    "text-processing"
+  ],
+  "capabilities": [
+    "writing",
+    "summarization"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://humanizeaitext.co",
+  "documentationUrl": "https://www.humanizeaitext.co/humanize-api",
+  "companyName": "Humanizeaitext.co",
+  "country": "United States",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "MOBILE"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "Indonesian",
+    "Malay",
+    "German",
+    "English",
+    "Spanish",
+    "French",
+    "Dutch",
+    "Polish",
+    "Portuguese",
+    "Russian",
+    "Ukrainian",
+    "Turkish"
+  ],
+  "input_types": [
+    "Text",
+    "Document",
+    "PDF"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "data_export_formats": [
+    "DOCX",
+    "PDF",
+    "TXT"
+  ],
+  "maxFileUploadSize": "2MB",
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "EMAIL",
+    "CHAT"
+  ],
+  "hasDemo": true,
+  "demoUrl": "https://humanizeaitext.co",
+  "noSignupRequired": true,
+  "worksOffline": false,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "docsUrl": "https://www.humanizeaitext.co/dashboard/api/resources"
+    }
+  },
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google"
+      ]
+    }
+  }
+}

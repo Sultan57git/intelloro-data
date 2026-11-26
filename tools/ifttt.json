@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "ifttt",
+  "name": "IFTTT",
+  "url": "https://intelloro.com/tools/ifttt",
+  "tagline": "Automate apps and devices to work better together.",
+  "category_id": "automation",
+  "taskCategories": [
+    "automation-agents",
+    "social-media",
+    "productivity",
+    "email-communication",
+    "general-writing"
+  ],
+  "capabilities": [
+    "automation",
+    "chat",
+    "rag",
+    "summarization",
+    "translation"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://ifttt.com",
+  "documentationUrl": "https://ifttt.com/docs",
+  "status_page_url": "https://status.ifttt.com/",
+  "githubUrl": "https://github.com/IFTTT",
+  "companyName": "IFTTT",
+  "country": "United States",
+  "founding_year": 2010,
+  "launch_date": "2011-09-07",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "MOBILE",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "URL",
+    "Image",
+    "Video",
+    "Audio",
+    "Code",
+    "API",
+    "Document",
+    "Spreadsheet"
+  ],
+  "output_types": [
+    "Text",
+    "Image",
+    "Video",
+    "Audio",
+    "Code",
+    "Document",
+    "Spreadsheet"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "HELP_CENTER"
+  ],
+  "mcpServerType": "STREAMABLE_HTTP",
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "app_store_url": "https://apps.apple.com/us/app/ifttt-automate-work-and-home/id660944635",
+  "play_store_url": "https://play.google.com/store/apps/details?id=com.ifttt.ifttt",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://ifttt.com/docs/connect_api"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "Swift",
+        "Java",
+        "Kotlin"
+      ],
+      "name": "IFTTT ConnectSDK",
+      "url": "https://github.com/IFTTT/ConnectSDK-iOS"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  },
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google"
+      ]
+    }
+  }
+}

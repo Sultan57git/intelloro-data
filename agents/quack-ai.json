@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "quack-ai",
+  "name": "Quack AI",
+  "url": "https://intelloro.com/agents/quack-ai",
+  "tagline": "The only Trainable AI Agent for Support & CX.",
+  "category_id": "customer-support",
+  "taskCategories": [
+    "customer-support",
+    "ai-chatbot",
+    "automation-agents",
+    "search-discovery",
+    "data-analytics"
+  ],
+  "capabilities": [
+    "automation",
+    "chat",
+    "data-analysis"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "ASSISTANT",
+  "website_url": "https://quack.ai",
+  "documentationUrl": "https://help.quack.ai/",
+  "changelogUrl": "https://quack.featurebase.app/changelog",
+  "status_page_url": "https://statuspage.incident.io/quack-ai",
+  "companyName": "Quack AI Co",
+  "country": "United States",
+  "founding_year": 2023,
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "input_types": [
+    "Text"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "HELP_CENTER"
+  ],
+  "noSignupRequired": false,
+  "chromeStoreUrl": "https://chromewebstore.google.com/detail/quack-support-co-pilot/ipdeeefkkfmpcpamomgfmkjkidpkncme"
+}

@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "fiona-ai",
+  "name": "Fiona AI",
+  "url": "https://intelloro.com/agents/fiona-ai",
+  "tagline": "An interactive fiction where you speak to Fiona through text.",
+  "category_id": "assistant",
+  "taskCategories": [
+    "creative-writing",
+    "ai-chatbot"
+  ],
+  "capabilities": [
+    "chat",
+    "memory"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "ASSISTANT",
+  "website_url": "https://fiona.ai",
+  "companyName": "Magic Crystal Limited",
+  "country": "Hong Kong",
+  "launch_date": "2026-10-15",
+  "pricing_type": "FREE",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "data_export_formats": [
+    "JSON"
+  ],
+  "support_channels": [
+    "EMAIL"
+  ],
+  "hasDemo": true,
+  "demoUrl": "https://96.ai/",
+  "noSignupRequired": true,
+  "requiresParentApp": false
+}

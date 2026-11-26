@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "strands-agents-sdk",
+  "name": "Strands Agents SDK",
+  "url": "https://intelloro.com/tools/strands-agents-sdk",
+  "tagline": "The open source toolkit for building production agents",
+  "category_id": "agent-builders",
+  "taskCategories": [
+    "multi-agent-systems",
+    "automation-agents",
+    "ai-observability",
+    "physical-agents",
+    "cybersecurity"
+  ],
+  "capabilities": [
+    "agent",
+    "memory",
+    "observability",
+    "rag",
+    "fine-tuning",
+    "model-eval",
+    "prompt-opt",
+    "robotics",
+    "moderation",
+    "voice"
+  ],
+  "productType": "FRAMEWORK",
+  "website_url": "https://strandsagents.com",
+  "documentationUrl": "https://strandsagents.com/docs/",
+  "changelogUrl": "https://strandsagents.com/changelog/",
+  "githubUrl": "https://github.com/strands-agents/harness-sdk",
+  "githubStars": 8732,
+  "openSource": true,
+  "license": [
+    "Apache-2.0"
+  ],
+  "companyName": "Amazon Web Services",
+  "country": "United States",
+  "founding_year": 2006,
+  "launch_date": "2025-05-16",
+  "pricing_type": "OPEN_SOURCE",
+  "platforms": [
+    "API",
+    "CLI"
+  ],
+  "deployment_type": "SELF_HOSTED",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Code",
+    "Text",
+    "Image",
+    "URL"
+  ],
+  "output_types": [
+    "Code",
+    "Text",
+    "Image"
+  ],
+  "support_channels": [
+    "GITHUB",
+    "DISCORD",
+    "DOCUMENTATION"
+  ],
+  "mcp_compatible": true,
+  "mcpServerType": "STDIO",
+  "functionCallingSupport": true,
+  "supportsBYOModel": true,
+  "worksOffline": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "sdk": {
+      "available": false
+    }
+  }
+}

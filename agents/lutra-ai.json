@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "lutra-ai",
+  "name": "Lutra AI",
+  "url": "https://intelloro.com/agents/lutra-ai",
+  "tagline": "The first productivity agent to connect all your work apps.",
+  "category_id": "workflow",
+  "taskCategories": [
+    "automation-agents",
+    "data-analytics",
+    "email-communication",
+    "sales-crm",
+    "productivity"
+  ],
+  "capabilities": [
+    "automation",
+    "data-analysis",
+    "extraction",
+    "search",
+    "writing",
+    "classification"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "WORKFLOW",
+  "website_url": "https://lutra.ai",
+  "documentationUrl": "https://help.lutra.ai",
+  "companyName": "Dependable AI, Inc.",
+  "country": "United States",
+  "founding_year": 2023,
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "API",
+    "SLACK",
+    "DISCORD",
+    "MICROSOFT_TEAMS"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "PDF",
+    "URL",
+    "Spreadsheet",
+    "Document",
+    "API"
+  ],
+  "output_types": [
+    "Text",
+    "Code",
+    "Spreadsheet",
+    "Document"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "EMAIL",
+    "SUPPORT_TICKET",
+    "HELP_CENTER",
+    "SLACK"
+  ],
+  "mcp_compatible": true,
+  "supportsBYOModel": true,
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://help.lutra.ai/en/articles/10743444-integration-via-webhooks"
+    },
+    "webhook": {
+      "enabled": false
+    }
+  },
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google"
+      ]
+    }
+  }
+}

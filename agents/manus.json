@@ -1,0 +1,131 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "manus",
+  "name": "Manus",
+  "url": "https://intelloro.com/agents/manus",
+  "tagline": "General AI agent — less structure, more intelligence",
+  "category_id": "autonomous",
+  "taskCategories": [
+    "automation-agents",
+    "research-science",
+    "general-writing",
+    "design-graphics",
+    "data-analytics"
+  ],
+  "capabilities": [
+    "automation",
+    "data-analysis",
+    "writing",
+    "image-gen",
+    "music-gen",
+    "search",
+    "browsing",
+    "memory",
+    "code"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "AUTONOMOUS",
+  "website_url": "https://manus.im",
+  "documentationUrl": "https://manus.im/docs",
+  "changelogUrl": "https://manus.im/updates",
+  "status_page_url": "https://status.manus.im",
+  "companyName": "Butterfly Effect Pte. Ltd.",
+  "country": "Singapore",
+  "founding_year": 2022,
+  "launch_date": "2025-03-06",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "MOBILE",
+    "DESKTOP",
+    "API",
+    "SLACK"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English",
+    "German",
+    "Spanish",
+    "French",
+    "Italian",
+    "Portuguese",
+    "Vietnamese",
+    "Turkish",
+    "Chinese",
+    "Japanese",
+    "Korean",
+    "Arabic",
+    "Thai",
+    "Hindi"
+  ],
+  "input_types": [
+    "Text",
+    "Image",
+    "Audio",
+    "Video",
+    "URL",
+    "CSV",
+    "Spreadsheet",
+    "Document",
+    "API"
+  ],
+  "output_types": [
+    "Text",
+    "Image",
+    "Video",
+    "Audio",
+    "Code",
+    "CSV",
+    "Spreadsheet",
+    "Document"
+  ],
+  "data_export_formats": [
+    "PPTX",
+    "PDF",
+    "DOCX",
+    "MD",
+    "XLSX",
+    "CSV"
+  ],
+  "maxFileUploadSize": "512MB",
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "EMAIL",
+    "HELP_CENTER"
+  ],
+  "mcp_compatible": true,
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "chromeStoreUrl": "https://chromewebstore.google.com/detail/manus-browser-operator/cecngibhkljoiafhjfmcgbmikfogdiko",
+  "app_store_url": "https://apps.apple.com/us/app/manus-ai-agent-automation/id6740909540",
+  "play_store_url": "https://play.google.com/store/apps/details?id=tech.butterfly.app",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://open.manus.ai/docs"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "WorkOS"
+      ]
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "Microsoft",
+        "Apple"
+      ]
+    }
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "count",
+  "name": "Count",
+  "url": "https://intelloro.com/agents/count",
+  "tagline": "Making AI’s mistakes visible.",
+  "category_id": "agentic-analytics",
+  "taskCategories": [
+    "data-analytics",
+    "research-science",
+    "ai-governance",
+    "ai-evaluation",
+    "marketing-general"
+  ],
+  "capabilities": [
+    "data-analysis",
+    "automation",
+    "search",
+    "browsing",
+    "memory",
+    "file-upload",
+    "rag"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://count.co",
+  "documentationUrl": "https://learn.count.co",
+  "changelogUrl": "https://count.co/changelog",
+  "status_page_url": "https://status.count.co/",
+  "companyName": "Count Technologies Ltd",
+  "country": "United Kingdom",
+  "founding_year": 2016,
+  "launch_date": "2020-04-16",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "API",
+    "SLACK",
+    "DESKTOP"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Image",
+    "PDF",
+    "CSV",
+    "Spreadsheet",
+    "Document",
+    "API"
+  ],
+  "output_types": [
+    "Text",
+    "PDF",
+    "Spreadsheet",
+    "Document",
+    "Image"
+  ],
+  "data_export_formats": [
+    "CSV",
+    "PDF",
+    "XLSX",
+    "DOCX"
+  ],
+  "support_channels": [
+    "EMAIL",
+    "SLACK"
+  ],
+  "mcp_compatible": true,
+  "mcpServerType": "STREAMABLE_HTTP",
+  "supportsBYOModel": true,
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "ENTERPRISE",
+      "type": "REST",
+      "docsUrl": "https://learn.count.co/integrating-count/public-api"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta",
+        "Google Workspace",
+        "Microsoft Entra ID",
+        "JumpCloud"
+      ],
+      "protocol": "OIDC",
+      "scim": true
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "Microsoft"
+      ]
+    }
+  }
+}

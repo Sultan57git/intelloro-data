@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "quillbot",
+  "name": "QuillBot",
+  "url": "https://intelloro.com/tools/quillbot",
+  "tagline": "Your complete writing solution — paraphrase, grammar, and more",
+  "category_id": "writing",
+  "taskCategories": [
+    "general-writing",
+    "text-processing",
+    "image-generation",
+    "design-graphics",
+    "social-media"
+  ],
+  "capabilities": [
+    "chat",
+    "writing",
+    "summarization",
+    "translation",
+    "image-gen",
+    "image-edit",
+    "speech-to-text",
+    "text-to-speech",
+    "file-upload",
+    "ocr"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://quillbot.com",
+  "documentationUrl": "https://quillbot.com/docs/new",
+  "companyName": "Learneo, Inc.",
+  "country": "United States",
+  "founding_year": 2017,
+  "launch_date": "2017-01-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "MOBILE",
+    "DESKTOP",
+    "BROWSER_EXTENSION"
+  ],
+  "deployment_type": "HYBRID",
+  "input_types": [
+    "Text",
+    "Image",
+    "PDF",
+    "URL",
+    "Document"
+  ],
+  "output_types": [
+    "Text",
+    "Image",
+    "PDF",
+    "Document",
+    "JSON",
+    "CSV",
+    "Spreadsheet",
+    "Code",
+    "Video",
+    "Audio",
+    "URL",
+    "3D"
+  ],
+  "data_export_formats": [
+    "PDF",
+    "DOCX"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL",
+    "HELP_CENTER",
+    "SUPPORT_TICKET"
+  ],
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://quillbot.com/paraphrasing-tool",
+  "noSignupRequired": true,
+  "requiresParentApp": false,
+  "chromeStoreUrl": "https://chromewebstore.google.com/detail/quillbot-ai-writing-and-g/iidnbdjijdkbmajdffnidomddglmieko",
+  "edgeStoreUrl": "https://microsoftedge.microsoft.com/addons/detail/quillbot-ai-writing-and-/cphpplikchcioccedpjacdanfibnimmh",
+  "app_store_url": "https://apps.apple.com/us/app/quillbot-ai-writing-keyboard/id6463116243",
+  "play_store_url": "https://play.google.com/store/apps/details?id=com.quillbot.mobile"
+}

@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "cosine-genie",
+  "name": "Lumen",
+  "url": "https://intelloro.com/agents/cosine-genie",
+  "tagline": "The coding model that actually gets it — specialist coding AI (Cosine)",
+  "category_id": "coding",
+  "taskCategories": [
+    "code-assistant",
+    "developer-platform",
+    "multi-agent-systems"
+  ],
+  "capabilities": [
+    "code",
+    "automation",
+    "memory",
+    "agent",
+    "browsing"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "AUTONOMOUS",
+  "website_url": "https://cosine.sh",
+  "documentationUrl": "https://cosine.sh/docs",
+  "changelogUrl": "https://cosine.sh/docs/cloud/changelog",
+  "status_page_url": "https://status.cosine.sh/",
+  "companyName": "Buildt AI Limited",
+  "country": "United Kingdom",
+  "founding_year": 2022,
+  "launch_date": "2024-01-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "CLI"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Code",
+    "Text"
+  ],
+  "output_types": [
+    "Code",
+    "Text"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "EMAIL"
+  ],
+  "mcp_compatible": true,
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "worksOffline": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "NONE"
+    },
+    "sdk": {
+      "available": false
+    },
+    "webhook": {
+      "enabled": false
+    },
+    "sandbox": {
+      "access": "NONE"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "scim": false
+    },
+    "oauth": {
+      "enabled": false
+    }
+  }
+}

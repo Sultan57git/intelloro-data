@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "triageai-web",
+  "name": "triageai-web",
+  "url": "https://intelloro.com/tools/triageai-web",
+  "tagline": "Automate support ticket triage with AI.",
+  "category_id": "customer-support",
+  "taskCategories": [
+    "customer-support",
+    "automation-agents"
+  ],
+  "capabilities": [
+    "chat",
+    "data-analysis"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://triageai.ahmed-ai.com",
+  "documentationUrl": "https://triageai.ahmed-ai.com/knowledge-base",
+  "githubUrl": "https://github.com/AhmedBenAI/triageai-web",
+  "githubStars": 1,
+  "companyName": "TriageAI",
+  "country": "Global",
+  "launch_date": "2026-11-16",
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "responseTime": "MODERATE",
+  "noSignupRequired": true,
+  "requiresParentApp": false
+}

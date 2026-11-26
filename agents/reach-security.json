@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "reach-security",
+  "name": "Reach Security",
+  "url": "https://intelloro.com/agents/reach-security",
+  "tagline": "Stop AI-Powered Attacks by Autonomously Closing the Gaps They Target",
+  "category_id": "security",
+  "taskCategories": [
+    "cybersecurity"
+  ],
+  "capabilities": [
+    "automation",
+    "data-analysis",
+    "threat-detection",
+    "anomaly-detection",
+    "observability"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "AUTONOMOUS",
+  "website_url": "https://reach.security",
+  "companyName": "Reach Security Inc.",
+  "country": "United States",
+  "founding_year": 2021,
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "API"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "EMAIL"
+  ],
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://www.reach.security/connect",
+  "noSignupRequired": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta"
+      ]
+    }
+  }
+}

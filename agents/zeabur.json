@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "zeabur",
+  "name": "Zeabur",
+  "url": "https://intelloro.com/agents/zeabur",
+  "tagline": "Your AI DevOps Engineer handling all your deployments.",
+  "category_id": "devops",
+  "taskCategories": [
+    "developer-platform",
+    "automation-agents",
+    "it-ops-agents"
+  ],
+  "capabilities": [
+    "automation",
+    "code",
+    "observability"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://zeabur.com",
+  "documentationUrl": "https://zeabur.com/docs",
+  "changelogUrl": "https://zeabur.com/changelogs",
+  "status_page_url": "https://status.zeabur.com",
+  "githubUrl": "https://github.com/zeabur/zeabur",
+  "githubStars": 753,
+  "openSource": true,
+  "license": [
+    "MPL-2.0"
+  ],
+  "companyName": "Zeabur Inc.",
+  "country": "United States",
+  "founding_year": 2022,
+  "launch_date": "2023-03-30",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "MOBILE",
+    "API",
+    "CLI",
+    "BROWSER_EXTENSION"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English",
+    "Chinese",
+    "Japanese",
+    "Spanish",
+    "Indonesian"
+  ],
+  "input_types": [
+    "Code",
+    "Text",
+    "URL",
+    "API"
+  ],
+  "output_types": [
+    "Code",
+    "Text"
+  ],
+  "data_export_formats": [
+    "CSV",
+    "JSON"
+  ],
+  "maxFileUploadSize": "1 GiB",
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "EMAIL",
+    "SUPPORT_TICKET",
+    "DISCORD",
+    "COMMUNITY_FORUM",
+    "HELP_CENTER",
+    "DOCUMENTATION"
+  ],
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "chromeStoreUrl": "https://chromewebstore.google.com/detail/zeabur/mdcaillllhdkbocjldfclmkcmilkjpem",
+  "vscodeMarketplaceUrl": "https://marketplace.visualstudio.com/items?itemName=Zeabur.zeabur-vscode",
+  "app_store_url": "https://apps.apple.com/us/app/zeabur/id6550911289",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "GraphQL",
+      "docsUrl": "https://zeabur.com/docs/en-US/developer/public-api"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  },
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "GitHub",
+        "Google"
+      ]
+    }
+  }
+}

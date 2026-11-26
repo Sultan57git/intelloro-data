@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "snyk-ai",
+  "name": "Snyk",
+  "url": "https://intelloro.com/tools/snyk-ai",
+  "tagline": "AI Security Fabric — secure code, models & agents",
+  "category_id": "cybersecurity",
+  "taskCategories": [
+    "cybersecurity",
+    "code-assistant",
+    "ai-governance"
+  ],
+  "capabilities": [
+    "code",
+    "code-review",
+    "threat-detection",
+    "anomaly-detection",
+    "automation",
+    "agent"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://snyk.io",
+  "documentationUrl": "https://docs.snyk.io/",
+  "changelogUrl": "https://updates.snyk.io/",
+  "companyName": "Snyk",
+  "country": "United States",
+  "founding_year": 2015,
+  "launch_date": "2015-01-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "CLI",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "German",
+    "Spanish",
+    "French",
+    "Japanese",
+    "Portuguese"
+  ],
+  "input_types": [
+    "Code"
+  ],
+  "output_types": [
+    "Code",
+    "Text"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "KNOWLEDGE_BASE",
+    "DOCUMENTATION",
+    "COMMUNITY_FORUM"
+  ],
+  "mcpServerType": "STDIO",
+  "hasTeamFeatures": true,
+  "maxTeamMembers": 10,
+  "noSignupRequired": false,
+  "worksOffline": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "edgeStoreUrl": "https://microsoftedge.microsoft.com/addons/detail/snyk-api-web-sequence-r/bgdnfkliglfichfflhlgfpifnfbdgdgm",
+  "vscodeMarketplaceUrl": "https://marketplace.visualstudio.com/items?itemName=snyk-security.snyk-vulnerability-scanner",
+  "jetbrainsMarketplaceUrl": "https://plugins.jetbrains.com/plugin/10972-snyk-vulnerability-scanner",
+  "developerAccess": {
+    "api": {
+      "access": "ENTERPRISE",
+      "type": "REST",
+      "docsUrl": "https://docs.snyk.io/developer-tools/snyk-api/snyk-api"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta",
+        "Microsoft Entra ID",
+        "Ping Identity",
+        "Google Workspace",
+        "OneLogin"
+      ],
+      "protocol": "SAML"
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "GitHub",
+        "Google"
+      ]
+    }
+  }
+}

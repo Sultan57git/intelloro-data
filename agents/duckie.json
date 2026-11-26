@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "duckie",
+  "name": "Duckie",
+  "url": "https://intelloro.com/agents/duckie",
+  "tagline": "The agentic platform for support teams",
+  "category_id": "customer-support",
+  "taskCategories": [
+    "customer-support",
+    "automation-agents",
+    "multi-agent-systems",
+    "chatbot-builder",
+    "search-discovery"
+  ],
+  "capabilities": [
+    "automation",
+    "chat",
+    "data-analysis",
+    "extraction",
+    "memory",
+    "rag",
+    "search"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "AUTONOMOUS",
+  "website_url": "https://duckie.ai",
+  "documentationUrl": "https://docs.duckie.ai",
+  "status_page_url": "https://status.useduckie.ai/",
+  "companyName": "Duckie AI, Inc",
+  "country": "United States",
+  "founding_year": 2023,
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB",
+    "API",
+    "SLACK",
+    "DISCORD",
+    "MICROSOFT_TEAMS"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Document",
+    "URL",
+    "API"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "data_export_formats": [
+    "JSON"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "EMAIL",
+    "SUPPORT_TICKET",
+    "HELP_CENTER",
+    "KNOWLEDGE_BASE",
+    "DOCUMENTATION"
+  ],
+  "mcp_compatible": true,
+  "mcpServerType": "STREAMABLE_HTTP",
+  "functionCallingSupport": true,
+  "supportsBYOModel": true,
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://duckie.ai/book-a-call",
+  "worksOffline": true,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://docs.duckie.ai/api/overview"
+    },
+    "webhook": {
+      "enabled": false
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "protocol": "SAML"
+    }
+  }
+}

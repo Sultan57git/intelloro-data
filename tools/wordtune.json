@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "wordtune",
+  "name": "Wordtune",
+  "url": "https://intelloro.com/tools/wordtune",
+  "tagline": "Express yourself with confidence",
+  "category_id": "writing",
+  "taskCategories": [
+    "general-writing",
+    "text-processing"
+  ],
+  "capabilities": [
+    "writing",
+    "summarization",
+    "translation"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://www.wordtune.com",
+  "documentationUrl": "https://support.wordtune.com/en/",
+  "status_page_url": "https://status.wordtune.com/",
+  "companyName": "AI21 Labs",
+  "country": "Israel",
+  "founding_year": 2020,
+  "launch_date": "2020-10-27",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "MOBILE",
+    "DESKTOP",
+    "BROWSER_EXTENSION"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "URL"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "HELP_CENTER"
+  ],
+  "hasTeamFeatures": true,
+  "requiresParentApp": false,
+  "chromeStoreUrl": "https://chromewebstore.google.com/detail/wordtune-ai-powered-writi/nllcnknpjnininklegdoijpljgdjkijc",
+  "firefoxUrl": "https://addons.mozilla.org/en-US/firefox/addon/wordtune-ai-writing-assistant/",
+  "edgeStoreUrl": "https://microsoftedge.microsoft.com/addons/detail/wordtune-aipowered-wri/fgngodlaekdlibajobmkaklibdggemdd",
+  "app_store_url": "https://apps.apple.com/app/id1628773284",
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "Apple",
+        "Facebook"
+      ]
+    }
+  }
+}

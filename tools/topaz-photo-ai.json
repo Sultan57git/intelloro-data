@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "topaz-photo-ai",
+  "name": "Topaz Photo AI",
+  "url": "https://intelloro.com/tools/topaz-photo-ai",
+  "tagline": "AI image enhancement — sharpen, denoise, upscale & restore",
+  "category_id": "image-editing",
+  "taskCategories": [
+    "image-editing"
+  ],
+  "capabilities": [
+    "image-edit"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://www.topazlabs.com/photo-ai",
+  "documentationUrl": "https://docs.topazlabs.com/",
+  "changelogUrl": "https://www.topazlabs.com/updates/sep2026",
+  "status_page_url": "https://status.topazlabs.com/",
+  "companyName": "Topaz Labs",
+  "country": "United States",
+  "founding_year": 2006,
+  "launch_date": "2022-01-01",
+  "pricing_type": "PAID",
+  "platforms": [
+    "DESKTOP",
+    "MOBILE"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Image",
+    "Video"
+  ],
+  "output_types": [
+    "Image",
+    "Video"
+  ],
+  "support_channels": [
+    "SUPPORT_TICKET"
+  ],
+  "mcpServerType": "STDIO",
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "worksOffline": true,
+  "requiresParentApp": false,
+  "app_store_url": "https://apps.apple.com/us/app/topaz-for-mobile/id6503354018",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://developer.topazlabs.com/"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true
+    }
+  }
+}

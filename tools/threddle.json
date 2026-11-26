@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "threddle",
+  "name": "Threddle",
+  "url": "https://intelloro.com/tools/threddle",
+  "tagline": "Real-time Trend Insights for D2C Retail Brands",
+  "category_id": "logistics-supply-chain",
+  "taskCategories": [
+    "ecommerce",
+    "marketing-general",
+    "seo-content"
+  ],
+  "capabilities": [
+    "data-analysis",
+    "forecasting",
+    "automation",
+    "agent",
+    "image-gen",
+    "recommendation",
+    "seo-opt"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://threddle.com/",
+  "companyName": "Threddle",
+  "country": "United States",
+  "founding_year": 2025,
+  "launch_date": "2026-05-14",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "URL"
+  ],
+  "output_types": [
+    "Text",
+    "Image"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL",
+    "CHAT"
+  ],
+  "hasDemo": true,
+  "demoUrl": "https://www.threddle.com/pricing",
+  "noSignupRequired": false,
+  "auditLogs": true,
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google"
+      ]
+    }
+  }
+}

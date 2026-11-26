@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "youtuberai",
+  "name": "YouTuberAI",
+  "url": "https://intelloro.com/tools/youtuberai",
+  "tagline": "Generate personalized YouTube scripts in the style of your favorite creators.",
+  "category_id": "writing",
+  "taskCategories": [
+    "general-writing"
+  ],
+  "capabilities": [
+    "writing"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://youtuber-ai--rai-d23be.us-central1.hosted.app/",
+  "githubUrl": "https://github.com/iFralex/YouTuberAI",
+  "githubStars": 5,
+  "companyName": "Youtuber AI",
+  "country": "Italy",
+  "founding_year": 2026,
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "Italian",
+    "English"
+  ],
+  "input_types": [
+    "URL",
+    "Text"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "data_export_formats": [
+    "TXT",
+    "MD",
+    "CSV"
+  ],
+  "maxFileUploadSize": "1MB",
+  "noSignupRequired": false,
+  "requiresParentApp": false
+}

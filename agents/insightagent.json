@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "insightagent",
+  "name": "InsightAgent",
+  "url": "https://intelloro.com/agents/insightagent",
+  "tagline": "Precision Intelligence for Expert Interviews",
+  "category_id": "research",
+  "taskCategories": [
+    "research-science",
+    "data-analytics",
+    "voice-speech",
+    "automation-agents"
+  ],
+  "capabilities": [
+    "automation",
+    "chat",
+    "speech-to-text",
+    "summarization",
+    "data-analysis",
+    "extraction",
+    "voice"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "AUTONOMOUS",
+  "website_url": "https://insightagent.io",
+  "documentationUrl": "https://docs.insightagent.io/",
+  "changelogUrl": "https://docs.insightagent.io/changelog",
+  "status_page_url": "https://status.insightagent.io",
+  "companyName": "InsightAgent Inc.",
+  "country": "United States",
+  "founding_year": 2025,
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Audio",
+    "API"
+  ],
+  "output_types": [
+    "Text",
+    "JSON"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "EMAIL",
+    "DOCUMENTATION"
+  ],
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://app.insightagent.io/try",
+  "noSignupRequired": true,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://docs.insightagent.io/api-reference"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": false
+    },
+    "oauth": {
+      "enabled": false
+    }
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "productlane",
+  "name": "Productlane",
+  "url": "https://intelloro.com/agents/productlane",
+  "tagline": "Autonomous support for modern companies",
+  "category_id": "customer-support",
+  "taskCategories": [
+    "customer-support",
+    "automation-agents",
+    "search-discovery"
+  ],
+  "capabilities": [
+    "automation",
+    "chat",
+    "writing",
+    "search",
+    "data-analysis",
+    "voice",
+    "vision"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "AUTONOMOUS",
+  "website_url": "https://productlane.com",
+  "documentationUrl": "https://productlane.com/docs",
+  "changelogUrl": "https://productlane.com/changelog",
+  "status_page_url": "https://status.productlane.com",
+  "companyName": "Productlane GmbH",
+  "country": "Germany",
+  "founding_year": 2021,
+  "launch_date": "2021-01-01",
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB",
+    "API",
+    "SLACK",
+    "MICROSOFT_TEAMS"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Image",
+    "URL",
+    "CSV",
+    "API"
+  ],
+  "output_types": [
+    "Text",
+    "Code"
+  ],
+  "data_export_formats": [
+    "CSV"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "CHAT",
+    "EMAIL"
+  ],
+  "mcp_compatible": true,
+  "mcpServerType": "STREAMABLE_HTTP",
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://productlane.com/docs/api"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google"
+      ]
+    }
+  }
+}

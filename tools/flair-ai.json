@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "flair-ai",
+  "name": "Flair.ai",
+  "url": "https://intelloro.com/tools/flair-ai",
+  "tagline": "The AI design tool for product photoshoots",
+  "category_id": "image-generation",
+  "taskCategories": [
+    "image-generation",
+    "video-generation",
+    "design-graphics",
+    "marketing-general"
+  ],
+  "capabilities": [
+    "image-gen",
+    "video-gen",
+    "image-edit",
+    "prompt-opt"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://flair.ai",
+  "companyName": "Flair AI",
+  "country": "United States",
+  "founding_year": 2022,
+  "launch_date": "2022-01-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Image",
+    "Text"
+  ],
+  "output_types": [
+    "Image",
+    "Video"
+  ],
+  "data_export_formats": [
+    "PNG",
+    "JPG",
+    "TXT"
+  ],
+  "maxFileUploadSize": "10MB",
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "EMAIL",
+    "SLACK",
+    "ACCOUNT_MANAGER"
+  ],
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "ENTERPRISE"
+    },
+    "sdk": {
+      "available": false
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "protocol": "SAML"
+    },
+    "oauth": {
+      "enabled": false
+    }
+  }
+}

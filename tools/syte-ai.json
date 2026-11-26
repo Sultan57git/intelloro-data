@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "syte-ai",
+  "name": "Syte AI",
+  "url": "https://intelloro.com/tools/syte-ai",
+  "tagline": "AI-Powered Product Discovery for Ecommerce",
+  "category_id": "e-commerce",
+  "taskCategories": [
+    "ecommerce",
+    "search-discovery",
+    "computer-vision",
+    "marketing-general"
+  ],
+  "capabilities": [
+    "vision",
+    "search",
+    "recommendation",
+    "data-analysis",
+    "image-edit",
+    "extraction"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://syte.ai",
+  "status_page_url": "https://status.syte.ai/",
+  "companyName": "Syte",
+  "country": "Israel",
+  "founding_year": 2015,
+  "launch_date": "2015-01-01",
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Image"
+  ],
+  "output_types": [
+    "Image"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL",
+    "SUPPORT_PORTAL"
+  ],
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "ENTERPRISE"
+    }
+  }
+}

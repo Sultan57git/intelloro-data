@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "eesel-ai",
+  "name": "eesel AI",
+  "url": "https://intelloro.com/agents/eesel-ai",
+  "tagline": "Hire AI agents for customer service, content and more.",
+  "category_id": "customer-support",
+  "taskCategories": [
+    "customer-support",
+    "general-writing",
+    "automation-agents",
+    "ecommerce",
+    "seo-content"
+  ],
+  "capabilities": [
+    "automation",
+    "chat",
+    "writing",
+    "search",
+    "data-analysis",
+    "extraction",
+    "rag"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "AUTONOMOUS",
+  "website_url": "https://eesel.ai",
+  "documentationUrl": "https://docs.eesel.ai/",
+  "changelogUrl": "https://www.eesel.ai/changelog",
+  "status_page_url": "https://status.eesel.ai",
+  "companyName": "eesel, Inc.",
+  "country": "United States",
+  "founding_year": 2020,
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "German",
+    "French",
+    "Spanish",
+    "Japanese",
+    "Portuguese"
+  ],
+  "input_types": [
+    "Text",
+    "PDF",
+    "URL",
+    "Document",
+    "Spreadsheet",
+    "Image",
+    "API"
+  ],
+  "output_types": [
+    "Text",
+    "Document",
+    "Image",
+    "URL"
+  ],
+  "data_export_formats": [
+    "PDF",
+    "DOCX"
+  ],
+  "support_channels": [
+    "EMAIL",
+    "CHAT",
+    "IN_APP_CHAT",
+    "SUPPORT_TICKET",
+    "ACCOUNT_MANAGER",
+    "COMMUNITY_FORUM",
+    "HELP_CENTER",
+    "KNOWLEDGE_BASE",
+    "DOCUMENTATION"
+  ],
+  "mcpServerType": "STREAMABLE_HTTP",
+  "supportsBYOModel": true,
+  "hasTeamFeatures": true,
+  "noSignupRequired": true,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "chromeStoreUrl": "https://chromewebstore.google.com/detail/eesel-ai-agents-for-custo/ejhkkbilnpifailgngpkgmiofhioacjd",
+  "developerAccess": {
+    "api": {
+      "access": "PRIVATE"
+    },
+    "webhook": {
+      "enabled": false
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta",
+        "Microsoft Entra ID",
+        "Google Workspace"
+      ],
+      "protocol": "SAML"
+    }
+  }
+}

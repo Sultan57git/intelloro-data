@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "bubble-ai",
+  "name": "Bubble AI",
+  "url": "https://intelloro.com/tools/bubble-ai",
+  "tagline": "Build web & mobile apps with the no-code AI app builder",
+  "category_id": "no-code",
+  "taskCategories": [
+    "nocode-builder",
+    "design-graphics",
+    "automation-agents"
+  ],
+  "capabilities": [
+    "automation"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://bubble.io",
+  "documentationUrl": "https://manual.bubble.io/",
+  "changelogUrl": "https://bubble.io/release-notes",
+  "status_page_url": "https://status.bubble.io/",
+  "companyName": "Bubble",
+  "country": "United States",
+  "founding_year": 2012,
+  "launch_date": "2012-01-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Image",
+    "URL",
+    "API"
+  ],
+  "output_types": [
+    "Text",
+    "Image",
+    "API"
+  ],
+  "data_export_formats": [
+    "CSV",
+    "JSON"
+  ],
+  "maxFileUploadSize": "5GB",
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL",
+    "HELP_CENTER",
+    "COMMUNITY_FORUM",
+    "DOCUMENTATION"
+  ],
+  "hasTeamFeatures": true,
+  "maxTeamMembers": 5,
+  "noSignupRequired": false,
+  "worksOffline": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://manual.bubble.io/core-resources/api/the-bubble-api"
+    },
+    "sdk": {
+      "available": false
+    },
+    "webhook": {
+      "enabled": false
+    },
+    "sandbox": {
+      "access": "NONE"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta",
+        "Auth0",
+        "Microsoft Entra ID",
+        "OneLogin",
+        "Ping Identity",
+        "Google Workspace",
+        "JumpCloud",
+        "Duo",
+        "Salesforce"
+      ],
+      "scim": false
+    },
+    "oauth": {
+      "enabled": false
+    }
+  }
+}

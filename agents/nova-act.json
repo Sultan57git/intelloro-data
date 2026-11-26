@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "nova-act",
+  "name": "nova-act",
+  "url": "https://intelloro.com/agents/nova-act",
+  "tagline": "Nova Act is an AWS service for building and deploying highly reliable AI agents that automate UI-based workflows at scale.",
+  "category_id": "workflow",
+  "taskCategories": [
+    "automation-agents",
+    "multi-agent-systems"
+  ],
+  "capabilities": [
+    "automation",
+    "browsing"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://nova.amazon.com/act",
+  "documentationUrl": "https://aws.amazon.com/ai/generative-ai/nova/building-apps/",
+  "githubUrl": "https://github.com/aws/nova-act",
+  "githubStars": 918,
+  "openSource": true,
+  "license": [
+    "Apache-2.0"
+  ],
+  "companyName": "Amazon",
+  "country": "United States",
+  "launch_date": "2025-03-31",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Image",
+    "Video",
+    "Document"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "data_export_formats": [
+    "CSV",
+    "JSON"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "DOCUMENTATION"
+  ],
+  "mcp_compatible": true,
+  "functionCallingSupport": true,
+  "noSignupRequired": false,
+  "worksOffline": false,
+  "requiresParentApp": false,
+  "vscodeMarketplaceUrl": "https://marketplace.visualstudio.com/items?itemName=AmazonWebServices.amazon-nova-act-extension",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://docs.aws.amazon.com/nova-act/latest/APIReference/Welcome.html"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "Python"
+      ],
+      "name": "nova-act",
+      "url": "https://github.com/aws/nova-act"
+    },
+    "sandbox": {
+      "access": "LOGIN_REQUIRED"
+    }
+  }
+}

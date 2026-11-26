@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "bohrium",
+  "name": "Bohrium",
+  "url": "https://intelloro.com/agents/bohrium",
+  "tagline": "Evidence-backed AI for Scientific Research",
+  "category_id": "research",
+  "taskCategories": [
+    "research-science",
+    "search-discovery",
+    "text-processing",
+    "general-writing"
+  ],
+  "capabilities": [
+    "chat",
+    "search",
+    "writing"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "ASSISTANT",
+  "website_url": "https://bohrium.com",
+  "companyName": "DP Technology",
+  "country": "China",
+  "founding_year": 2018,
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "DESKTOP",
+    "MOBILE"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "PDF"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "mcp_compatible": true,
+  "hasTeamFeatures": true,
+  "requiresParentApp": false,
+  "chromeStoreUrl": "https://chromewebstore.google.com/detail/open-in-bohrium/phncjiapfbolllopjlgjfijieidoilla",
+  "app_store_url": "https://apps.apple.com/us/app/%E7%8E%BB%E5%B0%94/id6739486655",
+  "developerAccess": {
+    "sdk": {
+      "available": true,
+      "languages": [
+        "Python"
+      ],
+      "name": "bohr-agent-sdk",
+      "url": "https://pypi.org/project/bohr-agent-sdk/"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true
+    }
+  }
+}

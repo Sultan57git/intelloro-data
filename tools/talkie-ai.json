@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "talkie-ai",
+  "name": "Talkie AI",
+  "url": "https://intelloro.com/tools/talkie-ai",
+  "tagline": "Free AI Character Chat",
+  "category_id": "chatbots",
+  "taskCategories": [
+    "ai-chatbot"
+  ],
+  "capabilities": [
+    "chat",
+    "image-gen"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://www.talkie-ai.com",
+  "companyName": "SUBSUP PTE. LTD.",
+  "country": "Singapore",
+  "launch_date": "2023-06-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "MOBILE"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "German",
+    "Spanish",
+    "French",
+    "Italian",
+    "Indonesian",
+    "Portuguese",
+    "Russian",
+    "Filipino",
+    "Japanese",
+    "Korean",
+    "Vietnamese",
+    "Turkish",
+    "Arabic",
+    "Chinese"
+  ],
+  "input_types": [
+    "Text"
+  ],
+  "output_types": [
+    "Text",
+    "Image"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "DISCORD",
+    "EMAIL"
+  ],
+  "hasDemo": true,
+  "demoUrl": "https://www.talkie-ai.com",
+  "requiresParentApp": false,
+  "app_store_url": "https://apps.apple.com/us/app/talkie-lab-ai-playground/id6740326134",
+  "play_store_url": "https://play.google.com/store/apps/details?id=com.weaver.app.prod",
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "Apple"
+      ]
+    }
+  }
+}

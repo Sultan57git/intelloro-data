@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "cohere",
+  "name": "Cohere",
+  "url": "https://intelloro.com/tools/cohere",
+  "tagline": "Enterprise AI: Private, Secure, Customizable",
+  "category_id": "large-language-models",
+  "taskCategories": [
+    "foundation-models",
+    "multi-agent-systems",
+    "search-discovery",
+    "text-processing",
+    "voice-speech"
+  ],
+  "capabilities": [
+    "chat",
+    "writing",
+    "summarization",
+    "translation",
+    "voice",
+    "vision",
+    "search",
+    "embedding",
+    "fine-tuning",
+    "agent",
+    "rag",
+    "speech-to-text",
+    "data-analysis"
+  ],
+  "productType": "INFERENCE_API",
+  "website_url": "https://cohere.com",
+  "documentationUrl": "https://docs.cohere.com/",
+  "status_page_url": "https://status.cohere.com/",
+  "companyName": "Cohere Inc.",
+  "country": "Canada",
+  "founding_year": 2019,
+  "launch_date": "2021-11-15",
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English",
+    "Japanese",
+    "Korean",
+    "French",
+    "German"
+  ],
+  "input_types": [
+    "Text",
+    "Audio",
+    "Document",
+    "Spreadsheet"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL",
+    "HELP_CENTER",
+    "DOCUMENTATION",
+    "DISCORD"
+  ],
+  "mcp_compatible": true,
+  "functionCallingSupport": true,
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://cohere.com/north-demo",
+  "noSignupRequired": false,
+  "worksOffline": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://docs.cohere.com/v2/reference/about"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "Python",
+        "TypeScript",
+        "Java",
+        "Go"
+      ],
+      "name": "Cohere SDK",
+      "url": "https://github.com/cohere-ai/cohere-python"
+    },
+    "sandbox": {
+      "access": "LOGIN_REQUIRED"
+    }
+  }
+}

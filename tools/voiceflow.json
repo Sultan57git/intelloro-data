@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "voiceflow",
+  "name": "Voiceflow",
+  "url": "https://intelloro.com/tools/voiceflow",
+  "tagline": "Enterprise conversational & voice AI agent platform",
+  "category_id": "agent-builders",
+  "taskCategories": [
+    "chatbot-builder",
+    "customer-support",
+    "automation-agents",
+    "multi-agent-systems",
+    "ai-chatbot"
+  ],
+  "capabilities": [
+    "chat",
+    "voice",
+    "automation",
+    "rag",
+    "data-analysis",
+    "agent",
+    "file-upload",
+    "embedding",
+    "extraction",
+    "prompt-opt",
+    "translation",
+    "writing",
+    "code",
+    "vision"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://www.voiceflow.com",
+  "documentationUrl": "https://docs.voiceflow.com/",
+  "changelogUrl": "https://docs.voiceflow.com/changelog",
+  "status_page_url": "https://status.voiceflow.com/",
+  "companyName": "Voiceflow",
+  "country": "Canada",
+  "founding_year": 2018,
+  "launch_date": "2019-01-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "API",
+    "CLI"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English",
+    "German"
+  ],
+  "input_types": [
+    "Text",
+    "Audio",
+    "API"
+  ],
+  "output_types": [
+    "Text",
+    "Audio"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL",
+    "CHAT",
+    "SUPPORT_PORTAL",
+    "HELP_CENTER",
+    "DOCUMENTATION"
+  ],
+  "mcp_compatible": true,
+  "mcpServerType": "STREAMABLE_HTTP",
+  "functionCallingSupport": true,
+  "supportsBYOModel": true,
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://www.voiceflow.com/demo",
+  "noSignupRequired": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://www.voiceflow.com/docs/api-reference/api-overview"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "protocol": "SAML"
+    }
+  }
+}

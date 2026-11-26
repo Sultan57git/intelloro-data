@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "lemonai",
+  "name": "LemonAI",
+  "url": "https://intelloro.com/agents/lemonai",
+  "tagline": "The world's first self-evolving general AI agents platform",
+  "category_id": "autonomous",
+  "taskCategories": [
+    "automation-agents",
+    "multi-agent-systems",
+    "search-discovery",
+    "general-writing",
+    "nocode-builder"
+  ],
+  "capabilities": [
+    "rag",
+    "memory",
+    "search",
+    "browsing",
+    "code",
+    "data-analysis",
+    "automation",
+    "writing"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://lemonai.cc",
+  "documentationUrl": "https://lemon-11.gitbook.io/lemon-ai-docs",
+  "githubUrl": "https://github.com/hexdocom/lemonai",
+  "githubStars": 1571,
+  "openSource": true,
+  "license": [
+    "NOASSERTION"
+  ],
+  "companyName": "宜创（北京）科技有限公司",
+  "country": "China",
+  "launch_date": "2025-05-30",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "DESKTOP"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "Chinese",
+    "Japanese",
+    "Korean",
+    "German",
+    "French",
+    "Spanish",
+    "Portuguese",
+    "Arabic"
+  ],
+  "input_types": [
+    "PDF",
+    "URL",
+    "Audio",
+    "Video",
+    "Text",
+    "API"
+  ],
+  "output_types": [
+    "Document",
+    "Spreadsheet",
+    "Code",
+    "Text",
+    "Image",
+    "Video"
+  ],
+  "data_export_formats": [
+    "PPTX",
+    "XLSX",
+    "MD",
+    "HTML"
+  ],
+  "support_channels": [
+    "HELP_CENTER",
+    "KNOWLEDGE_BASE",
+    "DOCUMENTATION"
+  ],
+  "mcp_compatible": true,
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://app.lemonai.ai/",
+  "noSignupRequired": false,
+  "worksOffline": true,
+  "requiresParentApp": false,
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google"
+      ]
+    }
+  }
+}

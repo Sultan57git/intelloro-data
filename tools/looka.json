@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "looka",
+  "name": "Looka",
+  "url": "https://intelloro.com/tools/looka",
+  "tagline": "Logo Design & Brand Identity for Entrepreneurs",
+  "category_id": "design",
+  "taskCategories": [
+    "design-graphics"
+  ],
+  "capabilities": [
+    "image-gen"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://looka.com",
+  "documentationUrl": "https://help.looka.com/en/",
+  "companyName": "Looka Inc.",
+  "country": "Canada",
+  "founding_year": 2016,
+  "launch_date": "2016-11-01",
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text"
+  ],
+  "output_types": [
+    "Image",
+    "PDF",
+    "Text"
+  ],
+  "data_export_formats": [
+    "PNG",
+    "SVG",
+    "PDF"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "CHAT",
+    "EMAIL"
+  ],
+  "hasDemo": true,
+  "demoUrl": "https://looka.com/onboarding/",
+  "noSignupRequired": true,
+  "requiresParentApp": false,
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "Facebook",
+        "X"
+      ]
+    }
+  }
+}

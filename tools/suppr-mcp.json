@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "suppr-mcp",
+  "name": "suppr-mcp",
+  "url": "https://intelloro.com/tools/suppr-mcp",
+  "tagline": "AI-powered document translation and academic search for medical research.",
+  "category_id": "research",
+  "taskCategories": [
+    "research-science",
+    "general-writing",
+    "text-processing"
+  ],
+  "capabilities": [
+    "writing",
+    "translation",
+    "search",
+    "data-analysis",
+    "rag",
+    "agent"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://suppr.wilddata.cn",
+  "documentationUrl": "https://openapi.suppr.wilddata.cn/introduction.html",
+  "githubUrl": "https://github.com/WildDataX/suppr-mcp",
+  "githubStars": 257,
+  "companyName": "数野科技（深圳）有限公司",
+  "country": "China",
+  "founding_year": 2023,
+  "launch_date": "2023-01-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "Chinese",
+    "English"
+  ],
+  "input_types": [
+    "PDF",
+    "Document",
+    "Text",
+    "URL"
+  ],
+  "output_types": [
+    "Text",
+    "Document"
+  ],
+  "maxFileUploadSize": "100MB",
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "EMAIL"
+  ],
+  "mcpServerType": "STDIO",
+  "hasDemo": true,
+  "demoUrl": "https://suppr.wilddata.cn/translate",
+  "noSignupRequired": false,
+  "chromeStoreUrl": "https://chromewebstore.google.com/detail/supprai-%E8%B6%85%E8%83%BD%E6%96%87%E7%8C%AE/bbiemefdbfmjahoklcodhlkcdbfipbbh",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://openapi.suppr.wilddata.cn/introduction.html"
+    }
+  }
+}

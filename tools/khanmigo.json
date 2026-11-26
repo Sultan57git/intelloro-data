@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "khanmigo",
+  "name": "Khanmigo",
+  "url": "https://intelloro.com/tools/khanmigo",
+  "tagline": "Khan Academy's AI-powered teaching assistant & tutor",
+  "category_id": "education",
+  "taskCategories": [
+    "education-learning",
+    "code-assistant"
+  ],
+  "capabilities": [
+    "chat",
+    "writing",
+    "summarization",
+    "code",
+    "data-analysis"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://khanmigo.ai",
+  "status_page_url": "https://status.khanacademy.org",
+  "companyName": "Khan Academy",
+  "country": "United States",
+  "founding_year": 2008,
+  "launch_date": "2023-03-14",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "Spanish",
+    "Hindi",
+    "Portuguese"
+  ],
+  "input_types": [
+    "Text"
+  ],
+  "output_types": [
+    "Text",
+    "Document",
+    "Code"
+  ],
+  "support_channels": [
+    "ACCOUNT_MANAGER"
+  ],
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "authCapabilities": {
+    "sso": {
+      "enabled": true
+    }
+  }
+}

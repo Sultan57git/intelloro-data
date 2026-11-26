@@ -1,0 +1,124 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "open",
+  "name": "Open",
+  "url": "https://intelloro.com/agents/open",
+  "tagline": "The unified AI customer support platform",
+  "category_id": "customer-support",
+  "taskCategories": [
+    "customer-support",
+    "automation-agents",
+    "voice-agents",
+    "ai-chatbot",
+    "email-communication"
+  ],
+  "capabilities": [
+    "chat",
+    "voice",
+    "automation",
+    "data-analysis",
+    "search",
+    "browsing",
+    "memory",
+    "writing",
+    "summarization",
+    "extraction",
+    "classification",
+    "forecasting",
+    "threat-detection",
+    "anomaly-detection",
+    "observability"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "AUTONOMOUS",
+  "website_url": "https://open.cx",
+  "documentationUrl": "https://docs.open.cx",
+  "changelogUrl": "https://docs.open.cx/changelog.md",
+  "status_page_url": "https://status.open.cx",
+  "companyName": "OpenChat, Inc.",
+  "country": "United States",
+  "founding_year": 2025,
+  "launch_date": "2026-09-16",
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB",
+    "API",
+    "SLACK",
+    "MICROSOFT_TEAMS",
+    "MOBILE"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "Arabic"
+  ],
+  "input_types": [
+    "Text",
+    "Audio",
+    "PDF",
+    "Image",
+    "URL",
+    "CSV",
+    "JSON",
+    "Spreadsheet",
+    "Document",
+    "API"
+  ],
+  "output_types": [
+    "Text",
+    "Audio",
+    "Code",
+    "JSON"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL",
+    "SUPPORT_TICKET",
+    "ACCOUNT_MANAGER",
+    "HELP_CENTER",
+    "KNOWLEDGE_BASE",
+    "DOCUMENTATION"
+  ],
+  "mcp_compatible": true,
+  "mcpServerType": "STREAMABLE_HTTP",
+  "functionCallingSupport": true,
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://docs.open.cx/api-reference"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta",
+        "Microsoft Entra ID",
+        "Google Workspace",
+        "OneLogin",
+        "JumpCloud",
+        "Auth0",
+        "Keycloak",
+        "Duo"
+      ],
+      "protocol": "SAML",
+      "scim": true
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "Microsoft"
+      ]
+    }
+  }
+}

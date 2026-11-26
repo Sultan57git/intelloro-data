@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "prowritingaid",
+  "name": "ProWritingAid",
+  "url": "https://intelloro.com/tools/prowritingaid",
+  "tagline": "The Complete Toolkit for Storytellers",
+  "category_id": "writing",
+  "taskCategories": [
+    "general-writing",
+    "text-processing",
+    "creative-writing"
+  ],
+  "capabilities": [
+    "writing",
+    "summarization"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://prowritingaid.com",
+  "documentationUrl": "https://prowritingaid.com/extension/google-docs",
+  "companyName": "Orpheus Technology",
+  "country": "United Kingdom",
+  "founding_year": 2012,
+  "launch_date": "2013-01-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "BROWSER_EXTENSION",
+    "DESKTOP"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Document"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "support_channels": [
+    "HELP_CENTER"
+  ],
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://prowritingaid.com/rephrase",
+  "noSignupRequired": true,
+  "worksOffline": false,
+  "requiresParentApp": false,
+  "chromeStoreUrl": "https://chromewebstore.google.com/detail/prowritingaid/npnbdojkgkbcdfdjlfdmplppdphlhhcf",
+  "firefoxUrl": "https://addons.mozilla.org/en-US/firefox/addon/prowritingaid/",
+  "edgeStoreUrl": "https://microsoftedge.microsoft.com/addons/detail/prowritingaid-grammar-che/ljhbidbijmhfjfoohfpoiimfbkheifdn",
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "protocol": "SAML"
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "Facebook"
+      ]
+    }
+  }
+}

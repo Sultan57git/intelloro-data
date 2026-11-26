@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "tdad",
+  "name": "TDAD",
+  "url": "https://intelloro.com/agents/tdad",
+  "tagline": "Upgrade Your AI from Code Generator to Engineer",
+  "category_id": "coding",
+  "taskCategories": [
+    "code-assistant",
+    "automation-agents",
+    "developer-platform"
+  ],
+  "capabilities": [
+    "code",
+    "code-review",
+    "automation"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://tdad.ai",
+  "documentationUrl": "https://github.com/zd8899/TDAD#readme",
+  "githubUrl": "https://github.com/zd8899/TDAD",
+  "githubStars": 80,
+  "openSource": true,
+  "license": [
+    "MIT"
+  ],
+  "companyName": "TDAD",
+  "country": "Global",
+  "pricing_type": "OPEN_SOURCE",
+  "platforms": [
+    "DESKTOP",
+    "SLACK"
+  ],
+  "deployment_type": "SELF_HOSTED",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Code",
+    "Text"
+  ],
+  "output_types": [
+    "Code",
+    "Text"
+  ],
+  "support_channels": [
+    "GITHUB",
+    "EMAIL"
+  ],
+  "supportsBYOModel": true,
+  "noSignupRequired": true,
+  "requiresParentApp": true,
+  "parentPlatform": "VSCode",
+  "vscodeMarketplaceUrl": "https://marketplace.visualstudio.com/items?itemName=TDAD.tdad"
+}

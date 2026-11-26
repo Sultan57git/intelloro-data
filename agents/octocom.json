@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "octocom",
+  "name": "Octocom",
+  "url": "https://intelloro.com/agents/octocom",
+  "tagline": "Turn every conversation into a resolution or a sale.",
+  "category_id": "customer-support",
+  "taskCategories": [
+    "customer-support",
+    "sales-crm",
+    "automation-agents",
+    "social-media",
+    "chatbot-builder"
+  ],
+  "capabilities": [
+    "chat",
+    "voice",
+    "automation",
+    "search",
+    "browsing",
+    "memory",
+    "file-upload",
+    "data-analysis",
+    "rag",
+    "writing",
+    "moderation"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "AUTONOMOUS",
+  "website_url": "https://www.octocom.ai",
+  "documentationUrl": "https://docs.octocom.ai",
+  "status_page_url": "https://octocom.statuspage.io/",
+  "companyName": "Octocom, Inc.",
+  "country": "United Kingdom",
+  "founding_year": 2022,
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "Spanish",
+    "Italian",
+    "Czech",
+    "Polish"
+  ],
+  "input_types": [
+    "Text",
+    "URL",
+    "Document",
+    "PDF",
+    "CSV",
+    "Spreadsheet"
+  ],
+  "output_types": [
+    "Text",
+    "API",
+    "Document",
+    "JSON",
+    "Code"
+  ],
+  "data_export_formats": [
+    "CSV"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "ACCOUNT_MANAGER",
+    "PHONE",
+    "SLACK"
+  ],
+  "mcpServerType": "STREAMABLE_HTTP",
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://docs.octocom.ai/docs/rest-api"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta",
+        "OneLogin"
+      ],
+      "scim": true
+    }
+  }
+}

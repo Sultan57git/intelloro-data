@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "splunk-ai-sre",
+  "name": "Splunk AI SRE",
+  "url": "https://intelloro.com/agents/splunk-ai-sre",
+  "tagline": "Agentic AIOps & observability for digital resilience (Splunk)",
+  "category_id": "it-ops-agents",
+  "taskCategories": [
+    "it-ops-agents",
+    "ai-observability",
+    "ai-governance"
+  ],
+  "capabilities": [
+    "observability",
+    "automation",
+    "data-analysis",
+    "anomaly-detection",
+    "threat-detection",
+    "search"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "AUTONOMOUS",
+  "website_url": "https://www.splunk.com",
+  "documentationUrl": "https://help.splunk.com/en",
+  "status_page_url": "https://status.us1.observability.splunkcloud.com/",
+  "companyName": "Splunk Inc.",
+  "country": "United States",
+  "founding_year": 2003,
+  "launch_date": "2026-01-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "German",
+    "French",
+    "Japanese",
+    "Korean",
+    "Chinese"
+  ],
+  "input_types": [
+    "Text",
+    "API"
+  ],
+  "output_types": [
+    "Text",
+    "JSON",
+    "CSV",
+    "Document",
+    "Spreadsheet",
+    "Code"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "SUPPORT_PORTAL",
+    "COMMUNITY_FORUM",
+    "HELP_CENTER",
+    "DOCUMENTATION"
+  ],
+  "mcpServerType": "STREAMABLE_HTTP",
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://cisco-full-stack-observability.navattic.com/nf3g0qmc",
+  "noSignupRequired": false,
+  "requiresParentApp": true,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://dev.splunk.com/observability/reference/"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta",
+        "Microsoft Entra ID",
+        "OneLogin",
+        "Ping Identity"
+      ],
+      "protocol": "SAML"
+    }
+  }
+}

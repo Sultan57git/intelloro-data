@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "corellis",
+  "name": "Corellis",
+  "url": "https://intelloro.com/agents/corellis",
+  "tagline": "Scale One AI Agent Into a Self-Coordinating Fleet",
+  "category_id": "orchestration-agents",
+  "taskCategories": [
+    "orchestration-agents",
+    "automation-agents"
+  ],
+  "capabilities": [
+    "automation",
+    "memory",
+    "data-analysis",
+    "search",
+    "code"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "AUTONOMOUS",
+  "website_url": "https://corellis.ai",
+  "documentationUrl": "https://github.com/CorellisOrg/Corellis/blob/main/docs/capabilities.md",
+  "githubUrl": "https://github.com/CorellisOrg/Corellis",
+  "githubStars": 31,
+  "openSource": true,
+  "license": [
+    "MIT"
+  ],
+  "companyName": "Lobster Organization",
+  "country": "Global",
+  "launch_date": "2026-04-06",
+  "pricing_type": "OPEN_SOURCE",
+  "platforms": [
+    "SLACK"
+  ],
+  "deployment_type": "SELF_HOSTED",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "API"
+  ],
+  "output_types": [
+    "Text",
+    "Code",
+    "Document"
+  ],
+  "support_channels": [
+    "DOCUMENTATION",
+    "COMMUNITY_FORUM"
+  ],
+  "hasTeamFeatures": true,
+  "requiresParentApp": true,
+  "parentPlatform": "Slack"
+}

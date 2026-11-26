@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "granola",
+  "name": "Granola",
+  "url": "https://intelloro.com/tools/granola",
+  "tagline": "The AI notepad for back-to-back meetings",
+  "category_id": "meeting-assistants",
+  "taskCategories": [
+    "productivity",
+    "voice-speech",
+    "text-processing",
+    "automation-agents",
+    "email-communication"
+  ],
+  "capabilities": [
+    "chat",
+    "writing",
+    "summarization",
+    "voice",
+    "file-upload",
+    "data-analysis",
+    "agent",
+    "rag"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://granola.ai",
+  "documentationUrl": "https://docs.granola.ai/help-center",
+  "changelogUrl": "https://www.granola.ai/updates",
+  "status_page_url": "https://status.granola.ai",
+  "companyName": "Granola, Inc.",
+  "country": "United States",
+  "founding_year": 2023,
+  "launch_date": "2024-05-22",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "DESKTOP",
+    "MOBILE",
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Audio",
+    "Text",
+    "URL",
+    "Image"
+  ],
+  "output_types": [
+    "Text",
+    "Document",
+    "API",
+    "URL",
+    "Code",
+    "JSON",
+    "CSV"
+  ],
+  "support_channels": [
+    "EMAIL"
+  ],
+  "mcpServerType": "STREAMABLE_HTTP",
+  "hasTeamFeatures": true,
+  "worksOffline": true,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "chromeStoreUrl": "https://chromewebstore.google.com/detail/granola-companion/opaadbjlebbbnmjjgdmdllingedoleml",
+  "app_store_url": "https://apps.apple.com/us/app/granola-ai-meeting-notes/id6739429409",
+  "play_store_url": "https://play.google.com/store/apps/details?id=ai.granola",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://docs.granola.ai/introduction"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta",
+        "Microsoft Entra ID",
+        "Google Workspace",
+        "Auth0",
+        "JumpCloud",
+        "Duo",
+        "Keycloak",
+        "OneLogin",
+        "Ping Identity",
+        "Salesforce"
+      ],
+      "protocol": "SAML",
+      "scim": true
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "Microsoft"
+      ]
+    }
+  }
+}

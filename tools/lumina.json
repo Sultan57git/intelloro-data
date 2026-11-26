@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "lumina",
+  "name": "Lumina",
+  "url": "https://intelloro.com/tools/lumina",
+  "tagline": "OpenTelemetry-Native AI Observability for LLM systems.",
+  "category_id": "ai-observability",
+  "taskCategories": [
+    "ai-observability"
+  ],
+  "capabilities": [
+    "observability",
+    "data-analysis",
+    "rag",
+    "agent"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://uselumina.io",
+  "documentationUrl": "https://docs.uselumina.io",
+  "changelogUrl": "https://github.com/use-lumina/Lumina/releases",
+  "githubUrl": "https://github.com/evansinho/Lumina",
+  "githubStars": 10,
+  "openSource": true,
+  "license": [
+    "Apache-2.0"
+  ],
+  "companyName": "Lumina",
+  "country": "Global",
+  "founding_year": 2026,
+  "launch_date": "2026-01-25",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Code",
+    "API"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "responseTime": "INSTANT",
+  "support_channels": [
+    "EMAIL",
+    "GITHUB",
+    "COMMUNITY_FORUM",
+    "DOCUMENTATION"
+  ],
+  "noSignupRequired": true,
+  "worksOffline": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://docs.uselumina.io/docs/api/overview"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "TypeScript",
+        "JavaScript",
+        "Python"
+      ],
+      "name": "@uselumina/sdk",
+      "url": "https://docs.uselumina.io/docs/sdk/typescript/installation"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  }
+}

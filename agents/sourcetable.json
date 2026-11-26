@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "sourcetable",
+  "name": "Sourcetable",
+  "url": "https://intelloro.com/agents/sourcetable",
+  "tagline": "The spreadsheet for AI analysis and data science",
+  "category_id": "agentic-analytics",
+  "taskCategories": [
+    "data-analytics",
+    "finance-accounting",
+    "marketing-general",
+    "sales-crm",
+    "automation-agents"
+  ],
+  "capabilities": [
+    "data-analysis",
+    "automation",
+    "chat",
+    "forecasting",
+    "anomaly-detection",
+    "extraction",
+    "image-gen",
+    "search"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "ASSISTANT",
+  "website_url": "https://sourcetable.com",
+  "documentationUrl": "https://sourcetable.com/docs",
+  "companyName": "Sourcetable Inc.",
+  "country": "United States",
+  "founding_year": 2022,
+  "launch_date": "2024-01-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "CSV",
+    "JSON",
+    "PDF",
+    "Spreadsheet",
+    "Text",
+    "API"
+  ],
+  "output_types": [
+    "Text",
+    "Spreadsheet",
+    "Code",
+    "JSON",
+    "Image"
+  ],
+  "data_export_formats": [
+    "CSV",
+    "XLSX"
+  ],
+  "maxFileUploadSize": "10GB",
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "ACCOUNT_MANAGER"
+  ],
+  "mcp_compatible": true,
+  "supportsBYOModel": true,
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "worksOffline": true,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "ENTERPRISE"
+    },
+    "webhook": {
+      "enabled": false
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta",
+        "Microsoft Entra ID",
+        "Google Workspace"
+      ],
+      "protocol": "SAML"
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google"
+      ]
+    }
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "entelligence",
+  "name": "Entelligence",
+  "url": "https://intelloro.com/agents/entelligence",
+  "tagline": "Cost and Quality Optimization Engine for Engineering Agents",
+  "category_id": "coding",
+  "taskCategories": [
+    "code-assistant",
+    "multi-agent-systems",
+    "developer-platform",
+    "cybersecurity"
+  ],
+  "capabilities": [
+    "code",
+    "code-review",
+    "automation",
+    "data-analysis",
+    "observability",
+    "search"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "ASSISTANT",
+  "website_url": "https://entelligence.ai",
+  "documentationUrl": "https://docs.entelligence.ai/",
+  "changelogUrl": "https://entelligence.ai/changelog",
+  "companyName": "Entelligence AI",
+  "country": "United States",
+  "founding_year": 2024,
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB",
+    "CLI",
+    "SLACK"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Code",
+    "Text",
+    "URL"
+  ],
+  "output_types": [
+    "Code",
+    "Text"
+  ],
+  "data_export_formats": [
+    "MD"
+  ],
+  "support_channels": [
+    "EMAIL",
+    "SUPPORT_TICKET"
+  ],
+  "mcpServerType": "STREAMABLE_HTTP",
+  "supportsBYOModel": true,
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "worksOffline": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC"
+    }
+  },
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "GitHub"
+      ]
+    }
+  }
+}

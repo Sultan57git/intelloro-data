@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "locus-robotics",
+  "name": "Locus Robotics",
+  "url": "https://intelloro.com/agents/locus-robotics",
+  "tagline": "Flexibility-first warehouse automation robots",
+  "category_id": "physical-agents",
+  "taskCategories": [
+    "physical-agents",
+    "data-analytics",
+    "warehouse automation"
+  ],
+  "capabilities": [
+    "automation",
+    "robotics",
+    "data-analysis",
+    "observability"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "AUTONOMOUS",
+  "website_url": "https://locusrobotics.com",
+  "companyName": "Locus Robotics",
+  "country": "United States",
+  "founding_year": 2014,
+  "launch_date": "2015-01-01",
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "API"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "PHONE",
+    "SUPPORT_PORTAL",
+    "ACCOUNT_MANAGER"
+  ],
+  "hasTeamFeatures": true,
+  "requiresParentApp": false
+}

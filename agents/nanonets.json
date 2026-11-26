@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "nanonets",
+  "name": "Nanonets",
+  "url": "https://intelloro.com/agents/nanonets",
+  "tagline": "Turn your business processes into AI agents.",
+  "category_id": "workflow",
+  "taskCategories": [
+    "automation-agents",
+    "finance-accounting",
+    "data-analytics"
+  ],
+  "capabilities": [
+    "data-analysis",
+    "automation",
+    "agent",
+    "rag",
+    "extraction"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "WORKFLOW",
+  "website_url": "https://nanonets.com",
+  "documentationUrl": "https://docs.nanonets.com/docs/nanonets-overview",
+  "status_page_url": "https://status.nanonets.com/",
+  "githubUrl": "https://github.com/NanoNets",
+  "companyName": "Nano Net Technologies Inc.",
+  "country": "United States",
+  "founding_year": 2017,
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "API",
+    "SLACK",
+    "MICROSOFT_TEAMS"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "PDF",
+    "Image",
+    "Text",
+    "URL",
+    "CSV",
+    "JSON",
+    "Document",
+    "API"
+  ],
+  "output_types": [
+    "Text",
+    "CSV",
+    "JSON",
+    "Spreadsheet",
+    "Document"
+  ],
+  "data_export_formats": [
+    "CSV",
+    "XLSX",
+    "PDF",
+    "DOCX",
+    "HTML",
+    "MD"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "EMAIL"
+  ],
+  "supportsBYOModel": true,
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "worksOffline": true,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://docs.nanonets.com/reference/overview"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta",
+        "Microsoft Entra ID",
+        "Google Workspace"
+      ],
+      "protocol": "SAML",
+      "scim": true
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google"
+      ]
+    }
+  }
+}

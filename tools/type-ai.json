@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "type-ai",
+  "name": "Type.ai",
+  "url": "https://intelloro.com/tools/type-ai",
+  "tagline": "The intelligent editor for storytellers.",
+  "category_id": "writing",
+  "taskCategories": [
+    "general-writing",
+    "text-processing",
+    "copywriting-marketing"
+  ],
+  "capabilities": [
+    "writing",
+    "summarization",
+    "chat",
+    "text-to-speech",
+    "image-gen"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://type.ai",
+  "companyName": "TypeAI Inc.",
+  "country": "United States",
+  "founding_year": 2023,
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "PDF",
+    "Document"
+  ],
+  "output_types": [
+    "Text",
+    "PDF",
+    "Audio",
+    "Document"
+  ],
+  "data_export_formats": [
+    "PDF",
+    "DOCX",
+    "HTML",
+    "Markdown"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL"
+  ],
+  "hasDemo": true,
+  "demoUrl": "https://type.ai/ai-story-generator",
+  "noSignupRequired": true,
+  "worksOffline": true,
+  "requiresParentApp": false
+}

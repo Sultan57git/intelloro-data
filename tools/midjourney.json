@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "midjourney",
+  "name": "Midjourney",
+  "url": "https://intelloro.com/tools/midjourney",
+  "tagline": "The most beautiful AI image and video models",
+  "category_id": "image-generation",
+  "taskCategories": [
+    "image-generation",
+    "video-generation",
+    "design-graphics"
+  ],
+  "capabilities": [
+    "image-gen",
+    "video-gen"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://www.midjourney.com",
+  "documentationUrl": "https://docs.midjourney.com",
+  "changelogUrl": "https://www.midjourney.com/updates/version-8-2",
+  "companyName": "Midjourney Inc",
+  "country": "United States",
+  "founding_year": 2022,
+  "launch_date": "2022-07-12",
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB",
+    "DISCORD"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text"
+  ],
+  "output_types": [
+    "Image",
+    "Video"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "DISCORD",
+    "HELP_CENTER",
+    "DOCUMENTATION"
+  ],
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "authCapabilities": {
+    "sso": {
+      "enabled": false
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Discord",
+        "Google"
+      ]
+    }
+  }
+}

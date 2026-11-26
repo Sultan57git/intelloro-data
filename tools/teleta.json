@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "teleta",
+  "name": "teleta",
+  "url": "https://intelloro.com/tools/teleta",
+  "tagline": "The Voice-First CRM for Canadian Real Estate Agents",
+  "category_id": "real-estate-proptech",
+  "taskCategories": [
+    "sales-crm",
+    "voice-agents",
+    "productivity",
+    "finance-accounting"
+  ],
+  "capabilities": [
+    "chat",
+    "writing",
+    "summarization",
+    "file-upload",
+    "data-analysis",
+    "automation",
+    "extraction"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://teletavox.ca",
+  "githubUrl": "https://github.com/eteen12/teleta",
+  "githubStars": 0,
+  "license": [
+    "NOASSERTION"
+  ],
+  "companyName": "Teleta Development",
+  "country": "Canada",
+  "founding_year": 2026,
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Image",
+    "PDF",
+    "Document"
+  ],
+  "output_types": [
+    "Text",
+    "Document",
+    "Spreadsheet"
+  ],
+  "data_export_formats": [
+    "XLSX"
+  ],
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google"
+      ]
+    }
+  }
+}

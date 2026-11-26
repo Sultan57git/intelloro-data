@@ -1,0 +1,101 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "suno",
+  "name": "Suno",
+  "url": "https://intelloro.com/tools/suno",
+  "tagline": "AI Music Generator — make any song from a prompt",
+  "category_id": "audio-generation",
+  "taskCategories": [
+    "music-audio",
+    "creative-writing"
+  ],
+  "capabilities": [
+    "music-gen",
+    "audio-gen",
+    "voice-cloning",
+    "audio-edit"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://suno.com",
+  "documentationUrl": "https://help.suno.com/en",
+  "changelogUrl": "https://suno.com/release-notes",
+  "companyName": "Suno, Inc.",
+  "country": "United States",
+  "founding_year": 2022,
+  "launch_date": "2023-12-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "MOBILE"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "Arabic",
+    "Czech",
+    "Danish",
+    "German",
+    "Greek",
+    "Spanish",
+    "French",
+    "Hebrew",
+    "Hindi",
+    "Hungarian",
+    "Indonesian",
+    "Italian",
+    "Japanese",
+    "Korean",
+    "Norwegian",
+    "Dutch",
+    "Polish",
+    "Portuguese",
+    "Romanian",
+    "Russian",
+    "Swedish",
+    "Thai",
+    "Turkish",
+    "Ukrainian",
+    "Vietnamese",
+    "Chinese"
+  ],
+  "input_types": [
+    "Text",
+    "Audio",
+    "Video",
+    "Image",
+    "URL"
+  ],
+  "output_types": [
+    "Audio",
+    "Text"
+  ],
+  "data_export_formats": [
+    "WAV",
+    "MP3",
+    "MIDI"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "EMAIL",
+    "HELP_CENTER",
+    "COMMUNITY_FORUM"
+  ],
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "app_store_url": "https://apps.apple.com/us/app/suno-make-music/id6480136315",
+  "play_store_url": "https://play.google.com/store/apps/details?id=com.suno.android",
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "Apple",
+        "Microsoft",
+        "Discord",
+        "Facebook"
+      ]
+    }
+  }
+}

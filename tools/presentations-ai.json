@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "presentations-ai",
+  "name": "Presentations.AI",
+  "url": "https://intelloro.com/tools/presentations-ai",
+  "tagline": "High-quality AI presentations in minutes",
+  "category_id": "presentations",
+  "taskCategories": [
+    "design-graphics",
+    "general-writing",
+    "automation-agents",
+    "data-analytics",
+    "productivity"
+  ],
+  "capabilities": [
+    "writing",
+    "data-analysis",
+    "automation",
+    "rag"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://presentations.ai",
+  "documentationUrl": "https://www.presentations.ai/solutions/api",
+  "companyName": "Presentations.AI",
+  "country": "Singapore",
+  "founding_year": 2018,
+  "launch_date": "2025-02-04",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "API",
+    "MOBILE"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "Portuguese",
+    "Indonesian",
+    "Spanish",
+    "German",
+    "French",
+    "Turkish",
+    "Chinese",
+    "Japanese",
+    "Korean",
+    "Arabic"
+  ],
+  "input_types": [
+    "Text",
+    "PDF",
+    "URL",
+    "Document",
+    "Spreadsheet"
+  ],
+  "output_types": [
+    "PDF",
+    "Document",
+    "API"
+  ],
+  "data_export_formats": [
+    "PPTX"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "EMAIL"
+  ],
+  "mcpServerType": "STREAMABLE_HTTP",
+  "hasTeamFeatures": true,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "chromeStoreUrl": "https://chromewebstore.google.com/detail/presentationsai-%E2%80%93-webpage/pdpdomgncdgagkpafiilheiblmnbehbn",
+  "app_store_url": "https://apps.apple.com/us/app/presentations-ai/id6480050571",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "Python"
+      ],
+      "name": "presentations-ai",
+      "url": "https://pypi.org/project/presentations-ai/"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta",
+        "Microsoft Entra ID",
+        "Google Workspace",
+        "Ping Identity"
+      ],
+      "protocol": "SAML",
+      "scim": true
+    }
+  }
+}

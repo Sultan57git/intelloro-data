@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "hippocratic-ai",
+  "name": "Hippocratic AI",
+  "url": "https://intelloro.com/agents/hippocratic-ai",
+  "tagline": "Safest Generative AI Healthcare Agent",
+  "category_id": "voice-agents",
+  "taskCategories": [
+    "voice-agents",
+    "healthcare",
+    "automation-agents"
+  ],
+  "capabilities": [
+    "voice",
+    "automation",
+    "scheduling",
+    "data-analysis",
+    "memory",
+    "chat"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://hippocraticai.com",
+  "companyName": "Hippocratic AI",
+  "country": "United States",
+  "founding_year": 2023,
+  "launch_date": "2023-05-16",
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "Spanish",
+    "Mandarin"
+  ],
+  "input_types": [
+    "Audio"
+  ],
+  "output_types": [
+    "Audio",
+    "Text"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL"
+  ],
+  "requiresParentApp": false
+}

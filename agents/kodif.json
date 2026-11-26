@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "kodif",
+  "name": "Kodif",
+  "url": "https://intelloro.com/agents/kodif",
+  "tagline": "The AI agent built for retention, resolution, and revenue in ecommerce CX.",
+  "category_id": "customer-support",
+  "taskCategories": [
+    "customer-support",
+    "automation-agents",
+    "ecommerce",
+    "sales-crm",
+    "data-analytics"
+  ],
+  "capabilities": [
+    "automation",
+    "chat",
+    "data-analysis",
+    "extraction",
+    "memory",
+    "vision",
+    "writing"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "AUTONOMOUS",
+  "website_url": "https://kodif.ai",
+  "documentationUrl": "https://docs.kodif.io",
+  "companyName": "Kodif Inc.",
+  "country": "United States",
+  "founding_year": 2021,
+  "launch_date": "2026-01-01",
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Image",
+    "Video"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL",
+    "PHONE",
+    "SUPPORT_TICKET"
+  ],
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "chromeStoreUrl": "https://chromewebstore.google.com/detail/kodif-copilot/gmeciknbachlnfijjeidbbdbhnhjfhho",
+  "authCapabilities": {
+    "sso": {
+      "enabled": true
+    }
+  }
+}

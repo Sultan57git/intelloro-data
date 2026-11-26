@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "regal",
+  "name": "Regal",
+  "url": "https://intelloro.com/agents/regal",
+  "tagline": "Build your 24/7 AI Voice Agent for enterprise contact centers.",
+  "category_id": "voice-agents",
+  "taskCategories": [
+    "customer-support",
+    "sales-crm",
+    "automation-agents",
+    "data-analytics",
+    "personal-assistant"
+  ],
+  "capabilities": [
+    "chat",
+    "voice",
+    "automation",
+    "data-analysis",
+    "scheduling",
+    "observability"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "AUTONOMOUS",
+  "website_url": "https://regal.ai",
+  "documentationUrl": "https://developer.regal.ai/docs",
+  "changelogUrl": "https://www.regal.io/category/whats-new",
+  "status_page_url": "https://regal.statuspage.io",
+  "companyName": "Regal",
+  "country": "United States",
+  "founding_year": 2020,
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Audio",
+    "URL"
+  ],
+  "output_types": [
+    "Text",
+    "Audio",
+    "API"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "KNOWLEDGE_BASE",
+    "SUPPORT_TICKET"
+  ],
+  "mcpServerType": "STREAMABLE_HTTP",
+  "functionCallingSupport": true,
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://www.regal.ai/product-tour",
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "docsUrl": "https://developer.regal.ai/reference/overview"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta",
+        "Microsoft Entra ID",
+        "Google Workspace"
+      ],
+      "protocol": "SAML",
+      "scim": true
+    }
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "pickaxe",
+  "name": "Pickaxe",
+  "url": "https://intelloro.com/tools/pickaxe",
+  "tagline": "Build AI agents for anything, sell them to anyone",
+  "category_id": "agent-builders",
+  "taskCategories": [
+    "multi-agent-systems",
+    "chatbot-builder",
+    "nocode-builder",
+    "automation-agents"
+  ],
+  "capabilities": [
+    "chat",
+    "writing",
+    "summarization",
+    "rag",
+    "fine-tuning",
+    "image-gen",
+    "audio-gen",
+    "data-analysis",
+    "automation",
+    "agent",
+    "code",
+    "search",
+    "voice-cloning"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://pickaxe.co",
+  "documentationUrl": "https://pickaxe.co/docs",
+  "changelogUrl": "https://pickaxe.co/learn/changelog",
+  "status_page_url": "https://status.pickaxeproject.com/",
+  "companyName": "Pickaxe",
+  "country": "United States",
+  "founding_year": 2022,
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB",
+    "CLI"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English",
+    "Spanish"
+  ],
+  "input_types": [
+    "Text",
+    "URL",
+    "PDF",
+    "Document",
+    "Video",
+    "Spreadsheet",
+    "Image",
+    "API"
+  ],
+  "output_types": [
+    "Text",
+    "PDF",
+    "Image",
+    "Audio",
+    "Spreadsheet",
+    "Document",
+    "Code"
+  ],
+  "data_export_formats": [
+    "PDF"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL",
+    "PHONE",
+    "COMMUNITY_FORUM",
+    "DOCUMENTATION"
+  ],
+  "mcp_compatible": true,
+  "mcpServerType": "STREAMABLE_HTTP",
+  "functionCallingSupport": true,
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://pickaxe.co/v1/documentation"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true
+    }
+  }
+}

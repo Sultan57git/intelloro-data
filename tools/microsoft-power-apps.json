@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "microsoft-power-apps",
+  "name": "Microsoft Power Apps",
+  "url": "https://intelloro.com/tools/microsoft-power-apps",
+  "category_id": "no-code",
+  "taskCategories": [
+    "nocode-builder",
+    "automation-agents"
+  ],
+  "capabilities": [
+    "automation",
+    "data-analysis"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://www.microsoft.com/en-us/power-platform/products/power-apps",
+  "documentationUrl": "https://learn.microsoft.com/en-us/power-apps/",
+  "changelogUrl": "https://learn.microsoft.com/en-us/power-apps/whats-new",
+  "companyName": "Microsoft",
+  "country": "United States",
+  "founding_year": 1975,
+  "launch_date": "2016-10-31",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "API",
+    "MOBILE"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "API"
+  ],
+  "support_channels": [
+    "DOCUMENTATION"
+  ],
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://guidedtour.microsoft.com/en-us/guidedtour/power-platform/landing",
+  "noSignupRequired": false,
+  "worksOffline": true,
+  "vscodeMarketplaceUrl": "https://marketplace.visualstudio.com/items?itemName=microsoft-IsvExpTools.powerplatform-vscode",
+  "app_store_url": "https://apps.apple.com/us/app/power-apps/id1047318566",
+  "play_store_url": "https://play.google.com/store/apps/details?id=com.microsoft.msapps",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://learn.microsoft.com/en-us/power-apps/developer/data-platform/webapi/overview"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "C#"
+      ],
+      "name": "Dataverse SDK for .NET (Microsoft.PowerPlatform.Dataverse.Client)",
+      "url": "https://www.nuget.org/packages/Microsoft.PowerPlatform.Dataverse.Client"
+    },
+    "webhook": {
+      "enabled": true
+    },
+    "sandbox": {
+      "access": "LOGIN_REQUIRED"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Microsoft Entra ID"
+      ]
+    }
+  }
+}

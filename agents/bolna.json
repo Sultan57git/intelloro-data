@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "bolna",
+  "name": "Bolna",
+  "url": "https://intelloro.com/agents/bolna",
+  "tagline": "Voice AI Built for India",
+  "category_id": "voice-agents",
+  "taskCategories": [
+    "voice-speech",
+    "voice-agents",
+    "automation-agents",
+    "customer-support",
+    "sales-crm"
+  ],
+  "capabilities": [
+    "voice",
+    "automation",
+    "search",
+    "rag",
+    "data-analysis",
+    "extraction"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "ASSISTANT",
+  "website_url": "https://bolna.ai",
+  "documentationUrl": "https://www.bolna.ai/docs",
+  "changelogUrl": "https://www.bolna.ai/docs/changelog",
+  "status_page_url": "https://status.bolna.ai",
+  "githubUrl": "https://github.com/bolna-ai/bolna",
+  "githubStars": 797,
+  "openSource": true,
+  "license": [
+    "MIT"
+  ],
+  "companyName": "Whismurwave Inc.",
+  "country": "India",
+  "founding_year": 2024,
+  "launch_date": "2025-05-01",
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Audio",
+    "Text",
+    "URL",
+    "PDF"
+  ],
+  "output_types": [
+    "Audio",
+    "Text",
+    "JSON"
+  ],
+  "data_export_formats": [
+    "CSV",
+    "JSON"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL",
+    "SLACK",
+    "COMMUNITY_FORUM",
+    "HELP_CENTER",
+    "KNOWLEDGE_BASE",
+    "DOCUMENTATION"
+  ],
+  "mcpServerType": "STREAMABLE_HTTP",
+  "functionCallingSupport": true,
+  "supportsBYOModel": true,
+  "hasTeamFeatures": true,
+  "noSignupRequired": true,
+  "worksOffline": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://www.bolna.ai/docs/api-reference/introduction"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "JavaScript"
+      ],
+      "name": "@bolna/web-call",
+      "url": "https://www.npmjs.com/package/@bolna/web-call"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  }
+}

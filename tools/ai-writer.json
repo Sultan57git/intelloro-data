@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "ai-writer",
+  "name": "AI-Writer",
+  "url": "https://intelloro.com/tools/ai-writer",
+  "tagline": "Trustworthy AI writing for academia and industry, with verifiable citations.",
+  "category_id": "writing",
+  "taskCategories": [
+    "research-science",
+    "general-writing"
+  ],
+  "capabilities": [
+    "writing",
+    "summarization",
+    "search"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://ai-writer.com",
+  "companyName": "AI Writer Technologies FZ-LLC",
+  "country": "United Arab Emirates",
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "input_types": [
+    "Text"
+  ],
+  "output_types": [
+    "Text",
+    "Document"
+  ],
+  "data_export_formats": [
+    "HTML",
+    "BibTeX"
+  ],
+  "support_channels": [
+    "EMAIL"
+  ],
+  "hasDemo": true,
+  "demoUrl": "https://ai-writer.com/#register-card",
+  "noSignupRequired": false,
+  "requiresParentApp": false
+}

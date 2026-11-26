@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "visily",
+  "name": "Visily",
+  "url": "https://intelloro.com/tools/visily",
+  "tagline": "AI-powered UI design software — wireframes & prototypes",
+  "category_id": "design",
+  "taskCategories": [
+    "design-graphics"
+  ],
+  "capabilities": [
+    "image-gen",
+    "code",
+    "vision",
+    "file-upload",
+    "image-edit"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://visily.ai",
+  "documentationUrl": "https://support.visily.ai/portal/en/kb",
+  "changelogUrl": "https://www.visily.ai/release-notes",
+  "companyName": "Visily, Inc.",
+  "country": "United States",
+  "founding_year": 2021,
+  "launch_date": "2021-11-30",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Image",
+    "URL",
+    "CSV"
+  ],
+  "output_types": [
+    "Image",
+    "Code",
+    "PDF"
+  ],
+  "data_export_formats": [
+    "JPG",
+    "PNG",
+    "PDF"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "HELP_CENTER",
+    "KNOWLEDGE_BASE",
+    "SUPPORT_TICKET"
+  ],
+  "mcpServerType": "STREAMABLE_HTTP",
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "chromeStoreUrl": "https://chromewebstore.google.com/detail/visily-screenshot-capture/blhipknmhglcadappcgjodpockkddglb",
+  "firefoxUrl": "https://addons.mozilla.org/en-US/firefox/addon/visily-app-ui-capture-design/",
+  "edgeStoreUrl": "https://microsoftedge.microsoft.com/addons/detail/visily-screenshot-captu/oefgfldpcidbbpdbokbcafagfijjfhge",
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta"
+      ],
+      "protocol": "SAML"
+    }
+  }
+}

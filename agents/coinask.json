@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "coinask",
+  "name": "Coinask",
+  "url": "https://intelloro.com/agents/coinask",
+  "tagline": "Understand & Control Your Crypto",
+  "category_id": "finance-agents",
+  "taskCategories": [
+    "finance-accounting"
+  ],
+  "capabilities": [
+    "chat",
+    "data-analysis",
+    "search",
+    "automation"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "ASSISTANT",
+  "website_url": "https://coinask.ai",
+  "companyName": "COINASK INC.",
+  "country": "United States",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "API"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL"
+  ],
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google"
+      ]
+    }
+  }
+}

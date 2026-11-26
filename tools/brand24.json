@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "brand24",
+  "name": "Brand24",
+  "url": "https://intelloro.com/tools/brand24",
+  "tagline": "AI social listening tool — brand monitoring & sentiment",
+  "category_id": "marketing",
+  "taskCategories": [
+    "social-media",
+    "marketing-general",
+    "text-processing"
+  ],
+  "capabilities": [
+    "classification",
+    "data-analysis",
+    "observability",
+    "search"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://brand24.com",
+  "documentationUrl": "https://help.brand24.com/en",
+  "changelogUrl": "https://updates.brand24.com/",
+  "companyName": "Brand24 Global Inc.",
+  "country": "United States",
+  "founding_year": 2011,
+  "launch_date": "2011-09-12",
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB",
+    "MOBILE"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "Spanish",
+    "Portuguese",
+    "French"
+  ],
+  "input_types": [
+    "Text",
+    "URL"
+  ],
+  "output_types": [
+    "Text",
+    "Document",
+    "CSV",
+    "PDF"
+  ],
+  "data_export_formats": [
+    "PDF",
+    "XLSX",
+    "PPTX"
+  ],
+  "maxFileUploadSize": "2MB",
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL",
+    "HELP_CENTER"
+  ],
+  "functionCallingSupport": false,
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "worksOffline": false,
+  "requiresParentApp": false,
+  "app_store_url": "https://apps.apple.com/us/app/brand24-media-monitoring/id726829443",
+  "play_store_url": "https://play.google.com/store/apps/details?id=pl.brand24.brand24",
+  "developerAccess": {
+    "api": {
+      "access": "ENTERPRISE"
+    },
+    "sdk": {
+      "available": false
+    },
+    "webhook": {
+      "enabled": false
+    },
+    "sandbox": {
+      "access": "NONE"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": false,
+      "scim": false
+    },
+    "oauth": {
+      "enabled": false
+    }
+  }
+}

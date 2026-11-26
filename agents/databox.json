@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "databox",
+  "name": "Databox",
+  "url": "https://intelloro.com/agents/databox",
+  "tagline": "Analyze, report, and act on performance. Automatically.",
+  "category_id": "agentic-analytics",
+  "taskCategories": [
+    "data-analytics",
+    "automation-agents"
+  ],
+  "capabilities": [
+    "data-analysis",
+    "automation",
+    "agent",
+    "rag",
+    "search",
+    "forecasting",
+    "extraction"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "AUTONOMOUS",
+  "website_url": "https://databox.com",
+  "documentationUrl": "https://help.databox.com/",
+  "changelogUrl": "https://updates.databox.com/",
+  "status_page_url": "https://status.databox.com",
+  "githubUrl": "https://github.com/databox/databox-ruby",
+  "githubStars": 10,
+  "companyName": "Databox, Inc.",
+  "country": "United States",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "API",
+    "MOBILE"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Spreadsheet",
+    "API"
+  ],
+  "output_types": [
+    "Text",
+    "Document",
+    "Spreadsheet"
+  ],
+  "support_channels": [
+    "EMAIL",
+    "HELP_CENTER",
+    "DOCUMENTATION"
+  ],
+  "mcp_compatible": true,
+  "mcpServerType": "STREAMABLE_HTTP",
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://databox.com/demo",
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "app_store_url": "https://apps.apple.com/us/app/databox-ai-data-analyst/id940584421",
+  "play_store_url": "https://play.google.com/store/apps/details?id=com.databox",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://developers.databox.com/docs/api/overview"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta",
+        "Microsoft Entra ID",
+        "OneLogin",
+        "Ping Identity"
+      ],
+      "protocol": "SAML"
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google"
+      ]
+    }
+  }
+}

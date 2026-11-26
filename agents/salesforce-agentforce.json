@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "salesforce-agentforce",
+  "name": "Salesforce Agentforce",
+  "url": "https://intelloro.com/agents/salesforce-agentforce",
+  "tagline": "The AI agent platform for 24/7 autonomous support",
+  "category_id": "orchestration-agents",
+  "taskCategories": [
+    "multi-agent-systems",
+    "sales-crm",
+    "automation-agents",
+    "customer-support",
+    "marketing-general"
+  ],
+  "capabilities": [
+    "automation",
+    "agent",
+    "data-analysis",
+    "memory"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "AUTONOMOUS",
+  "website_url": "https://www.salesforce.com/agentforce",
+  "documentationUrl": "https://help.salesforce.com/s/",
+  "changelogUrl": "https://help.salesforce.com/s/articleView?language=en_US&id=release-notes.salesforce_release_notes.htm&type=5",
+  "status_page_url": "https://status.salesforce.com",
+  "companyName": "Salesforce",
+  "country": "United States",
+  "founding_year": 1999,
+  "launch_date": "2024-10-29",
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB",
+    "MOBILE",
+    "API",
+    "SLACK"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "Portuguese",
+    "Spanish",
+    "German",
+    "French",
+    "Italian",
+    "Dutch",
+    "Swedish",
+    "Japanese",
+    "Korean",
+    "Chinese"
+  ],
+  "input_types": [
+    "Text",
+    "API"
+  ],
+  "output_types": [
+    "Text",
+    "API"
+  ],
+  "data_export_formats": [
+    "CSV",
+    "XLSX",
+    "JSON",
+    "PARQUET"
+  ],
+  "maxFileUploadSize": "100MB (for PDFs), 4MB (for other files)",
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "PHONE"
+  ],
+  "mcp_compatible": true,
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://www.salesforce.com/agentforce/demos/overview/",
+  "noSignupRequired": false,
+  "worksOffline": false,
+  "auditLogs": true,
+  "requiresParentApp": true,
+  "parentPlatform": "Salesforce",
+  "vscodeMarketplaceUrl": "https://marketplace.visualstudio.com/items?itemName=salesforce.salesforcedx-einstein-gpt",
+  "app_store_url": "https://apps.apple.com/us/app/salesforce/id404249815",
+  "play_store_url": "https://play.google.com/store/apps/details?id=com.salesforce.chatter",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "docsUrl": "https://developer.salesforce.com/docs"
+    },
+    "sdk": {
+      "available": false
+    },
+    "webhook": {
+      "enabled": false
+    },
+    "sandbox": {
+      "access": "NONE"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "protocol": "SAML",
+      "scim": false
+    },
+    "oauth": {
+      "enabled": false
+    }
+  }
+}

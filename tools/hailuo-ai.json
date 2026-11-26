@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "hailuo-ai",
+  "name": "Hailuo AI",
+  "url": "https://intelloro.com/tools/hailuo-ai",
+  "tagline": "Top-tier AI video with versatile references, powered by MiniMax H3",
+  "category_id": "video-generation",
+  "taskCategories": [
+    "video-generation",
+    "image-generation"
+  ],
+  "capabilities": [
+    "video-gen",
+    "image-gen",
+    "audio-gen"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://hailuoai.com",
+  "changelogUrl": "https://hailuoai.com/",
+  "companyName": "MiniMax",
+  "country": "China",
+  "founding_year": 2021,
+  "launch_date": "2024-03-01",
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB",
+    "MOBILE"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "Chinese"
+  ],
+  "input_types": [
+    "Text",
+    "Image"
+  ],
+  "output_types": [
+    "Video"
+  ],
+  "responseTime": "SLOW",
+  "support_channels": [
+    "EMAIL"
+  ],
+  "mcp_compatible": false,
+  "hasDemo": true,
+  "demoUrl": "https://hailuoai.com/create/image-to-video",
+  "noSignupRequired": false,
+  "worksOffline": false,
+  "requiresParentApp": false,
+  "play_store_url": "https://play.google.com/store/apps/details?id=ai.hailuo.video",
+  "developerAccess": {
+    "api": {
+      "access": "NONE"
+    },
+    "sdk": {
+      "available": false
+    },
+    "webhook": {
+      "enabled": false
+    },
+    "sandbox": {
+      "access": "NONE"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": false,
+      "scim": false
+    },
+    "oauth": {
+      "enabled": false
+    }
+  }
+}

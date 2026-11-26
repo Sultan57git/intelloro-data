@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "ema",
+  "name": "Ema",
+  "url": "https://intelloro.com/agents/ema",
+  "tagline": "AI employees for HR, IT, and Finance",
+  "category_id": "workflow",
+  "taskCategories": [
+    "automation-agents",
+    "hr-recruiting",
+    "finance-accounting",
+    "customer-support",
+    "sales-crm"
+  ],
+  "capabilities": [
+    "automation",
+    "data-analysis",
+    "voice",
+    "extraction",
+    "writing"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "WORKFLOW",
+  "website_url": "https://www.ema.co",
+  "documentationUrl": "https://builder.ema.ai/",
+  "status_page_url": "https://ema.statuspage.io",
+  "companyName": "Ema Unlimited, Inc.",
+  "country": "United States",
+  "founding_year": 2023,
+  "launch_date": "2024-03-06",
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB",
+    "SLACK",
+    "MICROSOFT_TEAMS"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Document",
+    "Audio",
+    "API"
+  ],
+  "output_types": [
+    "Text",
+    "Document",
+    "Audio",
+    "API"
+  ],
+  "data_export_formats": [
+    "DOCX",
+    "PPTX",
+    "XLSX",
+    "PDF"
+  ],
+  "maxFileUploadSize": "20MB",
+  "mcp_compatible": true,
+  "mcpServerType": "STREAMABLE_HTTP",
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://builder.ema.ai/v2/api-reference/authentication"
+    },
+    "sdk": {
+      "available": false
+    },
+    "webhook": {
+      "enabled": false
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta",
+        "Microsoft Entra ID",
+        "Ping Identity"
+      ],
+      "protocol": "SAML"
+    }
+  }
+}

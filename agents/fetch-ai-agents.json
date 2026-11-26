@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "fetch-ai-agents",
+  "name": "Fetch.ai Agents",
+  "url": "https://intelloro.com/agents/fetch-ai-agents",
+  "tagline": "Your personal AI + trusted brand agents — agent marketplace",
+  "category_id": "orchestration-agents",
+  "taskCategories": [
+    "multi-agent-systems",
+    "developer-platform",
+    "automation-agents",
+    "depin-ai"
+  ],
+  "capabilities": [
+    "automation",
+    "memory",
+    "search",
+    "agent",
+    "rag",
+    "code"
+  ],
+  "productType": "FRAMEWORK",
+  "agent_type": "AUTONOMOUS",
+  "website_url": "https://fetch.ai",
+  "documentationUrl": "https://www.fetch.ai/docs",
+  "changelogUrl": "https://github.com/fetchai/fetchd/releases",
+  "status_page_url": "https://status.fetch.ai/",
+  "githubUrl": "https://github.com/fetchai/uAgents",
+  "githubStars": 1637,
+  "openSource": true,
+  "license": [
+    "Apache-2.0"
+  ],
+  "companyName": "Fetch.ai",
+  "country": "United Kingdom",
+  "founding_year": 2017,
+  "launch_date": "2019-01-01",
+  "pricing_type": "OPEN_SOURCE",
+  "platforms": [
+    "WEB",
+    "API",
+    "CLI",
+    "MOBILE"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "URL"
+  ],
+  "output_types": [
+    "Text",
+    "Code"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "DISCORD"
+  ],
+  "mcp_compatible": true,
+  "functionCallingSupport": true,
+  "hasDemo": true,
+  "demoUrl": "https://asi1.ai/chat?webSearch=true&isAgentic=true&search=Plan%20a%204%20day%20trip%20to%20Seattle%20with%20two%20kids.%20Prioritize%20walkable%20hotels%20and%20kid-friendly%20food.&source=fetch_ai_main",
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://docs.asi1.ai/documentation/getting-started/overview"
+    }
+  },
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google"
+      ]
+    }
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "photomath",
+  "name": "Photomath",
+  "url": "https://intelloro.com/tools/photomath",
+  "tagline": "The Ultimate Math Help App — math explained step-by-step",
+  "category_id": "education",
+  "taskCategories": [
+    "education-learning"
+  ],
+  "capabilities": [
+    "vision",
+    "chat",
+    "writing"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://photomath.com",
+  "documentationUrl": "https://support.google.com/photomath",
+  "companyName": "Google (Photomath)",
+  "country": "United States",
+  "founding_year": 2014,
+  "launch_date": "2014-10-17",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "MOBILE"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "Arabic",
+    "Croatian",
+    "Czech",
+    "Danish",
+    "Dutch",
+    "English",
+    "Finnish",
+    "French",
+    "German",
+    "Hebrew",
+    "Hindi",
+    "Hungarian",
+    "Indonesian",
+    "Italian",
+    "Japanese",
+    "Korean",
+    "Malay",
+    "Norwegian",
+    "Persian",
+    "Polish",
+    "Portuguese",
+    "Romanian",
+    "Russian",
+    "Chinese",
+    "Slovak",
+    "Spanish",
+    "Swedish",
+    "Thai",
+    "Turkish",
+    "Ukrainian",
+    "Vietnamese"
+  ],
+  "input_types": [
+    "Image",
+    "Text"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "support_channels": [
+    "EMAIL",
+    "HELP_CENTER"
+  ],
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "app_store_url": "https://apps.apple.com/us/app/photomath/id919087726",
+  "play_store_url": "https://play.google.com/store/apps/details?id=com.microblink.photomath"
+}

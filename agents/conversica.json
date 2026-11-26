@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "conversica",
+  "name": "Conversica",
+  "url": "https://intelloro.com/agents/conversica",
+  "tagline": "AI agents that start effortless conversations to drive growth",
+  "category_id": "sales",
+  "taskCategories": [
+    "customer-support",
+    "sales-crm",
+    "marketing-general"
+  ],
+  "capabilities": [
+    "chat",
+    "automation"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "WORKFLOW",
+  "website_url": "https://conversica.com",
+  "documentationUrl": "https://help.conversica.com/hc/en-us",
+  "changelogUrl": "https://trust.conversica.com/updates",
+  "companyName": "Conversica, Inc.",
+  "country": "United States",
+  "founding_year": 2007,
+  "launch_date": "2007-01-01",
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "API"
+  ],
+  "output_types": [
+    "Text",
+    "API"
+  ],
+  "data_export_formats": [
+    "CSV"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL",
+    "SUPPORT_PORTAL"
+  ],
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "worksOffline": false,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "ENTERPRISE",
+      "type": "REST",
+      "docsUrl": "https://help.conversica.com/hc/en-us/articles/360048601712-Conversica-API-Integration-Manual"
+    },
+    "sdk": {
+      "available": false
+    },
+    "webhook": {
+      "enabled": true
+    },
+    "sandbox": {
+      "access": "NONE"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta",
+        "OneLogin",
+        "Microsoft Entra ID",
+        "Auth0"
+      ],
+      "scim": false
+    },
+    "oauth": {
+      "enabled": false
+    }
+  }
+}

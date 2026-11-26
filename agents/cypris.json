@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "cypris",
+  "name": "Cypris",
+  "url": "https://intelloro.com/agents/cypris",
+  "tagline": "Actionable Innovation Intelligence built for R&D & IP",
+  "category_id": "research",
+  "taskCategories": [
+    "research-science",
+    "marketing-general",
+    "search-discovery"
+  ],
+  "capabilities": [
+    "search",
+    "data-analysis",
+    "automation",
+    "rag",
+    "extraction"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "ASSISTANT",
+  "website_url": "https://cypris.ai",
+  "companyName": "Cypris",
+  "country": "United States",
+  "founding_year": 2019,
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Image",
+    "Document"
+  ],
+  "output_types": [
+    "Text",
+    "Document"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "HELP_CENTER",
+    "KNOWLEDGE_BASE",
+    "DOCUMENTATION"
+  ],
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "authCapabilities": {
+    "sso": {
+      "enabled": true
+    }
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "dropzone-ai",
+  "name": "Dropzone AI",
+  "url": "https://intelloro.com/agents/dropzone-ai",
+  "tagline": "Agentic SOC — AI agents for alert triage & threat hunting",
+  "category_id": "security",
+  "taskCategories": [
+    "cybersecurity",
+    "incident response",
+    "threat intelligence",
+    "security analytics"
+  ],
+  "capabilities": [
+    "automation",
+    "search",
+    "data-analysis",
+    "chat",
+    "extraction",
+    "threat-detection",
+    "anomaly-detection",
+    "observability"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "AUTONOMOUS",
+  "website_url": "https://dropzone.ai",
+  "documentationUrl": "https://docs.dropzone.ai/",
+  "changelogUrl": "https://docs.dropzone.ai/release-summary.md",
+  "status_page_url": "https://status.dropzone.ai/",
+  "companyName": "Dropzone AI",
+  "country": "United States",
+  "founding_year": 2023,
+  "launch_date": "2022-01-01",
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB",
+    "API",
+    "SLACK",
+    "MICROSOFT_TEAMS"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "API"
+  ],
+  "output_types": [
+    "Text",
+    "Document"
+  ],
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://dropzone.storylane.io/share/6tmjfgcsu8us",
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://docs.dropzone.ai/api"
+    },
+    "sandbox": {
+      "access": "LOGIN_REQUIRED"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Google Workspace",
+        "Microsoft Entra ID",
+        "Okta"
+      ],
+      "protocol": "SAML"
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "Microsoft"
+      ]
+    }
+  }
+}

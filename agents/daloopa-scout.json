@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "daloopa-scout",
+  "name": "Daloopa Scout",
+  "url": "https://intelloro.com/agents/daloopa-scout",
+  "tagline": "Trusted financial data & AI automation for equity research",
+  "category_id": "finance-agents",
+  "taskCategories": [
+    "finance-accounting",
+    "data-analytics",
+    "automation-agents"
+  ],
+  "capabilities": [
+    "data-analysis",
+    "automation",
+    "extraction",
+    "agent"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "COPILOT",
+  "website_url": "https://www.daloopa.com",
+  "documentationUrl": "https://docs.daloopa.com",
+  "changelogUrl": "https://www.daloopa.com/products/model-updates",
+  "status_page_url": "https://status.daloopa.com/",
+  "companyName": "Daloopa",
+  "country": "United States",
+  "founding_year": 2019,
+  "launch_date": "2026-09-09",
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "API"
+  ],
+  "output_types": [
+    "Text",
+    "Spreadsheet"
+  ],
+  "data_export_formats": [
+    "JSON",
+    "CSV"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "EMAIL",
+    "HELP_CENTER",
+    "DOCUMENTATION"
+  ],
+  "mcp_compatible": false,
+  "mcpServerType": "STREAMABLE_HTTP",
+  "noSignupRequired": false,
+  "worksOffline": false,
+  "requiresParentApp": true,
+  "parentPlatform": "Microsoft365",
+  "developerAccess": {
+    "api": {
+      "access": "ENTERPRISE",
+      "docsUrl": "https://docs.daloopa.com/reference/check_company_status.md"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Microsoft Entra ID"
+      ],
+      "protocol": "OIDC"
+    }
+  }
+}

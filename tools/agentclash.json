@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "agentclash",
+  "name": "agentclash",
+  "url": "https://intelloro.com/tools/agentclash",
+  "tagline": "Open-source AI-agent evaluation for real tasks.",
+  "category_id": "ai-evaluation",
+  "taskCategories": [
+    "ai-evaluation",
+    "ai-governance",
+    "ai-observability",
+    "developer-platform"
+  ],
+  "capabilities": [
+    "agent",
+    "code",
+    "data-analysis",
+    "data-labeling",
+    "fine-tuning",
+    "forecasting",
+    "image-gen",
+    "model-eval",
+    "observability",
+    "rag",
+    "search",
+    "synthetic-data-gen",
+    "threat-detection",
+    "writing"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://www.agentclash.dev",
+  "documentationUrl": "https://www.agentclash.dev/docs",
+  "changelogUrl": "https://www.agentclash.dev/changelog",
+  "githubUrl": "https://github.com/agentclash/agentclash",
+  "githubStars": 37,
+  "openSource": true,
+  "license": [
+    "MIT"
+  ],
+  "companyName": "agentclash",
+  "country": "Global",
+  "launch_date": "2026-04-15",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "CLI",
+    "API"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Code",
+    "Text",
+    "URL",
+    "JSON",
+    "PDF",
+    "Document"
+  ],
+  "output_types": [
+    "Text",
+    "Code",
+    "JSON",
+    "Document"
+  ],
+  "data_export_formats": [
+    "YAML",
+    "JSON",
+    "MD"
+  ],
+  "support_channels": [
+    "EMAIL",
+    "COMMUNITY_FORUM"
+  ],
+  "supportsBYOModel": true,
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://www.agentclash.dev/try",
+  "noSignupRequired": true,
+  "worksOffline": true,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://www.agentclash.dev/openapi.yaml"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "Python"
+      ],
+      "name": "agentclash-evals",
+      "url": "https://github.com/agentclash/agentclash-evals"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "protocol": "SAML"
+    }
+  }
+}

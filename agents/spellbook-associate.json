@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "spellbook-associate",
+  "name": "Spellbook Associate",
+  "url": "https://intelloro.com/agents/spellbook-associate",
+  "tagline": "The first AI agent that can work through multi-document legal matters, with your oversight.",
+  "category_id": "legal-agents",
+  "taskCategories": [
+    "legal-compliance",
+    "automation-agents"
+  ],
+  "capabilities": [
+    "writing",
+    "summarization",
+    "search",
+    "browsing",
+    "data-analysis",
+    "automation",
+    "rag",
+    "extraction"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "ASSISTANT",
+  "website_url": "https://spellbook.com",
+  "documentationUrl": "https://intercom.help/spellbooklegal/en/",
+  "changelogUrl": "https://spellbook.com/tag/updates",
+  "companyName": "Dialog Enterprises Inc.",
+  "country": "Canada",
+  "founding_year": 2018,
+  "launch_date": "2022-01-01",
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB",
+    "SLACK"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Document",
+    "URL",
+    "PDF",
+    "Code"
+  ],
+  "output_types": [
+    "Text",
+    "Document"
+  ],
+  "support_channels": [
+    "EMAIL",
+    "HELP_CENTER"
+  ],
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://spellbook.com/#",
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Microsoft Entra ID"
+      ]
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "Microsoft"
+      ]
+    }
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "terrascope",
+  "name": "Terrascope",
+  "url": "https://intelloro.com/tools/terrascope",
+  "tagline": "Audit-ready carbon measurement for complex supply chains. Delivered in weeks.",
+  "category_id": "climate-esg",
+  "taskCategories": [
+    "data-analytics"
+  ],
+  "capabilities": [
+    "data-analysis",
+    "automation",
+    "forecasting",
+    "extraction"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://terrascope.com/",
+  "documentationUrl": "https://support.terrascope.com/",
+  "companyName": "Terrascope Pte. Ltd.",
+  "country": "Singapore",
+  "founding_year": 2021,
+  "launch_date": "2022-06-01",
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "Japanese"
+  ],
+  "input_types": [
+    "Text",
+    "Document",
+    "Spreadsheet"
+  ],
+  "output_types": [
+    "Document",
+    "Text"
+  ],
+  "support_channels": [
+    "HELP_CENTER"
+  ],
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "authCapabilities": {
+    "sso": {
+      "enabled": true
+    }
+  }
+}

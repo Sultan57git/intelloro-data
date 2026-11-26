@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "brainfish",
+  "name": "Brainfish",
+  "url": "https://intelloro.com/agents/brainfish",
+  "category_id": "customer-support",
+  "website_url": "https://brainfish.ai",
+  "status_page_url": "https://status.brainfi.sh/",
+  "companyName": "Brainfish",
+  "country": "Global",
+  "founding_year": 2022,
+  "launch_date": "2023-01-01",
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "Chinese",
+    "German",
+    "Danish",
+    "Spanish",
+    "French",
+    "Italian",
+    "Japanese",
+    "Korean",
+    "Dutch",
+    "Portuguese",
+    "Polish",
+    "Persian",
+    "Russian",
+    "Turkish",
+    "Thai",
+    "Vietnamese",
+    "Indonesian"
+  ],
+  "responseTime": "MODERATE",
+  "mcp_compatible": true,
+  "mcpServerType": "STREAMABLE_HTTP",
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "chromeStoreUrl": "https://chromewebstore.google.com/detail/brainfish-agent-assist/amibmemdbgkelnggknhbbjoengccleam",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "docsUrl": "https://help.brainfi.sh/articles/api-reference-7mjzVCAmeM"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "protocol": "SAML"
+    }
+  }
+}

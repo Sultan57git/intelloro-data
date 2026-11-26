@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "rogo",
+  "name": "Rogo",
+  "url": "https://intelloro.com/agents/rogo",
+  "tagline": "AI for the most ambitious firms in finance",
+  "category_id": "finance-agents",
+  "taskCategories": [
+    "finance-accounting",
+    "automation-agents",
+    "multi-agent-systems",
+    "data-analytics",
+    "search-discovery"
+  ],
+  "capabilities": [
+    "automation",
+    "data-analysis",
+    "memory",
+    "search",
+    "writing"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "AUTONOMOUS",
+  "website_url": "https://rogo.ai",
+  "documentationUrl": "https://rogo.com/platform",
+  "status_page_url": "https://status.rogo.ai/",
+  "companyName": "Rogo Technologies, Inc.",
+  "country": "United States",
+  "founding_year": 2022,
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB",
+    "MOBILE"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Document",
+    "Spreadsheet",
+    "URL",
+    "API"
+  ],
+  "output_types": [
+    "Text",
+    "Document",
+    "Spreadsheet"
+  ],
+  "support_channels": [
+    "EMAIL"
+  ],
+  "mcp_compatible": true,
+  "hasTeamFeatures": true,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "app_store_url": "https://apps.apple.com/us/app/rogo-ai/id6745538983",
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "protocol": "SAML"
+    }
+  }
+}

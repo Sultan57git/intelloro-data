@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "rox",
+  "name": "Rox",
+  "url": "https://intelloro.com/agents/rox",
+  "tagline": "Revenue Agents for the Global 2000",
+  "category_id": "sales",
+  "taskCategories": [
+    "sales-crm",
+    "automation-agents"
+  ],
+  "capabilities": [
+    "automation",
+    "data-analysis",
+    "extraction",
+    "search",
+    "writing"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "AUTONOMOUS",
+  "website_url": "https://rox.com",
+  "documentationUrl": "https://www.rox.com/docs",
+  "changelogUrl": "https://www.rox.com/docs?page=release-notes/release-notes",
+  "status_page_url": "https://status.rox.com/",
+  "companyName": "Rox Data Corp",
+  "country": "United States",
+  "founding_year": 2024,
+  "launch_date": "2025-09-16",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "DESKTOP",
+    "MOBILE"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "URL"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "data_export_formats": [
+    "PPTX",
+    "DOCX"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "EMAIL",
+    "SUPPORT_TICKET",
+    "HELP_CENTER",
+    "KNOWLEDGE_BASE",
+    "DOCUMENTATION"
+  ],
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "app_store_url": "https://apps.apple.com/us/app/rox-ai/id6740219278",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://public-api.rox.com/v0/redoc"
+    },
+    "webhook": {
+      "enabled": false
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta",
+        "Microsoft Entra ID"
+      ],
+      "protocol": "SAML",
+      "scim": true
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "Microsoft"
+      ]
+    }
+  }
+}

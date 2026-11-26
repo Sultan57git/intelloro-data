@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "liner",
+  "name": "Liner",
+  "url": "https://intelloro.com/tools/liner",
+  "tagline": "AI agents for professionals to search, research, and write with accuracy.",
+  "category_id": "search",
+  "taskCategories": [
+    "search-discovery",
+    "research-science",
+    "general-writing",
+    "text-processing"
+  ],
+  "capabilities": [
+    "search",
+    "writing",
+    "summarization",
+    "data-analysis",
+    "agent",
+    "rag",
+    "image-gen"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://liner.com",
+  "documentationUrl": "https://liner.com/developers/docs",
+  "changelogUrl": "https://support.liner.com/hc/en-us/categories/115001312707-Updates-Notices",
+  "status_page_url": "https://status.liner.com/",
+  "companyName": "Liner Corp.",
+  "country": "South Korea",
+  "founding_year": 2015,
+  "launch_date": "2015-01-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "API",
+    "BROWSER_EXTENSION",
+    "MOBILE",
+    "DESKTOP"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English",
+    "Korean",
+    "Japanese",
+    "Chinese"
+  ],
+  "input_types": [
+    "Text",
+    "PDF",
+    "Audio",
+    "URL",
+    "Document"
+  ],
+  "output_types": [
+    "Text",
+    "Image",
+    "Document",
+    "URL",
+    "JSON"
+  ],
+  "maxFileUploadSize": "200MB",
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL",
+    "SUPPORT_TICKET",
+    "HELP_CENTER"
+  ],
+  "mcpServerType": "STREAMABLE_HTTP",
+  "functionCallingSupport": true,
+  "hasTeamFeatures": true,
+  "maxTeamMembers": 20,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "chromeStoreUrl": "https://chromewebstore.google.com/detail/liner-chatgpt-ai-copilot/bmhcbmnbenmcecpmpepghooflbehcack",
+  "edgeStoreUrl": "https://microsoftedge.microsoft.com/addons/detail/liner-ai-copilot-summa/kmhegedbanhfblnoboomoeafpmojfdlp",
+  "app_store_url": "https://apps.apple.com/us/app/liner-ai-search-investing/id955395198",
+  "play_store_url": "https://play.google.com/store/apps/details?id=com.getliner.liner",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://liner.com/developers/docs"
+    }
+  }
+}

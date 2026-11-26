@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "deep-principle",
+  "name": "Deep Principle",
+  "url": "https://intelloro.com/agents/deep-principle",
+  "tagline": "Agentic AI for Materials Discovery & Innovation",
+  "category_id": "research",
+  "taskCategories": [
+    "research-science"
+  ],
+  "capabilities": [
+    "data-analysis",
+    "automation"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "AUTONOMOUS",
+  "website_url": "https://www.deepprinciple.com",
+  "documentationUrl": "https://agentmira.io/help/getting-started",
+  "companyName": "Shenzhen DeepPrinciple Technology Co., Ltd.",
+  "country": "China",
+  "founding_year": 2023,
+  "launch_date": "2026-01-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "Chinese"
+  ],
+  "input_types": [
+    "Text"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "support_channels": [
+    "EMAIL"
+  ],
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://agentmira.io/",
+  "noSignupRequired": false,
+  "worksOffline": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "ENTERPRISE"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "protocol": "LDAP"
+    }
+  }
+}

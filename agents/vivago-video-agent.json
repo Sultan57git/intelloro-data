@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "vivago-video-agent",
+  "name": "Vivago Video Agent",
+  "url": "https://intelloro.com/agents/vivago-video-agent",
+  "tagline": "Create AI Videos & Images with a multi-model AI video generation platform.",
+  "category_id": "creative",
+  "taskCategories": [
+    "video-generation",
+    "image-generation",
+    "video-editing",
+    "image-editing",
+    "social-media"
+  ],
+  "capabilities": [
+    "video-gen",
+    "image-gen",
+    "image-edit",
+    "audio-gen",
+    "text-to-speech",
+    "3d-gen"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://vivago.ai",
+  "companyName": "Sparking Innovations Limited",
+  "country": "Hong Kong",
+  "launch_date": "2026-05-17",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "MOBILE",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "Korean",
+    "Hindi",
+    "Filipino",
+    "Thai",
+    "Vietnamese"
+  ],
+  "input_types": [
+    "Text",
+    "Image",
+    "Video",
+    "URL"
+  ],
+  "output_types": [
+    "Image",
+    "Video",
+    "Text",
+    "3D"
+  ],
+  "responseTime": "SLOW",
+  "support_channels": [
+    "EMAIL"
+  ],
+  "hasDemo": true,
+  "demoUrl": "https://vivago.ai/try-on",
+  "requiresParentApp": false,
+  "app_store_url": "https://apps.apple.com/us/app/vivago-ai-ai-image-video/id6680191964",
+  "play_store_url": "https://play.google.com/store/apps/details?id=com.vivago.ai",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC"
+    }
+  },
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "Apple",
+        "Discord"
+      ]
+    }
+  }
+}

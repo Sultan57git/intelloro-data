@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "capacity-ai",
+  "name": "Capacity AI",
+  "url": "https://intelloro.com/tools/capacity-ai",
+  "tagline": "Unified CX automation platform — AI agents across every channel",
+  "category_id": "customer-support",
+  "taskCategories": [
+    "customer-support",
+    "ai-chatbot",
+    "automation-agents",
+    "data-analytics"
+  ],
+  "capabilities": [
+    "chat",
+    "voice",
+    "automation",
+    "search",
+    "data-analysis",
+    "writing",
+    "translation",
+    "speech-to-text",
+    "text-to-speech"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://capacity.com",
+  "documentationUrl": "https://support.capacity.com/",
+  "status_page_url": "https://capacity.com/status/",
+  "companyName": "Capacity",
+  "country": "United States",
+  "founding_year": 2017,
+  "launch_date": "2017-01-01",
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB",
+    "MOBILE",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Audio",
+    "URL",
+    "API"
+  ],
+  "output_types": [
+    "Text",
+    "Audio",
+    "API"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL"
+  ],
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://capacity.com/request-a-demo/",
+  "noSignupRequired": false,
+  "worksOffline": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "app_store_url": "https://apps.apple.com/us/app/capacity/id1629740333",
+  "play_store_url": "https://play.google.com/store/apps/details?id=com.capacity.capacity",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC"
+    },
+    "sdk": {
+      "available": false
+    },
+    "webhook": {
+      "enabled": false
+    },
+    "sandbox": {
+      "access": "NONE"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta",
+        "Microsoft Entra ID"
+      ]
+    }
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "helpix",
+  "name": "Helpix",
+  "url": "https://intelloro.com/agents/helpix",
+  "tagline": "No pierdas clientes por no coger el teléfono",
+  "category_id": "customer-support",
+  "taskCategories": [
+    "customer-support",
+    "personal-assistant",
+    "automation-agents",
+    "sales-crm"
+  ],
+  "capabilities": [
+    "chat",
+    "automation",
+    "scheduling"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://www.helpix.ai",
+  "companyName": "Helpix",
+  "country": "Spain",
+  "founding_year": 2026,
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "Spanish"
+  ],
+  "input_types": [
+    "Text",
+    "URL"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL"
+  ],
+  "requiresParentApp": false
+}

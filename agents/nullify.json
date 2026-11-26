@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "nullify",
+  "name": "Nullify",
+  "url": "https://intelloro.com/agents/nullify",
+  "tagline": "The Post-Human Product Security Harness",
+  "category_id": "security",
+  "taskCategories": [
+    "cybersecurity",
+    "code-assistant",
+    "developer-platform"
+  ],
+  "capabilities": [
+    "code",
+    "code-review",
+    "automation",
+    "search",
+    "data-analysis",
+    "extraction",
+    "threat-detection",
+    "anomaly-detection",
+    "observability"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "AUTONOMOUS",
+  "website_url": "https://nullify.ai",
+  "documentationUrl": "https://docs.nullify.ai/",
+  "githubUrl": "https://github.com/Nullify-Platform",
+  "companyName": "Nullify Holding Corporation",
+  "country": "Australia",
+  "founding_year": 2022,
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB",
+    "API",
+    "CLI"
+  ],
+  "deployment_type": "HYBRID",
+  "input_types": [
+    "Code",
+    "API"
+  ],
+  "output_types": [
+    "Code",
+    "Text"
+  ],
+  "support_channels": [
+    "EMAIL",
+    "ACCOUNT_MANAGER",
+    "HELP_CENTER",
+    "DOCUMENTATION"
+  ],
+  "mcpServerType": "STDIO",
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://docs.nullify.ai/api-reference/api-reference"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Microsoft Entra ID",
+        "Okta",
+        "Google Workspace"
+      ],
+      "protocol": "OIDC",
+      "scim": true
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "GitHub"
+      ]
+    }
+  }
+}

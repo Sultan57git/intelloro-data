@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "koala-ai",
+  "name": "Koala AI",
+  "url": "https://intelloro.com/tools/koala-ai",
+  "tagline": "AI SEO Platform for Google and AI Search",
+  "category_id": "writing",
+  "taskCategories": [
+    "seo-content",
+    "general-writing",
+    "image-generation",
+    "marketing-general"
+  ],
+  "capabilities": [
+    "writing",
+    "image-gen",
+    "chat",
+    "seo-opt",
+    "browsing",
+    "file-upload",
+    "data-analysis",
+    "agent",
+    "memory"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://koala.sh",
+  "documentationUrl": "https://support.koala.sh",
+  "changelogUrl": "https://koala.sh/changelog",
+  "companyName": "F5 Media, LLC",
+  "country": "United States",
+  "founding_year": 2022,
+  "launch_date": "2023-04-01",
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Image",
+    "PDF",
+    "Document",
+    "Spreadsheet",
+    "Code",
+    "URL"
+  ],
+  "output_types": [
+    "Text",
+    "Image",
+    "Document"
+  ],
+  "data_export_formats": [
+    "CSV",
+    "HTML",
+    "MD",
+    "JSON"
+  ],
+  "responseTime": "SLOW",
+  "support_channels": [
+    "EMAIL",
+    "CHAT",
+    "HELP_CENTER",
+    "DISCORD"
+  ],
+  "mcpServerType": "STREAMABLE_HTTP",
+  "hasDemo": true,
+  "demoUrl": "https://koala.sh/demo",
+  "noSignupRequired": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "docsUrl": "https://koala.sh/pages/api-docs"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  },
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google"
+      ]
+    }
+  }
+}

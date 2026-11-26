@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "planck",
+  "name": "Planck",
+  "url": "https://intelloro.com/tools/planck",
+  "tagline": "Revolutionizing commercial insurance with GenAI for unparalleled accuracy, consistency, and accountability.",
+  "category_id": "insurance-insurtech",
+  "taskCategories": [
+    "finance-accounting",
+    "data-analytics",
+    "automation-agents"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://planckdata.com/",
+  "companyName": "Applied Systems, Inc.",
+  "country": "United States",
+  "founding_year": 2016,
+  "launch_date": "2016-01-01",
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "URL"
+  ],
+  "output_types": [
+    "Text",
+    "Document"
+  ],
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://planckdata.com/let's-talk",
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "ENTERPRISE"
+    }
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "beautiful-ai",
+  "name": "Beautiful.ai",
+  "url": "https://intelloro.com/tools/beautiful-ai",
+  "tagline": "AI presentation software for teams",
+  "category_id": "presentations",
+  "taskCategories": [
+    "design-graphics",
+    "general-writing",
+    "data-analytics"
+  ],
+  "capabilities": [
+    "writing",
+    "image-gen",
+    "data-analysis",
+    "voice"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://www.beautiful.ai",
+  "documentationUrl": "https://support.beautiful.ai",
+  "changelogUrl": "https://www.beautiful.ai/product-updates",
+  "status_page_url": "https://status.beautiful.ai/",
+  "companyName": "Beautiful.ai",
+  "country": "United States",
+  "founding_year": 2015,
+  "launch_date": "2018-01-01",
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "URL",
+    "Document",
+    "Spreadsheet"
+  ],
+  "output_types": [
+    "PDF",
+    "Document",
+    "Image"
+  ],
+  "data_export_formats": [
+    "PDF",
+    "PPTX"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL",
+    "HELP_CENTER"
+  ],
+  "hasTeamFeatures": true,
+  "maxTeamMembers": 20,
+  "noSignupRequired": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta"
+      ],
+      "protocol": "SAML",
+      "scim": true
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google"
+      ]
+    }
+  }
+}

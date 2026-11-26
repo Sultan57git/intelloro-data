@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "langgraph-cloud",
+  "name": "LangGraph",
+  "url": "https://intelloro.com/agents/langgraph-cloud",
+  "tagline": "Agent orchestration framework for reliable AI agents",
+  "category_id": "orchestration-agents",
+  "taskCategories": [
+    "multi-agent-systems",
+    "automation-agents",
+    "developer-platform",
+    "orchestration-agents"
+  ],
+  "capabilities": [
+    "agent",
+    "automation",
+    "code",
+    "memory",
+    "observability",
+    "rag",
+    "search"
+  ],
+  "productType": "FRAMEWORK",
+  "agent_type": "AUTONOMOUS",
+  "website_url": "https://langchain.com/langgraph",
+  "documentationUrl": "https://docs.langchain.com/oss/python/langgraph/overview",
+  "changelogUrl": "https://changelog.langchain.com/",
+  "status_page_url": "https://status.smith.langchain.com/",
+  "githubUrl": "https://github.com/langchain-ai/langgraph",
+  "githubStars": 40061,
+  "openSource": true,
+  "license": [
+    "MIT"
+  ],
+  "companyName": "LangChain",
+  "country": "United States",
+  "founding_year": 2023,
+  "launch_date": "2024-01-08",
+  "pricing_type": "OPEN_SOURCE",
+  "platforms": [
+    "WEB",
+    "API",
+    "CLI"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Code",
+    "Text",
+    "API"
+  ],
+  "output_types": [
+    "Code",
+    "Text",
+    "API"
+  ],
+  "data_export_formats": [
+    "CSV",
+    "JSON",
+    "JSONL"
+  ],
+  "support_channels": [
+    "EMAIL",
+    "COMMUNITY_FORUM",
+    "SUPPORT_PORTAL",
+    "SLACK",
+    "KNOWLEDGE_BASE",
+    "CHAT",
+    "DOCUMENTATION"
+  ],
+  "mcp_compatible": true,
+  "mcpServerType": "STREAMABLE_HTTP",
+  "functionCallingSupport": true,
+  "hasTeamFeatures": true,
+  "noSignupRequired": true,
+  "worksOffline": true,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://api.host.langchain.com/openapi.json"
+    },
+    "sdk": {
+      "available": false
+    },
+    "webhook": {
+      "enabled": true
+    },
+    "sandbox": {
+      "access": "LOGIN_REQUIRED"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta",
+        "Microsoft Entra ID",
+        "Google Workspace"
+      ],
+      "protocol": "SAML",
+      "scim": true
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "GitHub"
+      ]
+    }
+  }
+}

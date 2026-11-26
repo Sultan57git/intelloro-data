@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "asreview",
+  "name": "ASReview",
+  "url": "https://intelloro.com/agents/asreview",
+  "tagline": "Smarter Systematic Reviews with Open-Source AI",
+  "category_id": "research",
+  "taskCategories": [
+    "research-science",
+    "data-analytics"
+  ],
+  "capabilities": [
+    "automation",
+    "data-analysis",
+    "search"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "ASSISTANT",
+  "website_url": "https://asreview.nl",
+  "documentationUrl": "https://asreview.readthedocs.io/en/latest/index.html",
+  "githubUrl": "https://github.com/asreview/asreview",
+  "openSource": true,
+  "companyName": "ASReview",
+  "country": "Netherlands",
+  "founding_year": 2017,
+  "pricing_type": "OPEN_SOURCE",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "SELF_HOSTED",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "support_channels": [
+    "COMMUNITY_FORUM",
+    "DOCUMENTATION"
+  ],
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://asreview.app/signin",
+  "noSignupRequired": true,
+  "worksOffline": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "docsUrl": "https://asreview.readthedocs.io/en/latest/technical/reference/asreview.html"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "GitHub",
+        "Google"
+      ]
+    }
+  }
+}

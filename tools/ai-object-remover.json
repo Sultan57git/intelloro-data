@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "ai-object-remover",
+  "name": "AI Object Remover",
+  "url": "https://intelloro.com/tools/ai-object-remover",
+  "tagline": "Erase Objects from Photos Free",
+  "category_id": "image-editing",
+  "taskCategories": [
+    "image-editing"
+  ],
+  "capabilities": [
+    "image-edit"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://ai-object-remover.com/",
+  "companyName": "AI Object Remover",
+  "founding_year": 2026,
+  "launch_date": "2026-01-01",
+  "pricing_type": "FREE",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "input_types": [
+    "Image"
+  ],
+  "output_types": [
+    "Image"
+  ],
+  "data_export_formats": [
+    "JPG",
+    "PNG",
+    "WEBP"
+  ],
+  "maxFileUploadSize": "20MB",
+  "responseTime": "MODERATE",
+  "hasDemo": true,
+  "demoUrl": "https://ai-object-remover.com/#hero-form",
+  "noSignupRequired": true,
+  "requiresParentApp": false
+}

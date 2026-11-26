@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "phantom-ear",
+  "name": "Fomy",
+  "url": "https://intelloro.com/tools/phantom-ear",
+  "tagline": "Always Listening. Never Seen.",
+  "category_id": "meeting-assistants",
+  "taskCategories": [
+    "productivity",
+    "voice-speech",
+    "text-processing"
+  ],
+  "capabilities": [
+    "chat",
+    "writing",
+    "summarization",
+    "speech-to-text",
+    "memory",
+    "file-upload",
+    "data-analysis",
+    "rag"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://fomy.io",
+  "githubUrl": "https://github.com/fomyio/phantom-ear",
+  "githubStars": 10,
+  "companyName": "Phantom Ear",
+  "founding_year": 2026,
+  "pricing_type": "FREE",
+  "platforms": [
+    "DESKTOP"
+  ],
+  "deployment_type": "SELF_HOSTED",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Audio"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "runtimeType": [
+    "cpu"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL",
+    "COMMUNITY_FORUM"
+  ],
+  "noSignupRequired": true,
+  "worksOffline": true,
+  "requiresParentApp": false
+}

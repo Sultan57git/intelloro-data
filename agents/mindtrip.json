@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "mindtrip",
+  "name": "Mindtrip",
+  "url": "https://intelloro.com/agents/mindtrip",
+  "tagline": "Personal travel assistant that learns what matters to you.",
+  "category_id": "assistant",
+  "taskCategories": [
+    "lifestyle",
+    "personal-assistant",
+    "automation-agents"
+  ],
+  "capabilities": [
+    "chat",
+    "search",
+    "browsing",
+    "memory",
+    "automation",
+    "data-analysis",
+    "writing",
+    "voice"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "ASSISTANT",
+  "website_url": "https://mindtrip.ai",
+  "documentationUrl": "https://resources.mindtrip.ai",
+  "companyName": "Mindtrip, Inc.",
+  "country": "United States",
+  "founding_year": 2023,
+  "launch_date": "2024-05-01",
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB",
+    "MOBILE"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Audio"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL"
+  ],
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://mindtrip.ai/business#contact",
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "app_store_url": "https://apps.apple.com/app/mindtrip-ai-travel-companion/id6503107567",
+  "authCapabilities": {
+    "sso": {
+      "enabled": true
+    }
+  }
+}

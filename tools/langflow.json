@@ -1,0 +1,113 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "langflow",
+  "name": "Langflow",
+  "url": "https://intelloro.com/tools/langflow",
+  "tagline": "Low-code AI builder for agentic and RAG applications",
+  "category_id": "agent-builders",
+  "taskCategories": [
+    "automation-agents",
+    "chatbot-builder",
+    "search-discovery"
+  ],
+  "capabilities": [
+    "agent",
+    "rag",
+    "automation",
+    "chat",
+    "code",
+    "data-analysis",
+    "extraction",
+    "file-upload",
+    "fine-tuning",
+    "memory",
+    "model-eval",
+    "prompt-opt",
+    "search",
+    "text-to-speech",
+    "writing"
+  ],
+  "productType": "FRAMEWORK",
+  "website_url": "https://www.langflow.org",
+  "documentationUrl": "https://docs.langflow.org/",
+  "changelogUrl": "https://github.com/langflow-ai/langflow/releases",
+  "githubUrl": "https://github.com/langflow-ai/langflow",
+  "githubStars": 155453,
+  "openSource": true,
+  "license": [
+    "MIT"
+  ],
+  "companyName": "IBM",
+  "country": "Brazil",
+  "founding_year": 2020,
+  "launch_date": "2023-01-01",
+  "pricing_type": "OPEN_SOURCE",
+  "platforms": [
+    "WEB",
+    "DESKTOP",
+    "API"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Audio",
+    "URL",
+    "JSON",
+    "Document"
+  ],
+  "output_types": [
+    "Text",
+    "JSON",
+    "API"
+  ],
+  "data_export_formats": [
+    "JSON"
+  ],
+  "support_channels": [
+    "DISCORD",
+    "EMAIL",
+    "DOCUMENTATION",
+    "GITHUB",
+    "COMMUNITY_FORUM"
+  ],
+  "mcp_compatible": true,
+  "mcpServerType": "STREAMABLE_HTTP",
+  "functionCallingSupport": true,
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://docs.langflow.org/concepts-playground",
+  "worksOffline": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://docs.langflow.org/api-reference-api-examples"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "JavaScript",
+        "TypeScript"
+      ],
+      "name": "@datastax/langflow-client",
+      "url": "https://www.npmjs.com/package/@datastax/langflow-client"
+    },
+    "webhook": {
+      "enabled": false
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Keycloak"
+      ],
+      "protocol": "OIDC"
+    }
+  }
+}

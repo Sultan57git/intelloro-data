@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "insurance-quantified",
+  "name": "Insurance Quantified",
+  "url": "https://intelloro.com/tools/insurance-quantified",
+  "tagline": "Insurance underwriting software and solutions for growth.",
+  "category_id": "insurance-insurtech",
+  "taskCategories": [
+    "data-analytics",
+    "automation-agents",
+    "finance-accounting"
+  ],
+  "capabilities": [
+    "data-analysis",
+    "extraction",
+    "automation"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://insurancequantified.com/",
+  "status_page_url": "https://status.insurancequantified.com/",
+  "companyName": "Insurance Quantified, LLC",
+  "country": "United States",
+  "founding_year": 2017,
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Document"
+  ],
+  "output_types": [
+    "Text",
+    "Document",
+    "Spreadsheet"
+  ],
+  "support_channels": [
+    "EMAIL"
+  ],
+  "noSignupRequired": false,
+  "requiresParentApp": false
+}

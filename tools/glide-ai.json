@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "glide-ai",
+  "name": "Glide AI",
+  "url": "https://intelloro.com/tools/glide-ai",
+  "tagline": "Turn your spreadsheets into apps in minutes with AI",
+  "category_id": "no-code",
+  "taskCategories": [
+    "nocode-builder",
+    "automation-agents",
+    "data-analytics",
+    "project-management"
+  ],
+  "capabilities": [
+    "automation",
+    "data-analysis",
+    "image-gen",
+    "chat",
+    "summarization"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://glideapps.com",
+  "documentationUrl": "https://www.glideapps.com/docs",
+  "changelogUrl": "https://www.glideapps.com/changelog",
+  "status_page_url": "https://glide-os-status.glideapps.com",
+  "companyName": "Glide",
+  "country": "United States",
+  "founding_year": 2018,
+  "launch_date": "2019-01-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "MOBILE"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Spreadsheet",
+    "Text",
+    "CSV",
+    "PDF"
+  ],
+  "output_types": [
+    "Document",
+    "Text",
+    "Image",
+    "Spreadsheet"
+  ],
+  "data_export_formats": [
+    "CSV",
+    "PDF",
+    "XLSX"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "ACCOUNT_MANAGER",
+    "HELP_CENTER",
+    "COMMUNITY_FORUM",
+    "DOCUMENTATION"
+  ],
+  "mcpServerType": "STREAMABLE_HTTP",
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://apidocs.glideapps.com/api-reference/v2/general/introduction"
+    },
+    "sdk": {
+      "available": false
+    },
+    "webhook": {
+      "enabled": false
+    },
+    "sandbox": {
+      "access": "NONE"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta"
+      ],
+      "scim": false
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google"
+      ]
+    }
+  }
+}

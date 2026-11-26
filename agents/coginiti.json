@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "coginiti",
+  "name": "Coginiti",
+  "url": "https://intelloro.com/agents/coginiti",
+  "tagline": "Operationalize meaning. Accelerate intelligence.",
+  "category_id": "agentic-analytics",
+  "taskCategories": [
+    "data-analytics",
+    "automation-agents"
+  ],
+  "capabilities": [
+    "data-analysis",
+    "automation",
+    "agent",
+    "code"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "ASSISTANT",
+  "website_url": "https://coginiti.co",
+  "documentationUrl": "https://docs.coginiti.co",
+  "githubUrl": "https://github.com/coginiti-dev",
+  "companyName": "Coginiti, Inc.",
+  "country": "United States",
+  "founding_year": 2022,
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB",
+    "API",
+    "DESKTOP"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Code",
+    "Text",
+    "API"
+  ],
+  "output_types": [
+    "Code",
+    "Text"
+  ],
+  "support_channels": [
+    "EMAIL",
+    "PHONE",
+    "SUPPORT_PORTAL",
+    "COMMUNITY_FORUM",
+    "DOCUMENTATION"
+  ],
+  "hasTeamFeatures": true,
+  "worksOffline": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "ENTERPRISE",
+      "type": "REST",
+      "docsUrl": "https://docs.coginiti.co/reference/api-reference/"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta",
+        "Microsoft Entra ID",
+        "Ping Identity",
+        "OneLogin",
+        "Auth0",
+        "Keycloak",
+        "AWS Cognito"
+      ],
+      "protocol": "SAML",
+      "scim": true
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "Microsoft"
+      ]
+    }
+  }
+}

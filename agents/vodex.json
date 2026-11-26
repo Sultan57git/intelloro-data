@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "vodex",
+  "name": "Vodex",
+  "url": "https://intelloro.com/agents/vodex",
+  "tagline": "Voice agents that turn outreach into revenue",
+  "category_id": "voice-agents",
+  "taskCategories": [
+    "voice-speech",
+    "automation-agents",
+    "sales-crm",
+    "customer-support",
+    "finance-accounting"
+  ],
+  "capabilities": [
+    "voice",
+    "automation",
+    "data-analysis",
+    "scheduling",
+    "extraction"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "AUTONOMOUS",
+  "website_url": "https://vodex.ai",
+  "documentationUrl": "https://docs.vodex.ai",
+  "companyName": "Lilchirp AI Technologies Private Limited",
+  "country": "India",
+  "founding_year": 2022,
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "API"
+  ],
+  "output_types": [
+    "Audio",
+    "Text"
+  ],
+  "data_export_formats": [
+    "CSV"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "HELP_CENTER"
+  ],
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "ENTERPRISE",
+      "type": "REST",
+      "docsUrl": "https://docs.vodex.ai/api-reference/introduction"
+    },
+    "sdk": {
+      "available": false
+    },
+    "webhook": {
+      "enabled": true
+    }
+  }
+}

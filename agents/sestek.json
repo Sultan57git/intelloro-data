@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "sestek",
+  "name": "SESTEK",
+  "url": "https://intelloro.com/agents/sestek",
+  "tagline": "Automate resolutions with autonomous AI agents and empower human agents with real-time AI guidance.",
+  "category_id": "customer-support",
+  "taskCategories": [
+    "customer-support",
+    "ai-chatbot",
+    "voice-agents",
+    "voice-speech",
+    "data-analytics"
+  ],
+  "capabilities": [
+    "automation",
+    "speech-to-text",
+    "text-to-speech",
+    "translation",
+    "data-analysis",
+    "agent"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "AUTONOMOUS",
+  "website_url": "https://www.sestek.com",
+  "companyName": "SESTEK",
+  "country": "Türkiye",
+  "founding_year": 2000,
+  "launch_date": "2000-01-01",
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English",
+    "Turkish",
+    "Hindi",
+    "Romanian"
+  ],
+  "input_types": [
+    "Audio",
+    "Text"
+  ],
+  "output_types": [
+    "Text",
+    "Audio"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "PHONE"
+  ],
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://www.sestek.com/demos",
+  "noSignupRequired": true,
+  "worksOffline": true,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "authCapabilities": {
+    "sso": {
+      "enabled": true
+    }
+  }
+}

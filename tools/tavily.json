@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "tavily",
+  "name": "Tavily",
+  "url": "https://intelloro.com/tools/tavily",
+  "tagline": "Connect your AI agents to the web — real-time search API",
+  "category_id": "search",
+  "taskCategories": [
+    "search-discovery",
+    "multi-agent-systems"
+  ],
+  "capabilities": [
+    "search",
+    "extraction",
+    "data-analysis",
+    "agent",
+    "rag",
+    "prompt-opt"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://www.tavily.com",
+  "documentationUrl": "https://docs.tavily.com",
+  "changelogUrl": "https://docs.tavily.com/changelog",
+  "status_page_url": "https://status.tavily.com/",
+  "companyName": "Tavily Inc.",
+  "country": "United States",
+  "founding_year": 2024,
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "API",
+    "CLI"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "URL",
+    "API"
+  ],
+  "output_types": [
+    "Text",
+    "URL",
+    "JSON",
+    "API"
+  ],
+  "responseTime": "INSTANT",
+  "support_channels": [
+    "EMAIL",
+    "COMMUNITY_FORUM",
+    "HELP_CENTER",
+    "DOCUMENTATION"
+  ],
+  "mcpServerType": "STREAMABLE_HTTP",
+  "hasTeamFeatures": true,
+  "noSignupRequired": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://docs.tavily.com/documentation/api-reference/introduction.md"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "Python",
+        "JavaScript"
+      ],
+      "name": "tavily-python, @tavily/core",
+      "url": "https://github.com/tavily-ai/tavily-python"
+    },
+    "sandbox": {
+      "access": "LOGIN_REQUIRED"
+    }
+  },
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "GitHub",
+        "LinkedIn",
+        "Microsoft"
+      ]
+    }
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "replika",
+  "name": "Replika",
+  "url": "https://intelloro.com/tools/replika",
+  "tagline": "The AI friend to do life with",
+  "category_id": "chatbots",
+  "taskCategories": [
+    "ai-chatbot",
+    "personal-assistant",
+    "voice-agents"
+  ],
+  "capabilities": [
+    "chat",
+    "memory",
+    "voice",
+    "vision",
+    "image-gen"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://replika.com",
+  "documentationUrl": "https://help.replika.com/",
+  "companyName": "Luka, Inc.",
+  "country": "United States",
+  "founding_year": 2015,
+  "launch_date": "2017-11-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "MOBILE"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "French",
+    "German",
+    "Portuguese",
+    "Spanish"
+  ],
+  "input_types": [
+    "Text",
+    "Image",
+    "Video",
+    "Audio"
+  ],
+  "output_types": [
+    "Text",
+    "Image",
+    "Video",
+    "Audio"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL",
+    "HELP_CENTER"
+  ],
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "app_store_url": "https://apps.apple.com/us/app/replika-ai-companion-chat/id1158555867",
+  "play_store_url": "https://play.google.com/store/apps/details?id=ai.replika.app",
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "Apple"
+      ]
+    }
+  }
+}

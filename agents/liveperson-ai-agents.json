@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "liveperson-ai-agents",
+  "name": "LivePerson AI Agents",
+  "url": "https://intelloro.com/agents/liveperson-ai-agents",
+  "tagline": "The Enterprise Leader in Predictable Conversational AI",
+  "category_id": "customer-support",
+  "taskCategories": [
+    "customer-support",
+    "ai-chatbot",
+    "automation-agents",
+    "data-analytics"
+  ],
+  "capabilities": [
+    "chat",
+    "automation",
+    "data-analysis",
+    "search",
+    "rag",
+    "writing",
+    "summarization",
+    "extraction",
+    "classification",
+    "prompt-opt"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "ASSISTANT",
+  "website_url": "https://www.liveperson.com/products/ai-agents/",
+  "documentationUrl": "https://developers.liveperson.com/",
+  "changelogUrl": "https://developers.liveperson.com/headless-sdk-changelog.html",
+  "status_page_url": "https://status.liveperson.com/",
+  "companyName": "LivePerson",
+  "country": "United States",
+  "founding_year": 1995,
+  "launch_date": "1995-01-01",
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "API"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "data_export_formats": [
+    "CSV"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL",
+    "SUPPORT_TICKET",
+    "HELP_CENTER",
+    "KNOWLEDGE_BASE",
+    "DOCUMENTATION"
+  ],
+  "supportsBYOModel": true,
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://developers.liveperson.com/knowledgeai-external-apis-knowledgeai-external-apis.html"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta",
+        "Microsoft Entra ID"
+      ],
+      "protocol": "SAML"
+    }
+  }
+}

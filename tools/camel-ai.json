@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "camel-ai",
+  "name": "CAMEL-AI",
+  "url": "https://intelloro.com/tools/camel-ai",
+  "tagline": "Open-source community for building multi-agent systems",
+  "category_id": "agent-builders",
+  "taskCategories": [
+    "automation-agents",
+    "multi-agent-systems",
+    "orchestration-agents",
+    "research-science"
+  ],
+  "capabilities": [
+    "chat",
+    "vision",
+    "browsing",
+    "agent",
+    "code",
+    "writing",
+    "summarization",
+    "search",
+    "memory",
+    "file-upload",
+    "data-analysis",
+    "automation",
+    "rag",
+    "fine-tuning",
+    "image-edit",
+    "image-gen",
+    "text-to-speech",
+    "speech-to-text",
+    "ocr",
+    "embedding"
+  ],
+  "productType": "FRAMEWORK",
+  "website_url": "https://www.camel-ai.org",
+  "documentationUrl": "https://docs.camel-ai.org",
+  "githubUrl": "https://github.com/camel-ai/camel",
+  "githubStars": 17848,
+  "openSource": true,
+  "license": [
+    "Apache-2.0"
+  ],
+  "companyName": "Eigent AI",
+  "country": "United Kingdom",
+  "founding_year": 2023,
+  "launch_date": "2023-01-01",
+  "pricing_type": "OPEN_SOURCE",
+  "platforms": [
+    "API",
+    "CLI"
+  ],
+  "deployment_type": "SELF_HOSTED",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Code",
+    "URL",
+    "PDF",
+    "Image",
+    "Video",
+    "Audio",
+    "Document"
+  ],
+  "output_types": [
+    "Text",
+    "Code",
+    "Document",
+    "Image",
+    "Video",
+    "Audio",
+    "Spreadsheet",
+    "JSON",
+    "PDF"
+  ],
+  "support_channels": [
+    "DISCORD",
+    "GITHUB",
+    "COMMUNITY_FORUM",
+    "DOCUMENTATION"
+  ],
+  "mcp_compatible": true,
+  "functionCallingSupport": true,
+  "supportsBYOModel": true,
+  "worksOffline": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC"
+    },
+    "sdk": {
+      "available": false
+    }
+  }
+}

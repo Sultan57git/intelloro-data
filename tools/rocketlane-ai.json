@@ -1,0 +1,84 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "rocketlane-ai",
+  "name": "Rocketlane AI",
+  "url": "https://intelloro.com/tools/rocketlane-ai",
+  "tagline": "Agentic PSA Platform for Professional Services",
+  "category_id": "project-management",
+  "taskCategories": [
+    "project-management",
+    "automation-agents",
+    "finance-accounting",
+    "data-analytics",
+    "customer-support"
+  ],
+  "capabilities": [
+    "automation",
+    "agent",
+    "data-analysis"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://rocketlane.com",
+  "documentationUrl": "https://help.rocketlane.com/support/home",
+  "changelogUrl": "https://app.getbeamer.com/rocketlaneapp/en",
+  "status_page_url": "https://status.rocketlane.com/",
+  "companyName": "Rocketlane Corp",
+  "country": "United States",
+  "founding_year": 2020,
+  "launch_date": "2021-06-23",
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB",
+    "MOBILE",
+    "API",
+    "SLACK"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "output_types": [
+    "Text",
+    "Document",
+    "Spreadsheet"
+  ],
+  "support_channels": [
+    "SUPPORT_TICKET",
+    "HELP_CENTER"
+  ],
+  "mcpServerType": "STREAMABLE_HTTP",
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "app_store_url": "https://apps.apple.com/in/app/rocketlane/id6450273789",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://developer.rocketlane.com/reference"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta",
+        "Microsoft Entra ID",
+        "Google Workspace"
+      ],
+      "protocol": "SAML",
+      "scim": true
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google"
+      ]
+    }
+  }
+}

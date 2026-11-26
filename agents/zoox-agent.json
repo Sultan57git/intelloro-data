@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "zoox-agent",
+  "name": "Zoox Agent",
+  "url": "https://intelloro.com/agents/zoox-agent",
+  "tagline": "It’s not a car. It’s a robotaxi designed around you.",
+  "category_id": "physical-agents",
+  "taskCategories": [
+    "physical-agents"
+  ],
+  "capabilities": [
+    "automation",
+    "vision"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "AUTONOMOUS",
+  "website_url": "https://zoox.com",
+  "documentationUrl": "https://zoox.com/know-your-ride",
+  "changelogUrl": "https://zoox.com/journal",
+  "companyName": "Zoox, Inc.",
+  "country": "United States",
+  "founding_year": 2014,
+  "launch_date": "2014-01-01",
+  "pricing_type": "PAID",
+  "platforms": [
+    "MOBILE"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Image",
+    "Audio"
+  ],
+  "output_types": [
+    "Text",
+    "Audio"
+  ],
+  "support_channels": [
+    "EMAIL",
+    "PHONE"
+  ],
+  "requiresParentApp": false,
+  "app_store_url": "https://apps.apple.com/us/app/zoox/id1588801295",
+  "play_store_url": "https://play.google.com/store/apps/details?id=com.zoox.android.ride"
+}

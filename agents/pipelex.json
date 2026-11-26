@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "pipelex",
+  "name": "Pipelex",
+  "url": "https://intelloro.com/agents/pipelex",
+  "tagline": "Executable AI Methods for information processing",
+  "category_id": "workflow",
+  "taskCategories": [
+    "automation-agents",
+    "image-generation"
+  ],
+  "capabilities": [
+    "automation",
+    "image-gen",
+    "search",
+    "data-analysis",
+    "code",
+    "extraction",
+    "observability"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "WORKFLOW",
+  "website_url": "https://pipelex.com",
+  "documentationUrl": "https://docs.pipelex.com/latest/",
+  "changelogUrl": "https://docs.pipelex.com/changelog/",
+  "githubUrl": "https://github.com/pipelex/pipelex",
+  "githubStars": 946,
+  "openSource": true,
+  "license": [
+    "Elastic-2.0"
+  ],
+  "companyName": "Evotis S.A.S.",
+  "country": "France",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "API",
+    "CLI"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Image",
+    "PDF",
+    "Document"
+  ],
+  "output_types": [
+    "Text",
+    "Image",
+    "Document",
+    "JSON"
+  ],
+  "data_export_formats": [
+    "CSV"
+  ],
+  "support_channels": [
+    "EMAIL",
+    "SUPPORT_TICKET",
+    "DISCORD",
+    "HELP_CENTER",
+    "DOCUMENTATION"
+  ],
+  "mcpServerType": "STREAMABLE_HTTP",
+  "supportsBYOModel": true,
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "worksOffline": true,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "vscodeMarketplaceUrl": "https://marketplace.visualstudio.com/items?itemName=pipelex.pipelex",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://docs.pipelex.com/latest/api-server/"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "Python",
+        "TypeScript"
+      ],
+      "name": "pipelex-sdk",
+      "url": "https://pypi.org/project/pipelex-sdk/"
+    },
+    "sandbox": {
+      "access": "LOGIN_REQUIRED"
+    }
+  },
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "GitHub"
+      ]
+    }
+  }
+}

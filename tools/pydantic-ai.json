@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "pydantic-ai",
+  "name": "Pydantic AI",
+  "url": "https://intelloro.com/tools/pydantic-ai",
+  "tagline": "Agent framework to build production apps with Pydantic + LLMs",
+  "category_id": "agent-builders",
+  "taskCategories": [
+    "multi-agent-systems",
+    "developer-platform",
+    "ai-observability",
+    "llm evals",
+    "agent governance"
+  ],
+  "capabilities": [
+    "agent",
+    "observability",
+    "data-analysis",
+    "automation",
+    "rag",
+    "fine-tuning",
+    "model-eval",
+    "prompt-opt"
+  ],
+  "productType": "FRAMEWORK",
+  "website_url": "https://pydantic.dev/docs/ai/overview/",
+  "documentationUrl": "https://ai.pydantic.dev",
+  "changelogUrl": "https://pydantic.dev/docs/ai/project/changelog/",
+  "githubUrl": "https://github.com/pydantic/pydantic-ai",
+  "githubStars": 20480,
+  "openSource": true,
+  "license": [
+    "MIT"
+  ],
+  "companyName": "Pydantic Services Inc.",
+  "country": "United Kingdom",
+  "founding_year": 2022,
+  "launch_date": "2024-01-01",
+  "pricing_type": "OPEN_SOURCE",
+  "platforms": [
+    "CLI",
+    "API"
+  ],
+  "deployment_type": "SELF_HOSTED",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Code",
+    "Text"
+  ],
+  "output_types": [
+    "Code",
+    "Text"
+  ],
+  "support_channels": [
+    "EMAIL",
+    "SLACK",
+    "GITHUB",
+    "COMMUNITY_FORUM",
+    "DOCUMENTATION"
+  ],
+  "mcp_compatible": true,
+  "mcpServerType": "STREAMABLE_HTTP",
+  "functionCallingSupport": true,
+  "supportsBYOModel": true,
+  "noSignupRequired": true,
+  "worksOffline": true,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "sdk": {
+      "available": false
+    }
+  }
+}

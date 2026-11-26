@@ -1,0 +1,116 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "seobot",
+  "name": "SEObot",
+  "url": "https://intelloro.com/agents/seobot",
+  "tagline": "Fully autonomous SEO AI agents for busy founders.",
+  "category_id": "marketing",
+  "taskCategories": [
+    "seo-content",
+    "general-writing"
+  ],
+  "capabilities": [
+    "writing",
+    "seo-opt",
+    "search",
+    "browsing",
+    "image-gen",
+    "data-analysis",
+    "automation"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "AUTONOMOUS",
+  "website_url": "https://seobotai.com",
+  "documentationUrl": "https://docs.seobotai.com/en/",
+  "companyName": "SEObot AI",
+  "country": "United States",
+  "founding_year": 2022,
+  "launch_date": "2024-12-27",
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "Arabic",
+    "Basque",
+    "Bangla",
+    "Bulgarian",
+    "Catalan",
+    "Chinese",
+    "Croatian",
+    "Czech",
+    "Danish",
+    "Dutch",
+    "English",
+    "Estonian",
+    "Finnish",
+    "French",
+    "Galician",
+    "German",
+    "Gujarati",
+    "Hebrew",
+    "Hindi",
+    "Hungarian",
+    "Italian",
+    "Japanese",
+    "Korean",
+    "Latvian",
+    "Portuguese",
+    "Russian",
+    "Spanish",
+    "Swedish",
+    "Turkish",
+    "Ukrainian"
+  ],
+  "input_types": [
+    "URL",
+    "Text"
+  ],
+  "output_types": [
+    "Text",
+    "Image"
+  ],
+  "data_export_formats": [
+    "JSON"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "EMAIL",
+    "KNOWLEDGE_BASE"
+  ],
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://app.seobotai.com/",
+  "noSignupRequired": false,
+  "worksOffline": false,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://docs.seobotai.com/en/articles/15275641-add-headlines-api"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "TypeScript"
+      ],
+      "name": "seobot",
+      "url": "https://www.npmjs.com/package/seobot"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  },
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google"
+      ]
+    }
+  }
+}

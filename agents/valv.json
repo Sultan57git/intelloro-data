@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "valv",
+  "name": "valv",
+  "url": "https://intelloro.com/agents/valv",
+  "tagline": "Let your AI agent answer your product data questions.",
+  "category_id": "agentic-analytics",
+  "taskCategories": [
+    "data-analytics",
+    "automation-agents"
+  ],
+  "capabilities": [
+    "data-analysis",
+    "automation",
+    "memory",
+    "code",
+    "search"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "ASSISTANT",
+  "website_url": "https://valv.sh",
+  "documentationUrl": "https://valv.sh/library/",
+  "openSource": true,
+  "companyName": "valv",
+  "country": "Germany",
+  "launch_date": "2026-01-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "DESKTOP",
+    "API",
+    "CLI"
+  ],
+  "deployment_type": "SELF_HOSTED",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Code",
+    "CSV",
+    "Spreadsheet",
+    "API"
+  ],
+  "output_types": [
+    "Text",
+    "Code",
+    "CSV",
+    "Spreadsheet",
+    "Document"
+  ],
+  "data_export_formats": [
+    "CSV",
+    "HTML"
+  ],
+  "support_channels": [
+    "EMAIL"
+  ],
+  "mcp_compatible": true,
+  "mcpServerType": "STDIO",
+  "hasTeamFeatures": true,
+  "noSignupRequired": true,
+  "requiresParentApp": false
+}

@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "retool-ai",
+  "name": "Retool AI",
+  "url": "https://intelloro.com/tools/retool-ai",
+  "tagline": "Build internal software better, with AI",
+  "category_id": "no-code",
+  "taskCategories": [
+    "nocode-builder",
+    "automation-agents",
+    "data-analytics"
+  ],
+  "capabilities": [
+    "chat",
+    "code",
+    "writing",
+    "summarization",
+    "data-analysis",
+    "automation",
+    "agent",
+    "rag",
+    "embedding",
+    "forecasting",
+    "classification",
+    "extraction",
+    "observability"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://retool.com",
+  "documentationUrl": "https://docs.retool.com/",
+  "changelogUrl": "https://docs.retool.com/changelog",
+  "status_page_url": "https://retool.statuspage.io/",
+  "companyName": "Retool",
+  "country": "United States",
+  "founding_year": 2017,
+  "launch_date": "2017-01-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "MOBILE",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "API",
+    "Text",
+    "Code",
+    "URL",
+    "Spreadsheet"
+  ],
+  "output_types": [
+    "Text",
+    "Code",
+    "Document",
+    "Spreadsheet",
+    "Image"
+  ],
+  "support_channels": [
+    "SUPPORT_TICKET",
+    "EMAIL"
+  ],
+  "mcp_compatible": true,
+  "mcpServerType": "STREAMABLE_HTTP",
+  "functionCallingSupport": true,
+  "supportsBYOModel": true,
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "worksOffline": true,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "vscodeMarketplaceUrl": "https://marketplace.visualstudio.com/items?itemName=Retool.retool-vscode-extension",
+  "app_store_url": "https://apps.apple.com/us/app/retool-mobile/id1586183808",
+  "play_store_url": "https://play.google.com/store/apps/details?id=com.retool.retool",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta",
+        "Microsoft Entra ID",
+        "Auth0",
+        "OneLogin",
+        "Google Workspace"
+      ],
+      "protocol": "SAML",
+      "scim": true
+    }
+  }
+}

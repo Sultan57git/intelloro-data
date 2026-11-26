@@ -1,0 +1,108 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "synthesia",
+  "name": "Synthesia",
+  "url": "https://intelloro.com/tools/synthesia",
+  "tagline": "All-in-one AI Video platform for business",
+  "category_id": "video-generation",
+  "taskCategories": [
+    "video-generation",
+    "video-editing",
+    "text-processing",
+    "general-writing",
+    "education-learning"
+  ],
+  "capabilities": [
+    "video-gen",
+    "audio-gen",
+    "translation",
+    "voice",
+    "file-upload",
+    "data-analysis",
+    "automation",
+    "agent",
+    "voice-cloning"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://www.synthesia.io",
+  "documentationUrl": "https://docs.synthesia.io/",
+  "changelogUrl": "https://www.synthesia.io/updates",
+  "status_page_url": "https://status.synthesia.io/",
+  "companyName": "Synthesia Ltd",
+  "country": "United Kingdom",
+  "founding_year": 2017,
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "French",
+    "German",
+    "Spanish",
+    "Portuguese",
+    "Swedish",
+    "Italian",
+    "Dutch",
+    "Japanese"
+  ],
+  "input_types": [
+    "Text",
+    "URL",
+    "Document",
+    "Video",
+    "Image",
+    "Spreadsheet"
+  ],
+  "output_types": [
+    "Video",
+    "Audio",
+    "Text",
+    "PDF"
+  ],
+  "data_export_formats": [
+    "MP4"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "CHAT",
+    "EMAIL",
+    "ACCOUNT_MANAGER",
+    "COMMUNITY_FORUM",
+    "HELP_CENTER",
+    "DOCUMENTATION"
+  ],
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://www.synthesia.io/create-free-ai-video",
+  "noSignupRequired": true,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "chromeStoreUrl": "https://chromewebstore.google.com/detail/synthesia-ai-screen-recor/nfhnknijidlahaoemjlbpfpgpheakoph",
+  "edgeStoreUrl": "https://microsoftedge.microsoft.com/addons/detail/synthesia-ai-screen-rec/afmbpdccalnbbffgjipooliplajpmbnl",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://docs.synthesia.io/reference/introduction"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta",
+        "Microsoft Entra ID",
+        "WorkOS"
+      ],
+      "protocol": "SAML",
+      "scim": true
+    }
+  }
+}

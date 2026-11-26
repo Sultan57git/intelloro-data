@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "lawgeex",
+  "name": "LawGeex",
+  "url": "https://intelloro.com/agents/lawgeex",
+  "tagline": "Conquer Your Contracts",
+  "category_id": "legal-agents",
+  "taskCategories": [
+    "legal-compliance",
+    "automation-agents",
+    "legal compliance"
+  ],
+  "capabilities": [
+    "automation",
+    "data-analysis",
+    "extraction"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "WORKFLOW",
+  "website_url": "https://lawgeex.com",
+  "companyName": "Legalogic Ltd.",
+  "country": "Israel",
+  "founding_year": 2014,
+  "launch_date": "2014-01-01",
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Document",
+    "Text"
+  ],
+  "output_types": [
+    "Document",
+    "Text"
+  ],
+  "responseTime": "SLOW",
+  "support_channels": [
+    "EMAIL",
+    "PHONE"
+  ],
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "requiresParentApp": false
+}

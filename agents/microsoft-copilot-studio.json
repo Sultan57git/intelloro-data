@@ -1,0 +1,120 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "microsoft-copilot-studio",
+  "name": "Microsoft Copilot Studio",
+  "url": "https://intelloro.com/agents/microsoft-copilot-studio",
+  "tagline": "Create, customize, and launch AI agents easily (Microsoft)",
+  "category_id": "orchestration-agents",
+  "taskCategories": [
+    "multi-agent-systems",
+    "developer-platform",
+    "chatbot-builder",
+    "automation-agents",
+    "nocode-builder"
+  ],
+  "capabilities": [
+    "automation",
+    "agent",
+    "chat",
+    "code",
+    "rag"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "WORKFLOW",
+  "website_url": "https://www.microsoft.com/en-us/microsoft-copilot/microsoft-copilot-studio",
+  "documentationUrl": "https://learn.microsoft.com/en-us/copilot/",
+  "changelogUrl": "https://developer.microsoft.com/en-us/changelog",
+  "companyName": "Microsoft",
+  "country": "United States",
+  "founding_year": 1975,
+  "launch_date": "2023-11-15",
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB",
+    "API",
+    "MICROSOFT_TEAMS"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "Arabic",
+    "Basque",
+    "Bulgarian",
+    "Catalan",
+    "Chinese",
+    "Croatian",
+    "Czech",
+    "Danish",
+    "Dutch",
+    "English",
+    "Finnish",
+    "French",
+    "Galician",
+    "German",
+    "Greek",
+    "Hebrew",
+    "Hindi",
+    "Hungarian",
+    "Indonesian",
+    "Italian",
+    "Japanese",
+    "Kazakh",
+    "Korean",
+    "Latvian",
+    "Lithuanian",
+    "Malay",
+    "Norwegian",
+    "Polish",
+    "Portuguese",
+    "Romanian",
+    "Russian",
+    "Serbian",
+    "Slovenian",
+    "Spanish",
+    "Swedish",
+    "Thai",
+    "Turkish",
+    "Ukrainian",
+    "Vietnamese"
+  ],
+  "input_types": [
+    "Text",
+    "API"
+  ],
+  "output_types": [
+    "Text",
+    "API"
+  ],
+  "data_export_formats": [
+    "CSV"
+  ],
+  "maxFileUploadSize": "512MB",
+  "support_channels": [
+    "COMMUNITY_FORUM"
+  ],
+  "mcp_compatible": true,
+  "functionCallingSupport": true,
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "worksOffline": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "vscodeMarketplaceUrl": "https://marketplace.visualstudio.com/items?itemName=ms-CopilotStudio.vscode-copilotstudio",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://learn.microsoft.com/en-us/azure/bot-service/rest-api/bot-framework-rest-direct-line-3-0-concepts"
+    }
+  },
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "Microsoft",
+        "Facebook"
+      ]
+    }
+  }
+}

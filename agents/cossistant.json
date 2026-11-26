@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "cossistant",
+  "name": "Cossistant",
+  "url": "https://intelloro.com/agents/cossistant",
+  "tagline": "AI Agent Customer Support for Your SaaS in Under 10 Lines of Code",
+  "category_id": "customer-support",
+  "taskCategories": [
+    "customer-support",
+    "automation-agents",
+    "chatbot-builder"
+  ],
+  "capabilities": [
+    "chat",
+    "automation",
+    "memory",
+    "file-upload",
+    "data-analysis",
+    "rag",
+    "extraction",
+    "translation"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "ASSISTANT",
+  "website_url": "https://cossistant.com",
+  "documentationUrl": "https://cossistant.com/docs",
+  "changelogUrl": "https://cossistant.com/changelog",
+  "status_page_url": "https://cossistant.openstatus.dev/",
+  "githubUrl": "https://github.com/cossistantcom/cossistant",
+  "githubStars": 729,
+  "openSource": true,
+  "license": [
+    "AGPL-3.0"
+  ],
+  "companyName": "Productized Inc.",
+  "country": "United States",
+  "founding_year": 2025,
+  "launch_date": "2026-01-16",
+  "pricing_type": "OPEN_SOURCE",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English",
+    "French",
+    "Spanish"
+  ],
+  "input_types": [
+    "Text",
+    "Image",
+    "API"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL",
+    "DISCORD",
+    "GITHUB",
+    "HELP_CENTER",
+    "DOCUMENTATION"
+  ],
+  "mcpServerType": "STREAMABLE_HTTP",
+  "functionCallingSupport": true,
+  "supportsBYOModel": true,
+  "hasTeamFeatures": true,
+  "maxTeamMembers": 4,
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "TypeScript"
+      ],
+      "name": "@cossistant/next",
+      "url": "https://www.npmjs.com/package/@cossistant/next"
+    }
+  },
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "GitHub"
+      ]
+    }
+  }
+}

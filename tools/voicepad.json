@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "voicepad",
+  "name": "voicepad",
+  "url": "https://intelloro.com/tools/voicepad",
+  "tagline": "Speak naturally and keep your dictation private with local-first NVIDIA transcription.",
+  "category_id": "voice-speech",
+  "taskCategories": [
+    "voice-speech"
+  ],
+  "capabilities": [
+    "speech-to-text"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "http://voicepad.hyperoot.dev",
+  "documentationUrl": "https://voicepad.hyperoot.dev/docs",
+  "githubUrl": "https://github.com/HYP3R00T/voicepad",
+  "githubStars": 2,
+  "openSource": true,
+  "license": [
+    "MIT"
+  ],
+  "companyName": "voicepad",
+  "country": "Global",
+  "pricing_type": "OPEN_SOURCE",
+  "platforms": [
+    "CLI"
+  ],
+  "deployment_type": "SELF_HOSTED",
+  "input_types": [
+    "Audio"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "data_export_formats": [
+    "WAV",
+    "MD"
+  ],
+  "runtimeType": [
+    "cuda"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "GITHUB",
+    "DOCUMENTATION"
+  ],
+  "noSignupRequired": true,
+  "worksOffline": true,
+  "requiresParentApp": false
+}

@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "rasa",
+  "name": "Rasa",
+  "url": "https://intelloro.com/tools/rasa",
+  "tagline": "Build Trustworthy AI Agents for Real-World Use",
+  "category_id": "agent-builders",
+  "taskCategories": [
+    "automation-agents",
+    "chatbot-builder",
+    "ai-chatbot",
+    "customer-support",
+    "orchestration-agents"
+  ],
+  "capabilities": [
+    "chat",
+    "voice",
+    "agent",
+    "rag",
+    "fine-tuning",
+    "automation"
+  ],
+  "productType": "FRAMEWORK",
+  "website_url": "https://rasa.com",
+  "documentationUrl": "https://www.rasa.com/docs/",
+  "githubUrl": "https://github.com/RasaHQ/rasa",
+  "githubStars": 21347,
+  "openSource": true,
+  "license": [
+    "Apache-2.0"
+  ],
+  "companyName": "Rasa Technologies",
+  "country": "United States",
+  "founding_year": 2016,
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "API",
+    "CLI"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Audio",
+    "API"
+  ],
+  "output_types": [
+    "Text",
+    "Audio"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "COMMUNITY_FORUM",
+    "SUPPORT_PORTAL",
+    "EMAIL",
+    "ACCOUNT_MANAGER"
+  ],
+  "mcp_compatible": true,
+  "mcpServerType": "STDIO",
+  "functionCallingSupport": true,
+  "supportsBYOModel": true,
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "worksOffline": true,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://rasa.com/docs/reference/api/pro/rasa-pro-rest-api"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Keycloak"
+      ]
+    }
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "podium",
+  "name": "Podium",
+  "url": "https://intelloro.com/tools/podium",
+  "tagline": "The #1 converting AI Employee for local businesses.",
+  "category_id": "marketing",
+  "taskCategories": [
+    "sales-crm",
+    "customer-support",
+    "marketing-general",
+    "automation-agents",
+    "ai-chatbot"
+  ],
+  "capabilities": [
+    "chat",
+    "writing",
+    "summarization",
+    "automation",
+    "scheduling",
+    "voice",
+    "text-to-speech",
+    "speech-to-text"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://www.podium.com",
+  "documentationUrl": "https://developer.podium.com/",
+  "status_page_url": "https://status.podium.com",
+  "companyName": "Podium Corporation, Inc.",
+  "country": "United States",
+  "founding_year": 2014,
+  "launch_date": "2014-01-01",
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB",
+    "MOBILE",
+    "BROWSER_EXTENSION",
+    "DESKTOP"
+  ],
+  "deployment_type": "HYBRID",
+  "input_types": [
+    "Text",
+    "URL"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "PHONE",
+    "EMAIL"
+  ],
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "worksOffline": false,
+  "requiresParentApp": false,
+  "chromeStoreUrl": "https://chromewebstore.google.com/detail/podium-pass/pccigfkigplpfbnhngcophohhmllfmda",
+  "app_store_url": "https://apps.apple.com/us/app/podium-small-business-tools/id971412288",
+  "play_store_url": "https://play.google.com/store/apps/details?id=com.ionicframework.ionicapp410897",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://docs.podium.com/reference"
+    },
+    "webhook": {
+      "enabled": true
+    },
+    "sandbox": {
+      "access": "LOGIN_REQUIRED"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "scim": true
+    }
+  }
+}

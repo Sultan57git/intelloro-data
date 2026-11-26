@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "wispr",
+  "name": "wispr",
+  "url": "https://intelloro.com/tools/wispr",
+  "tagline": "Privacy-first voice dictation for macOS.",
+  "category_id": "voice-speech",
+  "taskCategories": [
+    "voice-speech"
+  ],
+  "capabilities": [
+    "voice",
+    "speech-to-text"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://wispr.stormacq.com",
+  "githubUrl": "https://github.com/sebsto/wispr",
+  "githubStars": 163,
+  "openSource": true,
+  "license": [
+    "Apache-2.0"
+  ],
+  "companyName": "Wispr",
+  "country": "Global",
+  "founding_year": 2026,
+  "launch_date": "2026-03-03",
+  "pricing_type": "OPEN_SOURCE",
+  "deployment_type": "SELF_HOSTED",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Audio"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "data_export_formats": [
+    "M4A",
+    "FLAC",
+    "AAC"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "GITHUB"
+  ],
+  "noSignupRequired": true,
+  "worksOffline": true,
+  "requiresParentApp": false
+}

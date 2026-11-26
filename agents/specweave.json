@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "specweave",
+  "name": "SpecWeave",
+  "url": "https://intelloro.com/agents/specweave",
+  "tagline": "Every AI agent in one workspace you own",
+  "category_id": "coding",
+  "taskCategories": [
+    "code-assistant",
+    "multi-agent-systems",
+    "developer-platform",
+    "automation-agents"
+  ],
+  "capabilities": [
+    "code",
+    "automation",
+    "memory",
+    "data-analysis"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "AUTONOMOUS",
+  "website_url": "https://spec-weave.com",
+  "documentationUrl": "https://spec-weave.com/docs/getting-started/",
+  "changelogUrl": "https://spec-weave.com/docs/reference/changelog/",
+  "githubUrl": "https://github.com/anton-abyzov/specweave",
+  "githubStars": 165,
+  "openSource": true,
+  "license": [
+    "MIT"
+  ],
+  "companyName": "SpecWeave",
+  "country": "United States",
+  "launch_date": "2025-10-28",
+  "pricing_type": "OPEN_SOURCE",
+  "platforms": [
+    "DESKTOP",
+    "CLI",
+    "BROWSER_EXTENSION"
+  ],
+  "deployment_type": "SELF_HOSTED",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Code",
+    "Text",
+    "URL"
+  ],
+  "output_types": [
+    "Code",
+    "Text"
+  ],
+  "data_export_formats": [
+    "JSONL",
+    "MD"
+  ],
+  "support_channels": [
+    "EMAIL",
+    "GITHUB",
+    "DOCUMENTATION"
+  ],
+  "mcp_compatible": true,
+  "supportsBYOModel": true,
+  "noSignupRequired": true,
+  "worksOffline": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "chromeStoreUrl": "https://chromewebstore.google.com/detail/specwithcode-browser/okoinngelinfjfkmkcnbgndapeiofgbb"
+}

@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "copymatic",
+  "name": "Copymatic",
+  "url": "https://intelloro.com/tools/copymatic",
+  "tagline": "Write better, faster with AI.",
+  "category_id": "writing",
+  "taskCategories": [
+    "general-writing",
+    "copywriting-marketing",
+    "seo-content",
+    "email-communication"
+  ],
+  "capabilities": [
+    "writing",
+    "summarization"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://copymatic.ai",
+  "companyName": "Next Net Media, LLC",
+  "country": "United States",
+  "founding_year": 2021,
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "Spanish",
+    "French",
+    "German",
+    "Hindi",
+    "Portuguese",
+    "Italian",
+    "Dutch",
+    "Romanian",
+    "Czech",
+    "Slovak",
+    "Slovenian",
+    "Hungarian",
+    "Polish",
+    "Finnish",
+    "Danish",
+    "Swedish",
+    "Norwegian",
+    "Turkish",
+    "Russian",
+    "Japanese",
+    "Chinese",
+    "Thai",
+    "Korean",
+    "Indonesian"
+  ],
+  "input_types": [
+    "Text"
+  ],
+  "output_types": [
+    "Text",
+    "Image"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL",
+    "SUPPORT_TICKET",
+    "PHONE"
+  ],
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "ENTERPRISE"
+    }
+  }
+}

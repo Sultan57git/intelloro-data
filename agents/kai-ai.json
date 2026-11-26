@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "kai-ai",
+  "name": "Kai AI",
+  "url": "https://intelloro.com/agents/kai-ai",
+  "tagline": "Therapist-led, AI-supported mental health care – anytime, anywhere, on any messaging app",
+  "category_id": "assistant",
+  "taskCategories": [
+    "personal-assistant",
+    "lifestyle",
+    "healthcare"
+  ],
+  "capabilities": [
+    "chat",
+    "writing",
+    "memory",
+    "automation"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "ASSISTANT",
+  "website_url": "https://kai.ai",
+  "companyName": "Kai.AI Inc.",
+  "country": "United States",
+  "founding_year": 2020,
+  "pricing_type": "FREE",
+  "platforms": [
+    "MOBILE",
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Audio"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL"
+  ],
+  "hasDemo": true,
+  "demoUrl": "https://kai.ai/book-a-demo-contact/",
+  "noSignupRequired": false,
+  "worksOffline": false
+}

@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "writesonic",
+  "name": "Writesonic",
+  "url": "https://intelloro.com/tools/writesonic",
+  "tagline": "The AI Search Growth Engine — win customers from AI search",
+  "category_id": "marketing",
+  "taskCategories": [
+    "seo-content",
+    "general-writing",
+    "data-analytics",
+    "marketing-general",
+    "automation-agents"
+  ],
+  "capabilities": [
+    "writing",
+    "seo-opt",
+    "data-analysis",
+    "automation",
+    "agent",
+    "search",
+    "browsing"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://writesonic.com",
+  "documentationUrl": "https://docs.writesonic.com/",
+  "changelogUrl": "https://docs.writesonic.com/changelog",
+  "status_page_url": "https://status.writesonic.com/",
+  "companyName": "Writesonic",
+  "country": "United States",
+  "founding_year": 2021,
+  "launch_date": "2021-01-01",
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "URL"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "data_export_formats": [
+    "PDF"
+  ],
+  "support_channels": [
+    "EMAIL",
+    "SUPPORT_TICKET",
+    "ACCOUNT_MANAGER",
+    "SLACK"
+  ],
+  "mcp_compatible": true,
+  "mcpServerType": "STREAMABLE_HTTP",
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "chromeStoreUrl": "https://chromewebstore.google.com/detail/writesonic-seo-keywords-a/kchaponcodemjigejilffhfchecpgdpf",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://apidocs.writesonic.com/api-reference/authentication"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "WorkOS"
+      ],
+      "protocol": "SAML"
+    }
+  }
+}

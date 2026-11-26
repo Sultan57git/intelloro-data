@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "open-beta-volt26-autonomous-os",
+  "name": "OPEN BETA - Volt26, Autonomous OS",
+  "url": "https://intelloro.com/agents/open-beta-volt26-autonomous-os",
+  "tagline": "The team you could not afford, working on the thing you cannot get to.",
+  "category_id": "multi-agent",
+  "taskCategories": [
+    "multi-agent-systems",
+    "automation-agents",
+    "marketing-general"
+  ],
+  "capabilities": [
+    "automation",
+    "writing",
+    "summarization",
+    "search",
+    "data-analysis",
+    "memory",
+    "agent"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "AUTONOMOUS",
+  "website_url": "https://volt26.ai",
+  "changelogUrl": "https://www.volt26.ai/changelog",
+  "companyName": "SLATE VENTURES LTD",
+  "country": "New Zealand",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Document",
+    "Spreadsheet",
+    "URL",
+    "API"
+  ],
+  "output_types": [
+    "Text",
+    "Document",
+    "Spreadsheet"
+  ],
+  "support_channels": [
+    "EMAIL"
+  ],
+  "supportsBYOModel": true,
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google"
+      ]
+    }
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "growlance",
+  "name": "Growlance",
+  "url": "https://intelloro.com/agents/growlance",
+  "tagline": "Stop refreshing the Freelancer.com feed. Let your AI auto-bidder win the work.",
+  "category_id": "sales",
+  "taskCategories": [
+    "sales-crm",
+    "automation-agents"
+  ],
+  "capabilities": [
+    "automation",
+    "writing",
+    "search",
+    "data-analysis",
+    "scheduling",
+    "memory"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://growlance.app",
+  "companyName": "Growlance",
+  "country": "Global",
+  "pricing_type": "PAID",
+  "platforms": [
+    "DESKTOP"
+  ],
+  "deployment_type": "SELF_HOSTED",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "API"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "support_channels": [
+    "EMAIL"
+  ],
+  "supportsBYOModel": true,
+  "noSignupRequired": true,
+  "worksOffline": true,
+  "auditLogs": true,
+  "requiresParentApp": false
+}

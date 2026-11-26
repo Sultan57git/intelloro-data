@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "kintone",
+  "name": "Kintone",
+  "url": "https://intelloro.com/tools/kintone",
+  "tagline": "All your team's workflows & AI in one place.",
+  "category_id": "no-code",
+  "taskCategories": [
+    "automation-agents",
+    "data-analytics",
+    "project-management",
+    "sales-crm",
+    "hr-recruiting"
+  ],
+  "capabilities": [
+    "chat",
+    "data-analysis",
+    "search",
+    "summarization"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://kintone.com",
+  "documentationUrl": "https://get.kintone.help/en/",
+  "status_page_url": "https://status.kintone.com/",
+  "companyName": "Kintone Corporation",
+  "country": "United States",
+  "founding_year": 1997,
+  "launch_date": "2011-01-01",
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB",
+    "MOBILE",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "Japanese",
+    "Chinese (Simplified)",
+    "Chinese (Traditional)",
+    "Spanish",
+    "Thai",
+    "Portuguese"
+  ],
+  "input_types": [
+    "Text",
+    "Spreadsheet"
+  ],
+  "output_types": [
+    "Text",
+    "Document",
+    "Spreadsheet"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "SUPPORT_TICKET"
+  ],
+  "mcpServerType": "STDIO",
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "app_store_url": "https://apps.apple.com/us/app/kintone/id674312865",
+  "play_store_url": "https://play.google.com/store/apps/details?id=com.cybozu.kintone.mobile",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://kintone.dev/en/docs/kintone/rest-api/"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "JavaScript",
+        "Java"
+      ],
+      "name": "Kintone REST API Client",
+      "url": "https://www.npmjs.com/package/@kintone/rest-api-client"
+    },
+    "webhook": {
+      "enabled": true
+    },
+    "sandbox": {
+      "access": "LOGIN_REQUIRED"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta",
+        "OneLogin",
+        "Google Workspace"
+      ],
+      "protocol": "SAML"
+    }
+  }
+}

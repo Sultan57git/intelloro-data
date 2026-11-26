@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "zoho-flow",
+  "name": "Zoho Flow",
+  "url": "https://intelloro.com/tools/zoho-flow",
+  "tagline": "Automate business workflows by creating smart integrations.",
+  "category_id": "automation",
+  "taskCategories": [
+    "automation-agents",
+    "orchestration-agents"
+  ],
+  "capabilities": [
+    "automation",
+    "summarization",
+    "agent"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://www.zoho.com/flow/",
+  "documentationUrl": "https://help.zoho.com/portal/",
+  "changelogUrl": "https://www.zoho.com/flow/release-notes/",
+  "status_page_url": "https://zohostatus.com/",
+  "companyName": "Zoho Corporation Pvt. Ltd.",
+  "country": "India",
+  "founding_year": 1996,
+  "launch_date": "2018-01-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "API",
+    "MOBILE"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "Spanish",
+    "Portuguese",
+    "German",
+    "French",
+    "Dutch",
+    "Japanese",
+    "Arabic",
+    "Indonesian",
+    "Thai",
+    "Vietnamese",
+    "Chinese"
+  ],
+  "input_types": [
+    "API"
+  ],
+  "support_channels": [
+    "EMAIL",
+    "SUPPORT_TICKET",
+    "HELP_CENTER",
+    "KNOWLEDGE_BASE"
+  ],
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "worksOffline": false,
+  "requiresParentApp": false,
+  "app_store_url": "https://apps.apple.com/us/app/zoho-flow-app-integration/id6472815343"
+}

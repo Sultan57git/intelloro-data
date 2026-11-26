@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "emailgen-ai",
+  "name": "EmailGen AI",
+  "url": "https://intelloro.com/tools/emailgen-ai",
+  "tagline": "Generate cold emails that get replies, free and with no signup required.",
+  "category_id": "email-marketing",
+  "taskCategories": [
+    "email-communication",
+    "copywriting-marketing"
+  ],
+  "capabilities": [
+    "writing"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://emailgenai.online/",
+  "companyName": "EmailGen AI",
+  "pricing_type": "FREE",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "hasDemo": true,
+  "demoUrl": "https://emailgenai.online/#generator",
+  "noSignupRequired": true,
+  "requiresParentApp": false
+}

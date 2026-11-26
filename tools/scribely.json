@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "scribely",
+  "name": "Scribely",
+  "url": "https://intelloro.com/tools/scribely",
+  "tagline": "Solutions to operationalize image descriptions for accessibility, discoverability, and AI.",
+  "category_id": "ai-accessibility",
+  "taskCategories": [
+    "ai-accessibility",
+    "general-writing"
+  ],
+  "capabilities": [
+    "writing",
+    "data-analysis"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://scribely.com/",
+  "companyName": "Scribely",
+  "country": "United States",
+  "founding_year": 2020,
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB"
+  ],
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Image",
+    "Video",
+    "Audio",
+    "URL"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "support_channels": [
+    "EMAIL",
+    "PHONE"
+  ],
+  "hasDemo": true,
+  "demoUrl": "https://www.scribely.com/alt-text-checker",
+  "noSignupRequired": true,
+  "requiresParentApp": false
+}

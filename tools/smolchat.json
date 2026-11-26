@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "smolchat",
+  "name": "smolchat",
+  "url": "https://intelloro.com/tools/smolchat",
+  "tagline": "A full-stack agentic AI platform with multi-LLM chat and long-term memory.",
+  "category_id": "chatbots",
+  "taskCategories": [
+    "ai-chatbot",
+    "search-discovery"
+  ],
+  "capabilities": [
+    "chat",
+    "search",
+    "browsing",
+    "memory",
+    "file-upload",
+    "data-analysis",
+    "agent",
+    "rag",
+    "text-to-speech",
+    "speech-to-text"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://smolchat.nnilayy.com",
+  "githubUrl": "https://github.com/nnilayy/smolchat",
+  "githubStars": 1,
+  "openSource": true,
+  "license": [
+    "GPL-3.0"
+  ],
+  "companyName": "smolchat",
+  "country": "Global",
+  "pricing_type": "OPEN_SOURCE",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "SELF_HOSTED",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "URL",
+    "Document",
+    "Audio"
+  ],
+  "output_types": [
+    "Text",
+    "Audio"
+  ],
+  "support_channels": [
+    "EMAIL"
+  ],
+  "hasDemo": true,
+  "demoUrl": "https://smolchat.nnilayy.com",
+  "noSignupRequired": true,
+  "worksOffline": true,
+  "requiresParentApp": false
+}

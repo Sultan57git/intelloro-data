@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "freshdesk-freddy-ai",
+  "name": "Freshdesk Freddy AI",
+  "url": "https://intelloro.com/tools/freshdesk-freddy-ai",
+  "tagline": "AI-powered platform for modern customer service",
+  "category_id": "customer-support",
+  "taskCategories": [
+    "customer-support",
+    "automation-agents",
+    "ai-chatbot"
+  ],
+  "capabilities": [
+    "chat",
+    "writing",
+    "summarization",
+    "translation",
+    "data-analysis",
+    "automation",
+    "agent",
+    "rag",
+    "forecasting",
+    "classification",
+    "extraction",
+    "recommendation",
+    "moderation",
+    "prompt-opt"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://www.freshworks.com/freshdesk/omni/freddy-ai-automation/",
+  "documentationUrl": "https://support.freshdesk.com/support/home",
+  "changelogUrl": "https://www.freshworks.com/freshservice/product-updates/",
+  "status_page_url": "https://freshdesk.freshstatus.io/",
+  "companyName": "Freshworks Inc.",
+  "country": "United States",
+  "founding_year": 2010,
+  "launch_date": "2018-01-01",
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB",
+    "MOBILE",
+    "API",
+    "SLACK",
+    "MICROSOFT_TEAMS"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "German",
+    "Spanish",
+    "French",
+    "Dutch",
+    "Portuguese",
+    "Swedish"
+  ],
+  "input_types": [
+    "Text"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "data_export_formats": [
+    "CSV",
+    "XLSX",
+    "XML",
+    "JSON",
+    "PDF"
+  ],
+  "maxFileUploadSize": "20 MB",
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL",
+    "COMMUNITY_FORUM"
+  ],
+  "mcp_compatible": true,
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "worksOffline": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "app_store_url": "https://apps.apple.com/us/app/freshdesk/id849713306",
+  "play_store_url": "https://play.google.com/store/apps/details?id=com.freshdesk.helpdesk&hl=en",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://developers.freshdesk.com/api/"
+    },
+    "sdk": {
+      "available": false
+    },
+    "webhook": {
+      "enabled": true
+    }
+  },
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google"
+      ]
+    }
+  }
+}

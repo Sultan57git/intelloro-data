@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "focus-mcp",
+  "name": "focus-mcp",
+  "url": "https://intelloro.com/tools/focus-mcp",
+  "tagline": "The agentic platform for cloud operations.",
+  "category_id": "data-analytics",
+  "taskCategories": [
+    "data-analytics",
+    "finance-accounting"
+  ],
+  "capabilities": [
+    "chat",
+    "data-analysis",
+    "automation",
+    "agent",
+    "rag",
+    "extraction"
+  ],
+  "productType": "MCP_SERVER",
+  "website_url": "https://glassity.cloud",
+  "documentationUrl": "https://glassity.cloud/mcp-for-focus",
+  "status_page_url": "https://app.secfix.com/trust/glassity/428423e0ae834bbcb10f2cb8a42a6897",
+  "githubUrl": "https://github.com/glassity/focus-mcp",
+  "githubStars": 12,
+  "openSource": true,
+  "license": [
+    "Apache-2.0"
+  ],
+  "companyName": "Glassity OÜ",
+  "country": "Estonia",
+  "founding_year": 2023,
+  "pricing_type": "OPEN_SOURCE",
+  "platforms": [
+    "CLI"
+  ],
+  "deployment_type": "SELF_HOSTED",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "data_export_formats": [
+    "JSON"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL"
+  ],
+  "mcpServerType": "STDIO",
+  "noSignupRequired": true,
+  "worksOffline": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC"
+    },
+    "sdk": {
+      "available": false
+    }
+  }
+}

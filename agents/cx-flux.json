@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "cx-flux",
+  "name": "Cx-Flux",
+  "url": "https://intelloro.com/agents/cx-flux",
+  "tagline": "Your AI customer assistant for every channel",
+  "category_id": "customer-support",
+  "taskCategories": [
+    "customer-support",
+    "ai-chatbot",
+    "automation-agents",
+    "email-communication",
+    "social-media"
+  ],
+  "capabilities": [
+    "chat",
+    "automation",
+    "memory",
+    "data-analysis",
+    "writing",
+    "translation"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "ASSISTANT",
+  "website_url": "https://cx-flux.com",
+  "companyName": "CX-Flux",
+  "country": "Senegal",
+  "founding_year": 2025,
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "French"
+  ],
+  "input_types": [
+    "Text",
+    "Document",
+    "URL"
+  ],
+  "output_types": [
+    "Text",
+    "PDF"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL"
+  ],
+  "hasTeamFeatures": true,
+  "maxTeamMembers": 15,
+  "noSignupRequired": false,
+  "requiresParentApp": false
+}

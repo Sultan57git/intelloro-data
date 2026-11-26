@@ -1,0 +1,115 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "retell-ai",
+  "name": "Retell AI",
+  "url": "https://intelloro.com/agents/retell-ai",
+  "tagline": "AI voice agent platform for phone call centers",
+  "category_id": "voice-agents",
+  "taskCategories": [
+    "voice-agents",
+    "customer-support",
+    "sales-crm",
+    "automation-agents",
+    "personal-assistant"
+  ],
+  "capabilities": [
+    "voice",
+    "automation",
+    "chat",
+    "speech-to-text",
+    "data-analysis",
+    "rag"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "AUTONOMOUS",
+  "website_url": "https://www.retellai.com",
+  "documentationUrl": "https://docs.retellai.com/general/introduction",
+  "changelogUrl": "https://www.retellai.com/changelog",
+  "status_page_url": "https://status.retellai.com/",
+  "companyName": "Retell AI Inc.",
+  "country": "United States",
+  "founding_year": 2023,
+  "launch_date": "2024-02-01",
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "Portuguese",
+    "Spanish",
+    "German",
+    "Arabic",
+    "Japanese",
+    "Italian",
+    "Greek",
+    "Dutch",
+    "Swedish",
+    "Danish"
+  ],
+  "input_types": [
+    "Audio",
+    "Text",
+    "API"
+  ],
+  "output_types": [
+    "Audio",
+    "Text"
+  ],
+  "data_export_formats": [
+    "JSON"
+  ],
+  "maxFileUploadSize": "50MB",
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL",
+    "COMMUNITY_FORUM",
+    "DISCORD",
+    "DOCUMENTATION",
+    "SUPPORT_PORTAL"
+  ],
+  "mcp_compatible": true,
+  "mcpServerType": "STREAMABLE_HTTP",
+  "functionCallingSupport": true,
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://www.retellai.com/#try-demo",
+  "worksOffline": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://docs.retellai.com/api-references/overview"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "TypeScript",
+        "Python"
+      ],
+      "name": "retell-sdk",
+      "url": "https://www.npmjs.com/package/retell-sdk"
+    },
+    "webhook": {
+      "enabled": true
+    },
+    "sandbox": {
+      "access": "LOGIN_REQUIRED"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google"
+      ]
+    }
+  }
+}

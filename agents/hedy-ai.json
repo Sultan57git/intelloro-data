@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "hedy-ai",
+  "name": "Hedy AI",
+  "url": "https://intelloro.com/agents/hedy-ai",
+  "tagline": "Be the brightest person in the room with real-time AI coaching.",
+  "category_id": "assistant",
+  "taskCategories": [
+    "personal-assistant",
+    "productivity",
+    "voice-speech",
+    "text-processing"
+  ],
+  "capabilities": [
+    "chat",
+    "voice",
+    "speech-to-text",
+    "summarization",
+    "data-analysis",
+    "memory",
+    "automation"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "ASSISTANT",
+  "website_url": "https://hedy.ai",
+  "documentationUrl": "https://hedy.ai/help/",
+  "changelogUrl": "https://feedback.hedy.bot/changelog",
+  "companyName": "Hedy AI LLC",
+  "country": "United States",
+  "founding_year": 2024,
+  "launch_date": "2024-07-17",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "DESKTOP",
+    "API",
+    "MOBILE"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English",
+    "German",
+    "Japanese",
+    "Spanish",
+    "French",
+    "Portuguese"
+  ],
+  "input_types": [
+    "Audio",
+    "URL"
+  ],
+  "output_types": [
+    "Text",
+    "JSON",
+    "CSV"
+  ],
+  "data_export_formats": [
+    "MD",
+    "CSV",
+    "JSON"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "HELP_CENTER",
+    "SLACK"
+  ],
+  "mcpServerType": "STREAMABLE_HTTP",
+  "supportsBYOModel": true,
+  "hasTeamFeatures": true,
+  "maxTeamMembers": 200,
+  "noSignupRequired": true,
+  "worksOffline": true,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "app_store_url": "https://apps.apple.com/us/app/hedy-ai-meeting-coach-notes/id6502325255",
+  "play_store_url": "https://play.google.com/store/apps/details?id=bot.hedy.mobile",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://api.hedy.bot/docs"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "protocol": "SAML",
+      "scim": true
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "Apple"
+      ]
+    }
+  }
+}

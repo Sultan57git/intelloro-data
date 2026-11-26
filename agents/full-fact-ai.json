@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "full-fact-ai",
+  "name": "Full Fact AI",
+  "url": "https://intelloro.com/agents/full-fact-ai",
+  "tagline": "AI tools for fact checkers to monitor public debate and find misinformation.",
+  "category_id": "research",
+  "taskCategories": [
+    "research-science"
+  ],
+  "capabilities": [
+    "search",
+    "data-analysis",
+    "automation"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://fullfact.org/ai",
+  "companyName": "Full Fact",
+  "country": "United Kingdom",
+  "founding_year": 2009,
+  "launch_date": "2010-01-01",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Audio",
+    "Video"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "support_channels": [
+    "EMAIL",
+    "SUPPORT_TICKET",
+    "COMMUNITY_FORUM"
+  ],
+  "noSignupRequired": false,
+  "requiresParentApp": false
+}

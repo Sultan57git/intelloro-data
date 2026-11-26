@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "customer-io-ai-agent",
+  "name": "Customer.io AI Agent",
+  "url": "https://intelloro.com/agents/customer-io-ai-agent",
+  "tagline": "AI-powered customer engagement platform",
+  "category_id": "marketing",
+  "taskCategories": [
+    "marketing-general",
+    "data-analytics",
+    "email-communication"
+  ],
+  "capabilities": [
+    "automation",
+    "data-analysis",
+    "search",
+    "writing",
+    "rag"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "WORKFLOW",
+  "website_url": "https://customer.io",
+  "documentationUrl": "https://docs.customer.io",
+  "changelogUrl": "https://docs.customer.io/release-notes/",
+  "status_page_url": "https://status.customerio.com",
+  "companyName": "Customer.io",
+  "country": "United States",
+  "founding_year": 2012,
+  "launch_date": "2012-01-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "API",
+    "CLI"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "API"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "data_export_formats": [
+    "CSV"
+  ],
+  "support_channels": [
+    "EMAIL",
+    "CHAT",
+    "COMMUNITY_FORUM",
+    "HELP_CENTER",
+    "DOCUMENTATION"
+  ],
+  "mcpServerType": "STREAMABLE_HTTP",
+  "supportsBYOModel": true,
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://customer.io/demo",
+  "noSignupRequired": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://docs.customer.io/integrations/api/customerio-apis"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta",
+        "Microsoft Entra ID",
+        "Google Workspace",
+        "JumpCloud"
+      ],
+      "protocol": "SAML",
+      "scim": true
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google"
+      ]
+    }
+  }
+}

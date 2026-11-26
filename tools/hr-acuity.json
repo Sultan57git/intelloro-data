@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "hr-acuity",
+  "name": "HR Acuity",
+  "url": "https://intelloro.com/tools/hr-acuity",
+  "tagline": "HR Management and Employee Relations Software",
+  "category_id": "hr-recruitment",
+  "taskCategories": [
+    "hr-recruiting",
+    "legal-compliance",
+    "data-analytics",
+    "productivity"
+  ],
+  "capabilities": [
+    "chat",
+    "data-analysis",
+    "automation"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://hracuity.com",
+  "status_page_url": "https://www.hracuity.com/25asystemstatus/",
+  "companyName": "HR Acuity",
+  "country": "United States",
+  "founding_year": 2006,
+  "launch_date": "2006-01-01",
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Document",
+    "Spreadsheet"
+  ],
+  "output_types": [
+    "Text",
+    "Document",
+    "Spreadsheet"
+  ],
+  "support_channels": [
+    "PHONE",
+    "EMAIL"
+  ],
+  "hasTeamFeatures": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "ENTERPRISE",
+      "type": "REST"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Ping Identity"
+      ],
+      "protocol": "SAML"
+    }
+  }
+}

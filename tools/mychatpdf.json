@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "mychatpdf",
+  "name": "MyPDFChat",
+  "url": "https://intelloro.com/tools/mychatpdf",
+  "tagline": "Chat with your documents, get answers you can check.",
+  "category_id": "productivity",
+  "taskCategories": [
+    "legal-compliance",
+    "text-processing",
+    "research-science"
+  ],
+  "capabilities": [
+    "chat",
+    "summarization",
+    "search",
+    "file-upload"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://mypdfchat.com/",
+  "companyName": "MyPDFChat Inc.",
+  "country": "Canada",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "PDF",
+    "Document",
+    "Text"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "EMAIL"
+  ],
+  "noSignupRequired": false,
+  "requiresParentApp": false
+}

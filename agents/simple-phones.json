@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "simple-phones",
+  "name": "Simple Phones",
+  "url": "https://intelloro.com/agents/simple-phones",
+  "tagline": "Never miss a call from a customer.",
+  "category_id": "voice-agents",
+  "taskCategories": [
+    "voice-agents",
+    "customer-support",
+    "sales-crm",
+    "automation-agents"
+  ],
+  "capabilities": [
+    "voice",
+    "automation",
+    "memory",
+    "search"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "ASSISTANT",
+  "website_url": "https://simplephones.ai",
+  "documentationUrl": "https://help.simplephones.ai",
+  "status_page_url": "https://simplephones.cronitorstatus.com/",
+  "companyName": "Simple Phones",
+  "country": "United States",
+  "founding_year": 2023,
+  "launch_date": "2023-01-01",
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Audio",
+    "Text",
+    "URL"
+  ],
+  "output_types": [
+    "Audio",
+    "Text",
+    "API"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "CHAT",
+    "EMAIL"
+  ],
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://help.simplephones.ai/developers/authentication"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  }
+}

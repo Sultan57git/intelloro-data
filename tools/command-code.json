@@ -1,0 +1,94 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "command-code",
+  "name": "Command Code",
+  "url": "https://intelloro.com/tools/command-code",
+  "tagline": "The best coding agent for open models",
+  "category_id": "coding",
+  "taskCategories": [
+    "code-assistant",
+    "multi-agent-systems",
+    "developer-platform",
+    "automation-agents"
+  ],
+  "capabilities": [
+    "code",
+    "code-review",
+    "writing",
+    "summarization",
+    "search",
+    "browsing",
+    "memory",
+    "file-upload",
+    "data-analysis",
+    "automation",
+    "agent",
+    "rag",
+    "fine-tuning",
+    "image-edit",
+    "vision",
+    "prompt-opt"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://commandcode.ai",
+  "documentationUrl": "https://commandcode.ai/docs",
+  "changelogUrl": "https://commandcode.ai/changelog",
+  "status_page_url": "https://status.commandcode.ai",
+  "githubUrl": "https://github.com/CommandCodeAI/command-code",
+  "githubStars": 4120,
+  "companyName": "Langbase, Inc.",
+  "country": "United States",
+  "founding_year": 2023,
+  "launch_date": "2025-11-25",
+  "pricing_type": "PAID",
+  "platforms": [
+    "DESKTOP",
+    "API",
+    "CLI",
+    "WEB"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English",
+    "Chinese"
+  ],
+  "input_types": [
+    "Code",
+    "Text",
+    "Image",
+    "PDF"
+  ],
+  "output_types": [
+    "Code",
+    "Text"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL",
+    "DISCORD"
+  ],
+  "mcp_compatible": true,
+  "functionCallingSupport": true,
+  "supportsBYOModel": true,
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "vscodeMarketplaceUrl": "https://marketplace.visualstudio.com/items?itemName=CommandCode.commandcode-vscode",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://commandcode.ai/docs/provider"
+    }
+  },
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "GitHub"
+      ]
+    }
+  }
+}

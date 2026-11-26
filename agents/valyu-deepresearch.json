@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "valyu-deepresearch",
+  "name": "Valyu DeepResearch",
+  "url": "https://intelloro.com/agents/valyu-deepresearch",
+  "tagline": "Search API and agents for knowledge work.",
+  "category_id": "research",
+  "taskCategories": [
+    "research-science",
+    "data-analytics",
+    "search-discovery"
+  ],
+  "capabilities": [
+    "search",
+    "browsing",
+    "data-analysis",
+    "automation",
+    "rag",
+    "extraction",
+    "writing",
+    "summarization"
+  ],
+  "productType": "INFERENCE_API",
+  "agent_type": "AUTONOMOUS",
+  "website_url": "https://www.valyu.ai/",
+  "documentationUrl": "https://docs.valyu.ai/home",
+  "status_page_url": "https://status.valyu.ai",
+  "companyName": "Valyu.Network Ltd",
+  "country": "United Kingdom",
+  "founding_year": 2023,
+  "launch_date": "2026-05-05",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "API",
+    "WEB",
+    "CLI"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "URL"
+  ],
+  "output_types": [
+    "Text",
+    "CSV",
+    "JSON",
+    "Document"
+  ],
+  "data_export_formats": [
+    "CSV",
+    "JSON",
+    "PDF",
+    "DOCX",
+    "XLSX",
+    "PPTX"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "SLACK",
+    "ACCOUNT_MANAGER"
+  ],
+  "mcpServerType": "STREAMABLE_HTTP",
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://docs.valyu.ai/api-reference/endpoint/deepresearch-create"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "Python",
+        "TypeScript",
+        "Rust"
+      ],
+      "name": "valyu",
+      "url": "https://pypi.org/project/valyu/"
+    },
+    "webhook": {
+      "enabled": true
+    },
+    "sandbox": {
+      "access": "LOGIN_REQUIRED"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "GitHub"
+      ]
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "middleman",
+  "name": "middleman",
+  "url": "https://intelloro.com/agents/middleman",
+  "tagline": "Local-First AI Agent Orchestration",
+  "category_id": "orchestration-agents",
+  "taskCategories": [
+    "multi-agent-systems",
+    "code-assistant",
+    "automation-agents"
+  ],
+  "capabilities": [
+    "automation",
+    "memory",
+    "code"
+  ],
+  "productType": "FRAMEWORK",
+  "website_url": "https://middleman.tools",
+  "githubUrl": "https://github.com/sawyerhood/middleman",
+  "githubStars": 184,
+  "openSource": true,
+  "license": [
+    "Apache-2.0"
+  ],
+  "companyName": "middleman",
+  "country": "Global",
+  "pricing_type": "OPEN_SOURCE",
+  "platforms": [
+    "WEB",
+    "CLI"
+  ],
+  "deployment_type": "SELF_HOSTED",
+  "input_types": [
+    "Code"
+  ],
+  "output_types": [
+    "Code"
+  ],
+  "support_channels": [
+    "GITHUB"
+  ],
+  "requiresParentApp": false
+}

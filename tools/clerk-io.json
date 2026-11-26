@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "clerk-io",
+  "name": "Clerk.io",
+  "url": "https://intelloro.com/tools/clerk-io",
+  "tagline": "Hire the AI Agent that gives your ecommerce an unfair advantage",
+  "category_id": "e-commerce",
+  "taskCategories": [
+    "ecommerce",
+    "search-discovery",
+    "email-communication",
+    "ai-chatbot",
+    "marketing-general"
+  ],
+  "capabilities": [
+    "search",
+    "writing",
+    "summarization",
+    "chat",
+    "data-analysis",
+    "automation",
+    "recommendation",
+    "extraction"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://clerk.io",
+  "documentationUrl": "https://docs.clerk.io/",
+  "changelogUrl": "https://changelog.clerk.io/",
+  "status_page_url": "https://status.clerk.io/",
+  "companyName": "Clerk.io ApS",
+  "country": "Denmark",
+  "founding_year": 2011,
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "API"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "support_channels": [
+    "EMAIL",
+    "PHONE",
+    "HELP_CENTER",
+    "DOCUMENTATION"
+  ],
+  "hasTeamFeatures": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://docs.clerk.io/reference"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "JavaScript"
+      ],
+      "name": "Clerk.js",
+      "url": "https://docs.clerk.io/docs/clerkjs-quick-start"
+    }
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "microsoft-clipchamp",
+  "name": "Microsoft Clipchamp",
+  "url": "https://intelloro.com/tools/microsoft-clipchamp",
+  "tagline": "Online video editor by Microsoft",
+  "category_id": "video-editing",
+  "taskCategories": [
+    "video-editing",
+    "music-audio",
+    "voice-speech"
+  ],
+  "capabilities": [
+    "video-edit",
+    "audio-edit",
+    "text-to-speech",
+    "speech-to-text",
+    "image-edit"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://clipchamp.com/",
+  "documentationUrl": "https://support.microsoft.com/en-us/clipchamp",
+  "changelogUrl": "https://clipchamp.com/en/whats-new/",
+  "companyName": "Microsoft Corporation",
+  "country": "Australia",
+  "founding_year": 2014,
+  "launch_date": "2014-01-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "DESKTOP"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English",
+    "German",
+    "Spanish",
+    "French",
+    "Indonesian",
+    "Portuguese",
+    "Japanese",
+    "Italian",
+    "Russian",
+    "Korean",
+    "Chinese",
+    "Dutch",
+    "Swedish",
+    "Norwegian",
+    "Finnish",
+    "Danish",
+    "Polish",
+    "Greek",
+    "Kazakh",
+    "Malay",
+    "Romanian",
+    "Thai",
+    "Turkish",
+    "Ukrainian",
+    "Vietnamese"
+  ],
+  "input_types": [
+    "Text",
+    "Audio",
+    "Video",
+    "Image"
+  ],
+  "output_types": [
+    "Video",
+    "Audio"
+  ],
+  "data_export_formats": [
+    "MP3"
+  ],
+  "support_channels": [
+    "HELP_CENTER",
+    "EMAIL"
+  ],
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "authCapabilities": {
+    "sso": {
+      "enabled": true
+    }
+  }
+}

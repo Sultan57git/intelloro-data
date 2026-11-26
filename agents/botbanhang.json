@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "botbanhang",
+  "name": "Botbanhang",
+  "url": "https://intelloro.com/agents/botbanhang",
+  "tagline": "Revolutionize customer support with AI and manage all messaging channels in one place.",
+  "category_id": "customer-support",
+  "taskCategories": [
+    "customer-support",
+    "ai-chatbot",
+    "marketing-general",
+    "automation-agents",
+    "data-analytics"
+  ],
+  "capabilities": [
+    "chat",
+    "automation",
+    "translation",
+    "data-analysis",
+    "vision",
+    "voice",
+    "writing"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "ASSISTANT",
+  "website_url": "https://botbanhang.vn",
+  "documentationUrl": "https://docs.botbanhang.vn/master.md",
+  "companyName": "BOT SALES TECHNOLOGY .,JSC",
+  "country": "Vietnam",
+  "founding_year": 2018,
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "MOBILE",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "Vietnamese",
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Image",
+    "Audio",
+    "API"
+  ],
+  "output_types": [
+    "Text",
+    "Image",
+    "Audio",
+    "Document",
+    "Spreadsheet"
+  ],
+  "support_channels": [
+    "EMAIL",
+    "CHAT",
+    "PHONE",
+    "SUPPORT_TICKET",
+    "COMMUNITY_FORUM"
+  ],
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "app_store_url": "https://apps.apple.com/vn/app/retion/id6624302624",
+  "play_store_url": "https://play.google.com/store/apps/details?id=ai.retion.app",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "docsUrl": "https://docs.botbanhang.vn/chatbot-nang-cao/json-api.md"
+    }
+  },
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true
+    }
+  }
+}

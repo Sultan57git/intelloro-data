@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "speechmatics",
+  "name": "Speechmatics",
+  "url": "https://intelloro.com/tools/speechmatics",
+  "tagline": "Speech APIs powering Voice AI — multilingual speech-to-text",
+  "category_id": "voice-speech",
+  "taskCategories": [
+    "voice-speech",
+    "text-processing"
+  ],
+  "capabilities": [
+    "speech-to-text",
+    "translation",
+    "audio-edit",
+    "summarization",
+    "extraction",
+    "classification"
+  ],
+  "productType": "INFERENCE_API",
+  "website_url": "https://speechmatics.com",
+  "documentationUrl": "https://docs.speechmatics.com/",
+  "status_page_url": "https://status.speechmatics.com/",
+  "githubUrl": "https://github.com/speechmatics",
+  "companyName": "Speechmatics",
+  "country": "United Kingdom",
+  "founding_year": 2006,
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "API",
+    "WEB",
+    "DESKTOP"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Audio"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "runtimeType": [
+    "cuda",
+    "cpu"
+  ],
+  "responseTime": "INSTANT",
+  "support_channels": [
+    "COMMUNITY_FORUM",
+    "CHAT",
+    "EMAIL"
+  ],
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "worksOffline": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://docs.speechmatics.com/api-ref"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "Python",
+        "JavaScript",
+        "Rust"
+      ],
+      "name": "speechmatics-python-sdk",
+      "url": "https://github.com/speechmatics/speechmatics-python-sdk"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta",
+        "Microsoft Entra ID",
+        "Google Workspace",
+        "WorkOS"
+      ],
+      "protocol": "SAML"
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "GitHub"
+      ]
+    }
+  }
+}

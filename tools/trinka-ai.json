@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "trinka-ai",
+  "name": "Trinka AI",
+  "url": "https://intelloro.com/tools/trinka-ai",
+  "tagline": "Privacy-first AI writing assistance and academic integrity solutions.",
+  "category_id": "writing",
+  "taskCategories": [
+    "general-writing",
+    "text-processing",
+    "research-science"
+  ],
+  "capabilities": [
+    "writing",
+    "translation",
+    "file-upload",
+    "agent"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://www.trinka.ai",
+  "documentationUrl": "https://developer.trinka.ai/",
+  "companyName": "Crimson AI",
+  "country": "India",
+  "founding_year": 2020,
+  "launch_date": "2020-04-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "DESKTOP",
+    "API",
+    "BROWSER_EXTENSION"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English",
+    "Japanese",
+    "German",
+    "Chinese",
+    "Korean",
+    "Spanish",
+    "Portuguese"
+  ],
+  "input_types": [
+    "Text",
+    "Document"
+  ],
+  "output_types": [
+    "Text",
+    "Document"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL"
+  ],
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://cloud.trinka.ai/guest-mode?redirect=grammer",
+  "noSignupRequired": true,
+  "worksOffline": true,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "chromeStoreUrl": "https://chromewebstore.google.com/detail/trinka-ai-for-chrome/bbcmnbnmngpeofmpcdlcfalbniefegbp",
+  "firefoxUrl": "https://addons.mozilla.org/en-US/firefox/addon/trinka-ai-firefox-browser/",
+  "edgeStoreUrl": "https://microsoftedge.microsoft.com/addons/detail/trinka-ai-for-edge/kjhkcgjfbpppkbhhaocagkmfkkiibeap",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://developer.trinka.ai/docs/Products/Grammar-Checker/Grammar-API_Reference"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "JavaScript"
+      ],
+      "name": "TrinkaSDK",
+      "url": "https://developer.trinka.ai/docs/Products/Grammar-Checker/Grammar-Check-SDK"
+    }
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "indigo-ai",
+  "name": "Indigo AI",
+  "url": "https://intelloro.com/agents/indigo-ai",
+  "tagline": "Automatizza le conversazioni con i tuoi utenti grazie agli Agenti AI",
+  "category_id": "customer-support",
+  "taskCategories": [
+    "customer-support",
+    "sales-crm",
+    "automation-agents",
+    "ai-chatbot",
+    "multi-agent-systems"
+  ],
+  "capabilities": [
+    "automation",
+    "chat",
+    "voice",
+    "memory",
+    "data-analysis"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://indigo.ai",
+  "documentationUrl": "https://trust.indigo.ai/",
+  "companyName": "INDIGO.AI S.R.L",
+  "country": "Italy",
+  "founding_year": 2016,
+  "launch_date": "2016-01-01",
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "Italian",
+    "English",
+    "Portuguese"
+  ],
+  "input_types": [
+    "Text",
+    "Audio"
+  ],
+  "output_types": [
+    "Text",
+    "Audio"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL"
+  ],
+  "mcp_compatible": true,
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://indigo.ai/it/marketing/richiedi-demo/",
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google"
+      ]
+    }
+  }
+}

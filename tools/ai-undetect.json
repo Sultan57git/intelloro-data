@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "ai-undetect",
+  "name": "AI Undetect",
+  "url": "https://intelloro.com/tools/ai-undetect",
+  "tagline": "Rewrite AI-generated content to bypass AI detectors and ensure human-like quality.",
+  "category_id": "writing",
+  "taskCategories": [
+    "general-writing",
+    "text-processing"
+  ],
+  "capabilities": [
+    "writing",
+    "summarization",
+    "translation",
+    "file-upload"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://aiundetect.com",
+  "documentationUrl": "https://aiundetect.com/api",
+  "companyName": "AIundetect LLC",
+  "country": "United States",
+  "founding_year": 2023,
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "Chinese",
+    "Spanish",
+    "Portuguese",
+    "German",
+    "French",
+    "Japanese",
+    "Korean",
+    "Russian",
+    "Hindi",
+    "Italian",
+    "Dutch",
+    "Swedish",
+    "Danish",
+    "Norwegian",
+    "Greek",
+    "Polish"
+  ],
+  "input_types": [
+    "Text",
+    "PDF",
+    "Document"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "maxFileUploadSize": "10MB",
+  "support_channels": [
+    "EMAIL"
+  ],
+  "hasDemo": true,
+  "demoUrl": "https://aiundetect.com",
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "docsUrl": "https://aiundetect.com/api"
+    }
+  },
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google"
+      ]
+    }
+  }
+}

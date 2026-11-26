@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "aws-bedrock-agents",
+  "name": "AWS Bedrock Agents",
+  "url": "https://intelloro.com/agents/aws-bedrock-agents",
+  "tagline": "Automate multistep tasks with generative AI on Amazon Bedrock",
+  "category_id": "orchestration-agents",
+  "taskCategories": [
+    "multi-agent-systems",
+    "developer-platform",
+    "automation-agents",
+    "search-discovery"
+  ],
+  "capabilities": [
+    "automation",
+    "agent",
+    "rag"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "AUTONOMOUS",
+  "website_url": "https://aws.amazon.com/bedrock/agents",
+  "documentationUrl": "https://docs.aws.amazon.com/bedrock/latest/userguide/agents.html",
+  "status_page_url": "https://status.aws.amazon.com/",
+  "license": [
+    "MIT-0"
+  ],
+  "companyName": "Amazon Web Services",
+  "country": "United States",
+  "founding_year": 2006,
+  "launch_date": "2023-11-01",
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "API",
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Code",
+    "API"
+  ],
+  "output_types": [
+    "Text",
+    "Code",
+    "API"
+  ],
+  "maxFileUploadSize": "10MB",
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "SUPPORT_TICKET",
+    "DOCUMENTATION"
+  ],
+  "functionCallingSupport": true,
+  "noSignupRequired": false,
+  "worksOffline": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://docs.aws.amazon.com/bedrock/latest/APIReference/"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "Python"
+      ],
+      "name": "AWS SDK for Python (Boto3)",
+      "url": "https://pypi.org/project/boto3/"
+    },
+    "webhook": {
+      "enabled": false
+    },
+    "sandbox": {
+      "access": "LOGIN_REQUIRED"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": false,
+      "scim": false
+    },
+    "oauth": {
+      "enabled": false
+    }
+  }
+}

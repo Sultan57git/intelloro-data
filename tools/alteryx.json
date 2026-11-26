@@ -1,0 +1,84 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "alteryx",
+  "name": "Alteryx",
+  "url": "https://intelloro.com/tools/alteryx",
+  "tagline": "Automate data workflows and get AI-powered insights.",
+  "category_id": "data-analytics",
+  "taskCategories": [
+    "data-analytics",
+    "automation-agents",
+    "finance-accounting"
+  ],
+  "capabilities": [
+    "data-analysis",
+    "automation",
+    "agent",
+    "rag",
+    "forecasting"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://alteryx.com",
+  "documentationUrl": "https://help.alteryx.com",
+  "changelogUrl": "https://www.alteryx.com/platform/whats-new",
+  "status_page_url": "https://status.alteryxcloud.com/",
+  "companyName": "Alteryx",
+  "country": "United States",
+  "founding_year": 1997,
+  "launch_date": "2006-01-01",
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB",
+    "DESKTOP",
+    "API"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English",
+    "French",
+    "German",
+    "Japanese",
+    "Portuguese",
+    "Spanish"
+  ],
+  "input_types": [
+    "Spreadsheet",
+    "Document",
+    "Text",
+    "API"
+  ],
+  "output_types": [
+    "Text",
+    "Document",
+    "Spreadsheet"
+  ],
+  "support_channels": [
+    "SUPPORT_PORTAL",
+    "COMMUNITY_FORUM",
+    "HELP_CENTER",
+    "DOCUMENTATION"
+  ],
+  "hasTeamFeatures": true,
+  "worksOffline": true,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://api-docs.us1.alteryxcloud.com/"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta",
+        "Microsoft Entra ID"
+      ],
+      "protocol": "SAML",
+      "scim": true
+    }
+  }
+}

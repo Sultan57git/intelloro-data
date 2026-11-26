@@ -1,0 +1,94 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "beam-ai",
+  "name": "Beam AI",
+  "url": "https://intelloro.com/agents/beam-ai",
+  "tagline": "Self-learning AI agents for enterprise operations",
+  "category_id": "workflow",
+  "taskCategories": [
+    "automation-agents",
+    "multi-agent-systems",
+    "finance-accounting",
+    "legal-compliance",
+    "hr-recruiting"
+  ],
+  "capabilities": [
+    "automation",
+    "data-analysis",
+    "memory"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "AUTONOMOUS",
+  "website_url": "https://beam.ai",
+  "documentationUrl": "https://docs.beam.ai/01-getting-started/welcome/welcome",
+  "changelogUrl": "https://beam.ai/resources/changelog",
+  "status_page_url": "https://status.beamstudio.ai/status",
+  "companyName": "Beam AI",
+  "country": "Global",
+  "founding_year": 2022,
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English",
+    "German",
+    "Spanish",
+    "Arabic"
+  ],
+  "input_types": [
+    "Text",
+    "PDF",
+    "Document",
+    "Spreadsheet",
+    "API"
+  ],
+  "output_types": [
+    "Text",
+    "Document",
+    "Spreadsheet",
+    "API"
+  ],
+  "data_export_formats": [
+    "XLSX"
+  ],
+  "maxFileUploadSize": "50MB",
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "EMAIL",
+    "DOCUMENTATION"
+  ],
+  "mcpServerType": "STREAMABLE_HTTP",
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://docs.beam.ai/08-reference/api/overview/overview"
+    },
+    "webhook": {
+      "enabled": false
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Microsoft Entra ID"
+      ],
+      "protocol": "SAML"
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google"
+      ]
+    }
+  }
+}

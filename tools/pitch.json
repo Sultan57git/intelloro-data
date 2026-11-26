@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "pitch",
+  "name": "Pitch",
+  "url": "https://intelloro.com/tools/pitch",
+  "tagline": "The AI presentation workspace",
+  "category_id": "presentations",
+  "taskCategories": [
+    "design-graphics",
+    "general-writing",
+    "automation-agents"
+  ],
+  "capabilities": [
+    "chat",
+    "writing",
+    "image-edit",
+    "video-edit",
+    "data-analysis",
+    "automation",
+    "agent"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://pitch.com",
+  "documentationUrl": "https://help.pitch.com/en/",
+  "changelogUrl": "https://pitch.com/whats-new",
+  "status_page_url": "https://status.pitch.com/",
+  "companyName": "Pitch Software GmbH",
+  "country": "Germany",
+  "founding_year": 2018,
+  "launch_date": "2020-10-20",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "DESKTOP",
+    "MOBILE"
+  ],
+  "deployment_type": "HYBRID",
+  "input_types": [
+    "Text",
+    "Image",
+    "Video",
+    "URL",
+    "Spreadsheet",
+    "Document",
+    "PDF"
+  ],
+  "output_types": [
+    "Document",
+    "PDF",
+    "Video",
+    "Image",
+    "Text",
+    "API"
+  ],
+  "data_export_formats": [
+    "PPTX"
+  ],
+  "maxFileUploadSize": "1GB",
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL",
+    "HELP_CENTER"
+  ],
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "worksOffline": true,
+  "requiresParentApp": false,
+  "app_store_url": "https://apps.apple.com/us/app/pitch-collaborate-on-decks/id1551335606",
+  "play_store_url": "https://play.google.com/store/apps/details?id=com.pitch.android",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://developer.pitch.com/"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "WorkOS",
+        "Okta",
+        "Microsoft Entra ID"
+      ],
+      "protocol": "SAML",
+      "scim": true
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "Apple"
+      ]
+    }
+  }
+}

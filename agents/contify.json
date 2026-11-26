@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "contify",
+  "name": "Contify",
+  "url": "https://intelloro.com/agents/contify",
+  "tagline": "Market and Competitive Intelligence Platform",
+  "category_id": "research",
+  "taskCategories": [
+    "marketing-general",
+    "data-analytics",
+    "automation-agents"
+  ],
+  "capabilities": [
+    "search",
+    "data-analysis",
+    "automation",
+    "extraction",
+    "summarization",
+    "writing"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "ASSISTANT",
+  "website_url": "https://www.contify.com",
+  "changelogUrl": "https://www.contify.com/resources/blog/whats-new-with-contify-market-intelligence-platform-april-2020/",
+  "companyName": "Athena Information Solutions Pvt Ltd",
+  "country": "India",
+  "founding_year": 2009,
+  "launch_date": "2012-01-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "API",
+    "MICROSOFT_TEAMS"
+  ],
+  "deployment_type": "CLOUD",
+  "input_types": [
+    "Text",
+    "URL",
+    "API"
+  ],
+  "output_types": [
+    "Text",
+    "Document"
+  ],
+  "support_channels": [
+    "ACCOUNT_MANAGER"
+  ],
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://www.contify.com/connect-for-a-demo/",
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "chromeStoreUrl": "https://chromewebstore.google.com/detail/contify-capture/pbahoaobibmgbcakbjliponohcofhhlk",
+  "developerAccess": {
+    "api": {
+      "access": "ENTERPRISE",
+      "type": "REST"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta",
+        "Google Workspace",
+        "Microsoft Entra ID",
+        "Salesforce"
+      ],
+      "protocol": "SAML"
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "Microsoft"
+      ]
+    }
+  }
+}

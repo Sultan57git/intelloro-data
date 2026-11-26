@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "amazon-q-developer",
+  "name": "Amazon Q Developer",
+  "url": "https://intelloro.com/tools/amazon-q-developer",
+  "tagline": "Generative AI assistant for software development (AWS)",
+  "category_id": "coding",
+  "taskCategories": [
+    "code-assistant",
+    "developer-platform"
+  ],
+  "capabilities": [
+    "code",
+    "code-review",
+    "chat",
+    "agent"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://aws.amazon.com/q/developer",
+  "documentationUrl": "https://docs.aws.amazon.com/?nc2=h_rsc_lrn_docs",
+  "changelogUrl": "https://docs.aws.amazon.com/amazonq/latest/qdeveloper-ug/doc-history.html",
+  "githubUrl": "https://github.com/aws/amazon-q-developer-cli",
+  "githubStars": 1980,
+  "openSource": true,
+  "license": [
+    "Apache-2.0"
+  ],
+  "companyName": "Amazon Web Services",
+  "country": "United States",
+  "founding_year": 2006,
+  "launch_date": "2024-04-30",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "CLI",
+    "SLACK",
+    "MICROSOFT_TEAMS"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English",
+    "Arabic",
+    "German",
+    "Spanish",
+    "French",
+    "Indonesian",
+    "Italian",
+    "Japanese",
+    "Korean",
+    "Portuguese",
+    "Russian",
+    "Thai",
+    "Turkish",
+    "Vietnamese",
+    "Chinese"
+  ],
+  "input_types": [
+    "Text",
+    "Code"
+  ],
+  "output_types": [
+    "Code",
+    "Text"
+  ],
+  "data_export_formats": [
+    "MD",
+    "HTML"
+  ],
+  "support_channels": [
+    "IN_APP_CHAT",
+    "DOCUMENTATION"
+  ],
+  "mcp_compatible": true,
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "auditLogs": true,
+  "chromeStoreUrl": "https://chromewebstore.google.com/detail/amazon-q-github-issue-hel/oefafjbablenakmhacfllkmpaeabnnfi",
+  "firefoxUrl": "https://addons.mozilla.org/en-US/firefox/addon/amazon-q-github-issue-helper",
+  "edgeStoreUrl": "https://microsoftedge.microsoft.com/addons/detail/amazon-q-github-issue-helper/poghackjbfhejeppjaegbnblangjbmmc",
+  "vscodeMarketplaceUrl": "https://marketplace.visualstudio.com/items?itemName=AmazonWebServices.amazon-q-vscode",
+  "jetbrainsMarketplaceUrl": "https://plugins.jetbrains.com/plugin/24267-amazon-q/",
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Microsoft Entra ID",
+        "Okta"
+      ]
+    }
+  }
+}

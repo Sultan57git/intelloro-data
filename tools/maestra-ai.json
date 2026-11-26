@@ -1,0 +1,114 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "maestra-ai",
+  "name": "Maestra AI",
+  "url": "https://intelloro.com/tools/maestra-ai",
+  "tagline": "AI Media Localization Platform — Live & On-Demand",
+  "category_id": "translation",
+  "taskCategories": [
+    "text-processing",
+    "voice-speech",
+    "video-editing"
+  ],
+  "capabilities": [
+    "translation",
+    "speech-to-text",
+    "text-to-speech",
+    "voice-cloning",
+    "file-upload",
+    "data-analysis"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://maestra.ai",
+  "documentationUrl": "https://maestra.ai/docs",
+  "companyName": "Katara Tech, Inc.",
+  "country": "United States",
+  "founding_year": 2018,
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB",
+    "API",
+    "BROWSER_EXTENSION"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "Arabic",
+    "Danish",
+    "German",
+    "English",
+    "Spanish",
+    "Finnish",
+    "French",
+    "Italian",
+    "Japanese",
+    "Korean",
+    "Dutch",
+    "Polish",
+    "Portuguese",
+    "Swedish",
+    "Turkish",
+    "Chinese"
+  ],
+  "input_types": [
+    "Audio",
+    "Video",
+    "URL"
+  ],
+  "output_types": [
+    "Text",
+    "Audio",
+    "Video",
+    "PDF",
+    "Document",
+    "CSV",
+    "JSON"
+  ],
+  "data_export_formats": [
+    "SRT",
+    "TXT",
+    "DOCX",
+    "MP4"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL",
+    "CHAT",
+    "SUPPORT_TICKET",
+    "HELP_CENTER"
+  ],
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "worksOffline": false,
+  "requiresParentApp": false,
+  "chromeStoreUrl": "https://chromewebstore.google.com/detail/live-voice-translation-tr/ldocnolbfcoiidallliboelnfpkdlgjm",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "docsUrl": "https://maestra.ai/docs"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "JavaScript"
+      ],
+      "name": "@maestra-ai/live-sdk",
+      "url": "https://www.npmjs.com/package/@maestra-ai/live-sdk"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "protocol": "SAML"
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google"
+      ]
+    }
+  }
+}

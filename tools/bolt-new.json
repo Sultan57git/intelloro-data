@@ -1,0 +1,96 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "bolt-new",
+  "name": "Bolt.new",
+  "url": "https://intelloro.com/tools/bolt-new",
+  "tagline": "Build websites, apps & prototypes by chatting with AI",
+  "category_id": "coding",
+  "taskCategories": [
+    "nocode-builder",
+    "code-assistant",
+    "design-graphics"
+  ],
+  "capabilities": [
+    "code",
+    "writing",
+    "image-edit",
+    "automation",
+    "agent",
+    "file-upload",
+    "data-analysis"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://bolt.new",
+  "documentationUrl": "https://support.bolt.new",
+  "changelogUrl": "https://support.bolt.new/release-notes",
+  "status_page_url": "https://status.bolt.new/",
+  "githubUrl": "https://github.com/stackblitz/bolt.new",
+  "githubStars": 16575,
+  "openSource": true,
+  "license": [
+    "MIT"
+  ],
+  "companyName": "StackBlitz",
+  "country": "United States",
+  "founding_year": 2017,
+  "launch_date": "2024-10-03",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Code",
+    "Image",
+    "URL"
+  ],
+  "output_types": [
+    "Code",
+    "Text",
+    "Image",
+    "URL",
+    "Document",
+    "API"
+  ],
+  "maxFileUploadSize": "100MB",
+  "responseTime": "FAST",
+  "support_channels": [
+    "DISCORD"
+  ],
+  "mcp_compatible": true,
+  "functionCallingSupport": false,
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "NONE"
+    },
+    "sdk": {
+      "available": false
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta",
+        "Microsoft Entra ID"
+      ],
+      "protocol": "SAML"
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "GitHub"
+      ]
+    }
+  }
+}

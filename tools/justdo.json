@@ -1,0 +1,134 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "justdo",
+  "name": "justdo",
+  "url": "https://intelloro.com/tools/justdo",
+  "tagline": "Strategic Control Tower for Modern Enterprises.",
+  "category_id": "project-management",
+  "taskCategories": [
+    "project-management",
+    "data-analytics"
+  ],
+  "capabilities": [
+    "writing",
+    "summarization",
+    "data-analysis",
+    "automation",
+    "file-upload"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://justdo.com",
+  "changelogUrl": "https://justdo.com/news",
+  "githubUrl": "https://github.com/justdoinc/justdo",
+  "githubStars": 172,
+  "companyName": "JustDo, Inc.",
+  "country": "United States",
+  "founding_year": 2015,
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB",
+    "MOBILE"
+  ],
+  "deployment_type": "ON_PREMISE",
+  "languages_supported": [
+    "English",
+    "Afrikaans",
+    "Azerbaijani",
+    "Indonesian",
+    "Malay",
+    "Belarusian",
+    "Bulgarian",
+    "Bosnian",
+    "Catalan",
+    "Czech",
+    "Serbian",
+    "Danish",
+    "German",
+    "Greek",
+    "Estonian",
+    "Spanish",
+    "Basque",
+    "French",
+    "Croatian",
+    "Italian",
+    "Kazakh",
+    "Swahili",
+    "Kyrgyz",
+    "Latvian",
+    "Luxembourgish",
+    "Lithuanian",
+    "Hungarian",
+    "Macedonian",
+    "Dutch",
+    "Norwegian Bokmål",
+    "Uzbek",
+    "Polish",
+    "Portuguese",
+    "Russian",
+    "Romanian",
+    "Albanian",
+    "Slovak",
+    "Slovenian",
+    "Finnish",
+    "Swedish",
+    "Vietnamese",
+    "Tajik",
+    "Turkish",
+    "Ukrainian",
+    "Armenian",
+    "Yiddish",
+    "Hebrew",
+    "Arabic",
+    "Amharic",
+    "Nepali",
+    "Hindi",
+    "Bangla",
+    "Tamil",
+    "Thai",
+    "Khmer",
+    "Korean",
+    "Japanese",
+    "Chinese"
+  ],
+  "input_types": [
+    "Text",
+    "Document",
+    "CSV",
+    "Spreadsheet"
+  ],
+  "output_types": [
+    "Text",
+    "Document",
+    "CSV",
+    "Spreadsheet"
+  ],
+  "data_export_formats": [
+    "CSV"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL",
+    "COMMUNITY_FORUM"
+  ],
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "worksOffline": true,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Microsoft Entra ID"
+      ],
+      "protocol": "SAML"
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google"
+      ]
+    }
+  }
+}

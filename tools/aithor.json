@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "aithor",
+  "name": "Aithor",
+  "url": "https://intelloro.com/tools/aithor",
+  "tagline": "Your undetectable AI writer for academic and professional content.",
+  "category_id": "writing",
+  "taskCategories": [
+    "general-writing",
+    "research-science",
+    "text-processing"
+  ],
+  "capabilities": [
+    "writing",
+    "summarization",
+    "translation",
+    "search",
+    "data-analysis",
+    "image-edit",
+    "text-to-speech",
+    "speech-to-text",
+    "prompt-opt",
+    "seo-opt"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://aithor.com",
+  "companyName": "Lydly UAB",
+  "country": "Lithuania",
+  "launch_date": "2023-01-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "Czech",
+    "Danish",
+    "German",
+    "Spanish",
+    "French",
+    "Hindi",
+    "Italian",
+    "Polish",
+    "Portuguese",
+    "Turkish",
+    "Chinese",
+    "Arabic",
+    "Romanian",
+    "Hungarian",
+    "Greek",
+    "Irish",
+    "Dutch",
+    "Norwegian Bokmål",
+    "Swedish",
+    "Finnish",
+    "Slovak",
+    "Croatian",
+    "Slovenian",
+    "Estonian",
+    "Latvian",
+    "Macedonian",
+    "Serbian",
+    "Malay",
+    "Vietnamese",
+    "Korean",
+    "Georgian",
+    "Uzbek",
+    "Bosnian",
+    "Kazakh",
+    "Azerbaijani",
+    "Kyrgyz",
+    "Hebrew"
+  ],
+  "input_types": [
+    "Text",
+    "URL"
+  ],
+  "output_types": [
+    "Text",
+    "Document"
+  ],
+  "support_channels": [
+    "EMAIL"
+  ],
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "docsUrl": "https://platform.aithor.com/AI_Humanizer_B2B_API.pdf"
+    }
+  },
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "Facebook",
+        "X",
+        "LinkedIn"
+      ]
+    }
+  }
+}

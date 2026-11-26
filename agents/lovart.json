@@ -1,0 +1,101 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "lovart",
+  "name": "Lovart",
+  "url": "https://intelloro.com/agents/lovart",
+  "tagline": "The world's first AI design agent",
+  "category_id": "creative",
+  "taskCategories": [
+    "design-graphics",
+    "image-generation",
+    "video-generation",
+    "marketing-general",
+    "social-media"
+  ],
+  "capabilities": [
+    "image-gen",
+    "video-gen",
+    "image-edit",
+    "video-edit",
+    "automation",
+    "search",
+    "memory",
+    "file-upload",
+    "chat"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://www.lovart.ai",
+  "documentationUrl": "https://www.lovart.ai/docs",
+  "changelogUrl": "https://www.lovart.ai/changelog",
+  "companyName": "Lovart",
+  "country": "United States",
+  "founding_year": 2024,
+  "launch_date": "2025-01-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "MOBILE"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "Chinese",
+    "Japanese",
+    "Korean",
+    "German",
+    "French",
+    "Portuguese",
+    "Russian",
+    "Italian",
+    "Spanish"
+  ],
+  "input_types": [
+    "Text",
+    "Image",
+    "PDF",
+    "URL"
+  ],
+  "output_types": [
+    "Image",
+    "Video",
+    "PDF",
+    "Document",
+    "Text"
+  ],
+  "data_export_formats": [
+    "PNG",
+    "JPG",
+    "SVG",
+    "PDF",
+    "PPTX",
+    "MP4",
+    "PSD",
+    "HTML"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "EMAIL"
+  ],
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://www.lovart.ai/canvas",
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "app_store_url": "https://apps.apple.com/us/app/lovart/id6746544072",
+  "play_store_url": "https://play.google.com/store/apps/details?id=com.lovart.app",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC"
+    }
+  },
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "Apple"
+      ]
+    }
+  }
+}

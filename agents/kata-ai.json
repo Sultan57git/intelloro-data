@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "kata-ai",
+  "name": "Kata.ai",
+  "url": "https://intelloro.com/agents/kata-ai",
+  "tagline": "AI Agent & Chatbot for Customer Experience",
+  "category_id": "conversational-interface-agents",
+  "taskCategories": [
+    "automation-agents",
+    "customer-support",
+    "ai-chatbot"
+  ],
+  "capabilities": [
+    "chat",
+    "automation",
+    "search",
+    "data-analysis"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://kata.ai",
+  "status_page_url": "https://status.kata.ai",
+  "githubUrl": "https://github.com/kata-ai/aksara-ui",
+  "githubStars": 192,
+  "license": [
+    "Apache-2.0"
+  ],
+  "companyName": "PT Yesboss Group Indonesia",
+  "country": "Indonesia",
+  "founding_year": 2015,
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "Arabic",
+    "Indonesian",
+    "Uzbek",
+    "Russian"
+  ],
+  "input_types": [
+    "Text"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "support_channels": [
+    "EMAIL"
+  ],
+  "hasTeamFeatures": true,
+  "requiresParentApp": false
+}

@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "fred-ai",
+  "name": "Fred AI",
+  "url": "https://intelloro.com/agents/fred-ai",
+  "tagline": "AI notetaker & actiontaker for meetings, email, and Slack",
+  "category_id": "assistant",
+  "taskCategories": [
+    "productivity",
+    "automation-agents",
+    "email-communication"
+  ],
+  "capabilities": [
+    "chat",
+    "memory",
+    "data-analysis",
+    "automation",
+    "extraction"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "ASSISTANT",
+  "website_url": "https://askfred.fireflies.ai",
+  "documentationUrl": "https://askfred.fireflies.ai/developers",
+  "companyName": "Fireflies.ai Corp.",
+  "country": "United States",
+  "founding_year": 2016,
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "URL"
+  ],
+  "output_types": [
+    "Text",
+    "API"
+  ],
+  "support_channels": [
+    "EMAIL"
+  ],
+  "mcpServerType": "STREAMABLE_HTTP",
+  "functionCallingSupport": true,
+  "noSignupRequired": false,
+  "requiresParentApp": true,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "GraphQL",
+      "docsUrl": "https://docs.fireflies.ai/graphql-api/query/introduction"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "Microsoft"
+      ]
+    }
+  }
+}

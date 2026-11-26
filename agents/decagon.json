@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "decagon",
+  "name": "Decagon AI",
+  "url": "https://intelloro.com/agents/decagon",
+  "tagline": "The AI concierge for every customer",
+  "category_id": "customer-support",
+  "taskCategories": [
+    "customer-support",
+    "ai-chatbot",
+    "automation-agents",
+    "multi-agent-systems"
+  ],
+  "capabilities": [
+    "chat",
+    "voice",
+    "automation",
+    "memory",
+    "data-analysis",
+    "observability"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "AUTONOMOUS",
+  "website_url": "https://decagon.ai",
+  "status_page_url": "https://decagon.statuspage.io",
+  "companyName": "Decagon AI, Inc.",
+  "country": "United States",
+  "founding_year": 2023,
+  "launch_date": "2023-01-01",
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Audio"
+  ],
+  "output_types": [
+    "Text",
+    "Audio"
+  ],
+  "data_export_formats": [
+    "CSV"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL"
+  ],
+  "mcp_compatible": true,
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta",
+        "Microsoft Entra ID"
+      ]
+    }
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "command-zero",
+  "name": "Command Zero",
+  "url": "https://intelloro.com/agents/command-zero",
+  "tagline": "Autonomous AI SOC investigation platform for security operations.",
+  "category_id": "security",
+  "taskCategories": [
+    "cybersecurity"
+  ],
+  "capabilities": [
+    "automation",
+    "data-analysis",
+    "search",
+    "threat-detection",
+    "anomaly-detection",
+    "observability"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "AUTONOMOUS",
+  "website_url": "https://cmdzero.io",
+  "status_page_url": "https://status.cmdzero.io",
+  "companyName": "Command Zero, Inc.",
+  "country": "United States",
+  "founding_year": 2022,
+  "launch_date": "2023-01-01",
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "API"
+  ],
+  "output_types": [
+    "Text",
+    "Document"
+  ],
+  "support_channels": [
+    "EMAIL"
+  ],
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://cmdzero.io/ask",
+  "noSignupRequired": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "ENTERPRISE"
+    }
+  }
+}

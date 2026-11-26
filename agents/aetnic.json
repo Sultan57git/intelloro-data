@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "aetnic",
+  "name": "AETNIC",
+  "url": "https://intelloro.com/agents/aetnic",
+  "tagline": "Sovereign Autonomous AI Orchestrator",
+  "category_id": "coding",
+  "taskCategories": [
+    "multi-agent-systems",
+    "code-assistant",
+    "developer-platform",
+    "cybersecurity"
+  ],
+  "capabilities": [
+    "automation",
+    "code",
+    "code-review",
+    "agent"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "AUTONOMOUS",
+  "website_url": "https://aetnic.com",
+  "companyName": "Aetnic",
+  "country": "United States",
+  "launch_date": "2026-01-01",
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "ON_PREMISE",
+  "input_types": [
+    "Text"
+  ],
+  "output_types": [
+    "Code",
+    "Text",
+    "Document"
+  ],
+  "data_export_formats": [
+    "ZIP"
+  ],
+  "mcp_compatible": true,
+  "supportsBYOModel": true,
+  "worksOffline": true,
+  "requiresParentApp": false
+}

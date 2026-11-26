@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "june-ai",
+  "name": "June AI",
+  "url": "https://intelloro.com/agents/june-ai",
+  "tagline": "Deliver any enterprise system. Grasp any AI opportunity.",
+  "category_id": "workflow",
+  "taskCategories": [
+    "automation-agents",
+    "developer-platform"
+  ],
+  "capabilities": [
+    "automation",
+    "data-analysis",
+    "recommendation"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "WORKFLOW",
+  "website_url": "https://june.ai",
+  "status_page_url": "https://status.june.ai/",
+  "companyName": "June.ai Technologies Inc.",
+  "country": "Israel",
+  "founding_year": 2025,
+  "launch_date": "2026-08-03",
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "support_channels": [
+    "EMAIL"
+  ],
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google"
+      ]
+    }
+  }
+}

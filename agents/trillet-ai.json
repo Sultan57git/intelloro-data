@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "trillet-ai",
+  "name": "Trillet AI",
+  "url": "https://intelloro.com/agents/trillet-ai",
+  "tagline": "Voice AI agents for high-stakes conversations, designed for regulated industries.",
+  "category_id": "voice-agents",
+  "taskCategories": [
+    "voice-speech",
+    "voice-agents",
+    "customer-support",
+    "automation-agents",
+    "email-communication"
+  ],
+  "capabilities": [
+    "voice",
+    "chat",
+    "automation",
+    "scheduling",
+    "data-analysis",
+    "search",
+    "memory"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "ASSISTANT",
+  "website_url": "https://trillet.ai",
+  "documentationUrl": "https://docs.trillet.ai",
+  "changelogUrl": "https://docs.trillet.ai/changelog/changelog",
+  "status_page_url": "https://status.trillet.ai/",
+  "companyName": "Zerodue AI Pty Ltd",
+  "country": "Australia",
+  "founding_year": 2024,
+  "launch_date": "2024-01-01",
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "Spanish",
+    "Arabic",
+    "Hindi",
+    "German"
+  ],
+  "input_types": [
+    "Text",
+    "Audio",
+    "URL",
+    "API"
+  ],
+  "output_types": [
+    "Text",
+    "Audio"
+  ],
+  "data_export_formats": [
+    "CSV"
+  ],
+  "maxFileUploadSize": "50MB",
+  "responseTime": "INSTANT",
+  "support_channels": [
+    "HELP_CENTER",
+    "EMAIL",
+    "COMMUNITY"
+  ],
+  "mcpServerType": "STREAMABLE_HTTP",
+  "functionCallingSupport": true,
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://trillet.ai/#hero-demo-console",
+  "noSignupRequired": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://docs.trillet.ai/v1/api-reference/introduction"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "JavaScript"
+      ],
+      "name": "@trillet-ai/web-sdk",
+      "url": "https://www.npmjs.com/package/@trillet-ai/web-sdk"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google"
+      ]
+    }
+  }
+}

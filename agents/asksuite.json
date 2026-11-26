@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "asksuite",
+  "name": "Asksuite",
+  "url": "https://intelloro.com/agents/asksuite",
+  "tagline": "The all-in-one AI and communication platform that connects hotels and travelers",
+  "category_id": "customer-support",
+  "taskCategories": [
+    "customer-support",
+    "ai-chatbot",
+    "marketing-general",
+    "sales-crm",
+    "automation-agents"
+  ],
+  "capabilities": [
+    "chat",
+    "automation",
+    "data-analysis",
+    "summarization",
+    "extraction"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "AUTONOMOUS",
+  "website_url": "https://asksuite.com",
+  "companyName": "Asksuite Tecnologia Ltda.",
+  "country": "Brazil",
+  "founding_year": 2018,
+  "launch_date": "2018-01-01",
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "Spanish",
+    "Portuguese"
+  ],
+  "input_types": [
+    "Text",
+    "Audio",
+    "URL",
+    "API"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL"
+  ],
+  "hasTeamFeatures": true,
+  "requiresParentApp": false
+}

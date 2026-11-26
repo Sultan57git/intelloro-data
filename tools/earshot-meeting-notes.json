@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "earshot-meeting-notes",
+  "name": "earshot-meeting-notes",
+  "url": "https://intelloro.com/tools/earshot-meeting-notes",
+  "tagline": "AI meeting notes with no bot in your call, recorded locally on Windows and Mac.",
+  "category_id": "meeting-assistants",
+  "taskCategories": [
+    "productivity",
+    "voice-speech",
+    "text-processing"
+  ],
+  "capabilities": [
+    "speech-to-text",
+    "writing",
+    "summarization",
+    "search",
+    "file-upload",
+    "data-analysis"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://tryearshot.app",
+  "documentationUrl": "https://tryearshot.app/guides.html",
+  "changelogUrl": "https://github.com/haydenw22/earshot-meeting-notes/releases",
+  "githubUrl": "https://github.com/haydenw22/earshot-meeting-notes",
+  "githubStars": 5,
+  "openSource": true,
+  "license": [
+    "MIT"
+  ],
+  "companyName": "Earshot App",
+  "country": "Australia",
+  "founding_year": 2026,
+  "launch_date": "2026-06-25",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "DESKTOP"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Audio"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "support_channels": [
+    "GITHUB",
+    "EMAIL"
+  ],
+  "supportsBYOModel": true,
+  "worksOffline": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "webhook": {
+      "enabled": true
+    }
+  }
+}

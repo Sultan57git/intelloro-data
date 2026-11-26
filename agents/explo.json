@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "explo",
+  "name": "Explo",
+  "url": "https://intelloro.com/agents/explo",
+  "tagline": "Embed AI analytics and data sharing for your product",
+  "category_id": "agentic-analytics",
+  "taskCategories": [
+    "data-analytics"
+  ],
+  "capabilities": [
+    "data-analysis",
+    "automation"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://www.explo.co",
+  "documentationUrl": "https://docs.explo.co/explo-help-desk",
+  "changelogUrl": "https://www.explo.co/changelog",
+  "status_page_url": "https://status.explo.co",
+  "companyName": "Kaz Inc.",
+  "country": "United States",
+  "founding_year": 2019,
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "French",
+    "German",
+    "Italian",
+    "Portuguese",
+    "Spanish",
+    "Japanese"
+  ],
+  "input_types": [
+    "API"
+  ],
+  "output_types": [
+    "Text",
+    "CSV",
+    "PDF",
+    "Spreadsheet"
+  ],
+  "data_export_formats": [
+    "CSV",
+    "PDF",
+    "XLSX"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "CHAT",
+    "EMAIL"
+  ],
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "docsUrl": "https://docs.explo.co/api-reference/explos-authentication"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "protocol": "SAML"
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google"
+      ]
+    }
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "fireflies-ai",
+  "name": "Fireflies.ai",
+  "url": "https://intelloro.com/tools/fireflies-ai",
+  "tagline": "The #1 AI Assistant For Your Meetings",
+  "category_id": "meeting-assistants",
+  "taskCategories": [
+    "productivity",
+    "voice-speech",
+    "text-processing",
+    "data-analytics",
+    "automation-agents"
+  ],
+  "capabilities": [
+    "chat",
+    "writing",
+    "summarization",
+    "translation",
+    "voice",
+    "vision",
+    "search",
+    "file-upload",
+    "data-analysis",
+    "automation",
+    "agent"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://fireflies.ai",
+  "documentationUrl": "https://docs.fireflies.ai/",
+  "changelogUrl": "https://fireflies.circle.so/c/fireflies-product-updates/",
+  "companyName": "Fireflies.ai Corp",
+  "country": "United States",
+  "founding_year": 2016,
+  "launch_date": "2019-05-14",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "MOBILE",
+    "API",
+    "BROWSER_EXTENSION",
+    "DESKTOP"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English",
+    "Spanish",
+    "French",
+    "German",
+    "Portuguese"
+  ],
+  "input_types": [
+    "Audio",
+    "Video",
+    "Text",
+    "URL"
+  ],
+  "output_types": [
+    "Text",
+    "Audio",
+    "Video",
+    "Document"
+  ],
+  "data_export_formats": [
+    "MP3",
+    "MP4",
+    "WAV"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL",
+    "HELP_CENTER",
+    "COMMUNITY_FORUM",
+    "LIVE_CHAT"
+  ],
+  "mcpServerType": "STREAMABLE_HTTP",
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "chromeStoreUrl": "https://chromewebstore.google.com/detail/fireflies-ai-meeting-note/meimoidfecamngeoanhnpdjjdcefoldn",
+  "app_store_url": "https://apps.apple.com/us/app/fireflies-ai-notetaker/id6463164203",
+  "play_store_url": "https://play.google.com/store/apps/details?id=ai.fireflies.mobile",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "GraphQL",
+      "docsUrl": "https://docs.fireflies.ai/getting-started/introduction"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta",
+        "Microsoft Entra ID"
+      ],
+      "scim": true
+    }
+  }
+}

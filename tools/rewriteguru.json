@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "rewriteguru",
+  "name": "RewriteGuru",
+  "url": "https://intelloro.com/tools/rewriteguru",
+  "tagline": "Rewrite articles deeply without changing their general idea or meaning.",
+  "category_id": "writing",
+  "taskCategories": [
+    "general-writing",
+    "text-processing"
+  ],
+  "capabilities": [
+    "writing",
+    "summarization",
+    "translation"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://rewriteguru.com",
+  "companyName": "DESIGN MAKER STUDIO PTE. LTD.",
+  "country": "Singapore",
+  "launch_date": "2021-01-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "Russian",
+    "Japanese",
+    "French",
+    "Italian",
+    "German",
+    "Portuguese",
+    "Spanish",
+    "Dutch",
+    "Indonesian",
+    "Turkish"
+  ],
+  "input_types": [
+    "Text"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL",
+    "SUPPORT_TICKET"
+  ],
+  "hasDemo": true,
+  "demoUrl": "https://rewriteguru.com/",
+  "noSignupRequired": true,
+  "requiresParentApp": false
+}

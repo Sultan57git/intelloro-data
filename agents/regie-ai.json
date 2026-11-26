@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "regie-ai",
+  "name": "Regie AI",
+  "url": "https://intelloro.com/agents/regie-ai",
+  "tagline": "An agentic sales workspace, from ICP to pipeline",
+  "category_id": "sales",
+  "taskCategories": [
+    "sales-crm",
+    "automation-agents",
+    "email-communication"
+  ],
+  "capabilities": [
+    "automation",
+    "writing",
+    "search",
+    "data-analysis",
+    "memory"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "AUTONOMOUS",
+  "website_url": "https://www.regie.ai",
+  "changelogUrl": "https://www.regie.ai/changelog",
+  "companyName": "Regie.ai",
+  "country": "United States",
+  "founding_year": 2020,
+  "launch_date": "2020-01-01",
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "CSV",
+    "Document",
+    "URL"
+  ],
+  "output_types": [
+    "Text",
+    "Audio",
+    "Document",
+    "CSV"
+  ],
+  "data_export_formats": [
+    "CSV"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "EMAIL"
+  ],
+  "hasTeamFeatures": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "NONE"
+    },
+    "sdk": {
+      "available": false
+    },
+    "webhook": {
+      "enabled": false
+    },
+    "sandbox": {
+      "access": "NONE"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": false,
+      "scim": false
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "Microsoft"
+      ]
+    }
+  }
+}

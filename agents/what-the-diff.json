@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "what-the-diff",
+  "name": "What The Diff",
+  "url": "https://intelloro.com/agents/what-the-diff",
+  "tagline": "Good code. Great context. Zero busywork.",
+  "category_id": "coding",
+  "taskCategories": [
+    "code-assistant",
+    "productivity",
+    "automation-agents",
+    "email-communication"
+  ],
+  "capabilities": [
+    "code",
+    "code-review",
+    "writing",
+    "summarization",
+    "automation"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "COPILOT",
+  "website_url": "https://whatthediff.ai",
+  "documentationUrl": "https://whatthediff.ai/getting-started",
+  "changelogUrl": "https://app.whatthediff.ai/changelog/github/beyondcode/expose",
+  "companyName": "Beyond Code GmbH",
+  "country": "Germany",
+  "founding_year": 2017,
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Code"
+  ],
+  "output_types": [
+    "Text",
+    "Code",
+    "JSON"
+  ],
+  "data_export_formats": [
+    "JSON"
+  ],
+  "support_channels": [
+    "EMAIL"
+  ],
+  "noSignupRequired": false,
+  "requiresParentApp": true,
+  "parentPlatform": "GitHub",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  },
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "GitHub"
+      ]
+    }
+  }
+}

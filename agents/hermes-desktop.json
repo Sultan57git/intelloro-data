@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "hermes-desktop",
+  "name": "hermes-desktop",
+  "url": "https://intelloro.com/agents/hermes-desktop",
+  "tagline": "Your AI Agent, Always Improving",
+  "category_id": "autonomous",
+  "taskCategories": [
+    "automation-agents",
+    "multi-agent-systems",
+    "personal-assistant",
+    "code-assistant",
+    "ai-chatbot"
+  ],
+  "capabilities": [
+    "memory",
+    "automation",
+    "scheduling",
+    "code",
+    "vision",
+    "image-gen",
+    "text-to-speech",
+    "search",
+    "browsing",
+    "data-analysis",
+    "agent"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "AUTONOMOUS",
+  "website_url": "https://hermesone.org",
+  "documentationUrl": "https://hermesone.org/docs",
+  "changelogUrl": "https://github.com/fathah/hermes-desktop/releases/latest",
+  "githubUrl": "https://github.com/fathah/hermes-desktop",
+  "githubStars": 14430,
+  "openSource": true,
+  "license": [
+    "MIT"
+  ],
+  "companyName": "Hermes One",
+  "country": "Global",
+  "pricing_type": "OPEN_SOURCE",
+  "platforms": [
+    "DESKTOP",
+    "CLI",
+    "SLACK",
+    "DISCORD"
+  ],
+  "deployment_type": "SELF_HOSTED",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Audio",
+    "Code",
+    "URL",
+    "API"
+  ],
+  "output_types": [
+    "Text",
+    "Code",
+    "Image",
+    "Audio"
+  ],
+  "support_channels": [
+    "DISCORD"
+  ],
+  "mcp_compatible": true,
+  "functionCallingSupport": true,
+  "supportsBYOModel": true,
+  "noSignupRequired": true,
+  "worksOffline": true,
+  "requiresParentApp": false
+}

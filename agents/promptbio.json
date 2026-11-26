@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "promptbio",
+  "name": "PromptBio",
+  "url": "https://intelloro.com/agents/promptbio",
+  "tagline": "Automate the Routine, Uncover the Unseen – Catalyze Life Sciences with Agentic AI.",
+  "category_id": "research",
+  "taskCategories": [
+    "data-analytics",
+    "mlops-training",
+    "automation-agents",
+    "research-science"
+  ],
+  "capabilities": [
+    "automation",
+    "data-analysis",
+    "extraction"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://www.promptbio.ai",
+  "companyName": "PromptBio Inc.",
+  "country": "United States",
+  "founding_year": 2023,
+  "launch_date": "2023-01-01",
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "Chinese"
+  ],
+  "input_types": [
+    "Text",
+    "Document"
+  ],
+  "output_types": [
+    "Text",
+    "Document",
+    "JSON"
+  ],
+  "support_channels": [
+    "EMAIL"
+  ],
+  "mcp_compatible": true,
+  "mcpServerType": "STREAMABLE_HTTP",
+  "hasTeamFeatures": true,
+  "maxTeamMembers": 7,
+  "hasDemo": true,
+  "demoUrl": "https://www.promptbio.ai/book-demo.html",
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "webhook": {
+      "enabled": true
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "GitHub"
+      ]
+    }
+  }
+}

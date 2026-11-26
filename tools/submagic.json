@@ -1,0 +1,100 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "submagic",
+  "name": "Submagic",
+  "url": "https://intelloro.com/tools/submagic",
+  "tagline": "Edit shorts 10x faster with AI",
+  "category_id": "video-editing",
+  "taskCategories": [
+    "video-editing",
+    "general-writing",
+    "social-media",
+    "video-generation",
+    "voice-speech"
+  ],
+  "capabilities": [
+    "video-edit",
+    "writing",
+    "summarization",
+    "translation",
+    "vision",
+    "file-upload",
+    "data-analysis",
+    "automation",
+    "image-gen"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://submagic.co",
+  "documentationUrl": "https://docs.submagic.co/",
+  "companyName": "TURBO STUDIO S.A.S.",
+  "country": "France",
+  "founding_year": 2023,
+  "launch_date": "2023-01-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "French",
+    "German",
+    "Spanish",
+    "Polish",
+    "Italian",
+    "Portuguese",
+    "Dutch",
+    "Hindi",
+    "Greek",
+    "Romanian",
+    "Arabic",
+    "Japanese",
+    "Danish",
+    "Slovak",
+    "Czech",
+    "Hungarian",
+    "Bulgarian"
+  ],
+  "input_types": [
+    "Video",
+    "URL",
+    "Audio"
+  ],
+  "output_types": [
+    "Video",
+    "Text"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "EMAIL"
+  ],
+  "mcpServerType": "STREAMABLE_HTTP",
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "worksOffline": false,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://docs.submagic.co/"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "Microsoft"
+      ]
+    }
+  }
+}

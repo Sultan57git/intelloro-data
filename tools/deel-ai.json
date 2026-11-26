@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "deel-ai",
+  "name": "Deel AI",
+  "url": "https://intelloro.com/tools/deel-ai",
+  "tagline": "Hire, manage, pay, & equip anyone, anywhere",
+  "category_id": "hr-recruitment",
+  "taskCategories": [
+    "hr-recruiting",
+    "legal-compliance",
+    "automation-agents"
+  ],
+  "capabilities": [
+    "automation"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://deel.com",
+  "documentationUrl": "https://developer.deel.com/home",
+  "status_page_url": "https://status.deel.com/",
+  "companyName": "Deel",
+  "country": "United States",
+  "founding_year": 2019,
+  "launch_date": "2024-01-01",
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB",
+    "MOBILE"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "French",
+    "German",
+    "Spanish",
+    "Portuguese",
+    "Japanese",
+    "Dutch",
+    "Korean",
+    "Chinese",
+    "Swedish",
+    "Danish"
+  ],
+  "input_types": [
+    "Text",
+    "Document"
+  ],
+  "output_types": [
+    "Text",
+    "Document"
+  ],
+  "support_channels": [
+    "CHAT",
+    "PHONE",
+    "EMAIL"
+  ],
+  "mcpServerType": "STREAMABLE_HTTP",
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "app_store_url": "https://apps.apple.com/us/app/deel-global-payroll-hr/id6478083155",
+  "play_store_url": "https://play.google.com/store/apps/details?id=com.deel.app",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://developer.deel.com/api/stable/reference"
+    },
+    "webhook": {
+      "enabled": true
+    },
+    "sandbox": {
+      "access": "LOGIN_REQUIRED"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta",
+        "Microsoft Entra ID",
+        "OneLogin",
+        "Ping Identity",
+        "JumpCloud"
+      ],
+      "protocol": "SAML"
+    }
+  }
+}

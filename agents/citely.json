@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "citely",
+  "name": "Citely",
+  "url": "https://intelloro.com/agents/citely",
+  "tagline": "Find Sources in Seconds. Cite Only What's Real.",
+  "category_id": "research",
+  "taskCategories": [
+    "research-science"
+  ],
+  "capabilities": [
+    "search",
+    "data-analysis",
+    "automation",
+    "chat",
+    "extraction"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "ASSISTANT",
+  "website_url": "https://citely.ai",
+  "documentationUrl": "https://citely.ai/help-center",
+  "changelogUrl": "https://citely.ai/updates",
+  "companyName": "Citely",
+  "country": "Global",
+  "founding_year": 2025,
+  "launch_date": "2025-10-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "Chinese",
+    "Japanese",
+    "Korean",
+    "Spanish",
+    "German",
+    "French",
+    "Portuguese",
+    "Russian"
+  ],
+  "input_types": [
+    "Text",
+    "API"
+  ],
+  "output_types": [
+    "Text",
+    "Document"
+  ],
+  "data_export_formats": [
+    "DOCX",
+    "BIBTEX",
+    "RIS"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL"
+  ],
+  "mcpServerType": "STREAMABLE_HTTP",
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://citely.ai/docs/api"
+    }
+  },
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google"
+      ]
+    }
+  }
+}

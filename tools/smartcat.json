@@ -1,0 +1,126 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "smartcat",
+  "name": "Smartcat",
+  "url": "https://intelloro.com/tools/smartcat",
+  "tagline": "The AI translation platform for content in any language",
+  "category_id": "translation",
+  "taskCategories": [
+    "text-processing",
+    "general-writing",
+    "automation-agents"
+  ],
+  "capabilities": [
+    "translation",
+    "writing",
+    "image-gen",
+    "video-gen",
+    "audio-gen",
+    "file-upload",
+    "data-analysis",
+    "automation",
+    "rag"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://smartcat.com",
+  "documentationUrl": "https://help.smartcat.com/",
+  "changelogUrl": "https://www.smartcat.com/release-notes/",
+  "status_page_url": "https://status.smartcat.com/",
+  "companyName": "Smartcat Platform Inc.",
+  "country": "United States",
+  "founding_year": 2016,
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB",
+    "API",
+    "CLI",
+    "BROWSER_EXTENSION"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English",
+    "Russian",
+    "Turkish",
+    "German",
+    "Spanish",
+    "Korean",
+    "Japanese",
+    "Chinese",
+    "French",
+    "Arabic",
+    "Polish",
+    "Swedish",
+    "Portuguese",
+    "Italian"
+  ],
+  "input_types": [
+    "PDF",
+    "Image",
+    "Video",
+    "Audio",
+    "Text",
+    "Document",
+    "Spreadsheet",
+    "URL",
+    "JSON",
+    "Code",
+    "API"
+  ],
+  "output_types": [
+    "Text",
+    "Document",
+    "Spreadsheet",
+    "Image",
+    "Video",
+    "Audio",
+    "PDF",
+    "JSON",
+    "Code"
+  ],
+  "data_export_formats": [
+    "DOCX",
+    "PDF",
+    "JSON",
+    "JPG"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "HELP_CENTER",
+    "EMAIL",
+    "SUPPORT_TICKET"
+  ],
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://www.smartcat.com/product-tour/",
+  "noSignupRequired": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "chromeStoreUrl": "https://chromewebstore.google.com/detail/fcacddefhoikdgoipclmkgacbnndohoj",
+  "firefoxUrl": "https://addons.mozilla.org/en-US/firefox/addon/smartcat-agent/",
+  "edgeStoreUrl": "https://microsoftedge.microsoft.com/addons/detail/smartcat-agent/abelkhlmhifoonnjijiafgpacieghlkn",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://developers.smartcat.com/api/"
+    },
+    "webhook": {
+      "enabled": true
+    },
+    "sandbox": {
+      "access": "LOGIN_REQUIRED"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta",
+        "Microsoft Entra ID",
+        "Duo"
+      ],
+      "protocol": "SAML"
+    }
+  }
+}

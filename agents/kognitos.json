@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "kognitos",
+  "name": "Kognitos",
+  "url": "https://intelloro.com/agents/kognitos",
+  "tagline": "The Deterministic Agentic AI Platform for the Enterprise",
+  "category_id": "workflow",
+  "taskCategories": [
+    "automation-agents",
+    "finance-accounting",
+    "hr-recruiting",
+    "customer-support",
+    "healthcare"
+  ],
+  "capabilities": [
+    "automation",
+    "data-analysis",
+    "extraction"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://kognitos.com",
+  "documentationUrl": "https://docs.kognitos.com/",
+  "status_page_url": "https://status.kognitos.com/",
+  "companyName": "Kognitos Inc.",
+  "country": "United States",
+  "founding_year": 2020,
+  "launch_date": "2020-01-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Document",
+    "Spreadsheet",
+    "API"
+  ],
+  "output_types": [
+    "Text",
+    "Document",
+    "Spreadsheet"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "EMAIL",
+    "ACCOUNT_MANAGER"
+  ],
+  "mcpServerType": "STREAMABLE_HTTP",
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://docs.kognitos.com/guides/api-reference/api-reference"
+    },
+    "webhook": {
+      "enabled": false
+    }
+  },
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "Microsoft"
+      ]
+    }
+  }
+}

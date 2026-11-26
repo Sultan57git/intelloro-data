@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "khoj",
+  "name": "Khoj",
+  "url": "https://intelloro.com/agents/khoj",
+  "tagline": "AI for Humans",
+  "category_id": "assistant",
+  "taskCategories": [
+    "research-science",
+    "automation-agents",
+    "search-discovery"
+  ],
+  "capabilities": [
+    "rag",
+    "automation",
+    "chat",
+    "code",
+    "image-gen",
+    "speech-to-text"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "ASSISTANT",
+  "website_url": "https://khoj.dev",
+  "documentationUrl": "https://github.com/khoj-ai/khoj",
+  "githubUrl": "https://github.com/khoj-ai/khoj",
+  "githubStars": 38145,
+  "openSource": true,
+  "license": [
+    "AGPL-3.0"
+  ],
+  "companyName": "Khoj Inc.",
+  "country": "United States",
+  "founding_year": 2023,
+  "pricing_type": "OPEN_SOURCE",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Document",
+    "URL",
+    "Image",
+    "Audio"
+  ],
+  "output_types": [
+    "Text",
+    "Code"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "EMAIL"
+  ],
+  "mcp_compatible": true,
+  "supportsBYOModel": true,
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://app.khoj.dev",
+  "worksOffline": true,
+  "requiresParentApp": false,
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google"
+      ]
+    }
+  }
+}

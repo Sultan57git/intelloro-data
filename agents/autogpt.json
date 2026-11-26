@@ -1,0 +1,114 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "autogpt",
+  "name": "AutoGPT",
+  "url": "https://intelloro.com/agents/autogpt",
+  "tagline": "Stop building workflows. Start hiring agents.",
+  "category_id": "autonomous",
+  "taskCategories": [
+    "automation-agents",
+    "multi-agent-systems",
+    "code-assistant",
+    "data-analytics",
+    "general-writing"
+  ],
+  "capabilities": [
+    "automation",
+    "agent",
+    "code",
+    "search",
+    "browsing",
+    "memory",
+    "file-upload",
+    "data-analysis",
+    "image-gen",
+    "video-gen",
+    "audio-gen",
+    "music-gen",
+    "image-edit",
+    "vision",
+    "ocr",
+    "embedding"
+  ],
+  "productType": "FRAMEWORK",
+  "agent_type": "AUTONOMOUS",
+  "website_url": "https://agpt.co",
+  "documentationUrl": "https://agpt.co/docs",
+  "changelogUrl": "https://agpt.co/docs/platform/changelog/changelog",
+  "githubUrl": "https://github.com/Significant-Gravitas/AutoGPT",
+  "githubStars": 186635,
+  "openSource": true,
+  "license": [
+    "NOASSERTION"
+  ],
+  "companyName": "Significant Gravitas",
+  "country": "United Kingdom",
+  "founding_year": 2023,
+  "launch_date": "2023-03-30",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Image",
+    "PDF",
+    "Code",
+    "URL",
+    "Spreadsheet",
+    "Document"
+  ],
+  "output_types": [
+    "Text",
+    "Code",
+    "Image",
+    "Video",
+    "Audio",
+    "Document",
+    "Spreadsheet"
+  ],
+  "data_export_formats": [
+    "MD",
+    "CSV"
+  ],
+  "maxFileUploadSize": "256MB",
+  "support_channels": [
+    "DISCORD",
+    "GITHUB"
+  ],
+  "mcp_compatible": true,
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://platform.agpt.co/tour/chat",
+  "noSignupRequired": false,
+  "worksOffline": true,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://backend.agpt.co/external-api/docs"
+    },
+    "sdk": {
+      "available": false
+    },
+    "sandbox": {
+      "access": "LOGIN_REQUIRED"
+    }
+  },
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google"
+      ]
+    }
+  }
+}

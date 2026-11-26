@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "salesken",
+  "name": "Salesken",
+  "url": "https://intelloro.com/agents/salesken",
+  "tagline": "Power Every Sales Interaction With Salesken AI",
+  "category_id": "sales",
+  "taskCategories": [
+    "sales-crm",
+    "legal-compliance",
+    "automation-agents"
+  ],
+  "capabilities": [
+    "automation",
+    "data-analysis",
+    "summarization",
+    "speech-to-text",
+    "forecasting"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "ASSISTANT",
+  "website_url": "https://www.salesken.ai",
+  "companyName": "Salesken Inc",
+  "country": "India",
+  "founding_year": 2019,
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB",
+    "API",
+    "MOBILE",
+    "BROWSER_EXTENSION"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Audio",
+    "Text"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL",
+    "SUPPORT_TICKET"
+  ],
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "chromeStoreUrl": "https://chromewebstore.google.com/detail/salesken-lite/niheghljfejjbpkjbmelpodkbbncacnj",
+  "firefoxUrl": "https://addons.mozilla.org/en-US/firefox/addon/salesken/",
+  "app_store_url": "https://apps.apple.com/us/app/salesken/id1625879285",
+  "authCapabilities": {
+    "sso": {
+      "enabled": true
+    }
+  }
+}

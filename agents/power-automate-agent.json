@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "power-automate-agent",
+  "name": "Power Automate Agent",
+  "url": "https://intelloro.com/agents/power-automate-agent",
+  "tagline": "End-to-end business process automation with AI agents (Microsoft)",
+  "category_id": "workflow",
+  "taskCategories": [
+    "automation-agents",
+    "data-analytics",
+    "productivity"
+  ],
+  "capabilities": [
+    "automation"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "WORKFLOW",
+  "website_url": "https://microsoft.com/en-us/power-platform/products/power-automate",
+  "documentationUrl": "https://learn.microsoft.com/en-us/power-automate/",
+  "changelogUrl": "https://developer.microsoft.com/en-us/changelog",
+  "companyName": "Microsoft",
+  "country": "United States",
+  "founding_year": 1975,
+  "launch_date": "2016-01-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "DESKTOP",
+    "API"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Document",
+    "Spreadsheet",
+    "API"
+  ],
+  "output_types": [
+    "Text",
+    "Document",
+    "Spreadsheet",
+    "API"
+  ],
+  "data_export_formats": [
+    "CSV"
+  ],
+  "maxFileUploadSize": "100MB (1GB with chunking)",
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "COMMUNITY_FORUM",
+    "DOCUMENTATION"
+  ],
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://www.microsoft.com/en-us/power-platform/products/power-automate/guided-tour",
+  "noSignupRequired": false,
+  "worksOffline": false,
+  "requiresParentApp": false,
+  "chromeStoreUrl": "https://chromewebstore.google.com/detail/microsoft-power-automate/ljglajjnnkapghbckkcmodicjhacbfhk",
+  "firefoxUrl": "https://addons.mozilla.org/en-US/firefox/addon/microsoft-power-automate/",
+  "edgeStoreUrl": "https://microsoftedge.microsoft.com/addons/detail/microsoft-power-automate/kagpabjoboikccfdghpdlaaopmgpgfdc",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://learn.microsoft.com/en-us/power-automate/manage-flows-with-code"
+    },
+    "sdk": {
+      "available": false
+    },
+    "webhook": {
+      "enabled": false
+    },
+    "sandbox": {
+      "access": "NONE"
+    }
+  },
+  "authCapabilities": {
+    "oauth": {
+      "enabled": false
+    }
+  }
+}

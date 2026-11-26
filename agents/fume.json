@@ -1,0 +1,84 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "fume",
+  "name": "Fume",
+  "url": "https://intelloro.com/agents/fume",
+  "tagline": "Get an extensive Playwright test suite overnight — autonomous AI QA",
+  "category_id": "coding",
+  "taskCategories": [
+    "code-assistant",
+    "developer-platform",
+    "automation-agents"
+  ],
+  "capabilities": [
+    "automation",
+    "code",
+    "code-review"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "AUTONOMOUS",
+  "website_url": "https://fumedev.com",
+  "documentationUrl": "https://www.fumedev.com/docs",
+  "changelogUrl": "https://fumedev.canny.io",
+  "companyName": "Fume Technologies, Inc.",
+  "country": "United States",
+  "founding_year": 2024,
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Video",
+    "URL",
+    "API"
+  ],
+  "output_types": [
+    "Code",
+    "Text",
+    "API"
+  ],
+  "data_export_formats": [
+    "JS"
+  ],
+  "maxFileUploadSize": "500MB",
+  "responseTime": "SLOW",
+  "support_channels": [
+    "EMAIL"
+  ],
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://app.fumedev.com/demo",
+  "noSignupRequired": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://www.fumedev.com/docs/api"
+    },
+    "sdk": {
+      "available": false
+    },
+    "webhook": {
+      "enabled": false
+    },
+    "sandbox": {
+      "access": "NONE"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": false,
+      "scim": false
+    },
+    "oauth": {
+      "enabled": false
+    }
+  }
+}

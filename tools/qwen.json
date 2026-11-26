@@ -1,0 +1,121 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "qwen",
+  "name": "Qwen",
+  "url": "https://intelloro.com/tools/qwen",
+  "tagline": "Alibaba's Qwen model family — chat, image, code, and reasoning",
+  "category_id": "large-language-models",
+  "taskCategories": [
+    "personal-assistant",
+    "image-generation",
+    "research-science",
+    "nocode-builder",
+    "code-assistant"
+  ],
+  "capabilities": [
+    "image-gen",
+    "search",
+    "writing",
+    "translation",
+    "vision",
+    "audio-gen",
+    "video-gen",
+    "code",
+    "agent"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://qwen.ai",
+  "documentationUrl": "https://docs.qwencloud.com/",
+  "githubUrl": "https://github.com/QwenLM/Qwen",
+  "githubStars": 21925,
+  "openSource": true,
+  "license": [
+    "Apache-2.0"
+  ],
+  "companyName": "Alibaba Cloud",
+  "country": "China",
+  "founding_year": 1999,
+  "launch_date": "2023-04-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "MOBILE",
+    "DESKTOP",
+    "API"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English",
+    "Arabic",
+    "Filipino",
+    "French",
+    "German",
+    "Hindi",
+    "Indonesian",
+    "Italian",
+    "Japanese",
+    "Korean",
+    "Persian",
+    "Portuguese",
+    "Russian",
+    "Simplified Chinese",
+    "Spanish",
+    "Traditional Chinese",
+    "Turkish",
+    "Ukrainian"
+  ],
+  "input_types": [
+    "Text",
+    "Image",
+    "Audio",
+    "Video",
+    "URL"
+  ],
+  "output_types": [
+    "Text",
+    "Image",
+    "Code",
+    "Document",
+    "Audio",
+    "Video"
+  ],
+  "mcp_compatible": true,
+  "functionCallingSupport": true,
+  "hasDemo": true,
+  "demoUrl": "https://qwen.ai",
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "app_store_url": "https://apps.apple.com/sg/app/qwen-alibaba-ai-assistant/id6757738627",
+  "play_store_url": "https://play.google.com/store/apps/details?id=ai.qwenlm.chat.android",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://docs.qwencloud.com/api-reference/chat/openai-chat"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "Python",
+        "Java"
+      ],
+      "name": "DashScope SDK",
+      "url": "https://pypi.org/project/dashscope/"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "protocol": "SAML"
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "Apple",
+        "GitHub"
+      ]
+    }
+  }
+}

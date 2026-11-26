@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "rytr",
+  "name": "Rytr",
+  "url": "https://intelloro.com/tools/rytr",
+  "tagline": "AI Relationship Manager & Follow-Up Assistant",
+  "category_id": "writing",
+  "taskCategories": [
+    "general-writing",
+    "email-communication",
+    "sales-crm"
+  ],
+  "capabilities": [
+    "writing",
+    "summarization",
+    "translation",
+    "file-upload",
+    "data-analysis",
+    "automation"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://rytr.me",
+  "documentationUrl": "https://github.com/rytr-me/documentation",
+  "changelogUrl": "https://rytr.me/blog",
+  "companyName": "Rytr, Inc.",
+  "country": "United States",
+  "founding_year": 2021,
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "BROWSER_EXTENSION",
+    "API",
+    "MOBILE"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "URL",
+    "Document"
+  ],
+  "output_types": [
+    "Text",
+    "Document",
+    "API"
+  ],
+  "support_channels": [
+    "HELP_CENTER"
+  ],
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "chromeStoreUrl": "https://chromewebstore.google.com/detail/rytr-ai-powered-writing-a/cpnnabpklgnhjopaenljbbmkejamagel",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://github.com/rytr-me/documentation"
+    }
+  },
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "Facebook",
+        "LinkedIn"
+      ]
+    }
+  }
+}

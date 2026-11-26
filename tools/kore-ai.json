@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "kore-ai",
+  "name": "Kore.ai",
+  "url": "https://intelloro.com/tools/kore-ai",
+  "tagline": "Enterprise Agentic AI Platform",
+  "category_id": "agent-builders",
+  "taskCategories": [
+    "automation-agents",
+    "multi-agent-systems",
+    "customer-support",
+    "search-discovery",
+    "hr-recruiting"
+  ],
+  "capabilities": [
+    "chat",
+    "automation",
+    "agent",
+    "rag",
+    "search",
+    "data-analysis",
+    "fine-tuning",
+    "model-eval",
+    "observability",
+    "classification",
+    "extraction"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://www.kore.ai",
+  "documentationUrl": "https://docs.kore.ai",
+  "changelogUrl": "https://docs.kore.ai/agent-platform/release-notes/recent-updates",
+  "status_page_url": "https://status.kore.com",
+  "companyName": "Kore.ai Inc.",
+  "country": "United States",
+  "founding_year": 2013,
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB",
+    "API",
+    "MICROSOFT_TEAMS",
+    "MOBILE"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English",
+    "Spanish"
+  ],
+  "input_types": [
+    "Text",
+    "Document",
+    "URL"
+  ],
+  "output_types": [
+    "Text",
+    "Document",
+    "Code",
+    "JSON"
+  ],
+  "support_channels": [
+    "EMAIL",
+    "SUPPORT_TICKET",
+    "KNOWLEDGE_BASE",
+    "DOCUMENTATION",
+    "COMMUNITY_FORUM"
+  ],
+  "mcp_compatible": true,
+  "mcpServerType": "STDIO",
+  "functionCallingSupport": true,
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "chromeStoreUrl": "https://chromewebstore.google.com/detail/koreai-ai-for-process/ahhjienifjcfkcnomdohcfdjmcimkeje",
+  "app_store_url": "https://apps.apple.com/us/app/ai-for-work/id6473736791",
+  "play_store_url": "https://play.google.com/store/apps/details?id=com.kore.eva",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://docs.kore.ai/agent-platform/api-reference/overview"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "JavaScript",
+        "TypeScript",
+        "Kotlin",
+        "Swift"
+      ],
+      "name": "@koreai/artemis-react-native-ui-sdk",
+      "url": "https://www.npmjs.com/package/@koreai/artemis-react-native-ui-sdk"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta",
+        "Microsoft Entra ID",
+        "OneLogin"
+      ],
+      "protocol": "SAML"
+    }
+  }
+}

@@ -1,0 +1,108 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "power-bi-copilot",
+  "name": "Power BI Copilot",
+  "url": "https://intelloro.com/tools/power-bi-copilot",
+  "tagline": "Data Visualization & Business Intelligence",
+  "category_id": "data-analytics",
+  "taskCategories": [
+    "data-analytics",
+    "automation-agents"
+  ],
+  "capabilities": [
+    "data-analysis",
+    "writing",
+    "summarization"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://microsoft.com/en-us/power-platform/products/power-bi",
+  "documentationUrl": "https://learn.microsoft.com/en-us/power-bi/",
+  "changelogUrl": "https://developer.microsoft.com/en-us/changelog",
+  "status_page_url": "https://support.fabric.microsoft.com/en-US/support/",
+  "companyName": "Microsoft",
+  "country": "United States",
+  "founding_year": 1975,
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB",
+    "DESKTOP",
+    "MOBILE"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "Arabic",
+    "Basque",
+    "Bulgarian",
+    "Catalan",
+    "Chinese",
+    "Croatian",
+    "Czech",
+    "Danish",
+    "Dutch",
+    "English",
+    "Estonian",
+    "Finnish",
+    "French",
+    "Galician",
+    "German",
+    "Greek",
+    "Hebrew",
+    "Hindi",
+    "Hungarian",
+    "Indonesian",
+    "Italian",
+    "Japanese",
+    "Kazakh",
+    "Korean",
+    "Latvian",
+    "Lithuanian",
+    "Malay",
+    "Norwegian",
+    "Polish",
+    "Portuguese",
+    "Romanian",
+    "Russian",
+    "Serbian",
+    "Slovak",
+    "Slovenian",
+    "Spanish",
+    "Swedish",
+    "Thai",
+    "Turkish",
+    "Ukrainian",
+    "Vietnamese"
+  ],
+  "input_types": [
+    "Text",
+    "Document",
+    "Spreadsheet",
+    "API"
+  ],
+  "output_types": [
+    "Text",
+    "Document",
+    "Spreadsheet"
+  ],
+  "support_channels": [
+    "SUPPORT_TICKET",
+    "EMAIL",
+    "COMMUNITY_FORUM",
+    "HELP_CENTER",
+    "DOCUMENTATION"
+  ],
+  "mcpServerType": "STDIO",
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "requiresParentApp": true,
+  "parentPlatform": "Microsoft365",
+  "app_store_url": "https://apps.apple.com/us/app/microsoft-power-bi/id929738808",
+  "play_store_url": "https://play.google.com/store/apps/details?id=com.microsoft.powerbim",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://learn.microsoft.com/en-us/rest/api/power-bi/"
+    }
+  }
+}

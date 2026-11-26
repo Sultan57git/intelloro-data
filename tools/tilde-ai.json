@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "tilde-ai",
+  "name": "Tilde AI",
+  "url": "https://intelloro.com/tools/tilde-ai",
+  "tagline": "Language technologies for a connected world — MT, speech & AI assistants",
+  "category_id": "translation",
+  "taskCategories": [
+    "text-processing",
+    "voice-agents",
+    "voice-speech",
+    "chatbot-builder"
+  ],
+  "capabilities": [
+    "translation",
+    "summarization",
+    "text-to-speech",
+    "speech-to-text",
+    "rag",
+    "fine-tuning"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://tilde.ai",
+  "documentationUrl": "https://help.tilde.ai/",
+  "changelogUrl": "https://tilde.ai/whats-new/",
+  "companyName": "Tilde",
+  "country": "Latvia",
+  "founding_year": 1991,
+  "launch_date": "1991-09-17",
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English",
+    "Latvian",
+    "Lithuanian",
+    "Estonian"
+  ],
+  "input_types": [
+    "Text",
+    "PDF",
+    "Image",
+    "Audio",
+    "Video"
+  ],
+  "output_types": [
+    "Text",
+    "Document"
+  ],
+  "maxFileUploadSize": "25 MB",
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL"
+  ],
+  "hasTeamFeatures": true,
+  "worksOffline": true,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://help.tilde.ai/tilde-mt/for-developers/tilde-mt-api/"
+    }
+  }
+}

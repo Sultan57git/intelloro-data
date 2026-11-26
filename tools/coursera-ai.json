@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "coursera-ai",
+  "name": "Coursera AI",
+  "url": "https://intelloro.com/tools/coursera-ai",
+  "tagline": "Online Courses, Certificates, & Degrees",
+  "category_id": "education",
+  "taskCategories": [
+    "education-learning"
+  ],
+  "capabilities": [
+    "writing",
+    "data-analysis",
+    "code",
+    "summarization"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://coursera.org",
+  "documentationUrl": "https://learner.coursera.help/hc",
+  "status_page_url": "https://status.coursera.org",
+  "companyName": "Coursera Inc.",
+  "country": "United States",
+  "founding_year": 2012,
+  "launch_date": "2012-01-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "MOBILE"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "Arabic"
+  ],
+  "input_types": [
+    "Text"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "support_channels": [
+    "HELP_CENTER"
+  ],
+  "hasTeamFeatures": true,
+  "maxTeamMembers": 499,
+  "requiresParentApp": false,
+  "app_store_url": "https://apps.apple.com/us/app/coursera-grow-your-career/id736535961",
+  "play_store_url": "http://play.google.com/store/apps/details?id=org.coursera.android",
+  "developerAccess": {
+    "api": {
+      "access": "ENTERPRISE"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta"
+      ]
+    }
+  }
+}

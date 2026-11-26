@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "tabby",
+  "name": "Tabby",
+  "url": "https://intelloro.com/tools/tabby",
+  "tagline": "Open-source, self-hosted AI coding assistant",
+  "category_id": "coding",
+  "taskCategories": [
+    "code-assistant",
+    "developer-platform"
+  ],
+  "capabilities": [
+    "code",
+    "code-review",
+    "writing",
+    "chat",
+    "rag"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://tabby.tabbyml.com",
+  "documentationUrl": "https://tabby.tabbyml.com/docs/welcome/",
+  "changelogUrl": "https://github.com/TabbyML/tabby/releases",
+  "status_page_url": "https://uptime.tabbyml.com",
+  "githubUrl": "https://github.com/TabbyML/tabby",
+  "githubStars": 33905,
+  "openSource": true,
+  "license": [
+    "Apache-2.0"
+  ],
+  "companyName": "TabbyML, Inc.",
+  "country": "China",
+  "founding_year": 2023,
+  "launch_date": "2023-01-01",
+  "pricing_type": "OPEN_SOURCE",
+  "platforms": [
+    "WEB",
+    "API",
+    "DESKTOP"
+  ],
+  "deployment_type": "SELF_HOSTED",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Code",
+    "Text"
+  ],
+  "output_types": [
+    "Code",
+    "Text"
+  ],
+  "runtimeType": [
+    "cuda",
+    "metal",
+    "rocm",
+    "vulkan"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "SLACK"
+  ],
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://www.tabbyml.com/#tally-open=mZJ10o&tally-layout=modal&tally-width=720&tally-hide-title=0&tally-emoji-text=%F0%9F%91%8B&tally-emoji-animation=wave",
+  "worksOffline": true,
+  "requiresParentApp": false,
+  "vscodeMarketplaceUrl": "https://marketplace.visualstudio.com/items?itemName=TabbyML.vscode-tabby",
+  "jetbrainsMarketplaceUrl": "https://plugins.jetbrains.com/plugin/22379-tabby",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "docsUrl": "https://tabby.tabbyml.com/api/"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "protocol": "LDAP"
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "GitHub",
+        "Google"
+      ]
+    }
+  }
+}

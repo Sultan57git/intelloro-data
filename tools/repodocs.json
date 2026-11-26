@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "repodocs",
+  "name": "RepoDocs",
+  "url": "https://intelloro.com/tools/repodocs",
+  "tagline": "AI infrastructure for understanding code",
+  "category_id": "coding",
+  "taskCategories": [
+    "code-assistant",
+    "productivity",
+    "search-discovery"
+  ],
+  "capabilities": [
+    "chat",
+    "code",
+    "writing",
+    "summarization",
+    "search",
+    "browsing",
+    "memory",
+    "file-upload",
+    "data-analysis",
+    "rag"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://repodoc.parbhat.dev/",
+  "documentationUrl": "https://repodoc.parbhat.dev/documentation",
+  "changelogUrl": "https://repodoc.parbhat.dev/changelog",
+  "githubUrl": "https://github.com/parbhatkapila4/RepoDocs",
+  "githubStars": 4,
+  "openSource": true,
+  "companyName": "RepoDoc",
+  "country": "Global",
+  "launch_date": "2025-09-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Code",
+    "Text",
+    "URL"
+  ],
+  "output_types": [
+    "Text",
+    "Code",
+    "JSON"
+  ],
+  "maxFileUploadSize": "512 KB",
+  "support_channels": [
+    "EMAIL"
+  ],
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://repodoc.parbhat.dev/api"
+    }
+  }
+}

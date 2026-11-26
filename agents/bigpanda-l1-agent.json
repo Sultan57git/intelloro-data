@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "bigpanda-l1-agent",
+  "name": "BigPanda L1 Agent",
+  "url": "https://intelloro.com/agents/bigpanda-l1-agent",
+  "tagline": "Agentic AI for IT operations — L1 Agent",
+  "category_id": "it-ops-agents",
+  "taskCategories": [
+    "it-ops-agents",
+    "automation-agents",
+    "problem management"
+  ],
+  "capabilities": [
+    "automation",
+    "data-analysis",
+    "observability",
+    "classification"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "AUTONOMOUS",
+  "website_url": "https://www.bigpanda.io",
+  "documentationUrl": "https://docs.bigpanda.io/",
+  "changelogUrl": "https://docs.bigpanda.io/docs/release-notes",
+  "status_page_url": "https://status.bigpanda.io/",
+  "companyName": "BigPanda",
+  "country": "United States",
+  "founding_year": 2012,
+  "launch_date": "2026-04-13",
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "German"
+  ],
+  "input_types": [
+    "Text",
+    "API"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "COMMUNITY_FORUM",
+    "DOCUMENTATION",
+    "SUPPORT_PORTAL",
+    "HELP_CENTER",
+    "EMAIL",
+    "CHAT",
+    "PHONE"
+  ],
+  "hasTeamFeatures": true,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://api-docs.bigpanda.io/en"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta",
+        "Microsoft Entra ID"
+      ],
+      "protocol": "SAML",
+      "scim": true
+    }
+  }
+}

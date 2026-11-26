@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "animator",
+  "name": "Animator",
+  "url": "https://intelloro.com/tools/animator",
+  "tagline": "Turn any topic or script into a whiteboard animation with AI storyboarding, talking characters, voiceovers and a complete multitrack timeline.",
+  "category_id": "video-generation",
+  "taskCategories": [
+    "video-generation",
+    "education-learning",
+    "video-editing"
+  ],
+  "capabilities": [
+    "video-gen",
+    "writing",
+    "voice",
+    "audio-gen",
+    "image-gen"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://animator.dev/",
+  "documentationUrl": "https://www.animator.dev/docs",
+  "changelogUrl": "https://www.animator.dev/release-notes",
+  "companyName": "Animator",
+  "country": "Australia",
+  "launch_date": "2026-07-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Image",
+    "Audio",
+    "Video",
+    "URL",
+    "Document"
+  ],
+  "output_types": [
+    "Video"
+  ],
+  "data_export_formats": [
+    "WEBM",
+    "MP4"
+  ],
+  "runtimeType": [
+    "webgpu"
+  ],
+  "support_channels": [
+    "HELP_CENTER",
+    "DOCUMENTATION"
+  ],
+  "supportsBYOModel": true,
+  "hasDemo": true,
+  "demoUrl": "https://www.animator.dev/examples/whiteboard-product-demo",
+  "noSignupRequired": true,
+  "worksOffline": true,
+  "requiresParentApp": false
+}

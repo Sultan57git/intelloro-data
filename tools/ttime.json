@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "ttime",
+  "name": "TTime",
+  "url": "https://intelloro.com/tools/ttime",
+  "tagline": "Translate and recognize text from screenshots and selected words.",
+  "category_id": "translation",
+  "taskCategories": [
+    "text-processing"
+  ],
+  "capabilities": [
+    "translation",
+    "ocr"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://ttime.timerecord.cn/",
+  "documentationUrl": "https://ttime.timerecord.cn/introduce.html",
+  "githubUrl": "https://github.com/InkTimeRecord/TTime",
+  "githubStars": 3381,
+  "license": [
+    "LicenseRef-Modified-Apache-2.0"
+  ],
+  "companyName": "Changsha Moyi Shiji Technology Co., Ltd.",
+  "country": "Global",
+  "founding_year": 2023,
+  "launch_date": "2023-01-01",
+  "pricing_type": "FREE",
+  "platforms": [
+    "MOBILE"
+  ],
+  "deployment_type": "SELF_HOSTED",
+  "languages_supported": [
+    "English",
+    "Chinese"
+  ],
+  "input_types": [
+    "Text",
+    "Image"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "support_channels": [
+    "EMAIL"
+  ],
+  "worksOffline": true,
+  "requiresParentApp": false,
+  "app_store_url": "https://apps.apple.com/us/app/ttime-%E6%88%AA%E5%9B%BE%E7%BF%BB%E8%AF%91-%E6%96%87%E5%AD%97%E8%AF%86%E5%88%AB/id6633438548"
+}

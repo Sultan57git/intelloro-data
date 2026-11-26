@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "sprout-social-ai",
+  "name": "Sprout Social",
+  "url": "https://intelloro.com/tools/sprout-social-ai",
+  "tagline": "Social Media Management & Intelligence Platform",
+  "category_id": "social-media-management",
+  "taskCategories": [
+    "social-media",
+    "general-writing",
+    "seo-content",
+    "data-analytics",
+    "customer-support"
+  ],
+  "capabilities": [
+    "chat",
+    "writing",
+    "summarization",
+    "data-analysis",
+    "automation",
+    "agent",
+    "image-edit",
+    "prompt-opt",
+    "seo-opt",
+    "scheduling"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://sproutsocial.com",
+  "documentationUrl": "https://support.sproutsocial.com/hc/en-us",
+  "status_page_url": "https://www.sproutsocialstatus.com/",
+  "companyName": "Sprout Social, Inc.",
+  "country": "United States",
+  "founding_year": 2010,
+  "launch_date": "2010-01-01",
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB",
+    "MOBILE"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "Spanish",
+    "French",
+    "Italian",
+    "German",
+    "Portuguese"
+  ],
+  "input_types": [
+    "Text",
+    "Image",
+    "Video",
+    "URL"
+  ],
+  "output_types": [
+    "Text",
+    "Image",
+    "Video",
+    "URL"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "HELP_CENTER",
+    "SUPPORT_TICKET",
+    "PHONE"
+  ],
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://sproutsocial.com/product-tour/",
+  "noSignupRequired": false,
+  "worksOffline": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "chromeStoreUrl": "https://chromewebstore.google.com/detail/sprout-social/biailfjhlmalakjackgpekkbmljelldc",
+  "app_store_url": "https://itunes.apple.com/app/apple-store/id475307859",
+  "play_store_url": "https://play.google.com/store/apps/details?id=com.sproutsocial.android",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://api.sproutsocial.com/docs/"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta",
+        "OneLogin",
+        "Google Workspace",
+        "Microsoft Entra ID"
+      ],
+      "protocol": "SAML"
+    }
+  }
+}

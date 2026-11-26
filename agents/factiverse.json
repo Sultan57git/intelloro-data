@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "factiverse",
+  "name": "Factiverse",
+  "url": "https://intelloro.com/agents/factiverse",
+  "tagline": "AI and Media Produce Claims. We Check Them.",
+  "category_id": "research",
+  "taskCategories": [
+    "research-science"
+  ],
+  "capabilities": [
+    "search",
+    "browsing",
+    "data-analysis",
+    "extraction",
+    "summarization",
+    "classification"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "ASSISTANT",
+  "website_url": "https://www.factiverse.ai",
+  "companyName": "Factiverse AS",
+  "country": "Norway",
+  "founding_year": 2021,
+  "launch_date": "2021-01-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English",
+    "Chinese",
+    "Church Slavic",
+    "Chuvash",
+    "Cornish",
+    "Corsican",
+    "Cree",
+    "Croatian",
+    "Czech",
+    "Danish",
+    "Divehi"
+  ],
+  "input_types": [
+    "Text",
+    "Video",
+    "Audio",
+    "URL"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL"
+  ],
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "worksOffline": false,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "ENTERPRISE"
+    }
+  }
+}

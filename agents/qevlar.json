@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "qevlar",
+  "name": "Qevlar",
+  "url": "https://intelloro.com/agents/qevlar",
+  "tagline": "Autonomous SOC Platform for self-improving defense",
+  "category_id": "security",
+  "taskCategories": [
+    "cybersecurity",
+    "it-ops-agents"
+  ],
+  "capabilities": [
+    "automation",
+    "data-analysis",
+    "threat-detection",
+    "anomaly-detection",
+    "observability",
+    "extraction"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "AUTONOMOUS",
+  "website_url": "https://qevlar.com",
+  "companyName": "Qevlar AI",
+  "country": "France",
+  "founding_year": 2023,
+  "launch_date": "2023-01-01",
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "HYBRID",
+  "input_types": [
+    "Text",
+    "API"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "responseTime": "SLOW",
+  "support_channels": [
+    "EMAIL"
+  ],
+  "hasDemo": true,
+  "demoUrl": "https://www.qevlar.com/#",
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "ENTERPRISE"
+    }
+  }
+}

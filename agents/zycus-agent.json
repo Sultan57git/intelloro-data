@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "zycus-agent",
+  "name": "Zycus Agent",
+  "url": "https://intelloro.com/agents/zycus-agent",
+  "tagline": "Autonomous Procurement from Intake to Outcomes",
+  "category_id": "finance-agents",
+  "taskCategories": [
+    "automation-agents",
+    "multi-agent-systems",
+    "finance-accounting",
+    "legal-compliance"
+  ],
+  "capabilities": [
+    "automation",
+    "data-analysis",
+    "extraction",
+    "chat",
+    "agent"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "AUTONOMOUS",
+  "website_url": "https://zycus.com",
+  "companyName": "Zycus Inc.",
+  "country": "United States",
+  "founding_year": 1998,
+  "launch_date": "2025-02-11",
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB",
+    "MICROSOFT_TEAMS",
+    "SLACK",
+    "MOBILE"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "Spanish",
+    "German",
+    "French"
+  ],
+  "input_types": [
+    "Text",
+    "Document",
+    "Spreadsheet",
+    "API"
+  ],
+  "output_types": [
+    "Text",
+    "Document",
+    "Spreadsheet"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "EMAIL",
+    "PHONE"
+  ],
+  "mcp_compatible": true,
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://www.zycus.com/merlin-experience-center/merlin-agentic-platform-demo",
+  "noSignupRequired": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "app_store_url": "https://apps.apple.com/us/app/zycus/id1510933455",
+  "play_store_url": "https://play.google.com/store/apps/details?id=com.zycus.zycusmobileapp",
+  "developerAccess": {
+    "api": {
+      "access": "ENTERPRISE"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Microsoft Entra ID",
+        "Okta"
+      ],
+      "protocol": "SAML"
+    }
+  }
+}

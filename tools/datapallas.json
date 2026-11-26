@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "datapallas",
+  "name": "datapallas",
+  "url": "https://intelloro.com/tools/datapallas",
+  "tagline": "Business Intelligence Done Right",
+  "category_id": "data-analytics",
+  "taskCategories": [
+    "data-analytics",
+    "automation-agents"
+  ],
+  "capabilities": [
+    "chat",
+    "voice",
+    "vision",
+    "browsing",
+    "data-analysis",
+    "image-gen",
+    "automation",
+    "rag",
+    "file-upload",
+    "embedding",
+    "extraction",
+    "classification",
+    "scheduling",
+    "image-edit",
+    "text-to-speech",
+    "search",
+    "memory",
+    "code",
+    "code-review",
+    "writing"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://datapallas.com",
+  "documentationUrl": "https://datapallas.com/docs",
+  "githubUrl": "https://github.com/flowkraft/datapallas",
+  "githubStars": 82,
+  "license": [
+    "SSPL-1.0"
+  ],
+  "companyName": "SourceKraft Systems & Consulting Ltd",
+  "country": "Cyprus",
+  "pricing_type": "OPEN_SOURCE",
+  "platforms": [
+    "WEB",
+    "API",
+    "CLI"
+  ],
+  "deployment_type": "SELF_HOSTED",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "CSV",
+    "Spreadsheet",
+    "Document",
+    "API"
+  ],
+  "output_types": [
+    "Text",
+    "PDF",
+    "CSV",
+    "Spreadsheet",
+    "Document"
+  ],
+  "data_export_formats": [
+    "PDF",
+    "XLSX",
+    "HTML",
+    "DOCX"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "DOCUMENTATION",
+    "GITHUB"
+  ],
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://datapallas.com/#demo",
+  "noSignupRequired": true,
+  "worksOffline": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://datapallas.com/docs/advanced/api"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Microsoft Entra ID",
+        "Okta",
+        "Auth0",
+        "Keycloak",
+        "Google Workspace"
+      ],
+      "protocol": "OIDC"
+    }
+  }
+}

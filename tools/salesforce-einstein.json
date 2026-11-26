@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "salesforce-einstein",
+  "name": "Salesforce Commerce Cloud",
+  "url": "https://intelloro.com/tools/salesforce-einstein",
+  "tagline": "Salesforce Commerce Cloud — unified commerce platform powered by Agentforce",
+  "category_id": "e-commerce",
+  "taskCategories": [
+    "ecommerce",
+    "marketing-general",
+    "automation-agents",
+    "customer-support"
+  ],
+  "capabilities": [
+    "chat",
+    "writing",
+    "summarization",
+    "automation",
+    "agent",
+    "data-analysis",
+    "file-upload"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://www.salesforce.com/commerce/",
+  "documentationUrl": "https://help.salesforce.com/s/?language=en_US",
+  "status_page_url": "https://status.salesforce.com",
+  "companyName": "Salesforce",
+  "country": "United States",
+  "founding_year": 1999,
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB",
+    "MOBILE",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "Portuguese",
+    "Spanish",
+    "German",
+    "French",
+    "Italian",
+    "Dutch",
+    "Swedish",
+    "Japanese",
+    "Korean",
+    "Chinese"
+  ],
+  "input_types": [
+    "Text",
+    "URL",
+    "Document",
+    "API"
+  ],
+  "output_types": [
+    "Text",
+    "Document"
+  ],
+  "data_export_formats": [
+    "CSV",
+    "JSON"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "PHONE"
+  ],
+  "mcpServerType": "STDIO",
+  "hasTeamFeatures": true,
+  "worksOffline": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "ENTERPRISE"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "JavaScript"
+      ],
+      "name": "commerce-sdk-isomorphic",
+      "url": "https://www.npmjs.com/package/commerce-sdk-isomorphic"
+    },
+    "sandbox": {
+      "access": "LOGIN_REQUIRED"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true
+    }
+  }
+}

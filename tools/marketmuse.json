@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "marketmuse",
+  "name": "MarketMuse",
+  "url": "https://intelloro.com/tools/marketmuse",
+  "tagline": "AI Content Planning and Optimization Software",
+  "category_id": "marketing",
+  "taskCategories": [
+    "general-writing",
+    "seo-content"
+  ],
+  "capabilities": [
+    "writing",
+    "summarization",
+    "data-analysis",
+    "seo-opt",
+    "prompt-opt"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://marketmuse.com",
+  "documentationUrl": "https://help.marketmuse.com/",
+  "companyName": "MarketMuse, Inc.",
+  "country": "United States",
+  "founding_year": 2013,
+  "launch_date": "2013-07-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "URL"
+  ],
+  "output_types": [
+    "Text",
+    "Document"
+  ],
+  "data_export_formats": [
+    "CSV",
+    "JSON",
+    "DOCX",
+    "XLSX",
+    "PPTX"
+  ],
+  "support_channels": [
+    "EMAIL",
+    "SUPPORT_TICKET",
+    "HELP_CENTER",
+    "KNOWLEDGE_BASE"
+  ],
+  "hasTeamFeatures": true,
+  "maxTeamMembers": 5,
+  "noSignupRequired": false,
+  "requiresParentApp": false
+}

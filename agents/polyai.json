@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "polyai",
+  "name": "PolyAI",
+  "url": "https://intelloro.com/agents/polyai",
+  "tagline": "The Agentic Dialog Platform for enterprise voice AI.",
+  "category_id": "voice-agents",
+  "taskCategories": [
+    "voice-agents",
+    "customer-support"
+  ],
+  "capabilities": [
+    "voice",
+    "automation",
+    "data-analysis",
+    "scheduling"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "AUTONOMOUS",
+  "website_url": "https://poly.ai",
+  "documentationUrl": "https://docs.poly.ai/",
+  "changelogUrl": "https://docs.poly.ai/releases/overview",
+  "githubUrl": "https://github.com/polyai",
+  "companyName": "PolyAI Ltd.",
+  "country": "United Kingdom",
+  "founding_year": 2017,
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB",
+    "API",
+    "CLI"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Audio",
+    "Text",
+    "URL",
+    "API"
+  ],
+  "output_types": [
+    "Audio",
+    "Text"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "SUPPORT_TICKET",
+    "PHONE"
+  ],
+  "mcp_compatible": true,
+  "mcpServerType": "STREAMABLE_HTTP",
+  "functionCallingSupport": true,
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://poly.ai/dialog-rsn-1",
+  "noSignupRequired": true,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "vscodeMarketplaceUrl": "https://marketplace.visualstudio.com/items?itemName=PolyAI.adk-extension",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://docs.poly.ai/api-reference/introduction"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "Python",
+        "Swift",
+        "Kotlin"
+      ],
+      "name": "PolyAI ADK",
+      "url": "https://pypi.org/project/polyai-adk/"
+    },
+    "webhook": {
+      "enabled": true
+    },
+    "sandbox": {
+      "access": "LOGIN_REQUIRED"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "GitHub"
+      ]
+    }
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "vidyard-ai-avatars",
+  "name": "Vidyard AI Avatars",
+  "url": "https://intelloro.com/agents/vidyard-ai-avatars",
+  "tagline": "Generate personalized AI videos at scale for sales and marketing.",
+  "category_id": "sales",
+  "taskCategories": [
+    "video-generation",
+    "sales-crm",
+    "marketing-general"
+  ],
+  "capabilities": [
+    "video-gen",
+    "automation",
+    "writing"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "WORKFLOW",
+  "website_url": "https://www.vidyard.com/products/ai-avatars/",
+  "documentationUrl": "https://knowledge.vidyard.com/hc/en-us",
+  "changelogUrl": "https://www.vidyard.com/whats-new",
+  "status_page_url": "https://status.vidyard.com/",
+  "companyName": "Buildscale, Inc d/b/a Vidyard",
+  "country": "Canada",
+  "founding_year": 2011,
+  "launch_date": "2024-04-16",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "BROWSER_EXTENSION",
+    "MOBILE"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Video"
+  ],
+  "output_types": [
+    "Video"
+  ],
+  "responseTime": "SLOW",
+  "support_channels": [
+    "HELP_CENTER"
+  ],
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "chromeStoreUrl": "https://chromewebstore.google.com/detail/jiihcciniecimeajcniapbngjjbonjan",
+  "edgeStoreUrl": "https://microsoftedge.microsoft.com/addons/detail/vidyard-screen-recorder/ollpphgpdfopboaicbijmelbeninibli",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://knowledge.vidyard.com/hc/en-us/articles/42909331296411"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta",
+        "Google Workspace",
+        "Microsoft Entra ID",
+        "OneLogin"
+      ],
+      "protocol": "SAML"
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "Apple",
+        "LinkedIn",
+        "Microsoft"
+      ]
+    }
+  }
+}

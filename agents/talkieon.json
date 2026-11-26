@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "talkieon",
+  "name": "Talkieon",
+  "url": "https://intelloro.com/agents/talkieon",
+  "tagline": "Turn website visitors into conversations that convert.",
+  "category_id": "customer-support",
+  "taskCategories": [
+    "customer-support",
+    "automation-agents",
+    "ai-chatbot",
+    "data-analytics",
+    "email-communication"
+  ],
+  "capabilities": [
+    "chat",
+    "automation",
+    "data-analysis",
+    "translation",
+    "summarization",
+    "memory"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "ASSISTANT",
+  "website_url": "https://talkieon.com",
+  "documentationUrl": "https://talkieon.com/help.html",
+  "status_page_url": "https://talkieon.com/status.html",
+  "companyName": "Philia Gollaps LLP",
+  "country": "India",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "DESKTOP",
+    "MOBILE",
+    "API",
+    "SLACK",
+    "MICROSOFT_TEAMS"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Image",
+    "Audio",
+    "URL"
+  ],
+  "output_types": [
+    "Text",
+    "Code",
+    "JSON"
+  ],
+  "data_export_formats": [
+    "CSV",
+    "PDF"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "CHAT",
+    "HELP_CENTER"
+  ],
+  "mcpServerType": "STREAMABLE_HTTP",
+  "hasTeamFeatures": true,
+  "maxTeamMembers": 200,
+  "hasDemo": true,
+  "demoUrl": "https://talkieon.com/demo.html",
+  "noSignupRequired": true,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "play_store_url": "https://play.google.com/store/apps/details?id=com.talkieon.mobile",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://talkieon.com/developers.html"
+    },
+    "sdk": {
+      "languages": [
+        "JavaScript"
+      ],
+      "name": "Talkieon JavaScript SDK"
+    },
+    "webhook": {
+      "enabled": true
+    },
+    "sandbox": {
+      "access": "LOGIN_REQUIRED"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "protocol": "SAML",
+      "scim": true
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google"
+      ]
+    }
+  }
+}

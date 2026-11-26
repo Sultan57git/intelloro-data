@@ -1,0 +1,113 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "augment-code",
+  "name": "Augment Code",
+  "url": "https://intelloro.com/agents/augment-code",
+  "tagline": "The agentic SDLC platform for loops",
+  "category_id": "coding",
+  "taskCategories": [
+    "code-assistant",
+    "automation-agents",
+    "developer-platform",
+    "it-ops-agents",
+    "cybersecurity"
+  ],
+  "capabilities": [
+    "code",
+    "code-review",
+    "automation",
+    "agent",
+    "memory",
+    "data-analysis",
+    "search",
+    "browsing"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "AUTONOMOUS",
+  "website_url": "https://www.augmentcode.com",
+  "documentationUrl": "https://docs.augmentcode.com",
+  "changelogUrl": "https://www.augmentcode.com/changelog",
+  "status_page_url": "https://status.augmentcode.com",
+  "companyName": "Augment Computing",
+  "country": "United States",
+  "founding_year": 2022,
+  "launch_date": "2024-04-01",
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB",
+    "CLI",
+    "API",
+    "SLACK"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Code",
+    "Text",
+    "URL"
+  ],
+  "output_types": [
+    "Code",
+    "Text",
+    "JSON"
+  ],
+  "data_export_formats": [
+    "CSV",
+    "JSON",
+    "MD"
+  ],
+  "maxFileUploadSize": "4 MiB",
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "SUPPORT_PORTAL"
+  ],
+  "mcp_compatible": true,
+  "mcpServerType": "STREAMABLE_HTTP",
+  "hasTeamFeatures": true,
+  "maxTeamMembers": 50,
+  "noSignupRequired": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "vscodeMarketplaceUrl": "https://marketplace.visualstudio.com/items?itemName=augment.vscode-augment",
+  "jetbrainsMarketplaceUrl": "https://plugins.jetbrains.com/plugin/24072-augment-coding-agent-built-for-large-complex-codebases",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "docsUrl": "https://docs.augmentcode.com/introduction"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "TypeScript",
+        "Python"
+      ],
+      "name": "Auggie SDK",
+      "url": "https://www.npmjs.com/package/@augmentcode/auggie-sdk"
+    },
+    "webhook": {
+      "enabled": false
+    },
+    "sandbox": {
+      "access": "LOGIN_REQUIRED"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta"
+      ],
+      "protocol": "OIDC",
+      "scim": true
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google"
+      ]
+    }
+  }
+}

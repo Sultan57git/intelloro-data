@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "you-com",
+  "name": "You.com",
+  "url": "https://intelloro.com/tools/you-com",
+  "tagline": "The leading web search APIs for AI — search, extract & research",
+  "category_id": "search",
+  "taskCategories": [
+    "search-discovery",
+    "research-science"
+  ],
+  "capabilities": [
+    "search",
+    "browsing",
+    "data-analysis",
+    "rag",
+    "extraction"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://you.com",
+  "documentationUrl": "https://you.com/docs/welcome",
+  "changelogUrl": "https://trust.you.com/updates",
+  "status_page_url": "https://status.you.com",
+  "companyName": "You.com",
+  "country": "United States",
+  "founding_year": 2020,
+  "launch_date": "2021-11-09",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "API",
+    "MOBILE"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "URL"
+  ],
+  "output_types": [
+    "Text",
+    "JSON"
+  ],
+  "responseTime": "INSTANT",
+  "support_channels": [
+    "EMAIL",
+    "SUPPORT_TICKET",
+    "HELP_CENTER",
+    "DOCUMENTATION"
+  ],
+  "mcpServerType": "STREAMABLE_HTTP",
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://you.com/#interactive-demo",
+  "noSignupRequired": true,
+  "requiresParentApp": false,
+  "firefoxUrl": "https://addons.mozilla.org/en-US/firefox/addon/you-com/",
+  "app_store_url": "https://apps.apple.com/us/app/you-com-enterprise-grade-ai/id1600782099",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://you.com/docs/api-reference/search/v1-search"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "Python"
+      ],
+      "name": "youdotcom",
+      "url": "https://pypi.org/project/youdotcom/"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta",
+        "Microsoft Entra ID"
+      ],
+      "protocol": "SAML",
+      "scim": true
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "Apple"
+      ]
+    }
+  }
+}

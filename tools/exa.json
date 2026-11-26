@@ -1,0 +1,108 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "exa",
+  "name": "Exa",
+  "url": "https://intelloro.com/tools/exa",
+  "tagline": "Web search, built for AI agents",
+  "category_id": "search",
+  "taskCategories": [
+    "search-discovery",
+    "general-writing"
+  ],
+  "capabilities": [
+    "search",
+    "browsing",
+    "data-analysis",
+    "extraction",
+    "rag",
+    "agent",
+    "prompt-opt"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://exa.ai",
+  "documentationUrl": "https://exa.ai/docs",
+  "changelogUrl": "https://exa.ai/docs/changelog",
+  "status_page_url": "https://status.exa.ai",
+  "companyName": "EXA LABS INC.",
+  "country": "United States",
+  "founding_year": 2021,
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "URL",
+    "JSON"
+  ],
+  "output_types": [
+    "Text",
+    "JSON",
+    "URL"
+  ],
+  "data_export_formats": [
+    "JSON"
+  ],
+  "responseTime": "INSTANT",
+  "support_channels": [
+    "EMAIL",
+    "SUPPORT_TICKET",
+    "SLACK",
+    "ACCOUNT_MANAGER",
+    "DOCUMENTATION",
+    "HELP_CENTER"
+  ],
+  "mcpServerType": "STREAMABLE_HTTP",
+  "functionCallingSupport": true,
+  "supportsBYOModel": true,
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://demos.exa.ai/paper-search",
+  "noSignupRequired": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://exa.ai/docs/reference/search"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "Python",
+        "JavaScript",
+        "TypeScript"
+      ],
+      "name": "exa-py",
+      "url": "https://github.com/exa-labs/exa-py"
+    },
+    "webhook": {
+      "enabled": true
+    },
+    "sandbox": {
+      "access": "LOGIN_REQUIRED"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta"
+      ],
+      "protocol": "SAML",
+      "scim": true
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google"
+      ]
+    }
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "jira-ai",
+  "name": "Rovo in Jira",
+  "url": "https://intelloro.com/tools/jira-ai",
+  "tagline": "Project Management for the AI Era",
+  "category_id": "project-management",
+  "taskCategories": [
+    "project-management",
+    "code-assistant"
+  ],
+  "capabilities": [
+    "chat",
+    "agent",
+    "search",
+    "rag"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://atlassian.com/software/jira",
+  "documentationUrl": "https://www.atlassian.com/developers",
+  "status_page_url": "https://jira-software.status.atlassian.com/",
+  "companyName": "Atlassian",
+  "country": "Australia",
+  "founding_year": 2002,
+  "launch_date": "2002-01-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "MOBILE",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "Chinese",
+    "German",
+    "Spanish",
+    "French",
+    "Italian",
+    "Korean",
+    "Dutch",
+    "Japanese",
+    "Portuguese",
+    "Russian",
+    "Polish"
+  ],
+  "input_types": [
+    "Text",
+    "Document",
+    "URL"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "data_export_formats": [
+    "CSV",
+    "JSON"
+  ],
+  "support_channels": [
+    "COMMUNITY_FORUM"
+  ],
+  "mcp_compatible": true,
+  "mcpServerType": "STREAMABLE_HTTP",
+  "hasTeamFeatures": true,
+  "maxTeamMembers": 100000,
+  "noSignupRequired": false,
+  "auditLogs": true,
+  "requiresParentApp": true,
+  "parentPlatform": "Jira",
+  "chromeStoreUrl": "https://chromewebstore.google.com/detail/rovo-search-chat-and-more/npbjhobkibekbklkghlhfhieggcggpdb",
+  "vscodeMarketplaceUrl": "https://marketplace.visualstudio.com/items?itemName=Atlassian.atlascode",
+  "app_store_url": "https://apps.apple.com/us/app/jira-cloud-by-atlassian/id1006972087",
+  "play_store_url": "https://play.google.com/store/apps/details?id=com.atlassian.android.jira.core",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://developer.atlassian.com/cloud/jira/platform/rest/v3/intro/"
+    },
+    "webhook": {
+      "enabled": true
+    },
+    "sandbox": {
+      "access": "LOGIN_REQUIRED"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta",
+        "Microsoft Entra ID",
+        "Google Workspace",
+        "OneLogin",
+        "Ping Identity",
+        "JumpCloud",
+        "Duo"
+      ],
+      "protocol": "SAML",
+      "scim": true
+    }
+  }
+}

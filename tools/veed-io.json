@@ -1,0 +1,126 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "veed-io",
+  "name": "VEED.io",
+  "url": "https://intelloro.com/tools/veed-io",
+  "tagline": "AI Video Creation Platform — idea to video",
+  "category_id": "video-generation",
+  "taskCategories": [
+    "video-generation",
+    "video-editing",
+    "image-generation",
+    "general-writing",
+    "social-media"
+  ],
+  "capabilities": [
+    "video-gen",
+    "audio-gen",
+    "image-gen",
+    "video-edit",
+    "image-edit",
+    "writing",
+    "summarization",
+    "translation",
+    "voice",
+    "speech-to-text",
+    "text-to-speech",
+    "file-upload",
+    "data-analysis",
+    "audio-edit"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://veed.io",
+  "documentationUrl": "https://help.veed.io",
+  "status_page_url": "https://status.veed.io/",
+  "companyName": "VEED",
+  "country": "United Kingdom",
+  "founding_year": 2018,
+  "launch_date": "2018-01-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "API",
+    "MOBILE"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "Chinese",
+    "Danish",
+    "German",
+    "Spanish",
+    "Filipino",
+    "French",
+    "Indonesian",
+    "Italian",
+    "Malay",
+    "Dutch",
+    "Norwegian Bokmål",
+    "Polish",
+    "Portuguese",
+    "Romanian",
+    "Swedish",
+    "Vietnamese",
+    "Greek",
+    "Russian",
+    "Hebrew",
+    "Arabic",
+    "Hindi",
+    "Bangla",
+    "Thai",
+    "Korean",
+    "Japanese",
+    "Turkish"
+  ],
+  "input_types": [
+    "Text",
+    "Image",
+    "Audio",
+    "Video",
+    "URL"
+  ],
+  "output_types": [
+    "Video",
+    "Audio",
+    "Image",
+    "Text"
+  ],
+  "data_export_formats": [
+    "MP4",
+    "MP3",
+    "SRT",
+    "GIF"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "EMAIL",
+    "SUPPORT_TICKET",
+    "HELP_CENTER"
+  ],
+  "mcpServerType": "STREAMABLE_HTTP",
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "app_store_url": "https://apps.apple.com/us/app/veed-captions-for-videos/id1634439688",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://api.veed.io/docs/api/post-v1-fabric-1-0"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  },
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "Apple",
+        "Microsoft"
+      ]
+    }
+  }
+}

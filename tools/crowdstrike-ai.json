@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "crowdstrike-ai",
+  "name": "CrowdStrike",
+  "url": "https://intelloro.com/tools/crowdstrike-ai",
+  "tagline": "The Agentic Security Platform — unified and built to secure the AI revolution",
+  "category_id": "cybersecurity",
+  "taskCategories": [
+    "cybersecurity"
+  ],
+  "capabilities": [
+    "vision"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://crowdstrike.com",
+  "documentationUrl": "https://developer.crowdstrike.com/",
+  "companyName": "CrowdStrike",
+  "country": "United States",
+  "founding_year": 2011,
+  "launch_date": "2013-01-01",
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB",
+    "API",
+    "MOBILE",
+    "DESKTOP"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "German",
+    "Spanish",
+    "French",
+    "Italian",
+    "Portuguese",
+    "Japanese",
+    "Chinese",
+    "Korean",
+    "Arabic"
+  ],
+  "mcp_compatible": true,
+  "mcpServerType": "STDIO",
+  "hasTeamFeatures": true,
+  "requiresParentApp": false,
+  "app_store_url": "https://apps.apple.com/us/app/crowdstrike-falcon/id1458815656",
+  "play_store_url": "https://play.google.com/store/apps/details?id=com.crowdstrike.falconmobile",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "docsUrl": "https://developer.crowdstrike.com/api-reference/overview/"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "Python",
+        "Go",
+        "TypeScript",
+        "Rust",
+        "Ruby"
+      ],
+      "url": "https://developer.crowdstrike.com/sdks/overview/"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta"
+      ],
+      "protocol": "SAML",
+      "scim": true
+    }
+  }
+}

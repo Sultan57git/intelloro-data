@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "marvis-ai",
+  "name": "Marvis AI",
+  "url": "https://intelloro.com/agents/marvis-ai",
+  "tagline": "One assistant for every Android app, completing multi-step tasks with natural language.",
+  "category_id": "assistant",
+  "taskCategories": [
+    "automation-agents",
+    "personal-assistant"
+  ],
+  "capabilities": [
+    "automation",
+    "browsing",
+    "search",
+    "vision"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "ASSISTANT",
+  "website_url": "https://marvis-ai.com",
+  "companyName": "S.Lee",
+  "country": "United States",
+  "launch_date": "2026-02-25",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "MOBILE"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "Korean"
+  ],
+  "input_types": [
+    "Text"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "support_channels": [
+    "EMAIL"
+  ],
+  "requiresParentApp": false,
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google"
+      ]
+    }
+  }
+}

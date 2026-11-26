@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "notesmind",
+  "name": "notesmind",
+  "url": "https://intelloro.com/tools/notesmind",
+  "tagline": "Private Document Intelligence: AI answers strictly from your files.",
+  "category_id": "productivity",
+  "taskCategories": [
+    "search-discovery",
+    "text-processing",
+    "research-science"
+  ],
+  "capabilities": [
+    "chat",
+    "summarization",
+    "search",
+    "rag"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://notesmind.pro",
+  "documentationUrl": "https://www.notesmind.pro/how-it-works",
+  "githubUrl": "https://github.com/Rajat-dhiman01/notesmind",
+  "githubStars": 1,
+  "companyName": "NotesMind",
+  "country": "Global",
+  "founding_year": 2026,
+  "launch_date": "2026-01-01",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "PDF"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "maxFileUploadSize": "10MB",
+  "hasDemo": true,
+  "demoUrl": "https://notesmind.pro",
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google"
+      ]
+    }
+  }
+}

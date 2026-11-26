@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "diffblue",
+  "name": "Diffblue",
+  "url": "https://intelloro.com/agents/diffblue",
+  "tagline": "Automated regression unit test generation at scale",
+  "category_id": "coding",
+  "taskCategories": [
+    "code-assistant",
+    "developer-platform",
+    "automation-agents"
+  ],
+  "capabilities": [
+    "code",
+    "code-review",
+    "automation"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "AUTONOMOUS",
+  "website_url": "https://diffblue.com",
+  "documentationUrl": "https://docs.diffblue.com/",
+  "changelogUrl": "https://docs.diffblue.com/changelog.md",
+  "companyName": "Diffblue Limited",
+  "country": "United Kingdom",
+  "founding_year": 2016,
+  "launch_date": "2026-03-24",
+  "pricing_type": "PAID",
+  "platforms": [
+    "CLI",
+    "WEB"
+  ],
+  "deployment_type": "SELF_HOSTED",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Code"
+  ],
+  "output_types": [
+    "Code"
+  ],
+  "responseTime": "SLOW",
+  "support_channels": [
+    "EMAIL",
+    "SUPPORT_TICKET",
+    "COMMUNITY_FORUM",
+    "HELP_CENTER",
+    "DOCUMENTATION"
+  ],
+  "noSignupRequired": false,
+  "worksOffline": true,
+  "requiresParentApp": true,
+  "parentPlatform": "Claude",
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Ping Identity",
+        "Keycloak"
+      ],
+      "protocol": "SAML"
+    }
+  }
+}

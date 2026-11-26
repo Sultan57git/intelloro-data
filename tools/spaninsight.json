@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "spaninsight",
+  "name": "spaninsight",
+  "url": "https://intelloro.com/tools/spaninsight",
+  "tagline": "Your data deserves effortless intelligence, not complexity.",
+  "category_id": "data-analytics",
+  "taskCategories": [
+    "data-analytics"
+  ],
+  "capabilities": [
+    "data-analysis",
+    "writing",
+    "summarization",
+    "automation",
+    "agent",
+    "file-upload"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://spaninsight.com/",
+  "changelogUrl": "https://spaninsight.com/#changelog",
+  "companyName": "Kiri Research Labs",
+  "country": "Global",
+  "founding_year": 2025,
+  "launch_date": "2026-05-01",
+  "pricing_type": "FREEMIUM",
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "CSV",
+    "JSON",
+    "Spreadsheet",
+    "Text"
+  ],
+  "output_types": [
+    "Code",
+    "Document",
+    "PDF",
+    "Text",
+    "URL",
+    "Spreadsheet"
+  ],
+  "data_export_formats": [
+    "PDF",
+    "DOCX",
+    "HTML"
+  ],
+  "support_channels": [
+    "EMAIL"
+  ],
+  "noSignupRequired": true,
+  "worksOffline": true,
+  "requiresParentApp": false
+}

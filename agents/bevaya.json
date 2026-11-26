@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "bevaya",
+  "name": "Bevaya",
+  "url": "https://intelloro.com/agents/bevaya",
+  "tagline": "The AI agent platform built for insurance",
+  "category_id": "insurance-agents",
+  "taskCategories": [
+    "finance-accounting",
+    "automation-agents",
+    "data-analytics",
+    "legal-compliance"
+  ],
+  "capabilities": [
+    "automation",
+    "extraction",
+    "data-analysis",
+    "classification",
+    "summarization",
+    "chat"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://www.bevaya.ai",
+  "documentationUrl": "https://docs.bevaya.ai/welcome/overview",
+  "changelogUrl": "https://www.bevaya.ai/news",
+  "companyName": "Roots Automation, Inc.",
+  "country": "United States",
+  "founding_year": 2018,
+  "launch_date": "2025-01-01",
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Document",
+    "Text",
+    "Image",
+    "CSV",
+    "Spreadsheet",
+    "API"
+  ],
+  "output_types": [
+    "Document",
+    "Text",
+    "JSON"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "EMAIL"
+  ],
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://tour.demo.bevaya.ai/",
+  "noSignupRequired": false,
+  "worksOffline": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://docs.bevaya.ai/api"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true
+    },
+    "oauth": {
+      "enabled": false
+    }
+  }
+}

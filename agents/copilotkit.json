@@ -1,0 +1,108 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "copilotkit",
+  "name": "CopilotKit",
+  "url": "https://intelloro.com/agents/copilotkit",
+  "tagline": "Bring Users and AI Agents together inside real apps",
+  "category_id": "workflow",
+  "taskCategories": [
+    "multi-agent-systems",
+    "developer-platform",
+    "automation-agents",
+    "chatbot-builder"
+  ],
+  "capabilities": [
+    "chat",
+    "automation",
+    "memory",
+    "data-analysis",
+    "observability",
+    "rag",
+    "fine-tuning"
+  ],
+  "productType": "FRAMEWORK",
+  "agent_type": "COPILOT",
+  "website_url": "https://copilotkit.ai",
+  "documentationUrl": "https://docs.copilotkit.ai/",
+  "status_page_url": "https://status.copilotkit.ai/",
+  "githubUrl": "https://github.com/CopilotKit",
+  "githubStars": 38123,
+  "openSource": true,
+  "license": [
+    "MIT"
+  ],
+  "companyName": "Tawkit, Inc.",
+  "country": "United States",
+  "founding_year": 2023,
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "API",
+    "SLACK",
+    "MICROSOFT_TEAMS"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Code",
+    "URL",
+    "API"
+  ],
+  "output_types": [
+    "Text",
+    "Code"
+  ],
+  "data_export_formats": [
+    "JSON"
+  ],
+  "support_channels": [
+    "DISCORD"
+  ],
+  "mcp_compatible": true,
+  "mcpServerType": "STREAMABLE_HTTP",
+  "functionCallingSupport": true,
+  "supportsBYOModel": true,
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://dojo.showcase.copilotkit.ai/?integration=langgraph-python&demo=beautiful-chat",
+  "noSignupRequired": true,
+  "worksOffline": true,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "TypeScript",
+        "JavaScript",
+        "Python",
+        "Go",
+        "Ruby",
+        "C#"
+      ],
+      "name": "@copilotkit/react-core",
+      "url": "https://github.com/CopilotKit/CopilotKit"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Keycloak",
+        "Okta",
+        "Microsoft Entra ID",
+        "Auth0",
+        "Google Workspace"
+      ],
+      "protocol": "OIDC"
+    }
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "shopify-magic",
+  "name": "Shopify Magic",
+  "url": "https://intelloro.com/tools/shopify-magic",
+  "tagline": "Shopify Magic — AI tools built into your ecommerce store",
+  "category_id": "e-commerce",
+  "taskCategories": [
+    "ecommerce",
+    "nocode-builder",
+    "general-writing",
+    "marketing-general",
+    "sales-crm"
+  ],
+  "capabilities": [
+    "chat",
+    "writing",
+    "automation"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://shopify.com",
+  "documentationUrl": "https://help.shopify.com/en",
+  "changelogUrl": "https://changelog.shopify.com",
+  "status_page_url": "https://shopifystatus.com",
+  "companyName": "Shopify",
+  "country": "Canada",
+  "founding_year": 2006,
+  "launch_date": "2023-01-01",
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "Spanish",
+    "French",
+    "German",
+    "Portuguese",
+    "Japanese",
+    "Korean",
+    "Italian",
+    "Dutch",
+    "Swedish",
+    "Danish",
+    "Finnish",
+    "Norwegian",
+    "Thai",
+    "Vietnamese",
+    "Indonesian",
+    "Malay",
+    "Hindi",
+    "Marathi",
+    "Tamil",
+    "Telugu",
+    "Urdu",
+    "Arabic",
+    "Hebrew",
+    "Turkish",
+    "Polish",
+    "Czech",
+    "Croatian",
+    "Bulgarian",
+    "Estonian",
+    "Latvian",
+    "Lithuanian",
+    "Romanian",
+    "Serbian",
+    "Slovak",
+    "Slovenian",
+    "Greek",
+    "Georgian",
+    "Hungarian"
+  ],
+  "input_types": [
+    "Text",
+    "URL"
+  ],
+  "output_types": [
+    "Text",
+    "URL",
+    "Image"
+  ],
+  "support_channels": [
+    "HELP_CENTER",
+    "COMMUNITY_FORUM"
+  ],
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "requiresParentApp": true,
+  "parentPlatform": "Shopify"
+}

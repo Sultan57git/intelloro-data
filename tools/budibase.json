@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "budibase",
+  "name": "Budibase",
+  "url": "https://intelloro.com/tools/budibase",
+  "tagline": "Agents, Workflows & Internal Tools Made Easy",
+  "category_id": "no-code",
+  "taskCategories": [
+    "nocode-builder",
+    "automation-agents",
+    "data-analytics",
+    "customer-support"
+  ],
+  "capabilities": [
+    "chat",
+    "writing",
+    "automation",
+    "agent",
+    "rag",
+    "data-analysis",
+    "file-upload",
+    "embedding",
+    "code"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://www.budibase.com",
+  "documentationUrl": "https://docs.budibase.com",
+  "changelogUrl": "https://budibase.com/changelog/",
+  "status_page_url": "https://status.budibase.com/",
+  "githubUrl": "https://github.com/Budibase/budibase",
+  "githubStars": 28333,
+  "openSource": true,
+  "license": [
+    "NOASSERTION"
+  ],
+  "companyName": "Budibase, Inc.",
+  "country": "United Kingdom",
+  "founding_year": 2019,
+  "launch_date": "2020-10-20",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "API",
+    "CLI",
+    "SLACK",
+    "DISCORD",
+    "MICROSOFT_TEAMS"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "URL",
+    "CSV",
+    "JSON",
+    "Spreadsheet",
+    "Document",
+    "API"
+  ],
+  "output_types": [
+    "Text",
+    "PDF",
+    "JSON",
+    "Document"
+  ],
+  "data_export_formats": [
+    "CSV",
+    "JSON",
+    "PDF"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL",
+    "COMMUNITY_FORUM",
+    "DISCORD",
+    "HELP_CENTER",
+    "DOCUMENTATION"
+  ],
+  "functionCallingSupport": true,
+  "supportsBYOModel": true,
+  "hasTeamFeatures": true,
+  "worksOffline": true,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://docs.budibase.com/docs/public-api"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta",
+        "Auth0",
+        "Microsoft Entra ID",
+        "OneLogin",
+        "Keycloak"
+      ],
+      "protocol": "OIDC",
+      "scim": true
+    }
+  }
+}

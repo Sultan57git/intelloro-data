@@ -1,0 +1,84 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "usergems",
+  "name": "UserGems",
+  "url": "https://intelloro.com/agents/usergems",
+  "tagline": "The AI Command Center for Outbound and ABM",
+  "category_id": "sales",
+  "taskCategories": [
+    "sales-crm",
+    "automation-agents",
+    "marketing-general"
+  ],
+  "capabilities": [
+    "automation",
+    "data-analysis",
+    "writing",
+    "search",
+    "recommendation"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://www.usergems.com",
+  "documentationUrl": "https://help.usergems.com/",
+  "companyName": "ShelfFlip, Inc. dba UserGems",
+  "country": "United States",
+  "founding_year": 2019,
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB",
+    "API",
+    "BROWSER_EXTENSION"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "API"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "support_channels": [
+    "EMAIL",
+    "HELP_CENTER"
+  ],
+  "mcp_compatible": false,
+  "supportsBYOModel": true,
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://www.usergems.com/contact",
+  "noSignupRequired": false,
+  "auditLogs": true,
+  "chromeStoreUrl": "https://chromewebstore.google.com/detail/usergems-ai-copilot-chrom/mfafgbnpmniemelmlmnekmcefkjoaope",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://app.usergems.com/api/documentation"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Microsoft Entra ID",
+        "Okta",
+        "Google Workspace"
+      ],
+      "protocol": "SAML"
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "Microsoft"
+      ]
+    }
+  }
+}

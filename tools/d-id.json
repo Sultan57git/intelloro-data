@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "d-id",
+  "name": "D-ID",
+  "url": "https://intelloro.com/tools/d-id",
+  "tagline": "AI videos and interactive avatars for humanlike communication",
+  "category_id": "video-generation",
+  "capabilities": [
+    "video-gen",
+    "voice-cloning"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://www.d-id.com",
+  "documentationUrl": "https://docs.d-id.com/reference/get-started",
+  "status_page_url": "https://status.d-id.com/",
+  "companyName": "D-ID",
+  "country": "Israel",
+  "founding_year": 2017,
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "API",
+    "MOBILE"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "German"
+  ],
+  "data_export_formats": [
+    "MP4",
+    "JSON"
+  ],
+  "maxFileUploadSize": "10 MB",
+  "support_channels": [
+    "EMAIL",
+    "CHAT",
+    "HELP_CENTER"
+  ],
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "app_store_url": "https://apps.apple.com/us/app/d-id-ai-video-generator/id6463755563",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://docs.d-id.com/reference/get-started"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true
+    }
+  }
+}

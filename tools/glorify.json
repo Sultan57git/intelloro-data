@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "glorify",
+  "name": "Glorify",
+  "url": "https://intelloro.com/tools/glorify",
+  "tagline": "Easily create marketing visuals that turn browsers to buyers",
+  "category_id": "design",
+  "taskCategories": [
+    "design-graphics",
+    "image-generation",
+    "social-media"
+  ],
+  "capabilities": [
+    "image-gen",
+    "image-edit",
+    "video-edit",
+    "writing",
+    "file-upload"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://glorify.com",
+  "companyName": "Glorify Ltd",
+  "country": "United Kingdom",
+  "founding_year": 2019,
+  "launch_date": "2019-01-01",
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Image"
+  ],
+  "output_types": [
+    "Image",
+    "Video",
+    "PDF"
+  ],
+  "data_export_formats": [
+    "PNG",
+    "PDF"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "EMAIL",
+    "KNOWLEDGE_BASE",
+    "COMMUNITY_FORUM"
+  ],
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://app.glorify.com/designer/use-template/0",
+  "noSignupRequired": true,
+  "requiresParentApp": false
+}

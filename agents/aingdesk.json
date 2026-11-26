@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "aingdesk",
+  "name": "AingDesk",
+  "url": "https://intelloro.com/agents/aingdesk",
+  "tagline": "拥有超强知识库能力的开源免费AI助手",
+  "category_id": "assistant",
+  "taskCategories": [
+    "personal-assistant",
+    "search-discovery",
+    "ai-chatbot"
+  ],
+  "capabilities": [
+    "rag",
+    "automation",
+    "search",
+    "chat",
+    "memory"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "ASSISTANT",
+  "website_url": "https://aingdesk.com",
+  "documentationUrl": "https://www.aingdesk.com/docs/",
+  "changelogUrl": "https://www.aingdesk.com/download/",
+  "githubUrl": "https://github.com/aingdesk/aingdesk",
+  "githubStars": 2539,
+  "openSource": true,
+  "license": [
+    "MIT"
+  ],
+  "companyName": "AingDesk",
+  "country": "China",
+  "launch_date": "2025-02-20",
+  "pricing_type": "OPEN_SOURCE",
+  "platforms": [
+    "DESKTOP"
+  ],
+  "deployment_type": "SELF_HOSTED",
+  "languages_supported": [
+    "English",
+    "Chinese"
+  ],
+  "input_types": [
+    "Text",
+    "API"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "support_channels": [
+    "GITHUB",
+    "DOCUMENTATION"
+  ],
+  "mcp_compatible": true,
+  "supportsBYOModel": true,
+  "worksOffline": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://www.aingdesk.com/docs/api/index.html"
+    }
+  }
+}

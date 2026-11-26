@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "intrinsic-robotics",
+  "name": "Intrinsic Robotics",
+  "url": "https://intelloro.com/agents/intrinsic-robotics",
+  "tagline": "Making robots radically easier to program, use, and innovate with for millions.",
+  "category_id": "physical-agents",
+  "taskCategories": [
+    "physical-agents",
+    "automation-agents",
+    "computer-vision"
+  ],
+  "capabilities": [
+    "vision",
+    "robotics",
+    "automation",
+    "code"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://intrinsic.ai",
+  "companyName": "Intrinsic Innovation LLC",
+  "country": "United States",
+  "founding_year": 2021,
+  "launch_date": "2021-07-01",
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Code",
+    "Text",
+    "Image"
+  ],
+  "output_types": [
+    "Code",
+    "Text"
+  ],
+  "support_channels": [
+    "EMAIL"
+  ],
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "sdk": {
+      "available": true,
+      "languages": [
+        "Python"
+      ],
+      "name": "Intrinsic SDK",
+      "url": "https://github.com/intrinsic-ai/sdk"
+    }
+  }
+}

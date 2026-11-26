@@ -1,0 +1,121 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "dust",
+  "name": "Dust",
+  "url": "https://intelloro.com/tools/dust",
+  "tagline": "Multiplayer AI for human-agent collaboration",
+  "category_id": "agent-builders",
+  "taskCategories": [
+    "orchestration-agents",
+    "multi-agent-systems",
+    "automation-agents",
+    "search-discovery",
+    "customer-support",
+    "text-processing"
+  ],
+  "capabilities": [
+    "chat",
+    "data-analysis",
+    "automation",
+    "agent",
+    "rag",
+    "fine-tuning",
+    "code-review",
+    "writing",
+    "summarization",
+    "extraction",
+    "forecasting",
+    "classification",
+    "observability"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://dust.tt",
+  "documentationUrl": "https://docs.dust.tt",
+  "changelogUrl": "https://docs.dust.tt/docs/changelog",
+  "status_page_url": "https://status.dust.tt",
+  "githubUrl": "https://github.com/dust-tt/dust",
+  "openSource": true,
+  "license": [
+    "MIT"
+  ],
+  "companyName": "Dust",
+  "country": "France",
+  "founding_year": 2023,
+  "launch_date": "2023-01-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "API",
+    "SLACK"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Document",
+    "Code",
+    "URL",
+    "Spreadsheet",
+    "API"
+  ],
+  "output_types": [
+    "Text",
+    "Document",
+    "Code",
+    "Spreadsheet",
+    "API"
+  ],
+  "maxFileUploadSize": "50MB",
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL",
+    "SLACK",
+    "ACCOUNT_MANAGER"
+  ],
+  "mcp_compatible": true,
+  "functionCallingSupport": true,
+  "hasTeamFeatures": true,
+  "maxTeamMembers": 100,
+  "noSignupRequired": false,
+  "worksOffline": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "chromeStoreUrl": "https://chromewebstore.google.com/detail/dust/fnkfcndbgingjcbdhaofkcnhcjpljhdn",
+  "firefoxUrl": "https://addons.mozilla.org/en-US/firefox/addon/dust/",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://docs.dust.tt/docs/developer-platform/overview/developer-platform"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "JavaScript"
+      ],
+      "name": "@dust-tt/client",
+      "url": "https://www.npmjs.com/package/@dust-tt/client"
+    },
+    "sandbox": {
+      "access": "NONE"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta",
+        "Microsoft Entra ID",
+        "JumpCloud"
+      ],
+      "protocol": "SAML",
+      "scim": true
+    },
+    "oauth": {
+      "enabled": false
+    }
+  }
+}

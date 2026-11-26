@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "vectra-ai",
+  "name": "Vectra AI",
+  "url": "https://intelloro.com/tools/vectra-ai",
+  "tagline": "AI-Native Security & Observability Platform — threat detection & response",
+  "category_id": "cybersecurity",
+  "taskCategories": [
+    "cybersecurity"
+  ],
+  "capabilities": [
+    "observability",
+    "threat-detection",
+    "data-analysis",
+    "automation",
+    "agent",
+    "moderation"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://vectra.ai",
+  "documentationUrl": "https://docs.vectra.ai/",
+  "changelogUrl": "https://docs.vectra.ai/release-notes",
+  "companyName": "Vectra AI",
+  "country": "United States",
+  "founding_year": 2011,
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English",
+    "French",
+    "German",
+    "Japanese",
+    "Spanish",
+    "Italian"
+  ],
+  "support_channels": [
+    "EMAIL",
+    "PHONE",
+    "KNOWLEDGE_BASE"
+  ],
+  "mcpServerType": "STDIO",
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://www.vectra.ai/tours/demo-platform",
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://docs.vectra.ai/api-reference"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta",
+        "Microsoft Entra ID",
+        "Ping Identity"
+      ],
+      "protocol": "SAML"
+    }
+  }
+}

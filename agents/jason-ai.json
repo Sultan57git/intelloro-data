@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "jason-ai",
+  "name": "Jason AI",
+  "url": "https://intelloro.com/agents/jason-ai",
+  "tagline": "Supercharge your sales team with AI.",
+  "category_id": "sales",
+  "taskCategories": [
+    "sales-crm",
+    "email-communication",
+    "marketing-general",
+    "automation-agents",
+    "multi-agent-systems"
+  ],
+  "capabilities": [
+    "automation",
+    "search",
+    "writing",
+    "memory",
+    "data-analysis",
+    "scheduling"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "AUTONOMOUS",
+  "website_url": "https://reply.io/jason-ai",
+  "documentationUrl": "https://docs.reply.io/",
+  "changelogUrl": "https://reply.io/category/product-updates/",
+  "status_page_url": "https://status.reply.io/",
+  "companyName": "ReplyApp Inc.",
+  "country": "United States",
+  "founding_year": 2016,
+  "launch_date": "2023-01-01",
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB",
+    "MOBILE",
+    "API",
+    "BROWSER_EXTENSION"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "URL",
+    "API"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "data_export_formats": [
+    "CSV"
+  ],
+  "support_channels": [
+    "EMAIL",
+    "CHAT",
+    "IN_APP_CHAT",
+    "PHONE",
+    "HELP_CENTER",
+    "KNOWLEDGE_BASE",
+    "DOCUMENTATION"
+  ],
+  "mcpServerType": "STREAMABLE_HTTP",
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "chromeStoreUrl": "https://chromewebstore.google.com/detail/reply-chrome-extension/amcdijdgmckgkkahhcobikllddfbfidi",
+  "app_store_url": "https://apps.apple.com/ua/app/jason-ai-reply/id6775575208",
+  "play_store_url": "https://play.google.com/store/apps/details?id=com.jasonai.reply",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://docs.reply.io/api-reference/introduction"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  },
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "Microsoft",
+        "Apple"
+      ]
+    }
+  }
+}

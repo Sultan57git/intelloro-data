@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "recraft",
+  "name": "Recraft",
+  "url": "https://intelloro.com/tools/recraft",
+  "tagline": "AI image models for designers, creatives, sellers, and teams",
+  "category_id": "image-generation",
+  "taskCategories": [
+    "image-generation",
+    "design-graphics",
+    "image-editing",
+    "video-generation"
+  ],
+  "capabilities": [
+    "image-gen",
+    "image-edit",
+    "video-gen"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://www.recraft.ai",
+  "documentationUrl": "https://www.recraft.ai/docs/api-reference/getting-started",
+  "changelogUrl": "https://recraft.canny.io/changelog",
+  "status_page_url": "https://status.recraft.ai/",
+  "companyName": "Recraft Inc.",
+  "country": "United Kingdom",
+  "founding_year": 2022,
+  "launch_date": "2022-01-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "API",
+    "MOBILE"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Image"
+  ],
+  "output_types": [
+    "Image",
+    "Video",
+    "3D",
+    "API"
+  ],
+  "data_export_formats": [
+    "TIFF"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL"
+  ],
+  "mcpServerType": "STREAMABLE_HTTP",
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "chromeStoreUrl": "https://chromewebstore.google.com/detail/recraft/doadkmmeleaojgioglbakgbaiemahamc",
+  "app_store_url": "https://apps.apple.com/app/recraft/id6502416347",
+  "play_store_url": "https://play.google.com/store/apps/details?id=ai.recraft",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://www.recraft.ai/docs/api-reference/getting-started"
+    },
+    "sdk": {
+      "available": false
+    },
+    "webhook": {
+      "enabled": false
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "Discord",
+        "Apple"
+      ]
+    }
+  }
+}

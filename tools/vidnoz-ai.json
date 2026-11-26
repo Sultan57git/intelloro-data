@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "vidnoz-ai",
+  "name": "Vidnoz AI",
+  "url": "https://intelloro.com/tools/vidnoz-ai",
+  "tagline": "Create free AI videos 10x faster — avatars & templates",
+  "category_id": "video-generation",
+  "taskCategories": [
+    "video-generation",
+    "image-generation",
+    "voice-speech",
+    "video-editing",
+    "text-processing"
+  ],
+  "capabilities": [
+    "video-gen",
+    "image-gen",
+    "audio-gen",
+    "writing",
+    "summarization",
+    "translation",
+    "voice",
+    "image-edit",
+    "video-edit",
+    "music-gen",
+    "text-to-speech",
+    "speech-to-text",
+    "voice-cloning"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://vidnoz.com",
+  "documentationUrl": "https://www.vidnoz.com/support/index.html",
+  "companyName": "Vidnoz",
+  "country": "Global",
+  "founding_year": 2016,
+  "launch_date": "2023-01-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "MOBILE",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "German",
+    "French",
+    "Portuguese",
+    "Spanish",
+    "Italian",
+    "Japanese",
+    "Korean",
+    "Arabic",
+    "Turkish",
+    "Dutch",
+    "Chinese"
+  ],
+  "input_types": [
+    "Text",
+    "Image",
+    "Video",
+    "Audio",
+    "URL",
+    "PDF"
+  ],
+  "output_types": [
+    "Video",
+    "Image",
+    "Text",
+    "Audio"
+  ],
+  "data_export_formats": [
+    "MP4",
+    "MP3"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "EMAIL",
+    "SUPPORT_TICKET"
+  ],
+  "hasTeamFeatures": true,
+  "maxTeamMembers": 1000,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://fr.vidnoz.com/docs/authentication.html"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta",
+        "Microsoft Entra ID"
+      ],
+      "protocol": "SAML"
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "LinkedIn",
+        "Facebook",
+        "Microsoft"
+      ]
+    }
+  }
+}

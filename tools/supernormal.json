@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "supernormal",
+  "name": "Supernormal",
+  "url": "https://intelloro.com/tools/supernormal",
+  "tagline": "AI agents built for agencies — turn meetings into client work",
+  "category_id": "meeting-assistants",
+  "taskCategories": [
+    "productivity",
+    "general-writing",
+    "automation-agents",
+    "project-management"
+  ],
+  "capabilities": [
+    "chat",
+    "writing",
+    "summarization",
+    "speech-to-text",
+    "file-upload",
+    "data-analysis",
+    "agent",
+    "image-gen"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://supernormal.com",
+  "documentationUrl": "https://help.supernormal.com/en/",
+  "changelogUrl": "https://www.supernormal.com/product-updates",
+  "companyName": "Supernormal Technologies, Inc",
+  "country": "United States",
+  "founding_year": 2020,
+  "launch_date": "2020-01-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "DESKTOP",
+    "SLACK",
+    "API"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English",
+    "German",
+    "French",
+    "Italian",
+    "Portuguese",
+    "Spanish",
+    "Swedish"
+  ],
+  "input_types": [
+    "Audio",
+    "Document",
+    "URL",
+    "Text"
+  ],
+  "output_types": [
+    "Text",
+    "Image",
+    "Document",
+    "Spreadsheet",
+    "API"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL",
+    "HELP_CENTER",
+    "ACCOUNT_MANAGER"
+  ],
+  "mcp_compatible": true,
+  "mcpServerType": "STREAMABLE_HTTP",
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://docs.supernormal.com/api-reference/introduction.md"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta"
+      ],
+      "protocol": "SAML"
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google"
+      ]
+    }
+  }
+}

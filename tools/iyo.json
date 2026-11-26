@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "iyo",
+  "name": "iyO",
+  "url": "https://intelloro.com/tools/iyo",
+  "tagline": "Agentic, screenless computers you talk to via natural language.",
+  "category_id": "ai-wearables-personal-ai",
+  "taskCategories": [
+    "voice-agents",
+    "text-processing"
+  ],
+  "capabilities": [
+    "voice"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://iyo.ai/",
+  "companyName": "IYO, Inc.",
+  "country": "United States",
+  "founding_year": 2021,
+  "pricing_type": "PAID",
+  "platforms": [
+    "MOBILE"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Audio"
+  ],
+  "output_types": [
+    "Audio",
+    "Text"
+  ],
+  "support_channels": [
+    "EMAIL"
+  ],
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "app_store_url": "https://apps.apple.com/us/app/iyo-ai/id6467432095"
+}

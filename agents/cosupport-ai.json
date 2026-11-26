@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "cosupport-ai",
+  "name": "CoSupport AI",
+  "url": "https://intelloro.com/agents/cosupport-ai",
+  "tagline": "Automate customer service with AI, guaranteed: 60% ticket resolution by day 60 or a full refund.",
+  "category_id": "customer-support",
+  "taskCategories": [
+    "customer-support",
+    "automation-agents",
+    "ai-chatbot",
+    "text-processing",
+    "data-analytics"
+  ],
+  "capabilities": [
+    "automation",
+    "chat",
+    "writing",
+    "summarization",
+    "translation",
+    "vision",
+    "memory",
+    "file-upload",
+    "data-analysis"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "AUTONOMOUS",
+  "website_url": "https://cosupport.ai",
+  "changelogUrl": "https://cosupport.ai/releases",
+  "companyName": "CoSupport AI",
+  "country": "United States",
+  "founding_year": 2020,
+  "launch_date": "2023-01-01",
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB",
+    "API",
+    "SLACK",
+    "MICROSOFT_TEAMS"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Image",
+    "Video",
+    "Document",
+    "PDF"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "EMAIL"
+  ],
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://cosupport.ai/ai-agent/demo",
+  "noSignupRequired": true,
+  "worksOffline": false,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "ENTERPRISE"
+    }
+  },
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google"
+      ]
+    }
+  }
+}

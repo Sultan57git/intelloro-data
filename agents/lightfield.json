@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "lightfield",
+  "name": "Neomatter",
+  "url": "https://intelloro.com/agents/lightfield",
+  "tagline": "The work is done before you open it.",
+  "category_id": "legal-agents",
+  "taskCategories": [
+    "legal-compliance",
+    "automation-agents"
+  ],
+  "capabilities": [
+    "automation",
+    "writing",
+    "summarization",
+    "extraction",
+    "data-analysis",
+    "search"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://neomatter.com",
+  "status_page_url": "https://status.neomatter.com/",
+  "companyName": "Lightfield, Inc.",
+  "country": "United States",
+  "founding_year": 2026,
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "PDF",
+    "Document"
+  ],
+  "output_types": [
+    "Text",
+    "Document",
+    "API"
+  ],
+  "support_channels": [
+    "EMAIL"
+  ],
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "Microsoft"
+      ]
+    }
+  }
+}

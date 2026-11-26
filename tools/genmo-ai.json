@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "genmo-ai",
+  "name": "Genmo AI",
+  "url": "https://intelloro.com/tools/genmo-ai",
+  "tagline": "Open world models — cutting-edge open-source text-to-video",
+  "category_id": "video-generation",
+  "taskCategories": [
+    "video-generation"
+  ],
+  "capabilities": [
+    "video-gen"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://genmo.ai",
+  "documentationUrl": "https://www.genmo.ai/help",
+  "status_page_url": "https://genmostatus.com",
+  "githubUrl": "https://github.com/genmoai/mochi",
+  "githubStars": 3708,
+  "openSource": true,
+  "license": [
+    "Apache-2.0"
+  ],
+  "companyName": "Genmo, Inc.",
+  "country": "United States",
+  "founding_year": 2022,
+  "launch_date": "2023-01-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "CLI"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text"
+  ],
+  "output_types": [
+    "Video"
+  ],
+  "data_export_formats": [
+    "MP4",
+    "AVI",
+    "MOV"
+  ],
+  "responseTime": "SLOW",
+  "support_channels": [
+    "EMAIL"
+  ],
+  "hasDemo": true,
+  "demoUrl": "https://www.genmo.ai/play",
+  "noSignupRequired": false,
+  "worksOffline": false,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "sandbox": {
+      "access": "LOGIN_REQUIRED"
+    }
+  },
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "Discord"
+      ]
+    }
+  }
+}

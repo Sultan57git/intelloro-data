@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "salesforce-marketing-cloud",
+  "name": "Salesforce Marketing Cloud",
+  "url": "https://intelloro.com/tools/salesforce-marketing-cloud",
+  "tagline": "Multiply every marketer with agents that act.",
+  "category_id": "marketing",
+  "taskCategories": [
+    "marketing-general",
+    "general-writing",
+    "automation-agents"
+  ],
+  "capabilities": [
+    "chat",
+    "writing",
+    "summarization",
+    "automation",
+    "agent",
+    "data-analysis",
+    "file-upload"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://www.salesforce.com/marketing/",
+  "documentationUrl": "https://developer.salesforce.com/docs/apis",
+  "changelogUrl": "https://www.salesforce.com/marketing/whats-new/",
+  "status_page_url": "https://status.salesforce.com",
+  "companyName": "Salesforce, Inc.",
+  "country": "United States",
+  "founding_year": 1999,
+  "launch_date": "2012-01-01",
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB",
+    "MOBILE",
+    "API",
+    "SLACK",
+    "MICROSOFT_TEAMS"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "French",
+    "German",
+    "Italian",
+    "Japanese",
+    "Portuguese",
+    "Spanish"
+  ],
+  "input_types": [
+    "Text",
+    "URL",
+    "API"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "data_export_formats": [
+    "CSV"
+  ],
+  "support_channels": [
+    "PHONE",
+    "SUPPORT_PORTAL",
+    "HELP_CENTER",
+    "DOCUMENTATION",
+    "COMMUNITY_FORUM"
+  ],
+  "mcpServerType": "STREAMABLE_HTTP",
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://www.salesforce.com/marketing/demos/personalization-mc-next/?d=7010M000002Mw7OQAS&pr=https%3A%2F%2Fwww.salesforce.com%2Fmarketing%2F&utm_agent_cohort=qualified",
+  "noSignupRequired": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://developer.salesforce.com/docs/marketing/marketing-cloud/references"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "Kotlin"
+      ],
+      "name": "MobilePush SDK",
+      "url": "https://github.com/salesforce-marketingcloud/MarketingCloudSDK-iOS"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta"
+      ],
+      "protocol": "SAML"
+    }
+  }
+}

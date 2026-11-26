@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "querytuner",
+  "name": "querytuner",
+  "url": "https://intelloro.com/tools/querytuner",
+  "tagline": "Get consultant-grade SQL query diagnosis with AI and heuristic analysis.",
+  "category_id": "coding",
+  "taskCategories": [
+    "code-assistant",
+    "developer-platform"
+  ],
+  "capabilities": [
+    "code-review",
+    "writing",
+    "data-analysis"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://querytuner.com",
+  "documentationUrl": "https://api.querytuner.com/docs",
+  "changelogUrl": "https://github.com/AutoShiftOps/querytuner/blob/master/ROADMAP.md",
+  "githubUrl": "https://github.com/AutoShiftOps/querytuner",
+  "githubStars": 40,
+  "openSource": true,
+  "license": [
+    "MIT"
+  ],
+  "companyName": "AutoShiftOps",
+  "country": "Canada",
+  "founding_year": 2026,
+  "launch_date": "2026-01-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Code"
+  ],
+  "output_types": [
+    "Text",
+    "Code"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "GITHUB"
+  ],
+  "hasDemo": true,
+  "demoUrl": "https://www.querytuner.com/",
+  "noSignupRequired": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://api.querytuner.com/docs"
+    },
+    "sandbox": {
+      "access": "PUBLIC"
+    }
+  }
+}

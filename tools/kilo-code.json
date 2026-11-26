@@ -1,0 +1,113 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "kilo-code",
+  "name": "Kilo Code",
+  "url": "https://intelloro.com/tools/kilo-code",
+  "tagline": "One open agent for every developer workflow",
+  "category_id": "coding",
+  "taskCategories": [
+    "code-assistant",
+    "multi-agent-systems",
+    "automation-agents",
+    "developer-platform",
+    "cybersecurity"
+  ],
+  "capabilities": [
+    "code",
+    "code-review",
+    "writing",
+    "automation",
+    "agent",
+    "rag",
+    "file-upload",
+    "data-analysis",
+    "prompt-opt",
+    "memory"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://kilo.ai",
+  "documentationUrl": "https://kilo.ai/docs",
+  "changelogUrl": "https://github.com/Kilo-Org/kilocode/releases",
+  "status_page_url": "https://status.kilo.ai/",
+  "githubUrl": "https://github.com/Kilo-Org/kilocode",
+  "githubStars": 27541,
+  "openSource": true,
+  "license": [
+    "MIT"
+  ],
+  "companyName": "Kilo Code, Inc.",
+  "country": "United States",
+  "founding_year": 2025,
+  "launch_date": "2025-03-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "DESKTOP",
+    "API",
+    "CLI",
+    "BROWSER_EXTENSION",
+    "SLACK",
+    "MOBILE"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English",
+    "German",
+    "Japanese",
+    "Persian",
+    "Arabic"
+  ],
+  "input_types": [
+    "Text",
+    "Code",
+    "PDF",
+    "Document"
+  ],
+  "output_types": [
+    "Text",
+    "Code"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL",
+    "DISCORD",
+    "SUPPORT_TICKET"
+  ],
+  "mcp_compatible": true,
+  "functionCallingSupport": true,
+  "supportsBYOModel": true,
+  "hasTeamFeatures": true,
+  "worksOffline": true,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "chromeStoreUrl": "https://chromewebstore.google.com/detail/kilo-code/fpihhpdjnlhjpefblefklcegfmnmbmib",
+  "firefoxUrl": "https://addons.mozilla.org/en-US/firefox/addon/kilo-code/",
+  "vscodeMarketplaceUrl": "https://marketplace.visualstudio.com/items?itemName=kilocode.Kilo-Code",
+  "jetbrainsMarketplaceUrl": "https://plugins.jetbrains.com/plugin/28350-kilo-code",
+  "app_store_url": "https://apps.apple.com/us/app/kilo-code-code-with-ai-agents/id6761193135",
+  "play_store_url": "https://play.google.com/store/apps/details?id=com.kilocode.kiloapp",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://kilo.ai/docs/gateway/api-reference"
+    },
+    "webhook": {
+      "enabled": false
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta",
+        "Google Workspace",
+        "Microsoft Entra ID",
+        "WorkOS"
+      ],
+      "protocol": "SAML",
+      "scim": true
+    }
+  }
+}

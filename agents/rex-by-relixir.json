@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "rex-by-relixir",
+  "name": "Rex by Relixir",
+  "url": "https://intelloro.com/agents/rex-by-relixir",
+  "tagline": "Your Autonomous GEO Employee",
+  "category_id": "marketing",
+  "taskCategories": [
+    "seo-content",
+    "general-writing",
+    "marketing-general"
+  ],
+  "capabilities": [
+    "search",
+    "writing",
+    "automation",
+    "data-analysis",
+    "seo-opt"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "AUTONOMOUS",
+  "website_url": "https://relixir.ai",
+  "documentationUrl": "https://docs.relixir.ai",
+  "companyName": "Relixir Inc.",
+  "country": "United States",
+  "founding_year": 2025,
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "input_types": [
+    "Text",
+    "URL"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "responseTime": "SLOW",
+  "support_channels": [
+    "EMAIL",
+    "DOCUMENTATION"
+  ],
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://docs.relixir.ai/developers/api.md"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "thinkreview-browser-extension",
+  "name": "thinkreview-browser-extension",
+  "url": "https://intelloro.com/tools/thinkreview-browser-extension",
+  "tagline": "AI PR Review & Code Review in Your Sidebar",
+  "category_id": "coding",
+  "taskCategories": [
+    "code-assistant",
+    "cybersecurity",
+    "developer-platform"
+  ],
+  "capabilities": [
+    "code-review",
+    "chat",
+    "summarization",
+    "code",
+    "agent",
+    "browsing",
+    "file-upload",
+    "data-analysis",
+    "extraction",
+    "prompt-opt"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://thinkreview.dev",
+  "documentationUrl": "https://thinkreview.dev/docs",
+  "changelogUrl": "https://thinkreview.dev/release-notes",
+  "githubUrl": "https://github.com/Thinkode/thinkreview-browser-extension",
+  "githubStars": 36,
+  "openSource": true,
+  "license": [
+    "AGPL-3.0"
+  ],
+  "companyName": "Thinkreview Ltd",
+  "country": "United Kingdom",
+  "founding_year": 2025,
+  "launch_date": "2025-01-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "BROWSER_EXTENSION"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Code",
+    "URL",
+    "Text"
+  ],
+  "output_types": [
+    "Text",
+    "Code"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "EMAIL",
+    "SUPPORT_TICKET",
+    "HELP_CENTER",
+    "KNOWLEDGE_BASE",
+    "DOCUMENTATION"
+  ],
+  "mcpServerType": "STREAMABLE_HTTP",
+  "supportsBYOModel": true,
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "worksOffline": true,
+  "requiresParentApp": true,
+  "parentPlatform": "Chrome",
+  "chromeStoreUrl": "https://chromewebstore.google.com/detail/thinkreview-ai-copilot-fo/bpgkhgbchmlmpjjpmlaiejhnnbkdjdjn",
+  "firefoxUrl": "https://addons.mozilla.org/en-US/firefox/addon/thinkreview-code-review/",
+  "edgeStoreUrl": "https://microsoftedge.microsoft.com/addons/detail/thinkreview-ai-code-revi/hbcanlmjippkplohigflbknfcajdkglk",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "JSON-RPC",
+      "docsUrl": "https://thinkreview.dev/docs/mcp-integration/"
+    }
+  },
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google"
+      ]
+    }
+  }
+}

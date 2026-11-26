@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "parloa",
+  "name": "Parloa",
+  "url": "https://intelloro.com/agents/parloa",
+  "tagline": "AI agent management platform for contact centers",
+  "category_id": "customer-support",
+  "taskCategories": [
+    "customer-support",
+    "ai-chatbot",
+    "automation-agents",
+    "multi-agent-systems",
+    "voice-agents"
+  ],
+  "capabilities": [
+    "chat",
+    "voice",
+    "automation",
+    "memory",
+    "data-analysis",
+    "translation"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "ASSISTANT",
+  "website_url": "https://www.parloa.com",
+  "documentationUrl": "https://docs.parloa.com",
+  "changelogUrl": "https://www.parloa.com/product-updates/",
+  "companyName": "Parloa",
+  "country": "Germany",
+  "founding_year": 2018,
+  "launch_date": "2018-01-01",
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "German"
+  ],
+  "input_types": [
+    "Text",
+    "Audio"
+  ],
+  "output_types": [
+    "Text",
+    "Audio"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL"
+  ],
+  "mcp_compatible": true,
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "ENTERPRISE"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "Python"
+      ],
+      "name": "Parloa Python SDK",
+      "url": "https://pypi.org/project/parloa/"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "scim": false
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Microsoft"
+      ]
+    }
+  }
+}

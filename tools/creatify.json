@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "creatify",
+  "name": "Creatify",
+  "url": "https://intelloro.com/tools/creatify",
+  "tagline": "Create Winning Ads with AI",
+  "category_id": "video-generation",
+  "taskCategories": [
+    "video-generation",
+    "copywriting-marketing",
+    "general-writing",
+    "marketing-general",
+    "social-media"
+  ],
+  "capabilities": [
+    "video-gen",
+    "image-gen",
+    "text-to-speech",
+    "audio-gen",
+    "writing",
+    "automation",
+    "data-analysis"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://creatify.ai",
+  "documentationUrl": "https://docs.creatify.ai/introduction",
+  "changelogUrl": "https://creatify.ai/product_updates",
+  "status_page_url": "https://status.creatify.ai/",
+  "companyName": "Creatify Lab Inc.",
+  "country": "United States",
+  "founding_year": 2023,
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "Spanish",
+    "Portuguese",
+    "Indonesian",
+    "French",
+    "German",
+    "Chinese",
+    "Japanese"
+  ],
+  "input_types": [
+    "URL",
+    "Text",
+    "Audio",
+    "Image",
+    "Video"
+  ],
+  "output_types": [
+    "Video",
+    "Image",
+    "Text",
+    "Audio",
+    "URL"
+  ],
+  "responseTime": "SLOW",
+  "support_channels": [
+    "EMAIL"
+  ],
+  "mcpServerType": "STREAMABLE_HTTP",
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://docs.creatify.ai/introduction"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  }
+}

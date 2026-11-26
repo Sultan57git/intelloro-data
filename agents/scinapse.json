@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "scinapse",
+  "name": "Scinapse",
+  "url": "https://intelloro.com/agents/scinapse",
+  "tagline": "Finding R&D Trends and Experts Made Simple",
+  "category_id": "research",
+  "taskCategories": [
+    "research-science",
+    "data-analytics"
+  ],
+  "capabilities": [
+    "search",
+    "data-analysis",
+    "extraction",
+    "writing"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://www.scinapse.io",
+  "documentationUrl": "https://about.scinapse.io/7b851c4c-5ff7-4ef4-bd84-16c00359d109",
+  "changelogUrl": "https://about.scinapse.io/d8143aed-7397-4501-87a7-d032c6cc540f",
+  "companyName": "Pluto Labs",
+  "country": "South Korea",
+  "founding_year": 2017,
+  "launch_date": "2023-06-22",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text"
+  ],
+  "output_types": [
+    "Text",
+    "Document"
+  ],
+  "data_export_formats": [
+    "CSV"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "HELP_CENTER",
+    "KNOWLEDGE_BASE"
+  ],
+  "functionCallingSupport": false,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "NONE"
+    }
+  },
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "Facebook"
+      ]
+    }
+  }
+}

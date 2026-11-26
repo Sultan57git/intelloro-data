@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "forethought",
+  "name": "Forethought",
+  "url": "https://intelloro.com/agents/forethought",
+  "tagline": "The customer service AI platform for modern support teams",
+  "category_id": "customer-support",
+  "taskCategories": [
+    "customer-support",
+    "multi-agent-systems",
+    "automation-agents",
+    "search-discovery",
+    "data-analytics"
+  ],
+  "capabilities": [
+    "chat",
+    "automation",
+    "agent",
+    "data-analysis",
+    "memory",
+    "search",
+    "writing",
+    "voice",
+    "classification"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "AUTONOMOUS",
+  "website_url": "https://forethought.ai",
+  "documentationUrl": "https://support.forethought.ai/hc/en-us",
+  "status_page_url": "https://status.forethought.ai",
+  "companyName": "Forethought Technologies, Inc.",
+  "country": "United States",
+  "founding_year": 2017,
+  "launch_date": "2018-01-01",
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB",
+    "API",
+    "SLACK"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "API"
+  ],
+  "output_types": [
+    "Text",
+    "API"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "EMAIL",
+    "ACCOUNT_MANAGER",
+    "HELP_CENTER"
+  ],
+  "mcp_compatible": true,
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://app.storylane.io/demo/fs8gprwgqhzt",
+  "noSignupRequired": false,
+  "worksOffline": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "chromeStoreUrl": "https://chromewebstore.google.com/detail/forethought-assist/dcbmjjachokjjbofinpakpebaeckdhbc",
+  "developerAccess": {
+    "api": {
+      "access": "ENTERPRISE"
+    },
+    "sdk": {
+      "available": false
+    },
+    "sandbox": {
+      "access": "PUBLIC"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta"
+      ],
+      "protocol": "SAML",
+      "scim": true
+    }
+  }
+}

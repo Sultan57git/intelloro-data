@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "miaocut",
+  "name": "miaoCut",
+  "url": "https://intelloro.com/tools/miaocut",
+  "tagline": "Remove backgrounds from images online in 1 second with AI.",
+  "category_id": "image-editing",
+  "taskCategories": [
+    "image-editing",
+    "computer-vision"
+  ],
+  "capabilities": [
+    "image-edit"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://miaocut.app",
+  "githubUrl": "https://github.com/midcodehub/miaoCut",
+  "githubStars": 55,
+  "openSource": true,
+  "license": [
+    "MIT"
+  ],
+  "companyName": "MiaoCut",
+  "country": "Global",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "Chinese",
+    "Hindi",
+    "Indonesian",
+    "Portuguese",
+    "Bangla",
+    "Filipino",
+    "Urdu"
+  ],
+  "input_types": [
+    "Image"
+  ],
+  "output_types": [
+    "Image"
+  ],
+  "data_export_formats": [
+    "PNG",
+    "JPG"
+  ],
+  "runtimeType": [
+    "cpu"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL",
+    "GITHUB"
+  ],
+  "hasDemo": true,
+  "demoUrl": "https://miaocut.app",
+  "noSignupRequired": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://miaocut.app/api-docs/"
+    }
+  },
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "Microsoft",
+        "GitHub"
+      ]
+    }
+  }
+}

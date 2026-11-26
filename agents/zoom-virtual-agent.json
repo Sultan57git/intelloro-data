@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "zoom-virtual-agent",
+  "name": "Zoom Virtual Agent",
+  "url": "https://intelloro.com/agents/zoom-virtual-agent",
+  "category_id": "customer-support",
+  "taskCategories": [
+    "customer-support",
+    "ai-chatbot",
+    "automation-agents"
+  ],
+  "capabilities": [
+    "chat",
+    "automation"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "ASSISTANT",
+  "website_url": "https://www.zoom.com/en/products/virtual-agent/",
+  "documentationUrl": "https://support.zoom.com/hc/en?id=virtual_agent",
+  "changelogUrl": "https://www.zoom.com/en/products/whats-new/",
+  "status_page_url": "https://zoomstatus.com",
+  "companyName": "Zoom Communications, Inc.",
+  "country": "United States",
+  "founding_year": 2011,
+  "launch_date": "2023-01-24",
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB",
+    "DESKTOP",
+    "API",
+    "MOBILE"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English",
+    "Spanish",
+    "French",
+    "German",
+    "Indonesian",
+    "Italian",
+    "Japanese",
+    "Korean",
+    "Dutch",
+    "Polish",
+    "Portuguese",
+    "Russian",
+    "Swedish",
+    "Turkish",
+    "Vietnamese",
+    "Chinese"
+  ],
+  "input_types": [
+    "Text"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "support_channels": [
+    "HELP_CENTER",
+    "COMMUNITY_FORUM"
+  ],
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "play_store_url": "https://play.google.com/store/apps/details?id=us.zoom.videomeetings",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://developers.zoom.us/docs/api/virtual-agent/"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "JavaScript",
+        "Kotlin",
+        "Java",
+        "Swift"
+      ],
+      "name": "Zoom Virtual Agent SDK",
+      "url": "https://github.com/zoom/virtual-assistant-iOS-sample"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "protocol": "SAML"
+    }
+  }
+}

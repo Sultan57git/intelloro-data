@@ -1,0 +1,116 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "lokalise-ai",
+  "name": "Lokalise AI",
+  "url": "https://intelloro.com/tools/lokalise-ai",
+  "tagline": "World-class AI localization platform",
+  "category_id": "translation",
+  "taskCategories": [
+    "text-processing",
+    "automation-agents"
+  ],
+  "capabilities": [
+    "translation",
+    "automation",
+    "rag",
+    "fine-tuning",
+    "model-eval",
+    "observability"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://lokalise.com",
+  "documentationUrl": "https://developers.lokalise.com/",
+  "changelogUrl": "https://lokalise.com/changelog/",
+  "status_page_url": "https://status.lokalise.com/",
+  "companyName": "Lokalise, Inc.",
+  "country": "United States",
+  "founding_year": 2017,
+  "launch_date": "2017-01-01",
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB",
+    "API",
+    "CLI"
+  ],
+  "deployment_type": "CLOUD",
+  "input_types": [
+    "Text",
+    "Code",
+    "CSV",
+    "JSON",
+    "Document"
+  ],
+  "output_types": [
+    "Text",
+    "Code",
+    "CSV",
+    "JSON",
+    "Document"
+  ],
+  "data_export_formats": [
+    "CSV",
+    "TMX"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL",
+    "CHAT",
+    "PHONE",
+    "SUPPORT_TICKET",
+    "ACCOUNT_MANAGER",
+    "HELP_CENTER",
+    "DOCUMENTATION"
+  ],
+  "mcpServerType": "STREAMABLE_HTTP",
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://learn.lokalise.com/product-demo-click-tour",
+  "noSignupRequired": false,
+  "worksOffline": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://developers.lokalise.com/reference/lokalise-rest-api"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "Python",
+        "Ruby",
+        "JavaScript",
+        "PHP",
+        "Go"
+      ],
+      "url": "https://github.com/lokalise"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta",
+        "Microsoft Entra ID",
+        "OneLogin",
+        "Keycloak",
+        "Ping Identity",
+        "Google Workspace"
+      ],
+      "protocol": "SAML"
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "GitHub",
+        "Google",
+        "Microsoft"
+      ]
+    }
+  }
+}

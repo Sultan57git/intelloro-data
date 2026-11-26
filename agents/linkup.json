@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "linkup",
+  "name": "Linkup",
+  "url": "https://intelloro.com/agents/linkup",
+  "tagline": "Web Search API for AI",
+  "category_id": "research",
+  "taskCategories": [
+    "search-discovery",
+    "research-science"
+  ],
+  "capabilities": [
+    "search",
+    "browsing",
+    "extraction",
+    "automation"
+  ],
+  "productType": "INFERENCE_API",
+  "agent_type": "ASSISTANT",
+  "website_url": "https://www.linkup.so",
+  "documentationUrl": "https://docs.linkup.so",
+  "changelogUrl": "https://docs.linkup.so/pages/changelog/flash-depth",
+  "status_page_url": "https://status.linkup.so",
+  "companyName": "Linkup Technologies",
+  "country": "France",
+  "founding_year": 2024,
+  "launch_date": "2024-03-19",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "API",
+    "CLI"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "URL",
+    "JSON",
+    "API"
+  ],
+  "output_types": [
+    "Text",
+    "URL",
+    "JSON",
+    "API"
+  ],
+  "data_export_formats": [
+    "CSV"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL",
+    "DISCORD"
+  ],
+  "mcpServerType": "STREAMABLE_HTTP",
+  "functionCallingSupport": true,
+  "supportsBYOModel": true,
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://app.linkup.so/playground",
+  "noSignupRequired": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://docs.linkup.so/pages/documentation/endpoints/search/reference"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "TypeScript",
+        "Python"
+      ],
+      "name": "linkup-sdk",
+      "url": "https://www.npmjs.com/package/linkup-sdk"
+    },
+    "sandbox": {
+      "access": "LOGIN_REQUIRED"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true
+    }
+  }
+}

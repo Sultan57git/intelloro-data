@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "workato-agent",
+  "name": "Workato",
+  "url": "https://intelloro.com/tools/workato-agent",
+  "tagline": "The control & execution platform for enterprise AI — iPaaS & agents",
+  "category_id": "automation",
+  "taskCategories": [
+    "automation-agents",
+    "orchestration-agents",
+    "multi-agent-systems",
+    "nocode-builder",
+    "data-analytics",
+    "developer-platform"
+  ],
+  "capabilities": [
+    "automation",
+    "agent",
+    "data-analysis",
+    "file-upload",
+    "observability",
+    "extraction"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://workato.com",
+  "documentationUrl": "https://docs.workato.com/",
+  "changelogUrl": "https://www.workato.com/product-hub/whats-new/",
+  "status_page_url": "https://status.workato.com",
+  "companyName": "Workato",
+  "country": "United States",
+  "founding_year": 2013,
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB",
+    "API",
+    "SLACK"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "Japanese",
+    "Korean",
+    "French",
+    "German"
+  ],
+  "input_types": [
+    "Text",
+    "PDF",
+    "CSV",
+    "JSON",
+    "Spreadsheet",
+    "Document",
+    "API"
+  ],
+  "output_types": [
+    "Text",
+    "PDF",
+    "CSV",
+    "JSON",
+    "Spreadsheet",
+    "Document"
+  ],
+  "data_export_formats": [
+    "CSV",
+    "JSON",
+    "XML"
+  ],
+  "support_channels": [
+    "CHAT",
+    "DOCUMENTATION",
+    "COMMUNITY_FORUM",
+    "SUPPORT_PORTAL",
+    "ACCOUNT_MANAGER"
+  ],
+  "mcp_compatible": true,
+  "mcpServerType": "STREAMABLE_HTTP",
+  "supportsBYOModel": true,
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "ENTERPRISE",
+      "docsUrl": "https://docs.workato.com/en/workato-api.html"
+    },
+    "sandbox": {
+      "access": "LOGIN_REQUIRED"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta",
+        "Microsoft Entra ID",
+        "OneLogin",
+        "Google Workspace"
+      ],
+      "protocol": "SAML",
+      "scim": true
+    }
+  }
+}

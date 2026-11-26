@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "designs-ai",
+  "name": "Designs.ai",
+  "url": "https://intelloro.com/tools/designs-ai",
+  "tagline": "Your AI creative team, on demand",
+  "category_id": "design",
+  "taskCategories": [
+    "design-graphics",
+    "image-generation",
+    "video-generation",
+    "music-audio",
+    "general-writing"
+  ],
+  "capabilities": [
+    "chat",
+    "image-gen",
+    "video-gen",
+    "audio-gen",
+    "writing",
+    "data-analysis",
+    "agent"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://designs.ai",
+  "companyName": "Designs.ai",
+  "country": "Singapore",
+  "founding_year": 2000,
+  "launch_date": "2019-12-10",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Image"
+  ],
+  "output_types": [
+    "Image",
+    "Video",
+    "Text",
+    "Audio",
+    "Document"
+  ],
+  "support_channels": [
+    "EMAIL",
+    "CHAT"
+  ],
+  "hasTeamFeatures": true,
+  "maxTeamMembers": 30,
+  "noSignupRequired": false,
+  "auditLogs": true,
+  "requiresParentApp": false
+}

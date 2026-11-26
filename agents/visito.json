@@ -1,0 +1,82 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "visito",
+  "name": "Visito",
+  "url": "https://intelloro.com/agents/visito",
+  "tagline": "AI agents that answer customers and close the sale.",
+  "category_id": "customer-support",
+  "taskCategories": [
+    "customer-support",
+    "sales-crm",
+    "marketing-general",
+    "chatbot-builder",
+    "automation-agents"
+  ],
+  "capabilities": [
+    "chat",
+    "automation",
+    "memory",
+    "file-upload",
+    "data-analysis",
+    "extraction",
+    "scheduling"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "ASSISTANT",
+  "website_url": "https://www.visitoai.com",
+  "documentationUrl": "https://docs.visitoai.com/api-docs/introduction",
+  "status_page_url": "https://status.visitoai.com/",
+  "companyName": "Visito, Inc.",
+  "country": "United States",
+  "founding_year": 2023,
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "API",
+    "MOBILE"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "Spanish"
+  ],
+  "input_types": [
+    "Text",
+    "Image",
+    "PDF",
+    "Audio",
+    "Document",
+    "URL"
+  ],
+  "output_types": [
+    "Text",
+    "Image",
+    "Document",
+    "API"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL",
+    "HELP_CENTER"
+  ],
+  "mcpServerType": "STREAMABLE_HTTP",
+  "functionCallingSupport": true,
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://www.visitoai.com/demo",
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "app_store_url": "https://apps.apple.com/us/app/visito-ai/id6475635950",
+  "play_store_url": "https://play.google.com/store/apps/details?id=visito.app.production",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://docs.visitoai.com/api-docs/introduction"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  }
+}

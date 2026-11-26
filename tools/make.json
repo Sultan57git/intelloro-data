@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "make",
+  "name": "Make",
+  "url": "https://intelloro.com/tools/make",
+  "tagline": "AI Workflow Automation Software & Tools",
+  "category_id": "automation",
+  "taskCategories": [
+    "automation-agents",
+    "multi-agent-systems",
+    "data-analytics",
+    "marketing-general",
+    "it-ops-agents"
+  ],
+  "capabilities": [
+    "automation",
+    "agent",
+    "file-upload",
+    "data-analysis",
+    "observability",
+    "writing",
+    "summarization",
+    "classification"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://www.make.com",
+  "documentationUrl": "https://developers.make.com/",
+  "changelogUrl": "https://www.make.com/en/whats-new",
+  "status_page_url": "https://status.make.com",
+  "companyName": "Celonis, Inc.",
+  "country": "Czech Republic",
+  "founding_year": 2012,
+  "launch_date": "2012-01-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "API",
+    "MOBILE"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "URL",
+    "API"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "maxFileUploadSize": "1000MB",
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL",
+    "SUPPORT_TICKET",
+    "HELP_CENTER",
+    "COMMUNITY_FORUM",
+    "DOCUMENTATION"
+  ],
+  "mcp_compatible": true,
+  "mcpServerType": "STREAMABLE_HTTP",
+  "supportsBYOModel": true,
+  "hasTeamFeatures": true,
+  "worksOffline": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "vscodeMarketplaceUrl": "https://marketplace.visualstudio.com/items?itemName=Integromat.apps-sdk",
+  "app_store_url": "https://apps.apple.com/us/app/make-for-ios/id1177073656",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://developers.make.com/api-documentation"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta",
+        "Microsoft Entra ID",
+        "Google Workspace"
+      ],
+      "protocol": "SAML"
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "Facebook",
+        "GitHub"
+      ]
+    }
+  }
+}

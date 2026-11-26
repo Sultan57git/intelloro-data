@@ -1,0 +1,125 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "mistral-agents",
+  "name": "Mistral Agents",
+  "url": "https://intelloro.com/agents/mistral-agents",
+  "tagline": "Build, test & run AI agents and apps (Mistral Studio)",
+  "category_id": "orchestration-agents",
+  "taskCategories": [
+    "multi-agent-systems",
+    "developer-platform",
+    "voice-agents",
+    "mlops-training"
+  ],
+  "capabilities": [
+    "agent",
+    "memory",
+    "search",
+    "data-analysis",
+    "automation",
+    "rag",
+    "fine-tuning",
+    "model-eval",
+    "synthetic-data-gen",
+    "speech-to-text",
+    "embedding",
+    "classification",
+    "ocr",
+    "text-to-speech",
+    "moderation"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "AUTONOMOUS",
+  "website_url": "https://mistral.ai/products/la-plateforme",
+  "documentationUrl": "https://docs.mistral.ai",
+  "changelogUrl": "https://mistral.ai/news/",
+  "status_page_url": "https://status.mistral.ai/",
+  "companyName": "Mistral AI",
+  "country": "France",
+  "founding_year": 2023,
+  "launch_date": "2025-10-24",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "API",
+    "WEB",
+    "MOBILE"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English",
+    "French",
+    "Italian"
+  ],
+  "input_types": [
+    "Text",
+    "Audio",
+    "Code",
+    "Spreadsheet",
+    "Document"
+  ],
+  "output_types": [
+    "Text",
+    "Code",
+    "Image",
+    "Audio",
+    "Document"
+  ],
+  "data_export_formats": [
+    "JSON"
+  ],
+  "maxFileUploadSize": "512MB",
+  "support_channels": [
+    "DISCORD",
+    "CHAT",
+    "EMAIL",
+    "HELP_CENTER"
+  ],
+  "mcp_compatible": true,
+  "functionCallingSupport": true,
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "app_store_url": "https://apps.apple.com/us/app/vibe-by-mistral-ex-le-chat/id6740410176",
+  "play_store_url": "https://play.google.com/store/apps/details?id=ai.mistral.chat",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://docs.mistral.ai/api"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "Python",
+        "TypeScript"
+      ],
+      "name": "@mistralai/mistralai",
+      "url": "https://docs.mistral.ai/resources/sdks"
+    },
+    "sandbox": {
+      "access": "LOGIN_REQUIRED"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta",
+        "Microsoft Entra ID",
+        "Ping Identity"
+      ],
+      "protocol": "SAML",
+      "scim": true
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "Microsoft",
+        "Apple"
+      ]
+    }
+  }
+}

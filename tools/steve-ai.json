@@ -1,0 +1,84 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "steve-ai",
+  "name": "Steve AI",
+  "url": "https://intelloro.com/tools/steve-ai",
+  "tagline": "Patented AI Video Creation Platform — text, audio & prompt to video",
+  "category_id": "video-generation",
+  "taskCategories": [
+    "video-generation",
+    "general-writing",
+    "social-media",
+    "education-learning"
+  ],
+  "capabilities": [
+    "video-gen",
+    "image-gen",
+    "audio-gen",
+    "writing",
+    "summarization",
+    "translation",
+    "voice",
+    "file-upload",
+    "data-analysis",
+    "automation",
+    "text-to-speech",
+    "speech-to-text"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://steve.ai",
+  "documentationUrl": "https://www.steve.ai/tutorials",
+  "companyName": "Animaker Inc.",
+  "country": "United States",
+  "founding_year": 2014,
+  "launch_date": "2021-01-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "MOBILE"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "Spanish",
+    "Portuguese",
+    "French",
+    "German"
+  ],
+  "input_types": [
+    "Text",
+    "Audio",
+    "Image",
+    "URL"
+  ],
+  "output_types": [
+    "Video",
+    "Image",
+    "Audio"
+  ],
+  "data_export_formats": [
+    "MP4"
+  ],
+  "responseTime": "SLOW",
+  "support_channels": [
+    "EMAIL",
+    "SUPPORT_TICKET",
+    "HELP_CENTER",
+    "KNOWLEDGE_BASE"
+  ],
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "app_store_url": "https://apps.apple.com/us/app/steve-ai-ai-video-generator/id1516423311",
+  "developerAccess": {
+    "api": {
+      "access": "ENTERPRISE"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true
+    }
+  }
+}

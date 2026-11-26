@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "bloomreach",
+  "name": "Bloomreach",
+  "url": "https://intelloro.com/tools/bloomreach",
+  "tagline": "The AI platform for personalization — commerce & marketing",
+  "category_id": "marketing",
+  "taskCategories": [
+    "marketing-general",
+    "ecommerce",
+    "email-communication",
+    "search-discovery"
+  ],
+  "capabilities": [
+    "automation",
+    "search",
+    "recommendation",
+    "agent"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://bloomreach.com",
+  "documentationUrl": "https://documentation.bloomreach.com",
+  "changelogUrl": "https://www.bloomreach.com/en/products/updates",
+  "status_page_url": "https://status.bloomreach.com/",
+  "companyName": "Bloomreach",
+  "country": "United States",
+  "founding_year": 2009,
+  "launch_date": "2012-01-01",
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "French",
+    "German"
+  ],
+  "input_types": [
+    "Text",
+    "URL",
+    "API"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "support_channels": [
+    "IN_APP_CHAT",
+    "ACCOUNT_MANAGER",
+    "HELP_CENTER",
+    "KNOWLEDGE_BASE"
+  ],
+  "mcpServerType": "STREAMABLE_HTTP",
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://visit.bloomreach.com/engagement-tour",
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "chromeStoreUrl": "https://chromewebstore.google.com/detail/bloomreach-tracking-conso/gpnhpokbbgldiogfjhjicmebnjopfhja",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://documentation.bloomreach.com/engagement/reference/about"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "JavaScript",
+        "Swift",
+        "Kotlin",
+        "TypeScript",
+        "C#"
+      ],
+      "name": "Exponea SDK",
+      "url": "https://github.com/exponea/exponea-ios-sdk"
+    },
+    "webhook": {
+      "enabled": true
+    },
+    "sandbox": {
+      "access": "LOGIN_REQUIRED"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta",
+        "Microsoft Entra ID"
+      ],
+      "protocol": "SAML"
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google"
+      ]
+    }
+  }
+}

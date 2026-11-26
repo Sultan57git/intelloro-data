@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "strangeworks",
+  "name": "Strangeworks",
+  "url": "https://intelloro.com/tools/strangeworks",
+  "tagline": "Turn hard optimization challenges into systems your team can actually use.",
+  "category_id": "quantum-ai",
+  "taskCategories": [
+    "quantum-ai",
+    "project-management",
+    "data-analytics"
+  ],
+  "capabilities": [
+    "forecasting",
+    "agent"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://strangeworks.com/",
+  "documentationUrl": "https://docs.strangeworks.com/",
+  "changelogUrl": "https://docs.strangeworks.com/welcome/latest-updates",
+  "companyName": "Strangeworks, Inc.",
+  "country": "United States",
+  "founding_year": 2018,
+  "launch_date": "2018-01-01",
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "support_channels": [
+    "EMAIL",
+    "SLACK",
+    "DOCUMENTATION"
+  ],
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://strangeworks.com/demo",
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "Python"
+      ],
+      "name": "strangeworks-qiskit-runtime",
+      "url": "https://docs.strangeworks.com/strangeworks-python"
+    }
+  }
+}

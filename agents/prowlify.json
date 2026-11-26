@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "prowlify",
+  "name": "Prowlify",
+  "url": "https://intelloro.com/agents/prowlify",
+  "tagline": "Find your next customers on Reddit, LinkedIn & X",
+  "category_id": "sales",
+  "taskCategories": [
+    "sales-crm",
+    "social-media"
+  ],
+  "capabilities": [
+    "search",
+    "browsing",
+    "data-analysis",
+    "automation",
+    "writing",
+    "extraction",
+    "summarization",
+    "chat",
+    "memory"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "AUTONOMOUS",
+  "website_url": "https://getprowlify.com",
+  "companyName": "Prowlify",
+  "country": "Global",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "CLI",
+    "BROWSER_EXTENSION"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "URL"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "EMAIL",
+    "HELP_CENTER",
+    "KNOWLEDGE_BASE",
+    "DOCUMENTATION"
+  ],
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "requiresParentApp": true,
+  "parentPlatform": "Chrome",
+  "chromeStoreUrl": "https://chromewebstore.google.com/detail/adcfinmfhgolkoloboglogcehlejjpcc",
+  "authCapabilities": {
+    "sso": {
+      "enabled": true
+    }
+  }
+}

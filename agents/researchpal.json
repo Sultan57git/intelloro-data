@@ -1,0 +1,82 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "researchpal",
+  "name": "ResearchPal",
+  "url": "https://intelloro.com/agents/researchpal",
+  "tagline": "AI-powered research, writing, analysis, and citations all in one platform.",
+  "category_id": "research",
+  "taskCategories": [
+    "research-science",
+    "general-writing",
+    "search-discovery"
+  ],
+  "capabilities": [
+    "search",
+    "writing",
+    "summarization",
+    "translation",
+    "data-analysis",
+    "rag",
+    "extraction"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "ASSISTANT",
+  "website_url": "https://researchpal.co",
+  "documentationUrl": "https://researchpal.co/api",
+  "companyName": "ResearchPal",
+  "country": "United Kingdom",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "PDF",
+    "URL",
+    "CSV",
+    "JSON",
+    "Document",
+    "Spreadsheet"
+  ],
+  "output_types": [
+    "Text",
+    "JSON",
+    "Document"
+  ],
+  "data_export_formats": [
+    "PDF",
+    "DOCX",
+    "XLSX",
+    "CSV"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "EMAIL"
+  ],
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://researchpal.co/search",
+  "noSignupRequired": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "ENTERPRISE",
+      "type": "REST",
+      "docsUrl": "https://researchpal.co/api"
+    }
+  },
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google"
+      ]
+    }
+  }
+}

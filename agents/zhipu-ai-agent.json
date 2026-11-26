@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "zhipu-ai-agent",
+  "name": "Z.ai",
+  "url": "https://intelloro.com/agents/zhipu-ai-agent",
+  "tagline": "Zhipu AI — GLM models & autonomous agents (AutoGLM)",
+  "category_id": "autonomous",
+  "taskCategories": [
+    "orchestration-agents",
+    "multi-agent-systems",
+    "code-assistant",
+    "text-processing",
+    "general-writing"
+  ],
+  "capabilities": [
+    "agent",
+    "automation",
+    "translation",
+    "search",
+    "fine-tuning",
+    "vision"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "AUTONOMOUS",
+  "website_url": "https://zhipuai.cn",
+  "documentationUrl": "https://docs.bigmodel.cn/cn/",
+  "openSource": true,
+  "companyName": "Zhipu AI",
+  "country": "China",
+  "founding_year": 2019,
+  "launch_date": "2024-01-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "API",
+    "MOBILE"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English",
+    "Chinese"
+  ],
+  "input_types": [
+    "Text",
+    "Image",
+    "API"
+  ],
+  "output_types": [
+    "Text",
+    "Image",
+    "Code",
+    "API"
+  ],
+  "maxFileUploadSize": "100MB",
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "EMAIL"
+  ],
+  "mcpServerType": "STREAMABLE_HTTP",
+  "functionCallingSupport": true,
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://autoclaw.zhipuai.cn/?channel=AutoClaw20",
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "vscodeMarketplaceUrl": "https://marketplace.visualstudio.com/items?itemName=aminer.codegeex",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "docsUrl": "https://www.zhipuai.cn/api-reference"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "Python"
+      ],
+      "name": "zai-sdk",
+      "url": "https://pypi.org/project/zai-sdk/"
+    },
+    "webhook": {
+      "enabled": false
+    },
+    "sandbox": {
+      "access": "NONE"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": false,
+      "scim": false
+    },
+    "oauth": {
+      "enabled": false
+    }
+  }
+}

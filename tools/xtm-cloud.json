@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "xtm-cloud",
+  "name": "XTM Cloud",
+  "url": "https://intelloro.com/tools/xtm-cloud",
+  "tagline": "AI-powered localisation & translation management platform",
+  "category_id": "translation",
+  "taskCategories": [
+    "text-processing",
+    "automation-agents",
+    "video-generation",
+    "data-analytics"
+  ],
+  "capabilities": [
+    "agent",
+    "vision",
+    "browsing",
+    "chat",
+    "voice",
+    "translation",
+    "automation",
+    "rag",
+    "fine-tuning",
+    "ocr",
+    "embedding",
+    "moderation",
+    "seo-opt",
+    "scheduling",
+    "data-labeling",
+    "threat-detection",
+    "anomaly-detection",
+    "text-to-speech",
+    "speech-to-text",
+    "audio-edit"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://xtm.ai",
+  "documentationUrl": "https://xtm.ai/help-centre",
+  "changelogUrl": "https://xtm.ai/blog/xtm-cloud-26.4-more-flexibility-in-your-quality-checks",
+  "status_page_url": "https://cloud.statuspal.eu",
+  "companyName": "XTM International",
+  "country": "United Kingdom",
+  "founding_year": 2002,
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Code",
+    "Document",
+    "URL",
+    "JSON",
+    "PDF",
+    "Spreadsheet"
+  ],
+  "output_types": [
+    "Text",
+    "Video",
+    "Document",
+    "Code",
+    "JSON"
+  ],
+  "data_export_formats": [
+    "JSON",
+    "XML",
+    "HTML"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "HELP_CENTER",
+    "DOCUMENTATION"
+  ],
+  "mcpServerType": "STREAMABLE_HTTP",
+  "supportsBYOModel": true,
+  "hasTeamFeatures": true,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "ENTERPRISE",
+      "type": "REST"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta",
+        "Microsoft Entra ID"
+      ],
+      "protocol": "SAML"
+    }
+  }
+}

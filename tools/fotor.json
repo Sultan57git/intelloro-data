@@ -1,0 +1,113 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "fotor",
+  "name": "Fotor",
+  "url": "https://intelloro.com/tools/fotor",
+  "tagline": "Free Online Photo Editing & Image Editor",
+  "category_id": "image-editing",
+  "taskCategories": [
+    "image-editing",
+    "image-generation",
+    "video-generation",
+    "design-graphics"
+  ],
+  "capabilities": [
+    "image-gen",
+    "video-gen",
+    "image-edit",
+    "video-edit",
+    "agent"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://www.fotor.com/",
+  "documentationUrl": "https://docs.fotor.com/",
+  "companyName": "Everimaging",
+  "country": "China",
+  "founding_year": 2009,
+  "launch_date": "2012-01-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "DESKTOP",
+    "MOBILE",
+    "API"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "Japanese",
+    "Korean",
+    "Dutch",
+    "Polish",
+    "Turkish",
+    "Vietnamese",
+    "Thai",
+    "Italian",
+    "Indonesian",
+    "English",
+    "Chinese",
+    "German",
+    "French",
+    "Russian",
+    "Portuguese",
+    "Spanish"
+  ],
+  "input_types": [
+    "Text",
+    "Image",
+    "Video"
+  ],
+  "output_types": [
+    "Image",
+    "Video",
+    "PDF",
+    "Document"
+  ],
+  "data_export_formats": [
+    "JPG",
+    "PNG",
+    "PDF"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "EMAIL",
+    "HELP_CENTER",
+    "KNOWLEDGE_BASE",
+    "DOCUMENTATION"
+  ],
+  "mcpServerType": "STREAMABLE_HTTP",
+  "hasDemo": true,
+  "demoUrl": "https://www.fotor.com/photo-editor-app/",
+  "requiresParentApp": false,
+  "chromeStoreUrl": "https://chromewebstore.google.com/detail/fotor-design-graphic-desi/imkkihcjbokdfdkifbbligdjbdhikmeo",
+  "app_store_url": "https://apps.apple.com/us/app/fotor-ai-photo-editor/id440159265",
+  "play_store_url": "https://play.google.com/store/apps/details?id=com.everimaging.photoeffectstudio&hl=en&gl=US",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://docs.fotor.com/"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "JavaScript"
+      ],
+      "name": "Fotor AI Editor SDK",
+      "url": "https://sdk.fotor.com/apps/api/sdk.js"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  },
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "Facebook",
+        "Apple"
+      ]
+    }
+  }
+}

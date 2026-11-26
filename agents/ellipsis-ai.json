@@ -1,0 +1,94 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "ellipsis-ai",
+  "name": "Ellipsis AI",
+  "url": "https://intelloro.com/agents/ellipsis-ai",
+  "tagline": "Cloud platform for coding agents",
+  "category_id": "coding",
+  "taskCategories": [
+    "code-assistant",
+    "automation-agents",
+    "developer-platform",
+    "orchestration-agents"
+  ],
+  "capabilities": [
+    "code",
+    "code-review",
+    "automation",
+    "observability",
+    "data-analysis"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "AUTONOMOUS",
+  "website_url": "https://ellipsis.dev",
+  "documentationUrl": "https://www.ellipsis.dev/docs",
+  "status_page_url": "https://status.ellipsis.dev",
+  "githubUrl": "https://github.com/ellipsis-dev",
+  "companyName": "Ellipsis AI Inc.",
+  "country": "United States",
+  "founding_year": 2023,
+  "launch_date": "2023-01-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "API",
+    "CLI",
+    "SLACK"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Code",
+    "Text",
+    "URL"
+  ],
+  "output_types": [
+    "Code",
+    "Text",
+    "Image",
+    "JSON"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "SLACK",
+    "EMAIL",
+    "DOCUMENTATION"
+  ],
+  "mcp_compatible": true,
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "worksOffline": false,
+  "auditLogs": true,
+  "requiresParentApp": true,
+  "parentPlatform": "GitHub",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://www.ellipsis.dev/docs/api"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "Python",
+        "TypeScript"
+      ],
+      "name": "ellipsis-dev",
+      "url": "https://pypi.org/project/ellipsis-dev/"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  },
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "GitHub"
+      ]
+    }
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "clipdrop",
+  "name": "Clipdrop",
+  "url": "https://intelloro.com/tools/clipdrop",
+  "tagline": "Create stunning visuals in seconds with AI",
+  "category_id": "image-editing",
+  "taskCategories": [
+    "image-editing",
+    "image-generation",
+    "design-graphics"
+  ],
+  "capabilities": [
+    "image-gen",
+    "image-edit"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://clipdrop.co",
+  "documentationUrl": "https://clipdrop.co/apis/docs/cleanup",
+  "githubUrl": "https://github.com/initml",
+  "companyName": "Jasper",
+  "country": "United States",
+  "founding_year": 2020,
+  "launch_date": "2020-01-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Image",
+    "Text"
+  ],
+  "output_types": [
+    "Image"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "EMAIL"
+  ],
+  "hasDemo": true,
+  "demoUrl": "https://clipdrop.co/remove-background",
+  "noSignupRequired": true,
+  "worksOffline": false,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://clipdrop.co/apis/docs/cleanup"
+    }
+  }
+}

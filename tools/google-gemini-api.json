@@ -1,0 +1,139 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "google-gemini-api",
+  "name": "Google Gemini API",
+  "url": "https://intelloro.com/tools/google-gemini-api",
+  "tagline": "Gemini Developer API — build with Gemini and Gemma open models",
+  "category_id": "large-language-models",
+  "taskCategories": [
+    "foundation-models",
+    "code-assistant",
+    "image-generation",
+    "video-generation",
+    "music-audio"
+  ],
+  "capabilities": [
+    "chat",
+    "voice",
+    "vision",
+    "browsing",
+    "agent",
+    "image-gen",
+    "video-gen",
+    "audio-gen",
+    "code",
+    "code-review",
+    "writing",
+    "summarization",
+    "translation",
+    "search",
+    "memory",
+    "file-upload",
+    "data-analysis",
+    "automation",
+    "rag",
+    "fine-tuning"
+  ],
+  "productType": "INFERENCE_API",
+  "website_url": "https://ai.google.dev",
+  "documentationUrl": "https://ai.google.dev/gemini-api/docs",
+  "changelogUrl": "https://ai.google.dev/gemini-api/docs/changelog",
+  "status_page_url": "https://aistudio.google.com/status",
+  "companyName": "Google",
+  "country": "United States",
+  "founding_year": 1998,
+  "launch_date": "2023-12-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "API",
+    "WEB",
+    "CLI"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "German",
+    "Spanish",
+    "French",
+    "Indonesian",
+    "Italian",
+    "Polish",
+    "Portuguese",
+    "Albanian",
+    "Vietnamese",
+    "Turkish",
+    "Russian",
+    "Hebrew",
+    "Arabic",
+    "Persian",
+    "Hindi",
+    "Bangla",
+    "Thai",
+    "Chinese",
+    "Japanese",
+    "Korean"
+  ],
+  "input_types": [
+    "Text",
+    "Image",
+    "Video",
+    "Audio",
+    "PDF",
+    "URL"
+  ],
+  "output_types": [
+    "Text",
+    "Image",
+    "Video",
+    "Audio",
+    "Code",
+    "JSON"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "COMMUNITY_FORUM",
+    "DOCUMENTATION"
+  ],
+  "mcp_compatible": true,
+  "mcpServerType": "STREAMABLE_HTTP",
+  "functionCallingSupport": true,
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "vscodeMarketplaceUrl": "https://marketplace.visualstudio.com/items?itemName=GoogleCloudTools.cloudcode",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://ai.google.dev/api"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "Python",
+        "JavaScript",
+        "TypeScript",
+        "Go",
+        "Java",
+        "C#"
+      ],
+      "name": "Google GenAI SDK",
+      "url": "https://github.com/googleapis/python-genai"
+    },
+    "webhook": {
+      "enabled": true
+    },
+    "sandbox": {
+      "access": "LOGIN_REQUIRED"
+    }
+  },
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google"
+      ]
+    }
+  }
+}

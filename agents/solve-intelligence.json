@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "solve-intelligence",
+  "name": "Solve Intelligence",
+  "url": "https://intelloro.com/agents/solve-intelligence",
+  "tagline": "AI for patents.",
+  "category_id": "legal-agents",
+  "taskCategories": [
+    "legal-compliance",
+    "automation-agents",
+    "document drafting"
+  ],
+  "capabilities": [
+    "writing",
+    "search",
+    "data-analysis",
+    "automation",
+    "translation",
+    "extraction"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://solveintelligence.com",
+  "companyName": "Solve Intelligence, Inc.",
+  "country": "United States",
+  "founding_year": 2023,
+  "launch_date": "2023-01-01",
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "input_types": [
+    "Text",
+    "Document",
+    "Image"
+  ],
+  "output_types": [
+    "Text",
+    "Document",
+    "Image"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "EMAIL"
+  ],
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "requiresParentApp": false
+}

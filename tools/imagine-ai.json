@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "imagine-ai",
+  "name": "Imagine AI",
+  "url": "https://intelloro.com/tools/imagine-ai",
+  "tagline": "AI Creative Suite — Images, Videos, Voice",
+  "category_id": "image-generation",
+  "taskCategories": [
+    "image-generation",
+    "video-generation",
+    "music-audio",
+    "image-editing",
+    "video-editing"
+  ],
+  "capabilities": [
+    "image-gen",
+    "video-gen",
+    "audio-gen",
+    "image-edit",
+    "video-edit",
+    "text-to-speech",
+    "music-gen",
+    "automation",
+    "embedding",
+    "agent"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://imagine.art",
+  "documentationUrl": "https://docs.imagine.art/",
+  "status_page_url": "https://status.imagine.art/",
+  "companyName": "Vyro Turkey Teknoloji Limited Sirketi",
+  "country": "Türkiye",
+  "founding_year": 2018,
+  "launch_date": "2022-01-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "MOBILE"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "Spanish",
+    "Hindi",
+    "French"
+  ],
+  "input_types": [
+    "Text",
+    "Image",
+    "Video",
+    "URL"
+  ],
+  "output_types": [
+    "Image",
+    "Video",
+    "Audio"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "EMAIL",
+    "HELP_CENTER",
+    "DISCORD"
+  ],
+  "hasTeamFeatures": true,
+  "maxTeamMembers": 20,
+  "noSignupRequired": true,
+  "worksOffline": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "app_store_url": "https://apps.apple.com/us/app/imagineart-ai-video-generator/id1664121419",
+  "play_store_url": "https://play.google.com/store/apps/details?id=com.vyroai.aiart",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://www.imagine.art/api/home"
+    },
+    "sdk": {
+      "available": false
+    },
+    "webhook": {
+      "enabled": false
+    },
+    "sandbox": {
+      "access": "NONE"
+    }
+  },
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "Facebook",
+        "Discord"
+      ]
+    }
+  }
+}

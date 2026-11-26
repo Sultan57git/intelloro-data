@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "babyagi",
+  "name": "BabyAGI",
+  "url": "https://intelloro.com/agents/babyagi",
+  "tagline": "Experimental framework for a self-building autonomous agent",
+  "category_id": "autonomous",
+  "taskCategories": [
+    "automation-agents",
+    "developer-platform"
+  ],
+  "capabilities": [
+    "automation",
+    "agent",
+    "code",
+    "observability"
+  ],
+  "productType": "FRAMEWORK",
+  "agent_type": "AUTONOMOUS",
+  "website_url": "https://babyagi.org",
+  "documentationUrl": "https://babyagi.org/#table-of-contents",
+  "changelogUrl": "https://github.com/yoheinakajima/babyagi/activity",
+  "githubUrl": "https://github.com/yoheinakajima/babyagi",
+  "githubStars": 22348,
+  "openSource": true,
+  "country": "United States",
+  "founding_year": 2023,
+  "launch_date": "2024-09-30",
+  "pricing_type": "OPEN_SOURCE",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "SELF_HOSTED",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Code",
+    "Text",
+    "API"
+  ],
+  "output_types": [
+    "Code",
+    "Text",
+    "API"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "GITHUB"
+  ],
+  "requiresParentApp": false,
+  "developerAccess": {
+    "sdk": {
+      "available": false
+    }
+  }
+}

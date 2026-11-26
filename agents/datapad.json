@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "datapad",
+  "name": "Datapad",
+  "url": "https://intelloro.com/agents/datapad",
+  "tagline": "100% Autonomous AI Data Analyst",
+  "category_id": "agentic-analytics",
+  "taskCategories": [
+    "data-analytics",
+    "automation-agents",
+    "sales-crm",
+    "finance-accounting",
+    "marketing-general"
+  ],
+  "capabilities": [
+    "data-analysis",
+    "automation",
+    "search",
+    "browsing",
+    "memory",
+    "file-upload",
+    "extraction",
+    "forecasting",
+    "anomaly-detection",
+    "writing",
+    "code"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "AUTONOMOUS",
+  "website_url": "https://datapad.io/",
+  "documentationUrl": "https://datapad.io/docs",
+  "companyName": "Datapad Inc.",
+  "country": "United States",
+  "founding_year": 2021,
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "SLACK"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "CSV",
+    "Spreadsheet",
+    "API"
+  ],
+  "output_types": [
+    "Text",
+    "Code",
+    "CSV",
+    "JSON",
+    "Spreadsheet",
+    "Document"
+  ],
+  "data_export_formats": [
+    "CSV"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "EMAIL",
+    "ACCOUNT_MANAGER"
+  ],
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "authCapabilities": {
+    "sso": {
+      "enabled": true
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "Apple"
+      ]
+    }
+  }
+}

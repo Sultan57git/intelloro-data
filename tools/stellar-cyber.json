@@ -1,0 +1,96 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "stellar-cyber",
+  "name": "Stellar Cyber",
+  "url": "https://intelloro.com/tools/stellar-cyber",
+  "tagline": "AI-Native Security Operations — SIEM, NDR & Open XDR",
+  "category_id": "cybersecurity",
+  "taskCategories": [
+    "cybersecurity",
+    "it-ops-agents",
+    "automation-agents"
+  ],
+  "capabilities": [
+    "chat",
+    "search",
+    "data-analysis",
+    "automation",
+    "agent",
+    "threat-detection",
+    "anomaly-detection"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://stellarcyber.ai",
+  "documentationUrl": "https://docs.stellarcyber.ai/",
+  "githubUrl": "https://github.com/stellarcyber/detection_coverage_app",
+  "githubStars": 6,
+  "companyName": "Stellar Cyber",
+  "country": "United States",
+  "founding_year": 2017,
+  "launch_date": "2018-03-28",
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "Arabic",
+    "German",
+    "English",
+    "Hindi",
+    "Japanese",
+    "Korean",
+    "Filipino",
+    "Spanish",
+    "Vietnamese",
+    "Italian",
+    "Indonesian",
+    "Dutch",
+    "French",
+    "Portuguese",
+    "Polish",
+    "Thai",
+    "Ukrainian",
+    "Chinese"
+  ],
+  "input_types": [
+    "Text",
+    "URL"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "support_channels": [
+    "SUPPORT_PORTAL",
+    "HELP_CENTER"
+  ],
+  "mcpServerType": "STREAMABLE_HTTP",
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "worksOffline": true,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://docs.stellarcyber.ai/7.0.xs/Using/API/API-Intro.htm"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta",
+        "Microsoft Entra ID",
+        "OneLogin",
+        "Google Workspace"
+      ],
+      "protocol": "SAML"
+    }
+  }
+}

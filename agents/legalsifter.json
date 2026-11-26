@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "legalsifter",
+  "name": "LegalSifter",
+  "url": "https://intelloro.com/agents/legalsifter",
+  "tagline": "AI Contract Review & Redlining",
+  "category_id": "legal-agents",
+  "taskCategories": [
+    "legal-compliance",
+    "automation-agents",
+    "contract review"
+  ],
+  "capabilities": [
+    "writing",
+    "data-analysis",
+    "extraction"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://www.legalsifter.com/",
+  "changelogUrl": "https://www.legalsifter.com/whats-new-in-contract-logix/",
+  "companyName": "LegalSifter, Inc.",
+  "country": "United States",
+  "founding_year": 2013,
+  "launch_date": "2025-05-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "MOBILE"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "PDF",
+    "Document",
+    "Text",
+    "Image"
+  ],
+  "output_types": [
+    "Document",
+    "Text"
+  ],
+  "data_export_formats": [
+    "DOCX"
+  ],
+  "responseTime": "SLOW",
+  "support_channels": [
+    "CHAT",
+    "EMAIL",
+    "PHONE",
+    "HELP_CENTER",
+    "DOCUMENTATION"
+  ],
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "requiresParentApp": true,
+  "parentPlatform": "Microsoft365",
+  "developerAccess": {
+    "api": {
+      "access": "ENTERPRISE"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta",
+        "Microsoft Entra ID",
+        "Google Workspace",
+        "Ping Identity"
+      ],
+      "protocol": "SAML"
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google"
+      ]
+    }
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "co-researcher",
+  "name": "co-researcher",
+  "url": "https://intelloro.com/tools/co-researcher",
+  "tagline": "Academic research plugin for Claude Code, Gemini CLI, OpenAI Codex, and OpenCode.",
+  "category_id": "research",
+  "taskCategories": [
+    "research-science",
+    "general-writing"
+  ],
+  "capabilities": [
+    "writing",
+    "summarization",
+    "data-analysis",
+    "agent",
+    "rag"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://coresearcher.poemswe.com",
+  "documentationUrl": "https://github.com/poemswe/co-researcher",
+  "githubUrl": "https://github.com/poemswe/co-researcher",
+  "githubStars": 139,
+  "openSource": true,
+  "license": [
+    "MIT"
+  ],
+  "companyName": "poemswe",
+  "country": "Global",
+  "launch_date": "2026-01-13",
+  "pricing_type": "OPEN_SOURCE",
+  "platforms": [
+    "CLI"
+  ],
+  "deployment_type": "SELF_HOSTED",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Code"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "data_export_formats": [
+    "JSON",
+    "MD"
+  ],
+  "support_channels": [
+    "GITHUB"
+  ],
+  "requiresParentApp": true,
+  "parentPlatform": "Claude"
+}

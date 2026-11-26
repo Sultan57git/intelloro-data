@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "yellow-ai",
+  "name": "Yellow.ai",
+  "url": "https://intelloro.com/tools/yellow-ai",
+  "tagline": "AI agents for CX and EX automation",
+  "category_id": "customer-support",
+  "taskCategories": [
+    "customer-support",
+    "chatbot-builder",
+    "automation-agents",
+    "ai-chatbot",
+    "multi-agent-systems"
+  ],
+  "capabilities": [
+    "chat",
+    "voice",
+    "vision",
+    "file-upload",
+    "data-analysis",
+    "automation",
+    "agent",
+    "rag"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://yellow.ai",
+  "documentationUrl": "https://docs.yellow.ai/",
+  "changelogUrl": "https://docs.yellow.ai/whats-new",
+  "status_page_url": "https://status.yellow.ai",
+  "companyName": "Yellow.ai",
+  "country": "India",
+  "founding_year": 2016,
+  "launch_date": "2016-01-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "API",
+    "DESKTOP"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Audio",
+    "Image",
+    "Document",
+    "URL"
+  ],
+  "output_types": [
+    "Text",
+    "Audio",
+    "Document",
+    "Image",
+    "Video"
+  ],
+  "responseTime": "INSTANT",
+  "support_channels": [
+    "EMAIL",
+    "SUPPORT_TICKET",
+    "COMMUNITY_FORUM",
+    "KNOWLEDGE_BASE",
+    "DOCUMENTATION"
+  ],
+  "mcp_compatible": true,
+  "mcpServerType": "STREAMABLE_HTTP",
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://yellow.ai/interactive-demo/ai-agent-builder/",
+  "noSignupRequired": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://docs.yellow.ai/api"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "TypeScript"
+      ],
+      "name": "Yellow Chat SDK",
+      "url": "https://www.npmjs.com/package/@yellowdotai/yellow-chat-sdk"
+    },
+    "sandbox": {
+      "access": "LOGIN_REQUIRED"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta",
+        "Microsoft Entra ID"
+      ],
+      "protocol": "SAML"
+    },
+    "oauth": {
+      "enabled": true
+    }
+  }
+}

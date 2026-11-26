@@ -1,0 +1,133 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "genesys-ai",
+  "name": "Genesys AI",
+  "url": "https://intelloro.com/tools/genesys-ai",
+  "tagline": "AI that’s purpose-built for CX — connecting customer intent to the people, systems and workflows that resolve, automate and deliver customer experiences.",
+  "category_id": "customer-support",
+  "taskCategories": [
+    "customer-support",
+    "ai-chatbot",
+    "automation-agents",
+    "data-analytics",
+    "hr-recruiting"
+  ],
+  "capabilities": [
+    "chat",
+    "voice",
+    "vision",
+    "agent",
+    "writing",
+    "summarization",
+    "translation",
+    "data-analysis",
+    "automation",
+    "rag",
+    "fine-tuning",
+    "text-to-speech",
+    "speech-to-text",
+    "ocr",
+    "embedding",
+    "forecasting",
+    "classification",
+    "extraction",
+    "moderation",
+    "prompt-opt"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://genesys.com",
+  "documentationUrl": "https://orchestrators.genesys.com",
+  "status_page_url": "https://status.mypurecloud.com/",
+  "companyName": "Genesys",
+  "country": "United States",
+  "founding_year": 1990,
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "Arabic",
+    "Chinese",
+    "Czech",
+    "Danish",
+    "Dutch",
+    "English",
+    "Finnish",
+    "French",
+    "German",
+    "Italian",
+    "Hebrew",
+    "Hindi",
+    "Japanese",
+    "Korean",
+    "Norwegian",
+    "Polish",
+    "Portuguese",
+    "Russian",
+    "Spanish",
+    "Swedish",
+    "Thai",
+    "Turkish",
+    "Ukrainian"
+  ],
+  "input_types": [
+    "Text",
+    "Audio",
+    "Video",
+    "URL",
+    "API"
+  ],
+  "output_types": [
+    "Text",
+    "Audio",
+    "Video"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "SUPPORT_PORTAL",
+    "COMMUNITY_FORUM",
+    "HELP_CENTER",
+    "DOCUMENTATION"
+  ],
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://www.genesys.com/resources?tct=demo#resource-list",
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://developer.genesys.cloud/platform/api/"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "JavaScript",
+        "Java",
+        "Python",
+        "Go"
+      ],
+      "name": "Genesys Cloud Platform Client SDKs",
+      "url": "https://developer.genesys.cloud/devapps/sdk/"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta",
+        "OneLogin",
+        "Salesforce",
+        "Ping Identity",
+        "Google Workspace",
+        "Microsoft Entra ID"
+      ],
+      "protocol": "SAML",
+      "scim": true
+    }
+  }
+}

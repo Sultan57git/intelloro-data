@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "opengrants",
+  "name": "OpenGrants",
+  "url": "https://intelloro.com/agents/opengrants",
+  "tagline": "The Easy Way to Find Grants & Contracts.",
+  "category_id": "research",
+  "taskCategories": [
+    "research-science",
+    "automation-agents",
+    "project-management"
+  ],
+  "capabilities": [
+    "search",
+    "data-analysis",
+    "automation",
+    "rag",
+    "agent"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://opengrants.io",
+  "documentationUrl": "https://ops.opengrants.io/api-docs",
+  "companyName": "OpenGrants",
+  "country": "United States",
+  "founding_year": 2018,
+  "launch_date": "2018-01-01",
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "URL"
+  ],
+  "output_types": [
+    "Text",
+    "JSON",
+    "Document"
+  ],
+  "support_channels": [
+    "EMAIL",
+    "CHAT",
+    "PHONE",
+    "KNOWLEDGE_BASE"
+  ],
+  "mcpServerType": "STREAMABLE_HTTP",
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://opengrants.io/product/",
+  "noSignupRequired": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://ops.opengrants.io/api-docs"
+    },
+    "webhook": {
+      "enabled": true
+    },
+    "sandbox": {
+      "access": "LOGIN_REQUIRED"
+    }
+  }
+}

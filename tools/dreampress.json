@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "dreampress",
+  "name": "DreamPress",
+  "url": "https://intelloro.com/tools/dreampress",
+  "tagline": "Instantly create captivating fiction with our AI story writer.",
+  "category_id": "writing",
+  "taskCategories": [
+    "general-writing",
+    "creative-writing",
+    "ai-chatbot"
+  ],
+  "capabilities": [
+    "writing",
+    "chat",
+    "image-gen",
+    "text-to-speech"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://dreampress.ai",
+  "documentationUrl": "https://www.dreampress.ai/ai-story-writer-how-to",
+  "companyName": "DreamPress AI",
+  "country": "United Kingdom",
+  "founding_year": 2023,
+  "launch_date": "2021-01-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "MOBILE"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text"
+  ],
+  "output_types": [
+    "Text",
+    "Audio",
+    "Image"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL",
+    "DISCORD",
+    "HELP_CENTER"
+  ],
+  "hasDemo": true,
+  "demoUrl": "https://www.dreampress.ai",
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "app_store_url": "https://apps.apple.com/us/app/dreampress-ai-story-generator/id6739579863"
+}

@@ -1,0 +1,118 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "mindstudio",
+  "name": "MindStudio",
+  "url": "https://intelloro.com/tools/mindstudio",
+  "tagline": "Build powerful AI agents",
+  "category_id": "agent-builders",
+  "taskCategories": [
+    "multi-agent-systems",
+    "automation-agents",
+    "nocode-builder",
+    "general-writing",
+    "image-generation"
+  ],
+  "capabilities": [
+    "agent",
+    "image-gen",
+    "video-gen",
+    "audio-gen",
+    "code",
+    "writing",
+    "summarization",
+    "vision",
+    "search",
+    "browsing",
+    "file-upload",
+    "data-analysis",
+    "automation",
+    "rag",
+    "prompt-opt",
+    "observability"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://mindstudio.ai",
+  "documentationUrl": "https://docs.mindstudio.ai/",
+  "companyName": "GoMeta, Inc.",
+  "country": "United States",
+  "founding_year": 2023,
+  "launch_date": "2023-06-28",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "API",
+    "BROWSER_EXTENSION"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Image",
+    "Video",
+    "URL",
+    "CSV",
+    "JSON",
+    "Spreadsheet",
+    "Document",
+    "API"
+  ],
+  "output_types": [
+    "Text",
+    "Image",
+    "Video",
+    "Audio",
+    "PDF",
+    "Code",
+    "URL",
+    "CSV",
+    "JSON",
+    "Spreadsheet",
+    "Document"
+  ],
+  "data_export_formats": [
+    "PDF",
+    "HTML",
+    "CSV",
+    "XLSX",
+    "DOCX"
+  ],
+  "support_channels": [
+    "EMAIL",
+    "SLACK",
+    "COMMUNITY_FORUM",
+    "HELP_CENTER"
+  ],
+  "mcpServerType": "STREAMABLE_HTTP",
+  "supportsBYOModel": true,
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "chromeStoreUrl": "https://chromewebstore.google.com/detail/mindstudio/njommheeefdkhenodpfoflmeoampaggk",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://university.mindstudio.ai/developers/api-reference"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "JavaScript"
+      ],
+      "name": "mindstudio",
+      "url": "https://www.npmjs.com/package/mindstudio"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true
+    }
+  }
+}

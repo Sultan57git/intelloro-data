@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "swarms",
+  "name": "Swarms",
+  "url": "https://intelloro.com/tools/swarms",
+  "tagline": "Multi-Agent Framework & Agent Marketplace",
+  "category_id": "agent-builders",
+  "taskCategories": [
+    "multi-agent-systems",
+    "developer-platform"
+  ],
+  "capabilities": [
+    "chat",
+    "vision",
+    "browsing",
+    "agent",
+    "code",
+    "writing",
+    "summarization",
+    "search",
+    "memory",
+    "file-upload",
+    "data-analysis",
+    "automation",
+    "rag",
+    "fine-tuning",
+    "embedding",
+    "forecasting",
+    "classification",
+    "extraction",
+    "model-eval",
+    "prompt-opt"
+  ],
+  "productType": "FRAMEWORK",
+  "website_url": "https://swarms.ai",
+  "documentationUrl": "https://docs.swarms.ai",
+  "changelogUrl": "https://www.swarms.ai/blog/swarms-v16-overclock-release",
+  "status_page_url": "https://status.swarms.ai",
+  "githubUrl": "https://github.com/kyegomez/swarms",
+  "githubStars": 7241,
+  "openSource": true,
+  "license": [
+    "Apache-2.0"
+  ],
+  "companyName": "The Swarms Corporation",
+  "country": "United States",
+  "founding_year": 2023,
+  "launch_date": "2023-05-11",
+  "pricing_type": "OPEN_SOURCE",
+  "platforms": [
+    "API",
+    "WEB"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English",
+    "Chinese"
+  ],
+  "input_types": [
+    "Text",
+    "Image",
+    "Code",
+    "URL",
+    "API"
+  ],
+  "output_types": [
+    "Text",
+    "Code",
+    "JSON"
+  ],
+  "support_channels": [
+    "EMAIL",
+    "DISCORD",
+    "COMMUNITY_FORUM",
+    "HELP_CENTER",
+    "DOCUMENTATION"
+  ],
+  "mcp_compatible": true,
+  "mcpServerType": "STREAMABLE_HTTP",
+  "functionCallingSupport": true,
+  "supportsBYOModel": true,
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "worksOffline": true,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://docs.swarms.ai"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "Python",
+        "TypeScript",
+        "Go",
+        "Java"
+      ],
+      "url": "https://github.com/The-Swarm-Corporation/swarms-client"
+    }
+  }
+}

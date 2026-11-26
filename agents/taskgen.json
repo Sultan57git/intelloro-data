@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "taskgen",
+  "name": "TaskGen",
+  "url": "https://intelloro.com/agents/taskgen",
+  "tagline": "Task-based Agentic Framework using StrictJSON as the core",
+  "category_id": "orchestration-agents",
+  "taskCategories": [
+    "multi-agent-systems"
+  ],
+  "capabilities": [
+    "code",
+    "automation"
+  ],
+  "productType": "FRAMEWORK",
+  "website_url": "https://github.com/simbianai/taskgen",
+  "documentationUrl": "https://github.com/simbianai/taskgen/blob/main/README.md",
+  "githubUrl": "https://github.com/simbianai/taskgen",
+  "githubStars": 462,
+  "openSource": true,
+  "license": [
+    "MIT"
+  ],
+  "companyName": "Simbian AI",
+  "country": "United States",
+  "founding_year": 2023,
+  "launch_date": "2024-02-17",
+  "pricing_type": "OPEN_SOURCE",
+  "deployment_type": "SELF_HOSTED",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Code",
+    "Text"
+  ],
+  "output_types": [
+    "Code",
+    "Text",
+    "JSON"
+  ],
+  "support_channels": [
+    "DOCUMENTATION"
+  ],
+  "functionCallingSupport": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "sdk": {
+      "available": false
+    }
+  }
+}

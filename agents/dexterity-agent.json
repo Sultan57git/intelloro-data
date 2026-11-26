@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "dexterity-agent",
+  "name": "Dexterity Agent",
+  "url": "https://intelloro.com/agents/dexterity-agent",
+  "tagline": "Robots that think. Arms that move. Intelligence that ships.",
+  "category_id": "physical-agents",
+  "taskCategories": [
+    "physical-agents",
+    "automation-agents"
+  ],
+  "capabilities": [
+    "automation",
+    "robotics",
+    "vision",
+    "data-analysis"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "AUTONOMOUS",
+  "website_url": "https://dexterity.ai",
+  "companyName": "Dexterity, Inc.",
+  "country": "United States",
+  "founding_year": 2017,
+  "launch_date": "2017-01-01",
+  "pricing_type": "ENTERPRISE",
+  "deployment_type": "ON_PREMISE",
+  "responseTime": "INSTANT",
+  "support_channels": [
+    "EMAIL"
+  ],
+  "hasDemo": true,
+  "demoUrl": "https://dexterity.ai/play",
+  "worksOffline": true,
+  "requiresParentApp": false
+}

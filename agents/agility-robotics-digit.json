@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "agility-robotics-digit",
+  "name": "Agility Robotics Digit",
+  "url": "https://intelloro.com/agents/agility-robotics-digit",
+  "tagline": "Digit — the commercially deployed humanoid robot",
+  "category_id": "physical-agents",
+  "taskCategories": [
+    "physical-agents",
+    "automation-agents"
+  ],
+  "capabilities": [
+    "robotics",
+    "automation",
+    "vision"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "AUTONOMOUS",
+  "website_url": "https://www.agilityrobotics.com",
+  "companyName": "Agility Robotics",
+  "country": "United States",
+  "founding_year": 2015,
+  "launch_date": "2017-01-01",
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "EMAIL"
+  ],
+  "requiresParentApp": false
+}

@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "scite-ai",
+  "name": "scite",
+  "url": "https://intelloro.com/tools/scite-ai",
+  "tagline": "AI for Research — answers grounded in scientific literature",
+  "category_id": "research",
+  "taskCategories": [
+    "research-science",
+    "search-discovery"
+  ],
+  "capabilities": [
+    "chat",
+    "search",
+    "data-analysis",
+    "rag"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://scite.ai",
+  "documentationUrl": "https://docs.scite.ai",
+  "status_page_url": "https://status.scite.ai",
+  "companyName": "Scite LLC",
+  "country": "United States",
+  "founding_year": 2018,
+  "launch_date": "2018-01-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "BROWSER_EXTENSION",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "URL",
+    "PDF"
+  ],
+  "output_types": [
+    "Text",
+    "JSON"
+  ],
+  "support_channels": [
+    "EMAIL",
+    "HELP_CENTER"
+  ],
+  "mcpServerType": "STREAMABLE_HTTP",
+  "hasTeamFeatures": true,
+  "maxTeamMembers": 20,
+  "requiresParentApp": false,
+  "chromeStoreUrl": "https://chromewebstore.google.com/detail/scite/homifejhmckachdikhkgomachelakohh",
+  "firefoxUrl": "https://addons.mozilla.org/en-US/firefox/addon/scite/",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://docs.scite.ai"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta",
+        "Microsoft Entra ID"
+      ],
+      "protocol": "SAML"
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "Microsoft",
+        "Facebook"
+      ]
+    }
+  }
+}

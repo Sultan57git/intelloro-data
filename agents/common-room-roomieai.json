@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "common-room-roomieai",
+  "name": "Common Room (RoomieAI)",
+  "url": "https://intelloro.com/agents/common-room-roomieai",
+  "tagline": "Complete Buyer Intelligence That Turns Intent Into Pipeline",
+  "category_id": "sales",
+  "taskCategories": [
+    "sales-crm",
+    "marketing-general"
+  ],
+  "capabilities": [
+    "automation",
+    "data-analysis",
+    "extraction",
+    "forecasting",
+    "search",
+    "writing"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "ASSISTANT",
+  "website_url": "https://www.commonroom.io/product/roomie-ai/",
+  "documentationUrl": "https://www.commonroom.io/docs/",
+  "companyName": "Common Room, Inc.",
+  "country": "United States",
+  "founding_year": 2020,
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB",
+    "BROWSER_EXTENSION",
+    "SLACK"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "URL",
+    "CSV",
+    "API"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "data_export_formats": [
+    "CSV"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "EMAIL"
+  ],
+  "mcpServerType": "STREAMABLE_HTTP",
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://www.commonroom.io/demo/",
+  "noSignupRequired": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "chromeStoreUrl": "https://chromewebstore.google.com/detail/common-room/bkacpmlkpojmkbheofkfgcoddmfoblce",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "docsUrl": "https://api.commonroom.io/docs/api-v2.html"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta",
+        "Microsoft Entra ID"
+      ],
+      "protocol": "SAML",
+      "scim": true
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "GitHub"
+      ]
+    }
+  }
+}

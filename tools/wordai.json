@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "wordai",
+  "name": "WordAI",
+  "url": "https://intelloro.com/tools/wordai",
+  "tagline": "10x your content output with AI.",
+  "category_id": "writing",
+  "taskCategories": [
+    "general-writing",
+    "copywriting-marketing",
+    "text-processing"
+  ],
+  "capabilities": [
+    "writing",
+    "summarization"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://wordai.com",
+  "companyName": "Cortx",
+  "country": "United States",
+  "founding_year": 2014,
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "URL"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL",
+    "ACCOUNT_MANAGER"
+  ],
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://wordai.com/#pricing",
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC"
+    }
+  }
+}

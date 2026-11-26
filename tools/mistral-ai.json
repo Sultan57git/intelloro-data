@@ -1,0 +1,139 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "mistral-ai",
+  "name": "Mistral AI",
+  "url": "https://intelloro.com/tools/mistral-ai",
+  "tagline": "Frontier AI LLMs, assistants, agents, services",
+  "category_id": "large-language-models",
+  "taskCategories": [
+    "foundation-models",
+    "developer-platform",
+    "code-assistant",
+    "voice-agents"
+  ],
+  "capabilities": [
+    "chat",
+    "voice",
+    "vision",
+    "browsing",
+    "agent",
+    "image-gen",
+    "code",
+    "writing",
+    "summarization",
+    "translation",
+    "search",
+    "file-upload",
+    "data-analysis",
+    "automation",
+    "rag",
+    "fine-tuning",
+    "image-edit",
+    "text-to-speech",
+    "speech-to-text",
+    "ocr"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://mistral.ai",
+  "documentationUrl": "https://docs.mistral.ai",
+  "changelogUrl": "https://docs.mistral.ai/resources/release-notes/",
+  "status_page_url": "https://status.mistral.ai",
+  "githubUrl": "https://github.com/mistralai",
+  "openSource": true,
+  "companyName": "Mistral AI",
+  "country": "France",
+  "founding_year": 2023,
+  "launch_date": "2023-09-27",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "MOBILE",
+    "API",
+    "CLI"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English",
+    "French",
+    "Italian"
+  ],
+  "input_types": [
+    "Text",
+    "Image",
+    "PDF",
+    "Audio",
+    "Code",
+    "CSV",
+    "Spreadsheet",
+    "Document",
+    "API"
+  ],
+  "output_types": [
+    "Text",
+    "Image",
+    "Code",
+    "Spreadsheet",
+    "Document",
+    "Audio"
+  ],
+  "data_export_formats": [
+    "PDF",
+    "CSV",
+    "PPTX",
+    "XLSX"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "CHAT",
+    "EMAIL",
+    "HELP_CENTER"
+  ],
+  "mcp_compatible": true,
+  "mcpServerType": "STREAMABLE_HTTP",
+  "functionCallingSupport": true,
+  "supportsBYOModel": true,
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://chat.mistral.ai/chat",
+  "worksOffline": true,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "vscodeMarketplaceUrl": "https://marketplace.visualstudio.com/items?itemName=mistralai.mistral-vibe-code",
+  "jetbrainsMarketplaceUrl": "https://plugins.jetbrains.com/plugin/27493-mistral-code-enterprise",
+  "app_store_url": "https://apps.apple.com/us/app/le-chat-by-mistral-ai/id6740410176",
+  "play_store_url": "https://play.google.com/store/apps/details?id=ai.mistral.chat",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://docs.mistral.ai/api"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "Python",
+        "TypeScript"
+      ],
+      "name": "mistralai",
+      "url": "https://github.com/mistralai/client-python"
+    },
+    "webhook": {
+      "enabled": true
+    },
+    "sandbox": {
+      "access": "LOGIN_REQUIRED"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Microsoft Entra ID",
+        "Google Workspace",
+        "Okta"
+      ],
+      "protocol": "SAML"
+    }
+  }
+}

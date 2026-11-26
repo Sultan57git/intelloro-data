@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "pika-labs",
+  "name": "Pika Labs",
+  "url": "https://intelloro.com/tools/pika-labs",
+  "tagline": "Create AI videos, automate workflows, and use agents",
+  "category_id": "video-generation",
+  "taskCategories": [
+    "video-generation",
+    "image-generation",
+    "music-audio",
+    "video-editing",
+    "image-editing"
+  ],
+  "capabilities": [
+    "video-gen",
+    "image-gen",
+    "audio-gen",
+    "text-to-speech",
+    "speech-to-text",
+    "music-gen",
+    "image-edit",
+    "video-edit"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://pika.art",
+  "documentationUrl": "https://pika.art/faq",
+  "status_page_url": "https://status.pika.art",
+  "companyName": "Mellis, Inc.",
+  "country": "United States",
+  "founding_year": 2023,
+  "launch_date": "2023-11-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "MOBILE",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Image",
+    "Video",
+    "Audio"
+  ],
+  "output_types": [
+    "Video",
+    "Image",
+    "Audio",
+    "Text"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "EMAIL",
+    "HELP_CENTER"
+  ],
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "app_store_url": "https://apps.apple.com/us/app/pika-ai-video/id6680155400",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "docsUrl": "https://dev.pika.art"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  }
+}

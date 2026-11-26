@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "image-to-image",
+  "name": "Image To Image",
+  "url": "https://intelloro.com/tools/image-to-image",
+  "tagline": "Transform photos with text prompts while preserving subject, layout, and composition.",
+  "category_id": "image-generation",
+  "taskCategories": [
+    "image-generation",
+    "image-editing",
+    "video-generation",
+    "image restoration"
+  ],
+  "capabilities": [
+    "image-gen",
+    "video-gen",
+    "image-edit",
+    "video-edit"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://image-to-image.org/",
+  "companyName": "Image To Image",
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "Arabic",
+    "Chinese",
+    "Korean",
+    "Japanese",
+    "Portuguese",
+    "Spanish",
+    "German",
+    "French",
+    "Vietnamese",
+    "Italian",
+    "Thai",
+    "Russian",
+    "Norwegian Bokmål",
+    "Indonesian",
+    "Danish",
+    "Dutch",
+    "Polish",
+    "Turkish"
+  ],
+  "input_types": [
+    "Text",
+    "Image",
+    "URL"
+  ],
+  "output_types": [
+    "Image",
+    "Video"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "EMAIL"
+  ],
+  "hasDemo": true,
+  "demoUrl": "https://image-to-image.org/#generator",
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google"
+      ]
+    }
+  }
+}

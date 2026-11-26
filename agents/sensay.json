@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "sensay",
+  "name": "Sensay",
+  "url": "https://intelloro.com/agents/sensay",
+  "tagline": "Capture, transfer and retain your team’s critical know-how with our offboarding platform.",
+  "category_id": "conversational-interface-agents",
+  "taskCategories": [
+    "search-discovery",
+    "hr-recruiting",
+    "ai-chatbot"
+  ],
+  "capabilities": [
+    "chat",
+    "memory",
+    "file-upload",
+    "data-analysis",
+    "automation",
+    "rag",
+    "extraction"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "ASSISTANT",
+  "website_url": "https://sensay.io",
+  "documentationUrl": "https://api.sensay.io/ui",
+  "githubUrl": "https://github.com/sensay-io/sensay-cli",
+  "githubStars": 2,
+  "companyName": "Sensay Pte Ltd",
+  "country": "Singapore",
+  "founding_year": 2023,
+  "launch_date": "2025-01-01",
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB",
+    "API",
+    "MICROSOFT_TEAMS",
+    "MOBILE",
+    "CLI"
+  ],
+  "deployment_type": "CLOUD",
+  "input_types": [
+    "Text",
+    "URL",
+    "Document"
+  ],
+  "output_types": [
+    "Text",
+    "Document"
+  ],
+  "data_export_formats": [
+    "CSV",
+    "JSON",
+    "TXT"
+  ],
+  "support_channels": [
+    "EMAIL",
+    "CHAT"
+  ],
+  "functionCallingSupport": true,
+  "supportsBYOModel": true,
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://api.sensay.io/ui"
+    },
+    "sdk": {
+      "languages": [
+        "JavaScript",
+        "Python"
+      ]
+    }
+  }
+}

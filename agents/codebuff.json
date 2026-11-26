@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "codebuff",
+  "name": "Codebuff",
+  "url": "https://intelloro.com/agents/codebuff",
+  "tagline": "AI Coding Assistant for Your Terminal",
+  "category_id": "coding",
+  "taskCategories": [
+    "code-assistant",
+    "developer-platform"
+  ],
+  "capabilities": [
+    "code",
+    "code-review",
+    "automation",
+    "memory",
+    "agent"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://codebuff.com",
+  "documentationUrl": "https://www.codebuff.com/docs",
+  "githubUrl": "https://github.com/CodebuffAI/freebuff",
+  "openSource": true,
+  "license": [
+    "Apache-2.0"
+  ],
+  "companyName": "Freebuff, Inc.",
+  "country": "United States",
+  "founding_year": 2024,
+  "pricing_type": "PAID",
+  "platforms": [
+    "CLI",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Code"
+  ],
+  "output_types": [
+    "Code",
+    "Text"
+  ],
+  "support_channels": [
+    "DISCORD"
+  ],
+  "mcp_compatible": true,
+  "functionCallingSupport": true,
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "docsUrl": "https://www.codebuff.com/docs/advanced/sdk"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "TypeScript"
+      ],
+      "name": "@codebuff/sdk",
+      "url": "https://www.npmjs.com/package/@codebuff/sdk"
+    }
+  },
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "GitHub",
+        "Google"
+      ]
+    }
+  }
+}

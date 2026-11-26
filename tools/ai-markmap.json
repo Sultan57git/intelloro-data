@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "ai-markmap",
+  "name": "Ai-Markmap",
+  "url": "https://intelloro.com/tools/ai-markmap",
+  "tagline": "Convert text or Markdown into beautiful AI-generated mind maps.",
+  "category_id": "productivity",
+  "taskCategories": [
+    "text-processing",
+    "productivity"
+  ],
+  "capabilities": [
+    "writing",
+    "summarization"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "http://aimarkmap.990660.xyz",
+  "githubUrl": "https://github.com/kongkongyo/Ai-Markmap",
+  "githubStars": 442,
+  "openSource": true,
+  "license": [
+    "MIT"
+  ],
+  "companyName": "Ai-Markmap",
+  "country": "Global",
+  "pricing_type": "FREE",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text"
+  ],
+  "output_types": [
+    "Image",
+    "Text"
+  ],
+  "data_export_formats": [
+    "SVG",
+    "PNG"
+  ],
+  "support_channels": [
+    "HELP_CENTER"
+  ],
+  "supportsBYOModel": true,
+  "hasDemo": true,
+  "demoUrl": "http://aimarkmap.990660.xyz",
+  "worksOffline": false,
+  "requiresParentApp": false
+}

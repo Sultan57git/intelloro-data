@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "sisense",
+  "name": "Sisense",
+  "url": "https://intelloro.com/tools/sisense",
+  "tagline": "AI-Powered Embedded Analytics Platform",
+  "category_id": "data-analytics",
+  "taskCategories": [
+    "data-analytics"
+  ],
+  "capabilities": [
+    "data-analysis",
+    "embedding",
+    "automation",
+    "rag"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://sisense.com",
+  "documentationUrl": "https://docs.sisense.com/",
+  "changelogUrl": "https://docs.sisense.com/main/SisenseLinux/release-notes.md",
+  "status_page_url": "https://status.sisense.com/",
+  "githubUrl": "https://github.com/sisense/",
+  "companyName": "Sisense Ltd.",
+  "country": "United States",
+  "founding_year": 2004,
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB",
+    "API",
+    "MOBILE"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English",
+    "Chinese",
+    "French",
+    "German",
+    "Italian",
+    "Japanese",
+    "Portuguese",
+    "Russian",
+    "Spanish",
+    "Dutch",
+    "Korean",
+    "Turkish"
+  ],
+  "input_types": [
+    "Text",
+    "API"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "data_export_formats": [
+    "CSV",
+    "XLSX"
+  ],
+  "support_channels": [
+    "SUPPORT_PORTAL",
+    "COMMUNITY_FORUM",
+    "DOCUMENTATION",
+    "ACCOUNT_MANAGER"
+  ],
+  "mcpServerType": "STREAMABLE_HTTP",
+  "supportsBYOModel": true,
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://www.sisense.com/developers/playground/",
+  "noSignupRequired": true,
+  "worksOffline": true,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "app_store_url": "https://apps.apple.com/us/app/sisense-mobile-bi/id1179696382",
+  "play_store_url": "https://play.google.com/store/apps/details?id=com.sisense.mobile.bi",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://developer.sisense.com/guides/restApi/"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "TypeScript",
+        "JavaScript"
+      ],
+      "name": "Compose SDK",
+      "url": "https://www.npmjs.com/package/@sisense/sdk-ui"
+    },
+    "sandbox": {
+      "access": "PUBLIC"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta"
+      ],
+      "protocol": "SAML"
+    }
+  }
+}

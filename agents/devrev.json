@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "devrev",
+  "name": "DevRev",
+  "url": "https://intelloro.com/agents/devrev",
+  "tagline": "The AI platform with Native Shared Memory",
+  "category_id": "customer-support",
+  "taskCategories": [
+    "customer-support",
+    "search-discovery",
+    "orchestration-agents",
+    "automation-agents",
+    "data-analytics"
+  ],
+  "capabilities": [
+    "search",
+    "automation",
+    "chat",
+    "data-analysis",
+    "extraction",
+    "code-review",
+    "writing",
+    "observability"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "ASSISTANT",
+  "website_url": "https://devrev.ai",
+  "documentationUrl": "https://devrev.ai/docs",
+  "changelogUrl": "https://support.devrev.ai/en-US/devrev/directories/sBkqU3ye",
+  "status_page_url": "https://devrev.ai/status",
+  "githubUrl": "https://github.com/devrev",
+  "companyName": "DevRev, inc.",
+  "country": "United States",
+  "founding_year": 2020,
+  "launch_date": "2020-01-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "DESKTOP",
+    "MOBILE",
+    "API"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "URL",
+    "Document",
+    "API"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "support_channels": [
+    "CHAT",
+    "EMAIL",
+    "SUPPORT_PORTAL"
+  ],
+  "mcp_compatible": true,
+  "mcpServerType": "STREAMABLE_HTTP",
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://devrev.ai/demo",
+  "noSignupRequired": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "app_store_url": "https://apps.apple.com/us/app/computer-by-devrev/id1615543395",
+  "play_store_url": "https://play.google.com/store/apps/details?id=ai.devrev.mobile",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://developer.devrev.ai/"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta",
+        "Microsoft Entra ID"
+      ],
+      "protocol": "SAML",
+      "scim": true
+    }
+  }
+}

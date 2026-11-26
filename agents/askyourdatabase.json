@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "askyourdatabase",
+  "name": "AskYourDatabase",
+  "url": "https://intelloro.com/agents/askyourdatabase",
+  "tagline": "Chat with your SQL database using AI to get answers and charts.",
+  "category_id": "agentic-analytics",
+  "taskCategories": [
+    "data-analytics",
+    "chatbot-builder"
+  ],
+  "capabilities": [
+    "chat",
+    "data-analysis",
+    "automation",
+    "code"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "ASSISTANT",
+  "website_url": "https://www.askyourdatabase.com",
+  "documentationUrl": "https://www.askyourdatabase.com/docs",
+  "changelogUrl": "https://www.askyourdatabase.com/docs/v1.1.13",
+  "status_page_url": "https://status.askyourdatabase.com/",
+  "companyName": "ChatWithData Inc.",
+  "country": "United States",
+  "founding_year": 2023,
+  "launch_date": "2023-01-01",
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB",
+    "DESKTOP",
+    "API"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "API"
+  ],
+  "output_types": [
+    "Text",
+    "Code",
+    "CSV",
+    "JSON",
+    "Spreadsheet"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "EMAIL",
+    "SUPPORT_TICKET",
+    "HELP_CENTER",
+    "DOCUMENTATION",
+    "DISCORD"
+  ],
+  "supportsBYOModel": true,
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "worksOffline": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://www.askyourdatabase.com/docs/api-authentication"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  },
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "GitHub"
+      ]
+    }
+  }
+}

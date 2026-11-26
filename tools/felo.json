@@ -1,0 +1,110 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "felo",
+  "name": "Felo",
+  "url": "https://intelloro.com/tools/felo",
+  "tagline": "Free AI search and creation platform",
+  "category_id": "search",
+  "taskCategories": [
+    "search-discovery",
+    "general-writing",
+    "automation-agents",
+    "data-analytics"
+  ],
+  "capabilities": [
+    "chat",
+    "search",
+    "summarization",
+    "writing",
+    "image-gen",
+    "video-gen",
+    "data-analysis",
+    "automation",
+    "file-upload"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://felo.ai",
+  "documentationUrl": "https://openapi.felo.ai/docs/",
+  "companyName": "Felo Inc.",
+  "country": "Japan",
+  "founding_year": 2021,
+  "launch_date": "2024-01-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "API",
+    "MOBILE"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "Japanese",
+    "Chinese",
+    "Korean",
+    "Russian",
+    "Hebrew",
+    "Arabic",
+    "French",
+    "Spanish",
+    "German",
+    "Thai",
+    "Portuguese",
+    "Polish",
+    "Italian",
+    "Turkish",
+    "Vietnamese",
+    "Indonesian"
+  ],
+  "input_types": [
+    "Text",
+    "Image",
+    "Document",
+    "Audio"
+  ],
+  "output_types": [
+    "Text",
+    "Image",
+    "Video",
+    "Document",
+    "Spreadsheet",
+    "Code"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL",
+    "COMMUNITY"
+  ],
+  "mcp_compatible": true,
+  "functionCallingSupport": true,
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://felo.ai/agents",
+  "noSignupRequired": true,
+  "requiresParentApp": false,
+  "chromeStoreUrl": "https://chromewebstore.google.com/detail/fbnbeocmafoobaeodhmcgnammdeaoglg",
+  "firefoxUrl": "https://addons.mozilla.org/en-US/firefox/addon/felo-free-ai-search-assistant/",
+  "edgeStoreUrl": "https://microsoftedge.microsoft.com/addons/detail/felo-your-free-ai-searc/chihgbnddjalenialjgifefongcjbhmh",
+  "app_store_url": "https://apps.apple.com/us/app/felo-search-the-world/id6598782546",
+  "play_store_url": "https://play.google.com/store/apps/details?id=ai.felo.search",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://openapi.felo.ai/docs/"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "protocol": "SAML"
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "Apple"
+      ]
+    }
+  }
+}

@@ -1,0 +1,167 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "perplexity-ai",
+  "name": "Perplexity",
+  "url": "https://intelloro.com/tools/perplexity-ai",
+  "tagline": "Accurate AI that works for your team.",
+  "category_id": "search",
+  "taskCategories": [
+    "search-discovery",
+    "general-writing",
+    "data-analytics",
+    "code-assistant",
+    "research-science"
+  ],
+  "capabilities": [
+    "chat",
+    "search",
+    "browsing",
+    "file-upload",
+    "data-analysis",
+    "automation",
+    "agent",
+    "rag",
+    "embedding",
+    "code",
+    "image-gen",
+    "video-gen",
+    "audio-gen",
+    "vision",
+    "fine-tuning",
+    "text-to-speech",
+    "speech-to-text",
+    "prompt-opt"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://www.perplexity.ai",
+  "documentationUrl": "https://docs.perplexity.ai/home",
+  "changelogUrl": "https://www.perplexity.ai/changelog",
+  "status_page_url": "https://status.perplexity.com/",
+  "companyName": "Perplexity AI",
+  "country": "United States",
+  "founding_year": 2022,
+  "launch_date": "2022-12-07",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "MOBILE",
+    "DESKTOP",
+    "API"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "Arabic",
+    "Bulgarian",
+    "Bangla",
+    "Catalan",
+    "Czech",
+    "Danish",
+    "German",
+    "Greek",
+    "English",
+    "Spanish",
+    "Estonian",
+    "French",
+    "Galician",
+    "Hebrew",
+    "Hindi",
+    "Croatian",
+    "Hungarian",
+    "Indonesian",
+    "Icelandic",
+    "Italian",
+    "Japanese",
+    "Kazakh",
+    "Kannada",
+    "Korean",
+    "Lithuanian",
+    "Latvian",
+    "Malayalam",
+    "Marathi",
+    "Norwegian",
+    "Dutch",
+    "Polish",
+    "Portuguese",
+    "Romanian",
+    "Russian",
+    "Slovak",
+    "Swedish",
+    "Tamil",
+    "Telugu",
+    "Thai",
+    "Turkish",
+    "Ukrainian",
+    "Vietnamese",
+    "Chinese"
+  ],
+  "input_types": [
+    "Text",
+    "Image",
+    "PDF",
+    "URL",
+    "Document"
+  ],
+  "output_types": [
+    "Text",
+    "Code",
+    "Image",
+    "Document",
+    "JSON",
+    "PDF",
+    "URL"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL",
+    "HELP_CENTER",
+    "DOCUMENTATION",
+    "COMMUNITY_FORUM",
+    "DISCORD"
+  ],
+  "mcp_compatible": true,
+  "mcpServerType": "STREAMABLE_HTTP",
+  "functionCallingSupport": true,
+  "supportsBYOModel": true,
+  "hasTeamFeatures": true,
+  "noSignupRequired": true,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "app_store_url": "https://apps.apple.com/us/app/perplexity-ai-search-chat/id1668000334",
+  "play_store_url": "https://play.google.com/store/apps/details?id=ai.perplexity.app.android",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://docs.perplexity.ai/api-reference/agent-post"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "Python",
+        "TypeScript"
+      ],
+      "name": "perplexityai",
+      "url": "https://pypi.org/project/perplexityai/"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta",
+        "Microsoft Entra ID",
+        "Google Workspace"
+      ],
+      "protocol": "SAML",
+      "scim": true
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "Apple"
+      ]
+    }
+  }
+}

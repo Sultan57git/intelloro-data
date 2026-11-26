@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "humla",
+  "name": "humla",
+  "url": "https://intelloro.com/tools/humla",
+  "tagline": "The open source AI meeting notes notepad for Mac.",
+  "category_id": "meeting-assistants",
+  "taskCategories": [
+    "productivity",
+    "text-processing",
+    "voice-speech",
+    "ai-chatbot",
+    "search-discovery"
+  ],
+  "capabilities": [
+    "chat",
+    "writing",
+    "summarization",
+    "speech-to-text",
+    "rag"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://humla.team",
+  "documentationUrl": "https://humla.team/docs",
+  "changelogUrl": "https://github.com/michaelwilhelmsen/humla/releases",
+  "githubUrl": "https://github.com/michaelwilhelmsen/humla",
+  "githubStars": 350,
+  "openSource": true,
+  "license": [
+    "MIT"
+  ],
+  "companyName": "humla",
+  "country": "Norway",
+  "launch_date": "2026-11-16",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "DESKTOP"
+  ],
+  "deployment_type": "SELF_HOSTED",
+  "languages_supported": [
+    "English",
+    "Norwegian",
+    "Norwegian Bokmål"
+  ],
+  "input_types": [
+    "Audio",
+    "Text"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "data_export_formats": [
+    "JSON"
+  ],
+  "runtimeType": [
+    "metal"
+  ],
+  "support_channels": [
+    "GITHUB"
+  ],
+  "mcpServerType": "STDIO",
+  "supportsBYOModel": true,
+  "hasTeamFeatures": true,
+  "noSignupRequired": true,
+  "worksOffline": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "webhook": {
+      "enabled": true
+    }
+  }
+}

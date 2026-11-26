@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "blazesql",
+  "name": "BlazeSQL",
+  "url": "https://intelloro.com/agents/blazesql",
+  "tagline": "Turn questions into data insights, with SQL AI.",
+  "category_id": "agentic-analytics",
+  "taskCategories": [
+    "data-analytics",
+    "ai-chatbot",
+    "automation-agents"
+  ],
+  "capabilities": [
+    "chat",
+    "data-analysis",
+    "automation",
+    "search"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "ASSISTANT",
+  "website_url": "https://www.blazesql.com",
+  "documentationUrl": "https://help.blazesql.com",
+  "companyName": "Blaze Analytics vGmbH",
+  "country": "Luxembourg",
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB",
+    "DESKTOP",
+    "API",
+    "MICROSOFT_TEAMS"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text"
+  ],
+  "output_types": [
+    "Text",
+    "Code",
+    "PDF",
+    "API"
+  ],
+  "data_export_formats": [
+    "CSV",
+    "JSON",
+    "PDF"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "EMAIL",
+    "HELP_CENTER"
+  ],
+  "mcpServerType": "STREAMABLE_HTTP",
+  "functionCallingSupport": true,
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "worksOffline": false,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://help.blazesql.com/en/articles/13585561-natural-language-query-api"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "protocol": "SAML"
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google"
+      ]
+    }
+  }
+}

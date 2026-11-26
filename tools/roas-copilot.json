@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "roas-copilot",
+  "name": "ROAS Copilot",
+  "url": "https://intelloro.com/tools/roas-copilot",
+  "tagline": "Grow organic traffic and measure ad results for clients.",
+  "category_id": "marketing",
+  "taskCategories": [
+    "seo-content",
+    "marketing-general",
+    "general-writing",
+    "data-analytics",
+    "marketing analytics"
+  ],
+  "capabilities": [
+    "writing",
+    "data-analysis",
+    "automation",
+    "seo-opt"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://roascopilot.com/",
+  "companyName": "ROAS Copilot",
+  "founding_year": 2026,
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "Indonesian"
+  ],
+  "input_types": [
+    "Text",
+    "URL",
+    "API"
+  ],
+  "output_types": [
+    "Text",
+    "Document"
+  ],
+  "data_export_formats": [
+    "PDF"
+  ],
+  "support_channels": [
+    "EMAIL"
+  ],
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google"
+      ]
+    }
+  }
+}

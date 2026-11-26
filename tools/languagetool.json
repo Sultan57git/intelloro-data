@@ -1,0 +1,82 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "languagetool",
+  "name": "LanguageTool",
+  "url": "https://intelloro.com/tools/languagetool",
+  "tagline": "Your writing assistant for grammar, punctuation, style, and spelling.",
+  "category_id": "writing",
+  "taskCategories": [
+    "general-writing",
+    "text-processing"
+  ],
+  "capabilities": [
+    "writing",
+    "summarization"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://languagetool.org",
+  "documentationUrl": "https://help.languagetool.org",
+  "githubUrl": "https://github.com/languagetool-org",
+  "openSource": true,
+  "companyName": "Learneo, Inc.",
+  "country": "Germany",
+  "founding_year": 2017,
+  "launch_date": "2003-01-01",
+  "pricing_type": "OPEN_SOURCE",
+  "platforms": [
+    "WEB",
+    "DESKTOP",
+    "API",
+    "BROWSER_EXTENSION"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English",
+    "German",
+    "Portuguese",
+    "Spanish",
+    "French",
+    "Dutch",
+    "Catalan",
+    "Polish",
+    "Russian",
+    "Italian",
+    "Ukrainian"
+  ],
+  "input_types": [
+    "Text"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "HELP_CENTER",
+    "EMAIL"
+  ],
+  "hasTeamFeatures": true,
+  "noSignupRequired": true,
+  "worksOffline": true,
+  "requiresParentApp": false,
+  "chromeStoreUrl": "https://chromewebstore.google.com/detail/ai-grammar-checker-paraph/oldceeleldhonbafppcapldpdifcinji",
+  "firefoxUrl": "https://addons.mozilla.org/firefox/addon/languagetool/",
+  "edgeStoreUrl": "https://microsoftedge.microsoft.com/addons/detail/hfjadhjooeceemgojogkhlppanjkbobc",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://languagetool.org/http-api/"
+    }
+  },
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "Apple",
+        "Facebook"
+      ]
+    }
+  }
+}

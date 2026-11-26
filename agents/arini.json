@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "arini",
+  "name": "Arini",
+  "url": "https://intelloro.com/agents/arini",
+  "tagline": "The AI front desk for dental groups — zero missed calls, 24/7",
+  "category_id": "voice-agents",
+  "taskCategories": [
+    "voice-agents",
+    "customer-support",
+    "automation-agents",
+    "personal-assistant",
+    "healthcare"
+  ],
+  "capabilities": [
+    "voice",
+    "automation",
+    "scheduling",
+    "observability"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "WORKFLOW",
+  "website_url": "https://arini.ai",
+  "status_page_url": "https://status.arini.ai/",
+  "companyName": "Arini",
+  "country": "United States",
+  "founding_year": 2024,
+  "launch_date": "2024-01-01",
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Audio",
+    "Text"
+  ],
+  "output_types": [
+    "Audio",
+    "Text"
+  ],
+  "responseTime": "INSTANT",
+  "support_channels": [
+    "EMAIL",
+    "PHONE"
+  ],
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "requiresParentApp": false
+}

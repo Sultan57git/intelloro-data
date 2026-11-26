@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "tinta-voice",
+  "name": "Tinta Voice",
+  "url": "https://intelloro.com/tools/tinta-voice",
+  "tagline": "Offline dictation and file transcription for Mac",
+  "category_id": "voice-speech",
+  "taskCategories": [
+    "voice-speech"
+  ],
+  "capabilities": [
+    "speech-to-text"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://tinta.one/",
+  "companyName": "Mikhail Kamaev",
+  "country": "Serbia",
+  "launch_date": "2026-07-08",
+  "pricing_type": "PAID",
+  "platforms": [
+    "DESKTOP"
+  ],
+  "deployment_type": "SELF_HOSTED",
+  "languages_supported": [
+    "English",
+    "Chinese",
+    "Danish",
+    "Dutch",
+    "French",
+    "German",
+    "Italian",
+    "Japanese",
+    "Korean",
+    "Norwegian",
+    "Polish",
+    "Portuguese",
+    "Russian",
+    "Spanish",
+    "Swedish",
+    "Turkish"
+  ],
+  "input_types": [
+    "Audio",
+    "Video"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "data_export_formats": [
+    "TXT",
+    "MD",
+    "SRT"
+  ],
+  "runtimeType": [
+    "metal"
+  ],
+  "support_channels": [
+    "EMAIL"
+  ],
+  "hasDemo": true,
+  "demoUrl": "https://tinta.one/download.html",
+  "noSignupRequired": true,
+  "worksOffline": true,
+  "requiresParentApp": false
+}

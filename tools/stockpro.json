@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "stockpro",
+  "name": "StockPro",
+  "url": "https://intelloro.com/tools/stockpro",
+  "tagline": "Research stocks with clarity using real-time market signals and customizable watchlists.",
+  "category_id": "finance",
+  "taskCategories": [
+    "finance-accounting"
+  ],
+  "capabilities": [
+    "search",
+    "data-analysis"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://stockproapp.in/",
+  "companyName": "StockPro",
+  "country": "India",
+  "launch_date": "2025-06-07",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "MOBILE"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "support_channels": [
+    "EMAIL"
+  ],
+  "requiresParentApp": false,
+  "app_store_url": "https://apps.apple.com/in/app/stockpro-ai-stock-screener/id6756348776?utm_source=stockproapp_web&utm_medium=cta&utm_campaign=nav",
+  "play_store_url": "https://play.google.com/store/apps/details?id=com.yogesh.stockpro&utm_source=stockproapp_web&utm_medium=cta&utm_campaign=nav"
+}

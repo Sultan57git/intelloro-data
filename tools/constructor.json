@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "constructor",
+  "name": "Constructor",
+  "url": "https://intelloro.com/tools/constructor",
+  "tagline": "The reasoning engine powering commerce discovery",
+  "category_id": "e-commerce",
+  "taskCategories": [
+    "ecommerce",
+    "search-discovery",
+    "automation-agents"
+  ],
+  "capabilities": [
+    "chat",
+    "search",
+    "browsing",
+    "recommendation",
+    "automation",
+    "rag",
+    "embedding"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://constructor.com",
+  "documentationUrl": "https://docs.constructor.com/",
+  "companyName": "Constructor",
+  "country": "United States",
+  "founding_year": 2015,
+  "launch_date": "2015-01-01",
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "input_types": [
+    "Text",
+    "API"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "support_channels": [
+    "EMAIL"
+  ],
+  "mcpServerType": "STREAMABLE_HTTP",
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "worksOffline": false,
+  "requiresParentApp": false,
+  "chromeStoreUrl": "https://chromewebstore.google.com/detail/data-attributes-validator/okooahnehflndkbbmmadfenmjpigdcao",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://docs.constructor.com/reference"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "JavaScript",
+        "TypeScript",
+        "Java",
+        "Python",
+        "C#",
+        "Swift",
+        "Kotlin"
+      ],
+      "name": "constructor-io",
+      "url": "https://pypi.org/project/constructor-io"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Microsoft Entra ID",
+        "Okta",
+        "Duo",
+        "JumpCloud",
+        "OneLogin",
+        "Ping Identity"
+      ],
+      "protocol": "SAML"
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google"
+      ]
+    }
+  }
+}

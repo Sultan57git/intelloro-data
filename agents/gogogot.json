@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "gogogot",
+  "name": "GoGogot",
+  "url": "https://intelloro.com/agents/gogogot",
+  "tagline": "Open-Source Self-Hosted AI Agent Written in Go",
+  "category_id": "autonomous",
+  "taskCategories": [
+    "automation-agents",
+    "personal-assistant",
+    "code-assistant",
+    "data-analytics"
+  ],
+  "capabilities": [
+    "automation",
+    "search",
+    "browsing",
+    "memory",
+    "file-upload",
+    "data-analysis",
+    "scheduling",
+    "writing"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://go-go-got.com",
+  "documentationUrl": "https://github.com/aspasskiy/GoGogot",
+  "githubUrl": "https://github.com/aspasskiy/gogogot",
+  "githubStars": 263,
+  "openSource": true,
+  "license": [
+    "MIT"
+  ],
+  "companyName": "aspasskiy",
+  "country": "Global",
+  "launch_date": "2026-03-02",
+  "pricing_type": "OPEN_SOURCE",
+  "platforms": [
+    "CLI"
+  ],
+  "deployment_type": "SELF_HOSTED",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "URL",
+    "CSV"
+  ],
+  "output_types": [
+    "Text",
+    "PDF",
+    "CSV"
+  ],
+  "data_export_formats": [
+    "JSON",
+    "JSONL",
+    "PDF",
+    "CSV"
+  ],
+  "support_channels": [
+    "GITHUB"
+  ],
+  "supportsBYOModel": true,
+  "worksOffline": false,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "webhook": {
+      "enabled": false
+    }
+  }
+}

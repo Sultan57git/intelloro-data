@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "airmdr",
+  "name": "AirMDR",
+  "url": "https://intelloro.com/agents/airmdr",
+  "tagline": "A New Approach to Managed Detection and Response with AI-Powered, 24/7 SOC Monitoring.",
+  "category_id": "security",
+  "taskCategories": [
+    "cybersecurity"
+  ],
+  "capabilities": [
+    "automation",
+    "data-analysis",
+    "threat-detection",
+    "observability",
+    "extraction"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://airmdr.com",
+  "documentationUrl": "https://docs.airmdr.com/essentials/Landingpage.md",
+  "changelogUrl": "https://docs.airmdr.com/changelog/changelog.md",
+  "companyName": "AirMDR, Inc.",
+  "country": "United States",
+  "founding_year": 2023,
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "API"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "responseTime": "SLOW",
+  "support_channels": [
+    "EMAIL"
+  ],
+  "mcpServerType": "STREAMABLE_HTTP",
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://airmdr.com/2-min-solutions-video",
+  "noSignupRequired": false,
+  "worksOffline": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://app.airmdr.com/docs/api/case_manager.html"
+    },
+    "webhook": {
+      "enabled": false
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Microsoft Entra ID",
+        "Okta",
+        "Google Workspace"
+      ],
+      "protocol": "SAML"
+    }
+  }
+}

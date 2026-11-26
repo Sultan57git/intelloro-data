@@ -1,0 +1,101 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "snowflake-cortex",
+  "name": "Snowflake Cortex",
+  "url": "https://intelloro.com/tools/snowflake-cortex",
+  "tagline": "Turn conversations, documents & images into insights — AI next to your data",
+  "category_id": "data-analytics",
+  "taskCategories": [
+    "data-analytics",
+    "developer-platform",
+    "code-assistant",
+    "mlops-training"
+  ],
+  "capabilities": [
+    "data-analysis",
+    "code"
+  ],
+  "productType": "INFERENCE_API",
+  "website_url": "https://snowflake.com",
+  "documentationUrl": "https://docs.snowflake.com/",
+  "changelogUrl": "https://docs.snowflake.com/en/release-notes/llms.txt",
+  "status_page_url": "https://status.snowflake.com/",
+  "companyName": "Snowflake Inc.",
+  "country": "United States",
+  "founding_year": 2012,
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB",
+    "API",
+    "MOBILE"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "French",
+    "German",
+    "Italian",
+    "Japanese",
+    "Korean",
+    "Portuguese",
+    "Spanish",
+    "Chinese"
+  ],
+  "input_types": [
+    "Code",
+    "Document",
+    "Text"
+  ],
+  "output_types": [
+    "Code",
+    "Text",
+    "Document"
+  ],
+  "support_channels": [
+    "SUPPORT_TICKET",
+    "SUPPORT_PORTAL",
+    "COMMUNITY_FORUM",
+    "DOCUMENTATION"
+  ],
+  "mcp_compatible": true,
+  "mcpServerType": "STREAMABLE_HTTP",
+  "functionCallingSupport": true,
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "app_store_url": "https://apps.apple.com/us/app/snowflake-cowork/id6755540372",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://docs.snowflake.com/en/user-guide/snowflake-cortex/cortex-rest-api"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "Python",
+        "Java"
+      ],
+      "name": "Snowpark",
+      "url": "https://docs.snowflake.com/en/developer-guide/snowpark/llms.txt"
+    },
+    "sandbox": {
+      "access": "LOGIN_REQUIRED"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta",
+        "Microsoft Entra ID",
+        "Google Workspace",
+        "OneLogin",
+        "Ping Identity"
+      ],
+      "protocol": "SAML",
+      "scim": true
+    }
+  }
+}

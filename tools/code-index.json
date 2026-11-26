@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "code-index",
+  "name": "code-index",
+  "url": "https://intelloro.com/tools/code-index",
+  "tagline": "Search your codebase by meaning, not just text.",
+  "category_id": "coding",
+  "taskCategories": [
+    "vector-databases",
+    "code search",
+    "code navigation"
+  ],
+  "capabilities": [
+    "code",
+    "search",
+    "rag",
+    "embedding",
+    "data-analysis",
+    "automation",
+    "agent"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://codeindex.app",
+  "documentationUrl": "https://codeindex.app/docs/",
+  "changelogUrl": "https://github.com/dvcdsys/code-index/releases",
+  "githubUrl": "https://github.com/dvcdsys/code-index",
+  "githubStars": 31,
+  "openSource": true,
+  "license": [
+    "MIT"
+  ],
+  "companyName": "cix",
+  "founding_year": 2026,
+  "launch_date": "2026-03-17",
+  "pricing_type": "OPEN_SOURCE",
+  "platforms": [
+    "WEB",
+    "DESKTOP",
+    "API",
+    "CLI"
+  ],
+  "deployment_type": "SELF_HOSTED",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Code",
+    "Text",
+    "URL"
+  ],
+  "output_types": [
+    "Code",
+    "Text"
+  ],
+  "runtimeType": [
+    "cpu",
+    "metal",
+    "cuda"
+  ],
+  "responseTime": "INSTANT",
+  "support_channels": [
+    "GITHUB",
+    "DOCUMENTATION"
+  ],
+  "mcpServerType": "STDIO",
+  "supportsBYOModel": true,
+  "hasTeamFeatures": true,
+  "worksOffline": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://codeindex.app/docs/#api"
+    }
+  }
+}

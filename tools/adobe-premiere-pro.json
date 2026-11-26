@@ -1,0 +1,82 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "adobe-premiere-pro",
+  "name": "Adobe Premiere",
+  "url": "https://intelloro.com/tools/adobe-premiere-pro",
+  "tagline": "Professional video editing software with AI",
+  "category_id": "video-editing",
+  "taskCategories": [
+    "video-editing",
+    "video-generation",
+    "music-audio"
+  ],
+  "capabilities": [
+    "video-edit",
+    "image-edit",
+    "audio-edit"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://www.adobe.com/products/premiere.html",
+  "documentationUrl": "https://www.adobe.com/learn/premiere-pro?learnIn=1",
+  "status_page_url": "https://status.adobe.com/",
+  "companyName": "Adobe Inc.",
+  "country": "United States",
+  "founding_year": 1982,
+  "launch_date": "2003-01-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "DESKTOP",
+    "MOBILE"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "German",
+    "English",
+    "Spanish",
+    "French",
+    "Italian",
+    "Portuguese",
+    "Russian",
+    "Japanese",
+    "Korean",
+    "Chinese"
+  ],
+  "input_types": [
+    "Video",
+    "Audio"
+  ],
+  "output_types": [
+    "Video"
+  ],
+  "data_export_formats": [
+    "MP4",
+    "PNG",
+    "JPG",
+    "XML"
+  ],
+  "support_channels": [
+    "HELP_CENTER",
+    "SUPPORT_PORTAL",
+    "COMMUNITY_FORUM",
+    "EMAIL",
+    "CHAT"
+  ],
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "worksOffline": true,
+  "requiresParentApp": false,
+  "app_store_url": "https://apps.apple.com/us/app/adobe-premiere-ai-video-editor/id6742757464",
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Microsoft Entra ID",
+        "Okta",
+        "Ping Identity",
+        "Google Workspace"
+      ],
+      "protocol": "SAML"
+    }
+  }
+}

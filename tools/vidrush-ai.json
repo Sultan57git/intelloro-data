@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "vidrush-ai",
+  "name": "VidRush AI",
+  "url": "https://intelloro.com/tools/vidrush-ai",
+  "tagline": "Transform text, photos, and ideas into cinematic videos, photorealistic images, and studio-quality songs.",
+  "category_id": "video-generation",
+  "taskCategories": [
+    "video-generation",
+    "image-generation",
+    "music-audio"
+  ],
+  "capabilities": [
+    "video-gen",
+    "image-gen",
+    "music-gen"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://vidrushai.com/",
+  "companyName": "VidRush AI",
+  "country": "United States",
+  "founding_year": 2026,
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Image",
+    "Video",
+    "Audio"
+  ],
+  "output_types": [
+    "Video",
+    "Image",
+    "Audio"
+  ],
+  "responseTime": "SLOW",
+  "support_channels": [
+    "EMAIL"
+  ],
+  "hasDemo": true,
+  "demoUrl": "https://vidrushai.com/ai-video-generator",
+  "noSignupRequired": false,
+  "requiresParentApp": false
+}

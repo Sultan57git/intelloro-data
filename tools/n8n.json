@@ -1,0 +1,124 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "n8n",
+  "name": "n8n",
+  "url": "https://intelloro.com/tools/n8n",
+  "tagline": "AI Workflow Automation Platform",
+  "category_id": "automation",
+  "taskCategories": [
+    "automation-agents",
+    "multi-agent-systems",
+    "it-ops-agents",
+    "cybersecurity",
+    "sales-crm"
+  ],
+  "capabilities": [
+    "agent",
+    "automation",
+    "rag",
+    "fine-tuning",
+    "data-analysis",
+    "code",
+    "code-review",
+    "writing",
+    "summarization",
+    "translation",
+    "image-gen",
+    "video-gen",
+    "audio-gen",
+    "text-to-speech",
+    "speech-to-text",
+    "ocr",
+    "embedding",
+    "forecasting",
+    "classification",
+    "extraction"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://n8n.io",
+  "documentationUrl": "https://docs.n8n.io/",
+  "changelogUrl": "https://docs.n8n.io/changelog/",
+  "status_page_url": "https://status.n8n.cloud/",
+  "githubUrl": "https://github.com/n8n-io/n8n",
+  "githubStars": 206876,
+  "license": [
+    "NOASSERTION"
+  ],
+  "companyName": "n8n GmbH",
+  "country": "Germany",
+  "founding_year": 2019,
+  "launch_date": "2019-01-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "API",
+    "CLI"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Image",
+    "PDF",
+    "Audio",
+    "Video",
+    "Code",
+    "URL",
+    "CSV",
+    "JSON",
+    "Spreadsheet",
+    "Document",
+    "API"
+  ],
+  "output_types": [
+    "Text",
+    "Image",
+    "PDF",
+    "Audio",
+    "Video",
+    "Code",
+    "URL",
+    "CSV",
+    "JSON",
+    "Spreadsheet",
+    "Document"
+  ],
+  "support_channels": [
+    "COMMUNITY_FORUM",
+    "EMAIL"
+  ],
+  "mcp_compatible": true,
+  "mcpServerType": "STREAMABLE_HTTP",
+  "supportsBYOModel": true,
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "worksOffline": true,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://docs.n8n.io/connect/n8n-api/api-reference"
+    },
+    "webhook": {
+      "enabled": true
+    },
+    "sandbox": {
+      "access": "LOGIN_REQUIRED"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta",
+        "Microsoft Entra ID"
+      ],
+      "protocol": "SAML"
+    }
+  }
+}

@@ -1,0 +1,119 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "gpt-researcher",
+  "name": "GPT Researcher",
+  "url": "https://intelloro.com/agents/gpt-researcher",
+  "tagline": "The #1 open-source autonomous deep research agent",
+  "category_id": "research",
+  "taskCategories": [
+    "research-science",
+    "multi-agent-systems",
+    "search-discovery"
+  ],
+  "capabilities": [
+    "search",
+    "browsing",
+    "memory",
+    "file-upload",
+    "data-analysis",
+    "automation",
+    "agent",
+    "rag",
+    "writing"
+  ],
+  "productType": "FRAMEWORK",
+  "agent_type": "AUTONOMOUS",
+  "website_url": "https://gptr.dev",
+  "documentationUrl": "https://docs.gptr.dev",
+  "changelogUrl": "https://github.com/assafelovic/gpt-researcher/releases",
+  "githubUrl": "https://github.com/assafelovic/gpt-researcher",
+  "githubStars": 30446,
+  "openSource": true,
+  "license": [
+    "Apache-2.0"
+  ],
+  "companyName": "Tavily",
+  "country": "Israel",
+  "founding_year": 2023,
+  "launch_date": "2023-01-01",
+  "pricing_type": "OPEN_SOURCE",
+  "platforms": [
+    "API",
+    "CLI",
+    "WEB"
+  ],
+  "deployment_type": "SELF_HOSTED",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "PDF",
+    "Code",
+    "URL",
+    "CSV",
+    "JSON",
+    "Spreadsheet",
+    "Document",
+    "API"
+  ],
+  "output_types": [
+    "Text",
+    "PDF",
+    "Code",
+    "CSV",
+    "JSON",
+    "Document"
+  ],
+  "data_export_formats": [
+    "PDF",
+    "DOCX",
+    "JSON",
+    "MD"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "DISCORD",
+    "EMAIL",
+    "GITHUB",
+    "DOCUMENTATION"
+  ],
+  "mcp_compatible": true,
+  "mcpServerType": "STDIO",
+  "functionCallingSupport": true,
+  "supportsBYOModel": true,
+  "noSignupRequired": false,
+  "worksOffline": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://gptr.dev/api-reference"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "JavaScript"
+      ],
+      "name": "gpt-researcher",
+      "url": "https://www.npmjs.com/package/gpt-researcher"
+    },
+    "sandbox": {
+      "access": "NONE"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": false,
+      "scim": false
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google"
+      ]
+    }
+  }
+}

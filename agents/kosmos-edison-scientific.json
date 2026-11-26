@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "kosmos-edison-scientific",
+  "name": "Kosmos (Edison Scientific)",
+  "url": "https://intelloro.com/agents/kosmos-edison-scientific",
+  "tagline": "The AI Platform for scientific R&D",
+  "category_id": "research",
+  "taskCategories": [
+    "research-science",
+    "data-analytics",
+    "automation-agents"
+  ],
+  "capabilities": [
+    "data-analysis",
+    "automation",
+    "memory"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "AUTONOMOUS",
+  "website_url": "https://edisonscientific.com/",
+  "documentationUrl": "https://docs.edisonscientific.com",
+  "status_page_url": "https://edisonscientific.statuspage.io",
+  "companyName": "Edison Scientific, Inc.",
+  "country": "United States",
+  "founding_year": 2025,
+  "launch_date": "2025-11-05",
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Image",
+    "Code",
+    "Document"
+  ],
+  "output_types": [
+    "Text",
+    "Image",
+    "Code",
+    "Document"
+  ],
+  "responseTime": "SLOW",
+  "support_channels": [
+    "EMAIL"
+  ],
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://docs.edisonscientific.com/edison-client/readme.md"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "Python"
+      ],
+      "name": "edison-client",
+      "url": "https://pypi.org/project/edison-client/"
+    }
+  }
+}

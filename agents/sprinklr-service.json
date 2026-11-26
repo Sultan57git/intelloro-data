@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "sprinklr-service",
+  "name": "Sprinklr Service",
+  "url": "https://intelloro.com/agents/sprinklr-service",
+  "tagline": "The definitive AI-native platform for extraordinary customer experiences.",
+  "category_id": "customer-support",
+  "taskCategories": [
+    "customer-support",
+    "ai-chatbot",
+    "automation-agents",
+    "data-analytics",
+    "search-discovery"
+  ],
+  "capabilities": [
+    "chat",
+    "automation",
+    "data-analysis",
+    "search",
+    "writing",
+    "summarization",
+    "extraction",
+    "classification",
+    "forecasting",
+    "recommendation",
+    "moderation",
+    "observability"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "ASSISTANT",
+  "website_url": "https://www.sprinklr.com/products/customer-service/",
+  "documentationUrl": "https://developer.sprinklr.com/",
+  "changelogUrl": "https://www.sprinklr.com/help/categories/release-notes/6328445025677d3d31fd6dcd/",
+  "status_page_url": "https://app-status.sprinklr.com/",
+  "companyName": "Sprinklr Inc.",
+  "country": "United States",
+  "founding_year": 2009,
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB",
+    "API",
+    "MOBILE"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "German",
+    "French",
+    "Spanish",
+    "Arabic",
+    "Japanese"
+  ],
+  "input_types": [
+    "Text",
+    "Image",
+    "Video",
+    "API"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "EMAIL"
+  ],
+  "mcp_compatible": true,
+  "functionCallingSupport": true,
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://www.sprinklr.com/demo-center/",
+  "noSignupRequired": false,
+  "worksOffline": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "app_store_url": "https://apps.apple.com/us/app/sprinklr/id1369693945",
+  "play_store_url": "https://play.google.com/store/apps/details?id=com.sprinklr.space",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://developer.sprinklr.com/api-reference"
+    },
+    "webhook": {
+      "enabled": true
+    },
+    "sandbox": {
+      "access": "LOGIN_REQUIRED"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta",
+        "Microsoft Entra ID"
+      ],
+      "protocol": "SAML",
+      "scim": true
+    }
+  }
+}

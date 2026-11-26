@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "autocut",
+  "name": "AutoCut",
+  "url": "https://intelloro.com/tools/autocut",
+  "tagline": "AI plugin to edit faster in Premiere Pro & DaVinci Resolve",
+  "category_id": "video-editing",
+  "taskCategories": [
+    "video-editing",
+    "music-audio",
+    "voice-speech"
+  ],
+  "capabilities": [
+    "video-edit",
+    "speech-to-text",
+    "summarization",
+    "image-gen"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://www.autocut.com/en/",
+  "documentationUrl": "https://knowledge.autocut.com/en/",
+  "changelogUrl": "https://www.autocut.com/en/updates/",
+  "companyName": "AutoCut",
+  "country": "France",
+  "founding_year": 2020,
+  "launch_date": "2022-01-01",
+  "pricing_type": "PAID",
+  "platforms": [
+    "DESKTOP"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English",
+    "French",
+    "Portuguese",
+    "Spanish",
+    "Japanese",
+    "Korean",
+    "German",
+    "Italian"
+  ],
+  "input_types": [
+    "Audio",
+    "Video"
+  ],
+  "output_types": [
+    "Video"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL",
+    "HELP_CENTER",
+    "DISCORD"
+  ],
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "requiresParentApp": true
+}

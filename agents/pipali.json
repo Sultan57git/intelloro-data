@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "pipali",
+  "name": "Pipali",
+  "url": "https://intelloro.com/agents/pipali",
+  "tagline": "Research, create, automate. Work so fast it feels like play.",
+  "category_id": "autonomous",
+  "taskCategories": [
+    "research-science",
+    "automation-agents",
+    "productivity",
+    "email communication"
+  ],
+  "capabilities": [
+    "automation",
+    "writing",
+    "data-analysis",
+    "file-upload",
+    "browsing"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://pipali.ai",
+  "changelogUrl": "https://github.com/khoj-ai/pipali/releases",
+  "githubUrl": "https://github.com/khoj-ai/pipali",
+  "githubStars": 308,
+  "openSource": true,
+  "license": [
+    "Apache-2.0"
+  ],
+  "companyName": "Khoj Inc.",
+  "country": "United States",
+  "founding_year": 2023,
+  "launch_date": "2026-02-07",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "DESKTOP"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English",
+    "German",
+    "French",
+    "Japanese",
+    "Chinese"
+  ],
+  "input_types": [
+    "Text",
+    "PDF"
+  ],
+  "output_types": [
+    "Text",
+    "Document",
+    "Spreadsheet",
+    "Code"
+  ],
+  "data_export_formats": [
+    "DOCX",
+    "XLSX"
+  ],
+  "support_channels": [
+    "EMAIL"
+  ],
+  "mcp_compatible": true,
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google"
+      ]
+    }
+  }
+}

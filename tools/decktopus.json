@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "decktopus",
+  "name": "Decktopus",
+  "url": "https://intelloro.com/tools/decktopus",
+  "tagline": "World's #1 AI Presentation Tool — create presentations with AI",
+  "category_id": "presentations",
+  "taskCategories": [
+    "design-graphics",
+    "general-writing",
+    "social-media"
+  ],
+  "capabilities": [
+    "writing",
+    "image-gen",
+    "data-analysis",
+    "automation",
+    "agent",
+    "file-upload",
+    "prompt-opt"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://www.decktopus.com",
+  "documentationUrl": "https://help.decktopus.com/en",
+  "companyName": "Decktopus",
+  "country": "United States",
+  "founding_year": 2019,
+  "launch_date": "2019-01-01",
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "French",
+    "German",
+    "Portuguese",
+    "Spanish",
+    "Turkish",
+    "Arabic"
+  ],
+  "input_types": [
+    "Text",
+    "URL",
+    "PDF",
+    "Document"
+  ],
+  "output_types": [
+    "Text",
+    "Image",
+    "PDF",
+    "Document",
+    "API",
+    "URL",
+    "Video"
+  ],
+  "data_export_formats": [
+    "PDF",
+    "PPTX",
+    "PNG"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL",
+    "HELP_CENTER",
+    "SUPPORT_PORTAL"
+  ],
+  "mcpServerType": "STREAMABLE_HTTP",
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://app.decktopus.com/dashboard?try=ai",
+  "noSignupRequired": false,
+  "worksOffline": false,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC"
+    }
+  },
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google"
+      ]
+    }
+  }
+}

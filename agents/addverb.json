@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "addverb",
+  "name": "Addverb",
+  "url": "https://intelloro.com/agents/addverb",
+  "tagline": "Warehouse Automation that delivers value!",
+  "category_id": "physical-agents",
+  "taskCategories": [
+    "physical-agents"
+  ],
+  "capabilities": [
+    "automation",
+    "robotics",
+    "vision"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "AUTONOMOUS",
+  "website_url": "https://addverb.com",
+  "companyName": "Addverb Technologies Limited",
+  "country": "India",
+  "founding_year": 2016,
+  "launch_date": "2016-01-01",
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "ON_PREMISE",
+  "languages_supported": [
+    "English",
+    "German",
+    "Spanish",
+    "Korean"
+  ],
+  "support_channels": [
+    "EMAIL",
+    "PHONE",
+    "SUPPORT_TICKET"
+  ],
+  "hasTeamFeatures": true,
+  "requiresParentApp": false
+}

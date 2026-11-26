@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "dialzara",
+  "name": "Dialzara",
+  "url": "https://intelloro.com/agents/dialzara",
+  "tagline": "The AI receptionist that handles unlimited calls, books appointments, and captures every lead.",
+  "category_id": "voice-agents",
+  "taskCategories": [
+    "voice-agents",
+    "customer-support",
+    "sales-crm",
+    "ai-chatbot",
+    "personal-assistant"
+  ],
+  "capabilities": [
+    "voice",
+    "chat",
+    "automation",
+    "scheduling",
+    "search",
+    "memory",
+    "data-analysis",
+    "extraction",
+    "translation",
+    "speech-to-text",
+    "text-to-speech",
+    "rag"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "ASSISTANT",
+  "website_url": "https://dialzara.com",
+  "documentationUrl": "https://guide.dialzara.com",
+  "companyName": "Dialzara LLC",
+  "country": "United States",
+  "founding_year": 2023,
+  "launch_date": "2023-01-01",
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "input_types": [
+    "Text",
+    "Audio",
+    "URL"
+  ],
+  "output_types": [
+    "Text",
+    "Audio"
+  ],
+  "data_export_formats": [
+    "CSV",
+    "JSON",
+    "TXT"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL",
+    "PHONE"
+  ],
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://dialzara.storylane.io/share/xvlmxrji5ft4",
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "ENTERPRISE"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  },
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "Facebook",
+        "LinkedIn"
+      ]
+    }
+  }
+}

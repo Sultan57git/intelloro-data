@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "mini-swe-agent",
+  "name": "mini-swe-agent",
+  "url": "https://intelloro.com/agents/mini-swe-agent",
+  "tagline": "The 100-line AI agent that solves GitHub issues and assists in your command line.",
+  "category_id": "coding",
+  "taskCategories": [
+    "code-assistant",
+    "automation-agents"
+  ],
+  "capabilities": [
+    "code",
+    "agent"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "AUTONOMOUS",
+  "website_url": "https://mini-swe-agent.com",
+  "documentationUrl": "https://mini-swe-agent.com/latest/",
+  "changelogUrl": "https://github.com/SWE-agent/mini-swe-agent/releases",
+  "githubUrl": "https://github.com/swe-agent/mini-swe-agent",
+  "githubStars": 8243,
+  "openSource": true,
+  "license": [
+    "MIT"
+  ],
+  "companyName": "Princeton University & Stanford University",
+  "country": "United States",
+  "pricing_type": "OPEN_SOURCE",
+  "platforms": [
+    "CLI",
+    "API"
+  ],
+  "deployment_type": "SELF_HOSTED",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Code",
+    "Text"
+  ],
+  "output_types": [
+    "Code",
+    "Text"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "GITHUB",
+    "SLACK"
+  ],
+  "functionCallingSupport": true,
+  "supportsBYOModel": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "docsUrl": "https://mini-swe-agent.com/latest/reference/"
+    },
+    "sdk": {
+      "available": false
+    }
+  }
+}

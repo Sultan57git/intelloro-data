@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "typewise",
+  "name": "Typewise",
+  "url": "https://intelloro.com/tools/typewise",
+  "tagline": "AI Agent Platform for Customer Service",
+  "category_id": "customer-support",
+  "taskCategories": [
+    "customer-support",
+    "automation-agents",
+    "ai-chatbot"
+  ],
+  "capabilities": [
+    "chat",
+    "writing",
+    "summarization",
+    "automation",
+    "agent",
+    "rag",
+    "data-analysis",
+    "file-upload",
+    "search",
+    "browsing",
+    "memory"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://typewise.app",
+  "documentationUrl": "https://docs.typewise.app/documentation/start/getting-started",
+  "changelogUrl": "https://docs.typewise.app/changelog/releases",
+  "companyName": "Typewise",
+  "country": "Switzerland",
+  "founding_year": 2020,
+  "launch_date": "2020-01-01",
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "URL",
+    "Document",
+    "API"
+  ],
+  "output_types": [
+    "Text",
+    "Document"
+  ],
+  "data_export_formats": [
+    "PDF"
+  ],
+  "support_channels": [
+    "EMAIL",
+    "IN_APP_CHAT",
+    "ACCOUNT_MANAGER",
+    "HELP_CENTER",
+    "DOCUMENTATION"
+  ],
+  "mcp_compatible": true,
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://docs.typewise.app/guides/integrations/tickets-api"
+    },
+    "sandbox": {
+      "access": "LOGIN_REQUIRED"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "protocol": "SAML"
+    }
+  }
+}

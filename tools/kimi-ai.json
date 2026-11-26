@@ -1,0 +1,124 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "kimi-ai",
+  "name": "Kimi AI",
+  "url": "https://intelloro.com/tools/kimi-ai",
+  "tagline": "Built for Agentic Coding & Knowledge Work",
+  "category_id": "chatbots",
+  "taskCategories": [
+    "ai-chatbot",
+    "multi-agent-systems",
+    "code-assistant",
+    "nocode-builder",
+    "design-graphics"
+  ],
+  "capabilities": [
+    "chat",
+    "code",
+    "writing",
+    "summarization",
+    "translation",
+    "vision",
+    "search",
+    "browsing",
+    "file-upload",
+    "data-analysis",
+    "automation",
+    "agent",
+    "image-edit",
+    "3d-gen",
+    "ocr",
+    "classification",
+    "extraction"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://kimi.ai",
+  "documentationUrl": "https://www.kimi.ai/help",
+  "companyName": "Moonshot AI",
+  "country": "China",
+  "founding_year": 2023,
+  "launch_date": "2023-11-16",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "DESKTOP",
+    "MOBILE"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English",
+    "Arabic",
+    "Chinese",
+    "French",
+    "German",
+    "Indonesian",
+    "Italian",
+    "Japanese",
+    "Korean",
+    "Portuguese",
+    "Russian",
+    "Spanish",
+    "Thai",
+    "Turkish",
+    "Vietnamese"
+  ],
+  "input_types": [
+    "Text",
+    "Image",
+    "PDF",
+    "Document",
+    "URL"
+  ],
+  "output_types": [
+    "Text",
+    "Image",
+    "PDF",
+    "Code",
+    "CSV",
+    "JSON",
+    "Spreadsheet",
+    "Document",
+    "API",
+    "URL"
+  ],
+  "data_export_formats": [
+    "PDF",
+    "PPTX",
+    "XLSX",
+    "CSV"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "HELP_CENTER"
+  ],
+  "mcp_compatible": true,
+  "functionCallingSupport": true,
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://www.kimi.ai/",
+  "requiresParentApp": false,
+  "chromeStoreUrl": "https://chromewebstore.google.com/detail/kimi/fldmhceldgbpfpkbgopacenieobmligc",
+  "edgeStoreUrl": "https://microsoftedge.microsoft.com/addons/detail/kimi/bnlffdbcfnanfbknnlaflhlhkocccckg",
+  "vscodeMarketplaceUrl": "https://marketplace.visualstudio.com/items?itemName=moonshot-ai.kimi-code",
+  "app_store_url": "https://apps.apple.com/us/app/kimi-kimi-k3-is-live/id6474233312",
+  "play_store_url": "https://play.google.com/store/apps/details?id=com.moonshot.kimichat",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://platform.kimi.ai/docs/api/chat"
+    },
+    "sandbox": {
+      "access": "LOGIN_REQUIRED"
+    }
+  },
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google"
+      ]
+    }
+  }
+}

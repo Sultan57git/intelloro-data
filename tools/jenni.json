@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "jenni",
+  "name": "Jenni",
+  "url": "https://intelloro.com/tools/jenni",
+  "tagline": "The AI workspace where researchers read, write, and cite with traceable claims.",
+  "category_id": "writing",
+  "taskCategories": [
+    "research-science",
+    "general-writing",
+    "productivity"
+  ],
+  "capabilities": [
+    "writing",
+    "summarization",
+    "chat",
+    "file-upload",
+    "data-analysis",
+    "code-review"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://jenni.ai",
+  "changelogUrl": "https://jenni.ai/changelog",
+  "companyName": "Jenni, Inc.",
+  "country": "United States",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "BROWSER_EXTENSION"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "Arabic",
+    "German",
+    "Spanish",
+    "French",
+    "Hindi",
+    "Indonesian",
+    "Italian",
+    "Japanese",
+    "Korean",
+    "Portuguese",
+    "Russian",
+    "Turkish",
+    "Chinese"
+  ],
+  "input_types": [
+    "PDF",
+    "Text",
+    "URL",
+    "Document"
+  ],
+  "output_types": [
+    "Text",
+    "Document",
+    "CSV"
+  ],
+  "data_export_formats": [
+    "DOCX",
+    "HTML",
+    "RIS",
+    "BIBTEX",
+    "CSV"
+  ],
+  "maxFileUploadSize": "100mb",
+  "support_channels": [
+    "CHAT"
+  ],
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "chromeStoreUrl": "https://chromewebstore.google.com/detail/jenni-web-importer/knofkelobfihppebfpbcbnfeeifldfgf",
+  "firefoxUrl": "https://addons.mozilla.org/en-US/firefox/addon/jenni-web-importer/",
+  "edgeStoreUrl": "https://microsoftedge.microsoft.com/addons/detail/jenni-web-importer/iapkjljgcjpmmninelhdkdlpamdaanlc"
+}

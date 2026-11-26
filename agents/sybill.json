@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "sybill",
+  "name": "Sybill",
+  "url": "https://intelloro.com/agents/sybill",
+  "tagline": "Run deals without busywork. Win deals without guesswork.",
+  "category_id": "sales",
+  "taskCategories": [
+    "sales-crm",
+    "automation-agents",
+    "productivity",
+    "email-communication"
+  ],
+  "capabilities": [
+    "automation",
+    "chat",
+    "summarization",
+    "writing",
+    "data-analysis",
+    "forecasting"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "COPILOT",
+  "website_url": "https://sybill.ai",
+  "documentationUrl": "https://help.sybill.ai/en/",
+  "changelogUrl": "https://www.sybill.ai/whats-new-in-sybill-october-2026",
+  "status_page_url": "https://sybill.statuspage.io",
+  "companyName": "Sybill Inc.",
+  "country": "United States",
+  "founding_year": 2020,
+  "launch_date": "2022-01-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "MOBILE",
+    "API",
+    "SLACK",
+    "MICROSOFT_TEAMS",
+    "DESKTOP"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Audio",
+    "Video",
+    "URL",
+    "CSV",
+    "Spreadsheet",
+    "Document",
+    "API"
+  ],
+  "output_types": [
+    "Text",
+    "Spreadsheet",
+    "Document"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "ACCOUNT_MANAGER",
+    "SLACK"
+  ],
+  "mcpServerType": "STREAMABLE_HTTP",
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://app.storylane.io/share/fvqoyllefoxu",
+  "noSignupRequired": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "app_store_url": "https://apps.apple.com/us/app/sybill/id6757768329",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://api.sybill.ai/docs/introduction.html"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta",
+        "Microsoft Entra ID"
+      ],
+      "protocol": "SAML",
+      "scim": true
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "Microsoft"
+      ]
+    }
+  }
+}

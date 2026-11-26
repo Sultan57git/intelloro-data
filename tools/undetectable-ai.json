@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "undetectable-ai",
+  "name": "Undetectable AI",
+  "url": "https://intelloro.com/tools/undetectable-ai",
+  "tagline": "Detect AI, humanize your writing, and enhance your creative work.",
+  "category_id": "writing",
+  "taskCategories": [
+    "ai-detection",
+    "general-writing",
+    "text-processing"
+  ],
+  "capabilities": [
+    "writing",
+    "summarization",
+    "translation",
+    "image-gen",
+    "voice",
+    "vision",
+    "search",
+    "file-upload",
+    "data-analysis",
+    "agent",
+    "image-edit",
+    "video-edit",
+    "text-to-speech",
+    "speech-to-text",
+    "ocr",
+    "extraction",
+    "moderation",
+    "seo-opt"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://undetectable.ai",
+  "documentationUrl": "https://help.undetectable.ai",
+  "companyName": "Undetectable Inc.",
+  "country": "United States",
+  "founding_year": 2023,
+  "launch_date": "2023-01-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "BROWSER_EXTENSION",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "Spanish",
+    "French",
+    "German",
+    "Italian",
+    "Portuguese",
+    "Japanese",
+    "Korean",
+    "Chinese",
+    "Arabic",
+    "Russian",
+    "Indonesian",
+    "Turkish",
+    "Polish"
+  ],
+  "input_types": [
+    "Text",
+    "Image",
+    "Audio",
+    "Video",
+    "PDF"
+  ],
+  "output_types": [
+    "Text",
+    "Image",
+    "Audio",
+    "Video",
+    "PDF"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "EMAIL",
+    "HELP_CENTER"
+  ],
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://undetectable.ai/ai-detector",
+  "noSignupRequired": true,
+  "requiresParentApp": false,
+  "chromeStoreUrl": "https://chromewebstore.google.com/detail/undetectable-ai-ai-humani/gbeiplkijfihbcieiihmeemjejohbiho?pli=1",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://help.undetectable.ai/en/article/humanization-api-v2-p28b2n/"
+    },
+    "sandbox": {
+      "access": "LOGIN_REQUIRED"
+    }
+  }
+}

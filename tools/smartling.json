@@ -1,0 +1,121 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "smartling",
+  "name": "Smartling",
+  "url": "https://intelloro.com/tools/smartling",
+  "tagline": "End-to-end localization & translation services for global growth",
+  "category_id": "translation",
+  "taskCategories": [
+    "text-processing",
+    "automation-agents"
+  ],
+  "capabilities": [
+    "translation",
+    "automation",
+    "rag",
+    "fine-tuning",
+    "prompt-opt",
+    "moderation"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://smartling.com",
+  "documentationUrl": "https://help.smartling.com/hc/en-us",
+  "status_page_url": "https://status.smartling.com/",
+  "companyName": "Smartling, Inc.",
+  "country": "United States",
+  "founding_year": 2009,
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "API",
+    "CLI"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "Spanish",
+    "French",
+    "German",
+    "Danish",
+    "Swedish",
+    "Dutch",
+    "Italian",
+    "Portuguese",
+    "Chinese"
+  ],
+  "input_types": [
+    "JSON",
+    "Text",
+    "Image",
+    "PDF",
+    "Code",
+    "URL",
+    "CSV",
+    "Document",
+    "Spreadsheet",
+    "Video"
+  ],
+  "output_types": [
+    "JSON",
+    "Text",
+    "Image",
+    "PDF",
+    "Code",
+    "Document",
+    "Spreadsheet",
+    "Video"
+  ],
+  "data_export_formats": [
+    "XLIFF",
+    "TMX"
+  ],
+  "support_channels": [
+    "EMAIL",
+    "PHONE",
+    "SUPPORT_TICKET",
+    "ACCOUNT_MANAGER",
+    "HELP_CENTER"
+  ],
+  "mcpServerType": "STREAMABLE_HTTP",
+  "supportsBYOModel": true,
+  "hasTeamFeatures": true,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "chromeStoreUrl": "https://chromewebstore.google.com/detail/hbckdcedbkhjfeomlikdkgkfcibkeofi",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://api-reference.smartling.com/"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "Java",
+        "Python"
+      ],
+      "name": "java-api-sdk",
+      "url": "https://github.com/Smartling/java-api-sdk"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta",
+        "Google Workspace"
+      ],
+      "protocol": "OIDC"
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google"
+      ]
+    }
+  }
+}

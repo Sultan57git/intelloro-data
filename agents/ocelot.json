@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "ocelot",
+  "name": "Ocelot",
+  "url": "https://intelloro.com/agents/ocelot",
+  "tagline": "Higher Education Student Engagement Platform",
+  "category_id": "customer-support",
+  "taskCategories": [
+    "customer-support",
+    "education-learning",
+    "ai-chatbot",
+    "email-communication",
+    "automation-agents"
+  ],
+  "capabilities": [
+    "chat",
+    "automation",
+    "data-analysis",
+    "writing"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "ASSISTANT",
+  "website_url": "https://ocelot.ai",
+  "companyName": "Ocelot",
+  "country": "United States",
+  "founding_year": 2003,
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "input_types": [
+    "Text"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "PHONE"
+  ],
+  "hasTeamFeatures": true,
+  "requiresParentApp": false
+}

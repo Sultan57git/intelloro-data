@@ -1,0 +1,82 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "tray-ai",
+  "name": "Tray.ai",
+  "url": "https://intelloro.com/agents/tray-ai",
+  "tagline": "The AI-ready integration and automation platform",
+  "category_id": "workflow",
+  "taskCategories": [
+    "automation-agents",
+    "multi-agent-systems",
+    "data-analytics",
+    "developer-platform",
+    "cybersecurity"
+  ],
+  "capabilities": [
+    "automation",
+    "agent",
+    "observability"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "AUTONOMOUS",
+  "website_url": "https://tray.ai",
+  "documentationUrl": "https://tray.ai/documentation",
+  "changelogUrl": "https://tray.ai/documentation/releases",
+  "status_page_url": "https://status.tray.ai",
+  "companyName": "Tray.ai, Inc.",
+  "country": "United States",
+  "founding_year": 2012,
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB",
+    "API",
+    "CLI",
+    "SLACK",
+    "MICROSOFT_TEAMS"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "API"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "data_export_formats": [
+    "CSV"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "KNOWLEDGE_BASE"
+  ],
+  "mcpServerType": "STREAMABLE_HTTP",
+  "supportsBYOModel": true,
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://tray.ai/documentation/files/openapi/trayapi.yaml"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta",
+        "OneLogin",
+        "Duo"
+      ],
+      "protocol": "SAML"
+    }
+  }
+}

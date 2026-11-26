@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "phenom-ai",
+  "name": "Phenom AI",
+  "url": "https://intelloro.com/tools/phenom-ai",
+  "tagline": "Applied AI Talent Intelligence Platform",
+  "category_id": "hr-recruitment",
+  "taskCategories": [
+    "hr-recruiting",
+    "ai-governance",
+    "automation-agents"
+  ],
+  "capabilities": [
+    "chat",
+    "writing",
+    "summarization",
+    "voice",
+    "vision",
+    "data-analysis",
+    "automation",
+    "agent",
+    "rag",
+    "extraction"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://phenom.com",
+  "companyName": "Phenom",
+  "country": "United States",
+  "founding_year": 2010,
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB",
+    "API",
+    "MOBILE"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Audio"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "support_channels": [
+    "EMAIL",
+    "SUPPORT_TICKET",
+    "SUPPORT_PORTAL"
+  ],
+  "hasTeamFeatures": true,
+  "worksOffline": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "chromeStoreUrl": "https://chromewebstore.google.com/detail/phenom-real-time-crm/eekjlaadjflehfpomihbkhldphpnkbag",
+  "app_store_url": "https://apps.apple.com/us/app/phenom-crm-mobile/id6443833704",
+  "authCapabilities": {
+    "sso": {
+      "enabled": true
+    }
+  }
+}

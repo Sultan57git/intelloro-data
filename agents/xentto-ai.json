@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "xentto-ai",
+  "name": "Xentto AI",
+  "url": "https://intelloro.com/agents/xentto-ai",
+  "tagline": "AI Voice Agents Built for Modern Businesses",
+  "category_id": "voice-agents",
+  "taskCategories": [
+    "voice-agents",
+    "customer-support",
+    "sales-crm",
+    "automation-agents",
+    "personal-assistant"
+  ],
+  "capabilities": [
+    "voice",
+    "automation",
+    "scheduling",
+    "data-analysis",
+    "search"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "ASSISTANT",
+  "website_url": "https://xentto.ai",
+  "companyName": "Xentto",
+  "country": "India",
+  "launch_date": "2026-04-08",
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Audio"
+  ],
+  "output_types": [
+    "Audio",
+    "Text"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL"
+  ],
+  "hasDemo": true,
+  "demoUrl": "https://xentto.ai/try-out",
+  "auditLogs": true,
+  "requiresParentApp": false
+}

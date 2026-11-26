@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "rabbit-r1",
+  "name": "Rabbit R1",
+  "url": "https://intelloro.com/agents/rabbit-r1",
+  "tagline": "Start with the thought. Say what you want to make, find or finish.",
+  "category_id": "autonomous",
+  "taskCategories": [
+    "automation-agents",
+    "personal-assistant",
+    "multi-agent-systems",
+    "research-science",
+    "productivity"
+  ],
+  "capabilities": [
+    "automation",
+    "memory",
+    "search",
+    "browsing",
+    "data-analysis",
+    "code",
+    "writing",
+    "vision",
+    "file-upload"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://www.rabbit.tech",
+  "documentationUrl": "https://www.rabbit.tech/support/article/rabbitos-3",
+  "changelogUrl": "https://www.rabbit.tech/updates",
+  "companyName": "rabbit inc.",
+  "country": "United States",
+  "launch_date": "2024-01-09",
+  "pricing_type": "FREE",
+  "platforms": [
+    "WEB",
+    "DESKTOP"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Image",
+    "Code",
+    "URL",
+    "Document"
+  ],
+  "output_types": [
+    "Text",
+    "Image",
+    "Code",
+    "Document",
+    "Spreadsheet"
+  ],
+  "data_export_formats": [
+    "ZIP"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "EMAIL"
+  ],
+  "supportsBYOModel": true,
+  "noSignupRequired": false,
+  "worksOffline": false,
+  "auditLogs": true,
+  "requiresParentApp": false
+}

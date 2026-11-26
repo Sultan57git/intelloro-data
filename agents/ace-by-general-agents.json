@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "ace-by-general-agents",
+  "name": "Ace by General Agents",
+  "url": "https://intelloro.com/agents/ace-by-general-agents",
+  "tagline": "The First Realtime Computer Autopilot",
+  "category_id": "autonomous",
+  "taskCategories": [
+    "automation-agents"
+  ],
+  "capabilities": [
+    "automation"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "AUTONOMOUS",
+  "website_url": "https://generalagents.com",
+  "companyName": "General Agents Company",
+  "country": "United States",
+  "founding_year": 2025,
+  "deployment_type": "HYBRID",
+  "input_types": [
+    "Text",
+    "Image",
+    "Video"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "responseTime": "INSTANT",
+  "requiresParentApp": false
+}

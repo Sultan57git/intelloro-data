@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "warehouse-safety-solution",
+  "name": "Warehouse Safety Solution",
+  "url": "https://intelloro.com/tools/warehouse-safety-solution",
+  "tagline": "AI Monitoring That Redefines Workplace Safety",
+  "category_id": "computer-vision",
+  "taskCategories": [
+    "computer-vision"
+  ],
+  "capabilities": [
+    "vision",
+    "anomaly-detection",
+    "data-analysis",
+    "automation",
+    "agent"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://viact.ai/",
+  "companyName": "Customindz Inc.",
+  "country": "Hong Kong",
+  "founding_year": 2016,
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Video",
+    "Image"
+  ],
+  "output_types": [
+    "Text",
+    "Image"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL"
+  ],
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "worksOffline": true,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "authCapabilities": {
+    "oauth": {
+      "enabled": false
+    }
+  }
+}

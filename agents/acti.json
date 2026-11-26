@@ -1,0 +1,100 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "acti",
+  "name": "Acti",
+  "url": "https://intelloro.com/agents/acti",
+  "tagline": "The World's First Agentic Keyboard",
+  "category_id": "assistant",
+  "taskCategories": [
+    "personal-assistant",
+    "automation-agents",
+    "productivity"
+  ],
+  "capabilities": [
+    "chat",
+    "voice",
+    "automation",
+    "translation",
+    "search"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "ASSISTANT",
+  "website_url": "https://openacti.com",
+  "companyName": "TypeX Limited",
+  "country": "Singapore",
+  "founding_year": 2026,
+  "launch_date": "2026-06-30",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "DESKTOP",
+    "MOBILE"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "Arabic",
+    "Bangla",
+    "Croatian",
+    "Czech",
+    "Danish",
+    "Dutch",
+    "English",
+    "Finnish",
+    "French",
+    "German",
+    "Greek",
+    "Gujarati",
+    "Hebrew",
+    "Hindi",
+    "Hungarian",
+    "Indonesian",
+    "Italian",
+    "Japanese",
+    "Kannada",
+    "Korean",
+    "Malay",
+    "Malayalam",
+    "Marathi",
+    "Norwegian Bokmål",
+    "Persian",
+    "Polish",
+    "Portuguese",
+    "Punjabi",
+    "Romanian",
+    "Russian",
+    "Chinese",
+    "Slovak",
+    "Spanish",
+    "Swedish",
+    "Tamil",
+    "Telugu",
+    "Thai",
+    "Turkish",
+    "Ukrainian",
+    "Urdu",
+    "Vietnamese"
+  ],
+  "input_types": [
+    "Text",
+    "Audio"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "support_channels": [
+    "EMAIL"
+  ],
+  "noSignupRequired": true,
+  "requiresParentApp": false,
+  "app_store_url": "https://apps.apple.com/us/app/id6745523677?pt=128227832&ct=website&mt=8",
+  "play_store_url": "https://play.google.com/store/apps/details?id=ltd.xyzer.app.bongocat&referrer=utm_source%3Dwebsite",
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Apple",
+        "Google"
+      ]
+    }
+  }
+}

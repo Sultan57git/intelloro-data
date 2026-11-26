@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "toolsaday",
+  "name": "Toolsaday",
+  "url": "https://intelloro.com/tools/toolsaday",
+  "tagline": "Save hours on writing with AI technology for work and creativity.",
+  "category_id": "writing",
+  "taskCategories": [
+    "general-writing",
+    "email-communication",
+    "text-processing",
+    "creative-writing",
+    "voice-speech"
+  ],
+  "capabilities": [
+    "writing",
+    "summarization",
+    "translation",
+    "text-to-speech",
+    "image-gen"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://toolsaday.com",
+  "companyName": "Toolsaday",
+  "country": "United States",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text"
+  ],
+  "output_types": [
+    "Text",
+    "Image",
+    "Audio",
+    "URL"
+  ],
+  "support_channels": [
+    "EMAIL"
+  ],
+  "requiresParentApp": false,
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google"
+      ]
+    }
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "clio-duo",
+  "name": "Manage AI",
+  "url": "https://intelloro.com/agents/clio-duo",
+  "tagline": "Legal AI with the Context to Move Work Forward",
+  "category_id": "legal-agents",
+  "taskCategories": [
+    "legal-compliance",
+    "automation-agents",
+    "document drafting"
+  ],
+  "capabilities": [
+    "writing",
+    "summarization",
+    "data-analysis",
+    "automation",
+    "search",
+    "rag",
+    "extraction"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "ASSISTANT",
+  "website_url": "https://www.clio.com/features/legal-ai-software/",
+  "documentationUrl": "https://help.clio.com/hc/en-us",
+  "changelogUrl": "https://www.clio.com/features/whats-new/",
+  "status_page_url": "https://status.clio.com/",
+  "companyName": "Themis Solutions Inc. (Clio)",
+  "country": "Canada",
+  "founding_year": 2008,
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "MOBILE"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Document"
+  ],
+  "output_types": [
+    "Text",
+    "Document"
+  ],
+  "data_export_formats": [
+    "CSV"
+  ],
+  "maxFileUploadSize": "Unlimited",
+  "support_channels": [
+    "CHAT",
+    "PHONE",
+    "EMAIL",
+    "HELP_CENTER",
+    "KNOWLEDGE_BASE",
+    "DOCUMENTATION",
+    "COMMUNITY_FORUM"
+  ],
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "auditLogs": true,
+  "requiresParentApp": true,
+  "app_store_url": "https://apps.apple.com/us/app/clio-for-law-firms-and-lawyers/id686777370",
+  "play_store_url": "https://play.google.com/store/apps/details?id=com.themis.clioAndroid&hl=en_CA&gl=US",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC"
+    }
+  }
+}

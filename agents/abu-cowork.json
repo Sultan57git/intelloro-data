@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "abu-cowork",
+  "name": "Abu-Cowork",
+  "url": "https://intelloro.com/agents/abu-cowork",
+  "tagline": "A local-first AI desktop assistant",
+  "category_id": "assistant",
+  "taskCategories": [
+    "automation-agents",
+    "multi-agent-systems",
+    "code-assistant",
+    "data-analytics",
+    "general-writing"
+  ],
+  "capabilities": [
+    "automation",
+    "memory",
+    "file-upload",
+    "data-analysis",
+    "writing",
+    "code",
+    "search",
+    "browsing",
+    "image-gen",
+    "chat"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "AUTONOMOUS",
+  "website_url": "https://myabu.cn",
+  "documentationUrl": "https://myabu.cn/docs.html",
+  "changelogUrl": "https://github.com/PM-Shawn/Abu-Cowork/releases",
+  "githubUrl": "https://github.com/pm-shawn/abu-cowork",
+  "githubStars": 393,
+  "openSource": true,
+  "license": [
+    "Apache-2.0"
+  ],
+  "companyName": "Abu",
+  "country": "China",
+  "founding_year": 2026,
+  "pricing_type": "OPEN_SOURCE",
+  "platforms": [
+    "DESKTOP"
+  ],
+  "deployment_type": "SELF_HOSTED",
+  "languages_supported": [
+    "English",
+    "Chinese"
+  ],
+  "input_types": [
+    "Text",
+    "Image",
+    "PDF",
+    "Code",
+    "URL",
+    "CSV",
+    "Spreadsheet",
+    "Document"
+  ],
+  "output_types": [
+    "Text",
+    "Code",
+    "Document",
+    "Spreadsheet"
+  ],
+  "data_export_formats": [
+    "JSON"
+  ],
+  "support_channels": [
+    "GITHUB",
+    "COMMUNITY_FORUM",
+    "HELP_CENTER"
+  ],
+  "mcp_compatible": true,
+  "supportsBYOModel": true,
+  "hasTeamFeatures": true,
+  "noSignupRequired": true,
+  "worksOffline": true,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "webhook": {
+      "enabled": true
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "protocol": "OIDC"
+    }
+  }
+}

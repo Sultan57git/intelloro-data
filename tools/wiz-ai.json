@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "wiz-ai",
+  "name": "Wiz",
+  "url": "https://intelloro.com/tools/wiz-ai",
+  "tagline": "AI cybersecurity for all your cloud and AI applications",
+  "category_id": "cybersecurity",
+  "taskCategories": [
+    "cybersecurity"
+  ],
+  "capabilities": [
+    "vision",
+    "data-analysis",
+    "automation",
+    "agent",
+    "threat-detection",
+    "anomaly-detection"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://www.wiz.io",
+  "documentationUrl": "https://docs.wiz.io",
+  "status_page_url": "https://status.wiz.io",
+  "companyName": "Wiz",
+  "country": "United States",
+  "founding_year": 2020,
+  "launch_date": "2020-12-09",
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "Spanish",
+    "Italian",
+    "Portuguese",
+    "French",
+    "German",
+    "Japanese",
+    "Korean"
+  ],
+  "support_channels": [
+    "SUPPORT_PORTAL",
+    "HELP_CENTER"
+  ],
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "worksOffline": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "webhook": {
+      "enabled": true
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta"
+      ],
+      "protocol": "SAML",
+      "scim": true
+    }
+  }
+}

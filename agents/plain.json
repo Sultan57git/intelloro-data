@@ -1,0 +1,96 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "plain",
+  "name": "Plain",
+  "url": "https://intelloro.com/agents/plain",
+  "tagline": "The AI Support Stack Built for B2B",
+  "category_id": "customer-support",
+  "taskCategories": [
+    "customer-support",
+    "automation-agents",
+    "multi-agent-systems",
+    "data-analytics"
+  ],
+  "capabilities": [
+    "automation",
+    "chat",
+    "data-analysis",
+    "extraction",
+    "memory",
+    "rag",
+    "search",
+    "summarization",
+    "writing"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "ASSISTANT",
+  "website_url": "https://plain.com",
+  "documentationUrl": "https://www.plain.com/docs/",
+  "changelogUrl": "https://www.plain.com/changelog",
+  "status_page_url": "https://status.plain.com/",
+  "companyName": "Not Just Tickets Ltd",
+  "country": "United Kingdom",
+  "founding_year": 2020,
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB",
+    "API",
+    "SLACK",
+    "MICROSOFT_TEAMS"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "URL",
+    "API"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "ACCOUNT_MANAGER"
+  ],
+  "mcp_compatible": true,
+  "mcpServerType": "STREAMABLE_HTTP",
+  "supportsBYOModel": true,
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://www.plain.com/get/demo",
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "GraphQL",
+      "docsUrl": "https://www.plain.com/docs/graphql/introduction"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "TypeScript"
+      ],
+      "name": "@team-plain/graphql",
+      "url": "https://www.plain.com/docs/graphql/sdk"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "scim": true
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google"
+      ]
+    }
+  }
+}

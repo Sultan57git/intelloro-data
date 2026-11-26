@@ -1,0 +1,114 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "hypotenuse-ai",
+  "name": "Hypotenuse AI",
+  "url": "https://intelloro.com/tools/hypotenuse-ai",
+  "tagline": "AI-first PXM Platform for Ecommerce",
+  "category_id": "e-commerce",
+  "taskCategories": [
+    "ecommerce",
+    "general-writing",
+    "seo-content",
+    "image-editing",
+    "text-processing"
+  ],
+  "capabilities": [
+    "writing",
+    "image-gen",
+    "translation",
+    "data-analysis",
+    "automation",
+    "agent",
+    "search",
+    "browsing",
+    "file-upload",
+    "image-edit",
+    "text-to-speech",
+    "summarization",
+    "prompt-opt",
+    "seo-opt"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://hypotenuse.ai",
+  "documentationUrl": "https://help.hypotenuse.ai/",
+  "companyName": "Hypotenuse AI",
+  "country": "Singapore",
+  "founding_year": 2020,
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "Arabic",
+    "Bulgarian",
+    "Chinese",
+    "Czech",
+    "Danish",
+    "Dutch",
+    "English",
+    "Estonian",
+    "Finnish",
+    "French",
+    "German",
+    "Greek",
+    "Hindi",
+    "Hungarian",
+    "Indonesian",
+    "Italian",
+    "Japanese",
+    "Korean",
+    "Latvian",
+    "Lithuanian",
+    "Malay",
+    "Norwegian",
+    "Polish",
+    "Portuguese",
+    "Romanian",
+    "Russian",
+    "Slovak",
+    "Slovenian",
+    "Spanish",
+    "Swedish",
+    "Filipino",
+    "Tamil",
+    "Thai",
+    "Turkish",
+    "Ukrainian",
+    "Vietnamese"
+  ],
+  "input_types": [
+    "Image",
+    "URL",
+    "CSV",
+    "Spreadsheet",
+    "Document",
+    "PDF"
+  ],
+  "output_types": [
+    "Text",
+    "Image",
+    "CSV",
+    "Spreadsheet",
+    "Document"
+  ],
+  "data_export_formats": [
+    "CSV",
+    "XLSX"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "KNOWLEDGE_BASE"
+  ],
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "ENTERPRISE",
+      "type": "REST"
+    }
+  }
+}

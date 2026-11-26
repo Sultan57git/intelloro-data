@@ -1,0 +1,94 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "luma-ai",
+  "name": "Luma AI",
+  "url": "https://intelloro.com/tools/luma-ai",
+  "tagline": "Luma is your creative partner",
+  "category_id": "video-generation",
+  "taskCategories": [
+    "video-generation",
+    "image-generation",
+    "music-audio"
+  ],
+  "capabilities": [
+    "video-gen",
+    "image-gen",
+    "audio-gen",
+    "text-to-speech",
+    "speech-to-text",
+    "image-edit",
+    "video-edit",
+    "audio-edit",
+    "translation"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://lumalabs.ai",
+  "documentationUrl": "https://docs.agents.lumalabs.ai",
+  "changelogUrl": "https://lumalabs.ai/changelog",
+  "status_page_url": "https://status.lumalabs.ai/",
+  "companyName": "Luma AI, Inc.",
+  "country": "United States",
+  "founding_year": 2021,
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB",
+    "API",
+    "MOBILE"
+  ],
+  "deployment_type": "CLOUD",
+  "input_types": [
+    "Text",
+    "Image",
+    "Video",
+    "Audio"
+  ],
+  "output_types": [
+    "Video",
+    "Image",
+    "Audio",
+    "Text"
+  ],
+  "responseTime": "SLOW",
+  "support_channels": [
+    "EMAIL"
+  ],
+  "functionCallingSupport": true,
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://app.lumalabs.ai/",
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "app_store_url": "https://apps.apple.com/us/app/luma-dream-machine/id6478852867",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://docs.agents.lumalabs.ai/api/"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "Python",
+        "TypeScript",
+        "Go"
+      ],
+      "name": "luma-agents",
+      "url": "https://pypi.org/project/luma-agents/"
+    },
+    "sandbox": {
+      "access": "LOGIN_REQUIRED"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google"
+      ]
+    }
+  }
+}

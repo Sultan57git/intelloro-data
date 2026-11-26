@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "openagi",
+  "name": "OpenAGI",
+  "url": "https://intelloro.com/tools/openagi",
+  "tagline": "OpenAGI: When LLM Meets Domain Experts",
+  "category_id": "agent-builders",
+  "taskCategories": [
+    "automation-agents"
+  ],
+  "capabilities": [
+    "agent",
+    "code"
+  ],
+  "productType": "FRAMEWORK",
+  "website_url": "https://github.com/agiresearch/OpenAGI",
+  "documentationUrl": "https://docs.aios.foundation",
+  "changelogUrl": "https://github.blog/changelog",
+  "githubUrl": "https://github.com/agiresearch/OpenAGI",
+  "githubStars": 2287,
+  "openSource": true,
+  "license": [
+    "MIT"
+  ],
+  "companyName": "Rutgers University",
+  "country": "United States",
+  "launch_date": "2023-01-01",
+  "pricing_type": "OPEN_SOURCE",
+  "platforms": [
+    "API"
+  ],
+  "deployment_type": "SELF_HOSTED",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Code",
+    "Text"
+  ],
+  "output_types": [
+    "Code",
+    "Text"
+  ],
+  "support_channels": [
+    "COMMUNITY_FORUM",
+    "HELP_CENTER"
+  ],
+  "requiresParentApp": false
+}

@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "weride",
+  "name": "WeRide",
+  "url": "https://intelloro.com/agents/weride",
+  "tagline": "To Transform Urban Living with Autonomous Driving",
+  "category_id": "physical-agents",
+  "taskCategories": [
+    "automation-agents",
+    "physical-agents"
+  ],
+  "capabilities": [
+    "automation",
+    "vision"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "AUTONOMOUS",
+  "website_url": "https://weride.ai",
+  "companyName": "WeRide",
+  "country": "China",
+  "founding_year": 2017,
+  "launch_date": "2017-01-01",
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "MOBILE"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "EMAIL",
+    "PHONE"
+  ],
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "app_store_url": "https://apps.apple.com/us/app/%E6%96%87%E8%BF%9C%E5%87%BA%E8%A1%8C-weride-go/id1459205851"
+}

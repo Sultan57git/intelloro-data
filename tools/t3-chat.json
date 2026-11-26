@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "t3-chat",
+  "name": "T3 Chat",
+  "url": "https://intelloro.com/tools/t3-chat",
+  "tagline": "AI chat with GPT-5, Claude, Gemini, and more",
+  "category_id": "chatbots",
+  "taskCategories": [
+    "ai-chatbot"
+  ],
+  "capabilities": [
+    "chat",
+    "file-upload"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://t3.chat",
+  "companyName": "T3 Tools, Inc.",
+  "country": "United States",
+  "founding_year": 2021,
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "input_types": [
+    "Text",
+    "PDF",
+    "Image"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "support_channels": [
+    "EMAIL"
+  ],
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google"
+      ]
+    }
+  }
+}

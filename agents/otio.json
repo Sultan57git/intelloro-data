@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "otio",
+  "name": "Otio",
+  "url": "https://intelloro.com/agents/otio",
+  "tagline": "Your AI research assistant. For hundreds of sources, across every model.",
+  "category_id": "research",
+  "taskCategories": [
+    "research-science",
+    "text-processing",
+    "data-analytics",
+    "general-writing",
+    "legal-compliance"
+  ],
+  "capabilities": [
+    "chat",
+    "summarization",
+    "search",
+    "browsing",
+    "memory",
+    "file-upload",
+    "data-analysis",
+    "ocr",
+    "writing"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "ASSISTANT",
+  "website_url": "https://otio.ai",
+  "companyName": "Frontdoor Labs Ltd.",
+  "country": "United Kingdom",
+  "founding_year": 2022,
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "DESKTOP",
+    "MOBILE",
+    "BROWSER_EXTENSION"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "PDF",
+    "Text",
+    "URL",
+    "Audio",
+    "Video",
+    "CSV",
+    "Spreadsheet",
+    "Document"
+  ],
+  "output_types": [
+    "Text",
+    "Document",
+    "Spreadsheet",
+    "Image",
+    "JSON"
+  ],
+  "data_export_formats": [
+    "MD"
+  ],
+  "maxFileUploadSize": "1GB",
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL",
+    "SUPPORT_TICKET"
+  ],
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://app.otio.ai",
+  "noSignupRequired": true,
+  "requiresParentApp": false,
+  "chromeStoreUrl": "https://chromewebstore.google.com/detail/fnomklkadahfgogdckpdgbmiidhbjmfm",
+  "app_store_url": "https://apps.apple.com/us/app/otio-ai-research-assistant/id6763363776",
+  "play_store_url": "https://play.google.com/store/apps/details?id=ai.otio.mobile",
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "Apple"
+      ]
+    }
+  }
+}

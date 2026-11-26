@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "vimcal",
+  "name": "Vimcal",
+  "url": "https://intelloro.com/agents/vimcal",
+  "tagline": "The fastest calendar for people with too many meetings.",
+  "category_id": "assistant",
+  "taskCategories": [
+    "personal-assistant",
+    "productivity"
+  ],
+  "capabilities": [
+    "automation",
+    "scheduling",
+    "data-analysis"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "ASSISTANT",
+  "website_url": "https://www.vimcal.com",
+  "status_page_url": "https://status.vimcal.com",
+  "companyName": "Vimcal Inc.",
+  "country": "United States",
+  "founding_year": 2018,
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "DESKTOP",
+    "MOBILE"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "responseTime": "INSTANT",
+  "support_channels": [
+    "EMAIL"
+  ],
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "app_store_url": "https://apps.apple.com/us/app/vimcal-ai-calendar-schedule/id1608841561",
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "protocol": "SAML",
+      "scim": true
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "Microsoft"
+      ]
+    }
+  }
+}

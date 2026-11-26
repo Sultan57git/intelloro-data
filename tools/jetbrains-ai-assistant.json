@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "jetbrains-ai-assistant",
+  "name": "JetBrains AI Assistant",
+  "url": "https://intelloro.com/tools/jetbrains-ai-assistant",
+  "tagline": "AI Paired With IDE Intelligence",
+  "category_id": "coding",
+  "productType": "STANDALONE",
+  "website_url": "https://www.jetbrains.com/ai-assistant",
+  "documentationUrl": "https://www.jetbrains.com/help/ai-assistant/about-ai-assistant.html",
+  "changelogUrl": "https://lp.jetbrains.com/ai-assistant-whatsnew/",
+  "status_page_url": "https://status.jetbrains.cloud",
+  "companyName": "JetBrains",
+  "country": "Netherlands",
+  "founding_year": 2000,
+  "launch_date": "2023-12-06",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "DESKTOP"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "German",
+    "Spanish",
+    "French",
+    "Japanese",
+    "Korean",
+    "Portuguese",
+    "Russian",
+    "Chinese"
+  ],
+  "responseTime": "INSTANT",
+  "support_channels": [
+    "SUPPORT_TICKET"
+  ],
+  "mcp_compatible": true,
+  "supportsBYOModel": true,
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "worksOffline": true,
+  "requiresParentApp": true,
+  "vscodeMarketplaceUrl": "https://marketplace.visualstudio.com/items?itemName=JetBrains.jetbrains-ai-assistant",
+  "jetbrainsMarketplaceUrl": "https://plugins.jetbrains.com/plugin/22282-jetbrains-ai-assistant"
+}

@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "intezer",
+  "name": "Intezer",
+  "url": "https://intelloro.com/agents/intezer",
+  "tagline": "Autonomous AI SOC — 100% alert investigation",
+  "category_id": "security",
+  "taskCategories": [
+    "cybersecurity",
+    "incident response",
+    "security automation",
+    "security monitoring"
+  ],
+  "capabilities": [
+    "automation",
+    "data-analysis",
+    "threat-detection",
+    "extraction",
+    "classification"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "AUTONOMOUS",
+  "website_url": "https://intezer.com",
+  "documentationUrl": "https://analyze.intezer.com/sign-in",
+  "companyName": "Intezer Labs Inc.",
+  "country": "Israel",
+  "founding_year": 2015,
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "URL",
+    "API"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "responseTime": "SLOW",
+  "support_channels": [
+    "EMAIL"
+  ],
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "ENTERPRISE",
+      "docsUrl": "https://docs.intezer.com/reference/"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "Python"
+      ],
+      "name": "intezer-sdk",
+      "url": "https://pypi.org/project/intezer-sdk/"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true
+    }
+  }
+}

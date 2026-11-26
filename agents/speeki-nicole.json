@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "speeki-nicole",
+  "name": "Speeki Nicole",
+  "url": "https://intelloro.com/agents/speeki-nicole",
+  "tagline": "Nicole AI — ESG, sustainability & compliance audit assistant (Speeki)",
+  "category_id": "climate-esg-agents",
+  "taskCategories": [
+    "legal-compliance"
+  ],
+  "capabilities": [
+    "chat",
+    "data-analysis",
+    "automation",
+    "rag"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "ASSISTANT",
+  "website_url": "https://www.speeki.com",
+  "companyName": "Speeki Pte Ltd",
+  "country": "Singapore",
+  "founding_year": 2020,
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "German",
+    "French",
+    "Korean",
+    "Chinese"
+  ],
+  "input_types": [
+    "Text"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "EMAIL"
+  ],
+  "noSignupRequired": true,
+  "authCapabilities": {
+    "sso": {
+      "enabled": false
+    },
+    "oauth": {
+      "enabled": false
+    }
+  }
+}

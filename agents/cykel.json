@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "cykel",
+  "name": "Cykel",
+  "url": "https://intelloro.com/agents/cykel",
+  "tagline": "Digital workers for recruitment, sales and research teams.",
+  "category_id": "autonomous",
+  "taskCategories": [
+    "hr-recruiting",
+    "sales-crm",
+    "research-science",
+    "automation-agents",
+    "email-communication"
+  ],
+  "capabilities": [
+    "automation",
+    "search",
+    "data-analysis",
+    "writing"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "AUTONOMOUS",
+  "website_url": "https://cykel.ai",
+  "documentationUrl": "https://docs.cykel.ai",
+  "companyName": "Cykel AI PLC",
+  "country": "United Kingdom",
+  "founding_year": 2023,
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "URL",
+    "CSV",
+    "JSON",
+    "Spreadsheet",
+    "Document",
+    "API"
+  ],
+  "output_types": [
+    "Text",
+    "Document",
+    "Spreadsheet"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "HELP_CENTER"
+  ],
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "Microsoft"
+      ]
+    }
+  }
+}

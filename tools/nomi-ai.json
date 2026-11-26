@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "nomi-ai",
+  "name": "Nomi AI",
+  "url": "https://intelloro.com/tools/nomi-ai",
+  "tagline": "An AI Companion with Memory and a Soul",
+  "category_id": "chatbots",
+  "taskCategories": [
+    "ai-chatbot",
+    "personal-assistant",
+    "creative-writing"
+  ],
+  "capabilities": [
+    "chat",
+    "image-gen",
+    "video-gen",
+    "voice",
+    "browsing",
+    "memory",
+    "file-upload"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://nomi.ai",
+  "documentationUrl": "https://wiki.nomi.ai/Nomipedia_Home",
+  "changelogUrl": "https://nomi.ai/updates/nomi-community-avatar-pack/",
+  "companyName": "Glimpse.ai, Inc.",
+  "country": "United States",
+  "launch_date": "2023-01-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "MOBILE"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Image",
+    "URL"
+  ],
+  "output_types": [
+    "Text",
+    "Image",
+    "Audio",
+    "Video"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL",
+    "PHONE",
+    "COMMUNITY"
+  ],
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "app_store_url": "https://apps.apple.com/us/app/nomi-ai-companion-with-a-soul/id6450270929",
+  "play_store_url": "https://play.google.com/store/apps/details?id=ai.nomi.twa",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://api.nomi.ai/docs/"
+    }
+  },
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "Apple"
+      ]
+    }
+  }
+}

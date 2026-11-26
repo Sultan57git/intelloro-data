@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "omnisend",
+  "name": "Omnisend",
+  "url": "https://intelloro.com/tools/omnisend",
+  "tagline": "Email & SMS marketing for ecommerce",
+  "category_id": "marketing",
+  "taskCategories": [
+    "email-communication",
+    "data-analytics",
+    "marketing-general"
+  ],
+  "capabilities": [
+    "writing",
+    "automation",
+    "data-analysis",
+    "prompt-opt",
+    "scheduling"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://omnisend.com",
+  "documentationUrl": "https://support.omnisend.com/en/",
+  "changelogUrl": "https://www.omnisend.com/changelog/",
+  "status_page_url": "https://status.omnisend.com/",
+  "companyName": "Omnisend",
+  "country": "Lithuania",
+  "founding_year": 2014,
+  "launch_date": "2014-01-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "input_types": [
+    "Text",
+    "URL"
+  ],
+  "output_types": [
+    "Text",
+    "URL"
+  ],
+  "support_channels": [
+    "EMAIL",
+    "CHAT",
+    "HELP_CENTER"
+  ],
+  "mcpServerType": "STREAMABLE_HTTP",
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://api-docs.omnisend.com/"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  },
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google"
+      ]
+    }
+  }
+}

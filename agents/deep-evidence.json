@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "deep-evidence",
+  "name": "Deep Evidence",
+  "url": "https://intelloro.com/agents/deep-evidence",
+  "tagline": "Reliable clinical evidence in seconds. Not hours.",
+  "category_id": "research",
+  "taskCategories": [
+    "research-science",
+    "text-processing",
+    "search-discovery"
+  ],
+  "capabilities": [
+    "search",
+    "summarization",
+    "chat",
+    "data-analysis",
+    "memory"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "ASSISTANT",
+  "website_url": "https://www.deepevidence.ai",
+  "companyName": "AnestCopilot Ltda.",
+  "country": "Brazil",
+  "founding_year": 2020,
+  "launch_date": "2025-01-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "MOBILE",
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "Portuguese",
+    "English",
+    "Spanish"
+  ],
+  "input_types": [
+    "Text",
+    "PDF",
+    "URL"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "EMAIL"
+  ],
+  "noSignupRequired": false,
+  "worksOffline": false,
+  "requiresParentApp": false,
+  "app_store_url": "https://apps.apple.com/br/app/deep-evidence/id6745051674",
+  "play_store_url": "https://play.google.com/store/apps/details?id=ai.deepevidence.app"
+}

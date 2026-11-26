@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "mindverse",
+  "name": "Mindverse",
+  "url": "https://intelloro.com/agents/mindverse",
+  "tagline": "We Create AI as Your Digital Self",
+  "category_id": "assistant",
+  "taskCategories": [
+    "personal-assistant"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://mindverse.ai",
+  "documentationUrl": "https://docs.me.bot/",
+  "githubUrl": "https://github.com/mindverse/Second-Me",
+  "githubStars": 15695,
+  "openSource": true,
+  "license": [
+    "Apache-2.0"
+  ],
+  "companyName": "MINDVERSE AI PTE. LTD.",
+  "country": "Singapore",
+  "founding_year": 2022,
+  "launch_date": "2024-01-01",
+  "pricing_type": "OPEN_SOURCE",
+  "platforms": [
+    "WEB",
+    "MOBILE",
+    "BROWSER_EXTENSION"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "mcpServerType": "STDIO",
+  "hasDemo": true,
+  "demoUrl": "https://home.second.me",
+  "worksOffline": true,
+  "requiresParentApp": false,
+  "chromeStoreUrl": "https://chromewebstore.google.com/detail/mebot/iplpjgbkmkccekbflkdiejihgjcelloa",
+  "firefoxUrl": "https://addons.mozilla.org/en-US/firefox/addon/e093801438a444208dd1/",
+  "app_store_url": "https://apps.apple.com/us/app/second-me-your-digital-mind/id6475769640",
+  "play_store_url": "https://play.google.com/store/apps/details?id=com.mindverse.mebot",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://github.com/mindverse/Second-Me/blob/master/docs/Local%20Chat%20API.md"
+    }
+  },
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true
+    }
+  }
+}

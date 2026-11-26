@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "climatiq",
+  "name": "Climatiq",
+  "url": "https://intelloro.com/tools/climatiq",
+  "tagline": "Carbon intelligence for products, supply chains, and real impact.",
+  "category_id": "climate-esg",
+  "taskCategories": [
+    "data-analytics"
+  ],
+  "capabilities": [
+    "data-analysis",
+    "automation",
+    "extraction"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://climatiq.io/",
+  "documentationUrl": "https://www.climatiq.io/docs",
+  "changelogUrl": "https://www.climatiq.io/changelog",
+  "status_page_url": "https://climatiq.statuspage.io/",
+  "companyName": "Climatiq",
+  "country": "Germany",
+  "founding_year": 2021,
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "CSV",
+    "Spreadsheet",
+    "Document",
+    "API"
+  ],
+  "output_types": [
+    "Text",
+    "CSV",
+    "JSON",
+    "Document"
+  ],
+  "data_export_formats": [
+    "CSV"
+  ],
+  "support_channels": [
+    "HELP_CENTER"
+  ],
+  "mcpServerType": "STREAMABLE_HTTP",
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://intermodal.climatiq.io/",
+  "noSignupRequired": true,
+  "worksOffline": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://www.climatiq.io/docs/api-reference"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true
+    }
+  }
+}

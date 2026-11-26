@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "pollo",
+  "name": "Pollo",
+  "url": "https://intelloro.com/tools/pollo",
+  "tagline": "The Ultimate AI Creative Suite for Creators & Marketers",
+  "category_id": "video-generation",
+  "taskCategories": [
+    "video-generation",
+    "image-generation",
+    "music-audio",
+    "marketing-general"
+  ],
+  "capabilities": [
+    "video-gen",
+    "image-gen",
+    "audio-gen",
+    "voice",
+    "voice-cloning",
+    "text-to-speech",
+    "image-edit",
+    "video-edit"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://pollo.ai",
+  "documentationUrl": "https://docs.pollo.ai/",
+  "changelogUrl": "https://pollo.ai/whats-new",
+  "githubUrl": "https://github.com/polloaiofficial",
+  "companyName": "COCOSOFT TECHNOLOGY PTE. LTD.",
+  "country": "Singapore",
+  "launch_date": "2024-10-15",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "API",
+    "CLI",
+    "MOBILE"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English",
+    "Japanese",
+    "Russian",
+    "Spanish",
+    "Portuguese",
+    "Thai",
+    "Italian",
+    "Turkish",
+    "German",
+    "Dutch",
+    "French",
+    "Polish",
+    "Korean",
+    "Arabic",
+    "Norwegian Bokmål",
+    "Danish",
+    "Indonesian",
+    "Chinese"
+  ],
+  "input_types": [
+    "Text",
+    "Image",
+    "Video",
+    "Audio",
+    "URL"
+  ],
+  "output_types": [
+    "Video",
+    "Image",
+    "Audio"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "EMAIL"
+  ],
+  "mcpServerType": "STDIO",
+  "hasDemo": true,
+  "demoUrl": "https://pollo.ai/ai-video",
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "app_store_url": "https://apps.apple.com/us/app/pollo-ai-ai-video-image/id6740024098",
+  "play_store_url": "https://play.google.com/store/apps/details?id=ai.pollo.ai",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://docs.pollo.ai/"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  },
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "Facebook",
+        "X",
+        "Apple"
+      ]
+    }
+  }
+}

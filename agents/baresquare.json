@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "baresquare",
+  "name": "Baresquare",
+  "url": "https://intelloro.com/agents/baresquare",
+  "tagline": "Agents that work for you.",
+  "category_id": "agentic-analytics",
+  "taskCategories": [
+    "multi-agent-systems",
+    "data-analytics",
+    "it-ops-agents",
+    "marketing-general",
+    "automation-agents"
+  ],
+  "capabilities": [
+    "data-analysis",
+    "automation",
+    "anomaly-detection",
+    "summarization"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "AUTONOMOUS",
+  "website_url": "https://baresquare.com/",
+  "companyName": "Baresquare",
+  "country": "United Kingdom",
+  "founding_year": 2010,
+  "launch_date": "2018-01-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "API",
+    "SLACK"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "API",
+    "Spreadsheet"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "HELP_CENTER",
+    "EMAIL",
+    "CHAT"
+  ],
+  "hasTeamFeatures": true,
+  "worksOffline": true,
+  "requiresParentApp": false
+}

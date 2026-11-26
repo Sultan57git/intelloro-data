@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "tl-dv",
+  "name": "tl;dv",
+  "url": "https://intelloro.com/tools/tl-dv",
+  "tagline": "AI Meeting Notetaker for Zoom, Google Meet & Teams",
+  "category_id": "meeting-assistants",
+  "taskCategories": [
+    "productivity",
+    "voice-speech",
+    "text-processing",
+    "sales-crm"
+  ],
+  "capabilities": [
+    "chat",
+    "writing",
+    "summarization",
+    "translation",
+    "voice",
+    "vision",
+    "file-upload",
+    "data-analysis",
+    "automation",
+    "agent",
+    "rag",
+    "speech-to-text",
+    "video-edit"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://tldv.io",
+  "documentationUrl": "https://doc.tldv.io/index.html",
+  "companyName": "tl;dv",
+  "country": "Germany",
+  "founding_year": 2021,
+  "launch_date": "2020-01-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "MOBILE",
+    "BROWSER_EXTENSION",
+    "DESKTOP",
+    "API"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English",
+    "Spanish",
+    "French",
+    "Portuguese",
+    "Japanese",
+    "Korean",
+    "German"
+  ],
+  "input_types": [
+    "Audio",
+    "Video",
+    "Text",
+    "URL"
+  ],
+  "output_types": [
+    "Text",
+    "Video",
+    "Audio",
+    "Document",
+    "URL"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL",
+    "CHAT",
+    "HELP_CENTER"
+  ],
+  "mcpServerType": "STDIO",
+  "hasTeamFeatures": true,
+  "worksOffline": true,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "chromeStoreUrl": "https://chromewebstore.google.com/detail/record-transcribe-chatgpt/lknmjhcajhfbbglglccadlfdjbaiifig",
+  "app_store_url": "https://apps.apple.com/us/app/tl-dv-mobile-ai-notetaker/id6753818538",
+  "play_store_url": "https://play.google.com/store/apps/details?id=com.tldv.tldvlite",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://doc.tldv.io/index.html"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "protocol": "SAML",
+      "scim": true
+    }
+  }
+}

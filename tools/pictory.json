@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "pictory",
+  "name": "Pictory",
+  "url": "https://intelloro.com/tools/pictory",
+  "tagline": "Text to Video AI",
+  "category_id": "video-generation",
+  "taskCategories": [
+    "video-generation",
+    "video-editing",
+    "general-writing",
+    "social-media"
+  ],
+  "capabilities": [
+    "video-gen",
+    "video-edit",
+    "text-to-speech",
+    "speech-to-text",
+    "image-gen",
+    "voice-cloning",
+    "summarization",
+    "translation",
+    "file-upload"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://pictory.ai",
+  "documentationUrl": "https://kb.pictory.ai/",
+  "changelogUrl": "https://feedback.pictory.ai/roadmap",
+  "companyName": "Pictory Corp",
+  "country": "United States",
+  "founding_year": 2019,
+  "launch_date": "2020-07-01",
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB",
+    "API",
+    "MOBILE"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Image",
+    "PDF",
+    "Audio",
+    "Video",
+    "URL",
+    "Document"
+  ],
+  "output_types": [
+    "Video",
+    "Text",
+    "Audio"
+  ],
+  "data_export_formats": [
+    "SRT",
+    "VTT",
+    "TXT"
+  ],
+  "maxFileUploadSize": "5 GB",
+  "responseTime": "SLOW",
+  "support_channels": [
+    "EMAIL",
+    "HELP_CENTER",
+    "COMMUNITY_FORUM"
+  ],
+  "mcpServerType": "STREAMABLE_HTTP",
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "app_store_url": "https://apps.apple.com/us/app/pictory-ai-video/id6799143316",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://docs.pictory.ai/"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true
+    }
+  }
+}

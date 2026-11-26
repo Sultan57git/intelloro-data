@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "repello-ai",
+  "name": "Repello AI",
+  "url": "https://intelloro.com/agents/repello-ai",
+  "tagline": "Secure your AI. Outsmart attackers.",
+  "category_id": "security",
+  "taskCategories": [
+    "ai-governance",
+    "cybersecurity"
+  ],
+  "capabilities": [
+    "automation",
+    "data-analysis",
+    "observability"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "AUTONOMOUS",
+  "website_url": "https://repello.ai",
+  "documentationUrl": "https://docs.repello.ai/index.md",
+  "changelogUrl": "https://docs.repello.ai/docs/support/versioning-changelog.md",
+  "githubUrl": "https://github.com/Repello-AI/whistleblower",
+  "githubStars": 181,
+  "companyName": "Repello Inc.",
+  "country": "United States",
+  "founding_year": 2023,
+  "launch_date": "2025-03-18",
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Image",
+    "Audio",
+    "API"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "responseTime": "INSTANT",
+  "support_channels": [
+    "EMAIL"
+  ],
+  "hasTeamFeatures": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://docs.repello.ai/api-reference/introduction"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "Python"
+      ],
+      "name": "Argus SDK",
+      "url": "https://pypi.org/project/repello-argus-client/"
+    }
+  }
+}

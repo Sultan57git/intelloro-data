@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "botpress",
+  "name": "Botpress",
+  "url": "https://intelloro.com/tools/botpress",
+  "tagline": "The AI-native customer support agent platform",
+  "category_id": "agent-builders",
+  "capabilities": [
+    "automation",
+    "chat"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://botpress.com",
+  "documentationUrl": "https://botpress.com/docs/",
+  "changelogUrl": "https://botpress.com/docs/changelog/",
+  "status_page_url": "https://status.botpress.com/",
+  "githubUrl": "https://github.com/botpress/botpress",
+  "githubStars": 14946,
+  "openSource": true,
+  "license": [
+    "MIT"
+  ],
+  "companyName": "Botpress",
+  "country": "Canada",
+  "founding_year": 2017,
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL",
+    "CHAT",
+    "DISCORD"
+  ],
+  "mcp_compatible": true,
+  "functionCallingSupport": true,
+  "hasTeamFeatures": true,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "docsUrl": "https://botpress.com/docs/api-reference/introduction"
+    }
+  }
+}

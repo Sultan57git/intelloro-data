@@ -1,0 +1,141 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "metabase-ai",
+  "name": "Metabase AI",
+  "url": "https://intelloro.com/agents/metabase-ai",
+  "tagline": "Open source AI analytics you can verify",
+  "category_id": "agentic-analytics",
+  "taskCategories": [
+    "data-analytics"
+  ],
+  "capabilities": [
+    "data-analysis",
+    "automation",
+    "chat",
+    "search"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "ASSISTANT",
+  "website_url": "https://www.metabase.com/features/metabase-ai",
+  "documentationUrl": "https://www.metabase.com/docs/latest/",
+  "changelogUrl": "https://www.metabase.com/releases",
+  "status_page_url": "https://status.metabase.com/",
+  "githubUrl": "https://github.com/metabase/metabase",
+  "openSource": true,
+  "license": [
+    "AGPL"
+  ],
+  "companyName": "Metabase",
+  "country": "United States",
+  "founding_year": 2014,
+  "launch_date": "2026-01-13",
+  "pricing_type": "OPEN_SOURCE",
+  "platforms": [
+    "WEB",
+    "CLI",
+    "API",
+    "SLACK"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English",
+    "Albanian",
+    "Arabic",
+    "Bulgarian",
+    "Catalan",
+    "Chinese (Hong Kong)",
+    "Chinese (Simplified)",
+    "Chinese (Taiwanese)",
+    "Czech",
+    "Dutch",
+    "Farsi/Persian",
+    "Finnish",
+    "French",
+    "German",
+    "Hebrew",
+    "Hungarian",
+    "Indonesian",
+    "Italian",
+    "Japanese",
+    "Korean",
+    "Latvian",
+    "Malay",
+    "Norwegian Bokmal",
+    "Polish",
+    "Portuguese (Brazilian)",
+    "Russian",
+    "Serbian",
+    "Slovak",
+    "Spanish",
+    "Swedish",
+    "Turkish",
+    "Ukrainian",
+    "Vietnamese"
+  ],
+  "input_types": [
+    "Text",
+    "CSV",
+    "API"
+  ],
+  "output_types": [
+    "Text",
+    "CSV",
+    "JSON",
+    "Spreadsheet"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "EMAIL",
+    "HELP_CENTER",
+    "DOCUMENTATION"
+  ],
+  "mcpServerType": "STREAMABLE_HTTP",
+  "supportsBYOModel": true,
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://www.metabase.com/embedding-demo",
+  "noSignupRequired": false,
+  "worksOffline": true,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://www.metabase.com/docs/latest/api"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "JavaScript",
+        "TypeScript"
+      ],
+      "name": "@metabase/embedding-sdk-react",
+      "url": "https://www.npmjs.com/package/@metabase/embedding-sdk-react"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta",
+        "Auth0",
+        "Microsoft Entra ID",
+        "Google Workspace",
+        "Keycloak"
+      ],
+      "protocol": "SAML",
+      "scim": true
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google"
+      ]
+    }
+  }
+}

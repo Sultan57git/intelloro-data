@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "syllaby",
+  "name": "Syllaby",
+  "url": "https://intelloro.com/tools/syllaby",
+  "tagline": "Turn Any Idea Into Faceless Videos & AI Avatars",
+  "category_id": "video-generation",
+  "taskCategories": [
+    "video-generation",
+    "general-writing",
+    "social-media",
+    "image-generation"
+  ],
+  "capabilities": [
+    "video-gen",
+    "writing",
+    "voice",
+    "vision",
+    "image-gen",
+    "data-analysis",
+    "automation",
+    "scheduling"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://syllaby.io",
+  "documentationUrl": "https://api-docs.syllaby.io/",
+  "companyName": "Syllaby, Inc.",
+  "country": "United States",
+  "founding_year": 2023,
+  "launch_date": "2023-01-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "MOBILE",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "French",
+    "German",
+    "Italian",
+    "Spanish",
+    "Czech",
+    "Danish",
+    "Dutch",
+    "Finnish",
+    "Indonesian",
+    "Polish",
+    "Portuguese",
+    "Swedish",
+    "Turkish",
+    "Vietnamese",
+    "Hungarian",
+    "Filipino",
+    "Greek",
+    "Russian",
+    "Japanese",
+    "Korean",
+    "Hindi",
+    "Chinese",
+    "Arabic",
+    "Persian"
+  ],
+  "input_types": [
+    "Text",
+    "URL",
+    "Audio"
+  ],
+  "output_types": [
+    "Video",
+    "Text",
+    "Image",
+    "Audio"
+  ],
+  "data_export_formats": [
+    "MP4",
+    "MOV",
+    "WEBM"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "EMAIL",
+    "HELP_CENTER",
+    "COMMUNITY_FORUM"
+  ],
+  "mcpServerType": "STREAMABLE_HTTP",
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://calendly.com/syllaby/syllaby-demo-support-call?back=1",
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "app_store_url": "https://apps.apple.com/us/app/syllaby-ai-video-generator/id6765927578",
+  "play_store_url": "https://play.google.com/store/apps/details?id=com.syllaby",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://api-docs.syllaby.io/"
+    }
+  },
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google"
+      ]
+    }
+  }
+}

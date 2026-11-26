@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "kindroid",
+  "name": "Kindroid",
+  "url": "https://intelloro.com/tools/kindroid",
+  "tagline": "AI you'll actually want to talk to — your personal AI companion",
+  "category_id": "chatbots",
+  "taskCategories": [
+    "ai-chatbot",
+    "personal-assistant",
+    "lifestyle"
+  ],
+  "capabilities": [
+    "chat",
+    "voice",
+    "vision",
+    "memory"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://kindroid.ai",
+  "documentationUrl": "https://kindroid.ai/v2/docs/",
+  "changelogUrl": "https://kindroid.ai/v2/docs/update-log/",
+  "companyName": "Beautifully Incorporated",
+  "country": "United States",
+  "founding_year": 2023,
+  "launch_date": "2023-01-01",
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB",
+    "MOBILE"
+  ],
+  "deployment_type": "CLOUD",
+  "input_types": [
+    "Text",
+    "Audio",
+    "Video"
+  ],
+  "output_types": [
+    "Text",
+    "Audio",
+    "Video",
+    "Image"
+  ],
+  "data_export_formats": [
+    "PDF"
+  ],
+  "support_channels": [
+    "EMAIL",
+    "DISCORD",
+    "HELP_CENTER"
+  ],
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "app_store_url": "https://apps.apple.com/us/app/kindroid-your-personal-ai/id6451038161",
+  "play_store_url": "https://play.google.com/store/apps/details?id=com.kindroid.app",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://kindroid.ai/v2/docs/api-documentation/"
+    }
+  },
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "Apple"
+      ]
+    }
+  }
+}

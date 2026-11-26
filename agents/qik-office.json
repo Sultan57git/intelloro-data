@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "qik-office",
+  "name": "Qik Office",
+  "url": "https://intelloro.com/agents/qik-office",
+  "tagline": "Deploy AI Project Managers & Agentic Rooms",
+  "category_id": "workflow",
+  "taskCategories": [
+    "automation-agents",
+    "project-management",
+    "multi-agent-systems",
+    "data-analytics"
+  ],
+  "capabilities": [
+    "automation",
+    "memory",
+    "data-analysis",
+    "writing",
+    "chat",
+    "scheduling",
+    "summarization",
+    "voice",
+    "extraction"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "AUTONOMOUS",
+  "website_url": "https://qikoffice.com",
+  "documentationUrl": "https://qikoffice.com/docs",
+  "changelogUrl": "https://qikoffice.com/whats-new",
+  "companyName": "Qik Corp",
+  "country": "United States",
+  "founding_year": 2025,
+  "launch_date": "2026-01-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "MOBILE"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "Arabic",
+    "Chinese",
+    "English",
+    "French",
+    "German",
+    "Hindi",
+    "Japanese",
+    "Korean",
+    "Marathi",
+    "Portuguese",
+    "Russian",
+    "Spanish",
+    "Tamil"
+  ],
+  "input_types": [
+    "Text",
+    "Audio",
+    "URL",
+    "Document",
+    "API"
+  ],
+  "output_types": [
+    "Text",
+    "Document",
+    "JSON",
+    "Image"
+  ],
+  "data_export_formats": [
+    "CSV"
+  ],
+  "support_channels": [
+    "EMAIL",
+    "PHONE",
+    "COMMUNITY_FORUM",
+    "HELP_CENTER",
+    "DOCUMENTATION"
+  ],
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "app_store_url": "https://apps.apple.com/us/app/qik-office/id1605195135",
+  "play_store_url": "https://play.google.com/store/apps/details?id=mt.qik.app",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://qikoffice.com/docs/api"
+    },
+    "sdk": {
+      "available": false
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "Microsoft"
+      ]
+    }
+  }
+}

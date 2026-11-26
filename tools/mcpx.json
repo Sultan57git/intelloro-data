@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "mcpx",
+  "name": "mcpx",
+  "url": "https://intelloro.com/tools/mcpx",
+  "tagline": "A self-hosted MCP Gateway for securely connecting AI agents to enterprise systems.",
+  "category_id": "ai-gateways",
+  "taskCategories": [
+    "automation-agents",
+    "ai-governance",
+    "developer-platform",
+    "cybersecurity",
+    "ai-observability"
+  ],
+  "capabilities": [
+    "agent",
+    "observability"
+  ],
+  "productType": "MCP_SERVER",
+  "website_url": "https://www.tmdevlab.com/mcpx-gateway-incubating.html",
+  "githubUrl": "https://github.com/thiagomendes/mcpx",
+  "githubStars": 15,
+  "openSource": true,
+  "license": [
+    "Apache-2.0"
+  ],
+  "companyName": "TM Dev Lab",
+  "country": "Global",
+  "launch_date": "2026-01-01",
+  "pricing_type": "OPEN_SOURCE",
+  "platforms": [
+    "API"
+  ],
+  "deployment_type": "SELF_HOSTED",
+  "input_types": [
+    "Code",
+    "JSON"
+  ],
+  "output_types": [
+    "JSON"
+  ],
+  "support_channels": [
+    "GITHUB"
+  ],
+  "mcpServerType": "STREAMABLE_HTTP",
+  "hasTeamFeatures": true,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://github.com/thiagomendes/mcpx#api-reference"
+    }
+  },
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "GitHub",
+        "Microsoft"
+      ]
+    }
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "hubspot-service-hub",
+  "name": "HubSpot Service Hub",
+  "url": "https://intelloro.com/tools/hubspot-service-hub",
+  "tagline": "AI-Powered Customer Service Platform for Growing Teams",
+  "category_id": "customer-support",
+  "taskCategories": [
+    "customer-support",
+    "ai-chatbot",
+    "automation-agents",
+    "sales-crm"
+  ],
+  "capabilities": [
+    "chat",
+    "data-analysis",
+    "automation",
+    "agent",
+    "writing",
+    "summarization"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://hubspot.com/products/service",
+  "documentationUrl": "https://knowledge.hubspot.com/",
+  "changelogUrl": "https://developers.hubspot.com/changelog",
+  "status_page_url": "https://status.hubspot.com",
+  "companyName": "HubSpot, Inc.",
+  "country": "United States",
+  "founding_year": 2006,
+  "launch_date": "2018-05-10",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "MOBILE",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "Japanese",
+    "German",
+    "English",
+    "Spanish",
+    "Portuguese",
+    "French",
+    "Dutch",
+    "Italian",
+    "Polish",
+    "Swedish",
+    "Finnish",
+    "Danish",
+    "Norwegian",
+    "Korean",
+    "Thai",
+    "Chinese"
+  ],
+  "input_types": [
+    "Text",
+    "URL",
+    "API"
+  ],
+  "output_types": [
+    "Text",
+    "API"
+  ],
+  "maxFileUploadSize": "2 GB",
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL",
+    "CHAT",
+    "PHONE"
+  ],
+  "mcp_compatible": true,
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "app_store_url": "https://apps.apple.com/us/app/hubspot/id1107711722",
+  "play_store_url": "https://play.google.com/store/apps/details?id=com.hubspot.android&hl=en_US",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "docsUrl": "https://developers.hubspot.com/docs/guides/crm/understanding-the-crm"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "JavaScript",
+        "TypeScript"
+      ],
+      "name": "@hubspot/api-client",
+      "url": "https://www.npmjs.com/package/@hubspot/api-client"
+    },
+    "webhook": {
+      "enabled": true
+    },
+    "sandbox": {
+      "access": "NONE"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta",
+        "OneLogin",
+        "Microsoft Entra ID",
+        "Google Workspace"
+      ],
+      "protocol": "SAML"
+    }
+  }
+}

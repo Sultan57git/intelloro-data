@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "freepik-ai",
+  "name": "Magnific",
+  "url": "https://intelloro.com/tools/freepik-ai",
+  "tagline": "The creative platform to direct your best work",
+  "category_id": "image-generation",
+  "taskCategories": [
+    "image-generation",
+    "video-generation",
+    "image-editing",
+    "design-graphics",
+    "automation-agents",
+    "music-audio"
+  ],
+  "capabilities": [
+    "image-gen",
+    "video-gen",
+    "audio-gen",
+    "3d-gen",
+    "image-edit",
+    "video-edit",
+    "text-to-speech"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://www.magnific.com",
+  "documentationUrl": "https://www.magnific.com/ai/docs",
+  "changelogUrl": "https://apps.apple.com/us/app/magnific-ai-video-image/id6446903260",
+  "companyName": "Freepik Company S.L.U.",
+  "country": "Spain",
+  "founding_year": 2010,
+  "launch_date": "2024-04-11",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "API",
+    "MOBILE"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Image",
+    "Video",
+    "Audio",
+    "3D"
+  ],
+  "output_types": [
+    "Image",
+    "Video",
+    "Audio",
+    "3D"
+  ],
+  "data_export_formats": [
+    "JPG",
+    "PNG",
+    "SVG",
+    "JSON",
+    "XML"
+  ],
+  "responseTime": "MODERATE",
+  "mcpServerType": "STREAMABLE_HTTP",
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "worksOffline": false,
+  "requiresParentApp": false,
+  "app_store_url": "https://apps.apple.com/us/app/magnific-ai-video-image/id1664092086",
+  "play_store_url": "https://play.google.com/store/apps/details?id=com.freepikcompany.freepik",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://docs.magnific.com/"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta",
+        "Microsoft Entra ID",
+        "Google Workspace",
+        "Duo",
+        "OneLogin",
+        "Auth0",
+        "Ping Identity"
+      ]
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "Apple",
+        "Microsoft"
+      ]
+    }
+  }
+}

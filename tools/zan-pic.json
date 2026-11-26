@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "zan-pic",
+  "name": "Zan Pic",
+  "url": "https://intelloro.com/tools/zan-pic",
+  "tagline": "Free, browser-based image editor for AI background removal, ID photo generation, and more.",
+  "category_id": "image-editing",
+  "taskCategories": [
+    "image-editing",
+    "image compression",
+    "photo filter",
+    "background removal",
+    "image conversion"
+  ],
+  "capabilities": [
+    "image-edit"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://superzan.net/",
+  "companyName": "Zan Pic",
+  "founding_year": 2026,
+  "pricing_type": "FREE",
+  "platforms": [
+    "WEB"
+  ],
+  "languages_supported": [
+    "English",
+    "Chinese"
+  ],
+  "input_types": [
+    "Image"
+  ],
+  "output_types": [
+    "Image"
+  ],
+  "data_export_formats": [
+    "PNG",
+    "JPG",
+    "WEBP",
+    "AVIF"
+  ],
+  "runtimeType": [
+    "webgpu",
+    "wasm"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "HELP_CENTER"
+  ],
+  "hasDemo": true,
+  "demoUrl": "https://superzan.net/",
+  "noSignupRequired": true,
+  "worksOffline": true,
+  "requiresParentApp": false
+}

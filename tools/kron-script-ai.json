@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "kron-script-ai",
+  "name": "Kron script Ai",
+  "url": "https://intelloro.com/tools/kron-script-ai",
+  "tagline": "Elite Content & Screenplay Creation Workspace",
+  "category_id": "writing",
+  "taskCategories": [
+    "general-writing",
+    "social-media"
+  ],
+  "capabilities": [
+    "writing",
+    "speech-to-text",
+    "data-analysis"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://kronscriptai.online/",
+  "companyName": "Kron Script AI",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Image",
+    "Video"
+  ],
+  "output_types": [
+    "Text",
+    "Image"
+  ],
+  "hasDemo": true,
+  "demoUrl": "https://kronscriptai.online/dashboard/vision",
+  "noSignupRequired": false,
+  "requiresParentApp": false
+}

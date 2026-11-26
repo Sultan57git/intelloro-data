@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "async",
+  "name": "Async",
+  "url": "https://intelloro.com/tools/async",
+  "tagline": "Make videos like you have a team — AI creative suite",
+  "category_id": "video-editing",
+  "taskCategories": [
+    "video-editing",
+    "music-audio",
+    "video-generation",
+    "image-generation",
+    "voice-speech"
+  ],
+  "capabilities": [
+    "video-gen",
+    "image-gen",
+    "audio-gen",
+    "text-to-speech",
+    "speech-to-text",
+    "voice-cloning",
+    "video-edit",
+    "audio-edit",
+    "summarization",
+    "translation",
+    "file-upload",
+    "chat",
+    "voice"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://async.com",
+  "documentationUrl": "https://docs.async.com",
+  "companyName": "Async",
+  "country": "United States",
+  "founding_year": 2020,
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "MOBILE"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "Spanish"
+  ],
+  "input_types": [
+    "Text",
+    "Image",
+    "Audio",
+    "Video"
+  ],
+  "output_types": [
+    "Text",
+    "Image",
+    "Audio",
+    "Video"
+  ],
+  "data_export_formats": [
+    "MP3",
+    "WAV"
+  ],
+  "support_channels": [
+    "EMAIL",
+    "HELP_CENTER",
+    "KNOWLEDGE_BASE",
+    "DOCUMENTATION",
+    "CHAT"
+  ],
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://async.com/editor/video-editor",
+  "noSignupRequired": true,
+  "requiresParentApp": false,
+  "app_store_url": "https://apps.apple.com/us/app/async-recording/id1576384002",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "WebSocket",
+      "docsUrl": "https://docs.async.com"
+    }
+  }
+}

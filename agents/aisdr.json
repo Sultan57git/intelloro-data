@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "aisdr",
+  "name": "AiSDR",
+  "url": "https://intelloro.com/agents/aisdr",
+  "tagline": "Your AI SDR that books meetings that close",
+  "category_id": "sales",
+  "taskCategories": [
+    "sales-crm",
+    "email-communication",
+    "marketing-general"
+  ],
+  "capabilities": [
+    "automation",
+    "search",
+    "writing",
+    "data-analysis",
+    "extraction"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://aisdr.com",
+  "documentationUrl": "https://help.aisdr.com/",
+  "changelogUrl": "https://trust.aisdr.com/updates",
+  "status_page_url": "https://status.aisdr.com",
+  "companyName": "AiSDR Inc.",
+  "country": "United States",
+  "founding_year": 2023,
+  "launch_date": "2023-01-01",
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "URL",
+    "CSV",
+    "Spreadsheet"
+  ],
+  "output_types": [
+    "Text",
+    "Video",
+    "Audio",
+    "JSON",
+    "API"
+  ],
+  "support_channels": [
+    "EMAIL",
+    "SUPPORT_TICKET",
+    "ACCOUNT_MANAGER",
+    "HELP_CENTER",
+    "KNOWLEDGE_BASE"
+  ],
+  "functionCallingSupport": false,
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "NONE"
+    },
+    "webhook": {
+      "enabled": false
+    }
+  },
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "Microsoft"
+      ]
+    }
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "clara-labs",
+  "name": "Clara Labs",
+  "url": "https://intelloro.com/agents/clara-labs",
+  "tagline": "Stop scheduling. Just CC Clara.",
+  "category_id": "assistant",
+  "taskCategories": [
+    "personal-assistant",
+    "email-communication",
+    "automation-agents"
+  ],
+  "capabilities": [
+    "automation",
+    "scheduling"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "ASSISTANT",
+  "website_url": "https://claralabs.com",
+  "documentationUrl": "https://www.claralabs.com/faqs/",
+  "companyName": "Clara AI, Inc.",
+  "country": "United States",
+  "founding_year": 2014,
+  "launch_date": "2015-01-01",
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "support_channels": [
+    "EMAIL",
+    "SUPPORT_TICKET",
+    "HELP_CENTER"
+  ],
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "Microsoft"
+      ]
+    }
+  }
+}

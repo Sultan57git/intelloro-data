@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "thoughtspot",
+  "name": "ThoughtSpot",
+  "url": "https://intelloro.com/tools/thoughtspot",
+  "tagline": "Data to Decisions, Powered by Agents",
+  "category_id": "data-analytics",
+  "taskCategories": [
+    "data-analytics"
+  ],
+  "capabilities": [
+    "chat",
+    "data-analysis",
+    "automation",
+    "agent",
+    "rag",
+    "embedding",
+    "forecasting",
+    "anomaly-detection",
+    "prompt-opt"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://thoughtspot.com",
+  "documentationUrl": "https://docs.thoughtspot.com/home",
+  "changelogUrl": "https://www.thoughtspot.com/new-features",
+  "status_page_url": "https://trust.thoughtspot.cloud",
+  "companyName": "ThoughtSpot Inc.",
+  "country": "United States",
+  "founding_year": 2012,
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "API",
+    "MOBILE",
+    "SLACK",
+    "MICROSOFT_TEAMS"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "German",
+    "Japanese",
+    "French"
+  ],
+  "input_types": [
+    "Text",
+    "API"
+  ],
+  "output_types": [
+    "Text",
+    "Spreadsheet"
+  ],
+  "support_channels": [
+    "SUPPORT_PORTAL",
+    "DOCUMENTATION",
+    "COMMUNITY_FORUM",
+    "PHONE"
+  ],
+  "mcp_compatible": true,
+  "mcpServerType": "STREAMABLE_HTTP",
+  "supportsBYOModel": true,
+  "hasTeamFeatures": true,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "app_store_url": "https://apps.apple.com/us/app/thoughtspot/id1437983463",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://developers.thoughtspot.com/docs/rest-apis"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "JavaScript",
+        "TypeScript"
+      ],
+      "name": "@thoughtspot/visual-embed-sdk",
+      "url": "https://www.npmjs.com/package/@thoughtspot/visual-embed-sdk"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta",
+        "Microsoft Entra ID",
+        "Ping Identity",
+        "OneLogin"
+      ],
+      "protocol": "SAML",
+      "scim": true
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google"
+      ]
+    }
+  }
+}

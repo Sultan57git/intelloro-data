@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "wan-ai",
+  "name": "Wan AI",
+  "url": "https://intelloro.com/tools/wan-ai",
+  "tagline": "Wan AI: Leading AI Video Generation Model",
+  "category_id": "video-generation",
+  "taskCategories": [
+    "video-generation",
+    "video-editing"
+  ],
+  "capabilities": [
+    "video-gen",
+    "image-gen",
+    "video-edit"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://wan.video",
+  "githubUrl": "https://github.com/Wan-Video/Wan2.1",
+  "githubStars": 17135,
+  "openSource": true,
+  "license": [
+    "Apache-2.0"
+  ],
+  "companyName": "Alibaba",
+  "country": "China",
+  "founding_year": 1999,
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "MOBILE",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "input_types": [
+    "Text",
+    "Image",
+    "Document",
+    "URL"
+  ],
+  "output_types": [
+    "Video",
+    "Image"
+  ],
+  "support_channels": [
+    "EMAIL"
+  ],
+  "hasDemo": true,
+  "demoUrl": "https://wan.video",
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC"
+    }
+  },
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google"
+      ]
+    }
+  }
+}

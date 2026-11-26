@@ -1,0 +1,123 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "gleap",
+  "name": "Gleap",
+  "url": "https://intelloro.com/agents/gleap",
+  "tagline": "AI-native customer support for software teams that ships fixes.",
+  "category_id": "customer-support",
+  "taskCategories": [
+    "customer-support",
+    "automation-agents",
+    "code-assistant",
+    "project-management"
+  ],
+  "capabilities": [
+    "chat",
+    "code",
+    "code-review",
+    "writing",
+    "summarization",
+    "data-analysis",
+    "automation",
+    "agent",
+    "rag",
+    "extraction",
+    "classification",
+    "search",
+    "browsing",
+    "memory",
+    "file-upload",
+    "voice"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://www.gleap.io",
+  "documentationUrl": "https://docs.gleap.ai/introduction",
+  "changelogUrl": "https://www.gleap.ai/product/release-notes-news-software",
+  "status_page_url": "https://status.gleap.io/",
+  "companyName": "Gleap GmbH",
+  "country": "Austria",
+  "founding_year": 2020,
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB",
+    "MOBILE",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Code",
+    "URL",
+    "Image",
+    "Audio"
+  ],
+  "output_types": [
+    "Text",
+    "Code",
+    "URL",
+    "Image",
+    "Audio"
+  ],
+  "data_export_formats": [
+    "CSV"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "CHAT"
+  ],
+  "mcp_compatible": true,
+  "mcpServerType": "STREAMABLE_HTTP",
+  "functionCallingSupport": true,
+  "supportsBYOModel": true,
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "app_store_url": "https://apps.apple.com/us/app/gleap-dashboard/id1640027486",
+  "play_store_url": "https://play.google.com/store/apps/details?id=io.gleap.app",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://docs.gleap.ai/documentation/server/api-overview"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "JavaScript",
+        "TypeScript"
+      ],
+      "name": "gleap",
+      "url": "https://github.com/GleapSDK/JavaScript-SDK"
+    },
+    "webhook": {
+      "enabled": true
+    },
+    "sandbox": {
+      "access": "LOGIN_REQUIRED"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Google Workspace",
+        "Microsoft Entra ID",
+        "Okta"
+      ],
+      "protocol": "OIDC"
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Apple",
+        "Google",
+        "Microsoft",
+        "GitHub"
+      ]
+    }
+  }
+}

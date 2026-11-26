@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "toucan-toco",
+  "name": "Toucan Toco",
+  "url": "https://intelloro.com/agents/toucan-toco",
+  "tagline": "Managed AI analytics, more reliable than AI alone",
+  "category_id": "agentic-analytics",
+  "taskCategories": [
+    "data-analytics",
+    "automation-agents",
+    "multi-agent-systems"
+  ],
+  "capabilities": [
+    "data-analysis",
+    "automation",
+    "chat"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://www.toucantoco.com",
+  "documentationUrl": "https://docs.toucanai.cloud/",
+  "changelogUrl": "https://docs.toucantoco.com/releases.html",
+  "companyName": "Toucan Toco",
+  "country": "France",
+  "founding_year": 2014,
+  "launch_date": "2014-01-01",
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "French"
+  ],
+  "input_types": [
+    "Text",
+    "API"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "data_export_formats": [
+    "PDF",
+    "CSV",
+    "JSON"
+  ],
+  "support_channels": [
+    "EMAIL"
+  ],
+  "mcpServerType": "STREAMABLE_HTTP",
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://toucan-vitrine.vercel.app/",
+  "noSignupRequired": false,
+  "worksOffline": true,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://docs.toucanai.cloud/core/embed/embedding-methods/api-based-embedding"
+    },
+    "sandbox": {
+      "access": "LOGIN_REQUIRED"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta",
+        "Microsoft Entra ID",
+        "Google Workspace",
+        "Keycloak"
+      ],
+      "protocol": "SAML",
+      "scim": true
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "GitHub",
+        "LinkedIn"
+      ]
+    }
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "eightfold-ai",
+  "name": "Eightfold AI",
+  "url": "https://intelloro.com/tools/eightfold-ai",
+  "tagline": "AI Native Talent Intelligence Platform",
+  "category_id": "hr-recruitment",
+  "taskCategories": [
+    "hr-recruiting",
+    "automation-agents"
+  ],
+  "capabilities": [
+    "chat",
+    "writing",
+    "summarization",
+    "agent",
+    "rag",
+    "fine-tuning",
+    "data-analysis",
+    "automation",
+    "vision",
+    "voice"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://eightfold.ai",
+  "documentationUrl": "https://docs.eightfold.ai/",
+  "changelogUrl": "https://trust.eightfold.ai/updates",
+  "status_page_url": "https://eightfold.statuspage.io/",
+  "companyName": "Eightfold AI Inc.",
+  "country": "United States",
+  "founding_year": 2016,
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB",
+    "API",
+    "MOBILE"
+  ],
+  "deployment_type": "CLOUD",
+  "input_types": [
+    "Text",
+    "Document"
+  ],
+  "output_types": [
+    "Text",
+    "Document"
+  ],
+  "support_channels": [
+    "EMAIL",
+    "SUPPORT_TICKET",
+    "SUPPORT_PORTAL",
+    "HELP_CENTER",
+    "KNOWLEDGE_BASE",
+    "DOCUMENTATION"
+  ],
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "app_store_url": "https://apps.apple.com/us/app/eightfold-career-hub/id1559636281",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://apidocs.eightfold.ai/"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "protocol": "SAML",
+      "scim": true
+    }
+  }
+}

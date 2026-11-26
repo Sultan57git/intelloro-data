@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "doubao",
+  "name": "Doubao",
+  "url": "https://intelloro.com/tools/doubao",
+  "tagline": "An AI assistant for intelligent conversations, creative content, and efficient work tasks.",
+  "category_id": "chatbots",
+  "taskCategories": [
+    "ai-chatbot",
+    "general-writing",
+    "image-generation",
+    "music-audio",
+    "automation-agents"
+  ],
+  "capabilities": [
+    "chat",
+    "writing",
+    "image-gen",
+    "music-gen",
+    "file-upload",
+    "data-analysis",
+    "speech-to-text",
+    "translation",
+    "voice",
+    "vision",
+    "memory"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://doubao.com",
+  "companyName": "北京春田知韵科技有限公司",
+  "country": "China",
+  "launch_date": "2023-01-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "DESKTOP",
+    "MOBILE",
+    "BROWSER_EXTENSION"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "Chinese"
+  ],
+  "input_types": [
+    "Text",
+    "Image",
+    "URL"
+  ],
+  "output_types": [
+    "Text",
+    "Image",
+    "Code"
+  ],
+  "support_channels": [
+    "EMAIL",
+    "PHONE"
+  ],
+  "hasTeamFeatures": true,
+  "requiresParentApp": false,
+  "edgeStoreUrl": "https://microsoftedge.microsoft.com/addons/detail/capohkkfagimodmlpnahjoijgoocdjhd",
+  "app_store_url": "https://apps.apple.com/cn/app/%E8%B1%86%E5%8C%85-%E7%94%9F%E6%B4%BB%E5%B7%A5%E4%BD%9C-ai-%E5%8A%A9%E6%89%8B/id6459478672",
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Apple"
+      ]
+    }
+  }
+}

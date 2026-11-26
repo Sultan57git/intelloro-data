@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "brave-search",
+  "name": "Brave Search",
+  "url": "https://intelloro.com/tools/brave-search",
+  "tagline": "Private, independent search engine",
+  "category_id": "search",
+  "productType": "STANDALONE",
+  "website_url": "https://search.brave.com",
+  "documentationUrl": "https://search.brave.com/help",
+  "status_page_url": "https://status.brave.app",
+  "companyName": "Brave Software",
+  "country": "United States",
+  "founding_year": 2015,
+  "launch_date": "2021-06-22",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "API",
+    "MOBILE"
+  ],
+  "deployment_type": "CLOUD",
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL",
+    "COMMUNITY_FORUM"
+  ],
+  "mcpServerType": "STDIO",
+  "noSignupRequired": true,
+  "requiresParentApp": false,
+  "chromeStoreUrl": "https://chromewebstore.google.com/detail/brave-search/imoinfjmpciaeboldbfaakmmjkijkeff",
+  "firefoxUrl": "https://addons.mozilla.org/en-US/firefox/addon/brave-search/",
+  "edgeStoreUrl": "https://microsoftedge.microsoft.com/addons/detail/brave-search/bjpekkhcepneihdjkpoenkejgaalgaae",
+  "app_store_url": "https://apps.apple.com/us/app/brave-browser-search-engine/id1052879175",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://api-dashboard.search.brave.com/documentation/services/llm-context"
+    }
+  }
+}

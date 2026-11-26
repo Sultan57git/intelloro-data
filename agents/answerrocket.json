@@ -1,0 +1,84 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "answerrocket",
+  "name": "AnswerRocket",
+  "url": "https://intelloro.com/agents/answerrocket",
+  "tagline": "Enterprise AI Solutions That Drive Results",
+  "category_id": "agentic-analytics",
+  "taskCategories": [
+    "data-analytics",
+    "finance-accounting",
+    "sales-crm",
+    "marketing-general"
+  ],
+  "capabilities": [
+    "data-analysis",
+    "automation",
+    "chat",
+    "search",
+    "forecasting",
+    "extraction"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://answerrocket.com",
+  "documentationUrl": "https://help.answerrocket.com/",
+  "changelogUrl": "https://help.answerrocket.com/changelog",
+  "companyName": "AG Labs LLC",
+  "country": "United States",
+  "founding_year": 2013,
+  "launch_date": "2013-01-01",
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Document"
+  ],
+  "output_types": [
+    "Text",
+    "Spreadsheet",
+    "Document"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL",
+    "HELP_CENTER"
+  ],
+  "mcp_compatible": true,
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "ENTERPRISE",
+      "type": "GraphQL"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "Python"
+      ],
+      "name": "answerrocket-client",
+      "url": "https://pypi.org/project/answerrocket-client/"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "protocol": "SAML"
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google"
+      ]
+    }
+  }
+}

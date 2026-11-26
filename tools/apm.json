@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "apm",
+  "name": "apm",
+  "url": "https://intelloro.com/tools/apm",
+  "tagline": "Git-native project manager for running AI coding agents in parallel, isolated by design.",
+  "category_id": "project-management",
+  "taskCategories": [
+    "project-management",
+    "automation-agents"
+  ],
+  "capabilities": [
+    "agent",
+    "automation"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://philippepascal.com/lab/apm",
+  "githubUrl": "https://github.com/philippepascal/apm",
+  "githubStars": 2,
+  "license": [
+    "BUSL-1.1"
+  ],
+  "companyName": "Philippe Pascal",
+  "country": "Global",
+  "launch_date": "2026-04-08",
+  "pricing_type": "OPEN_SOURCE",
+  "platforms": [
+    "CLI"
+  ],
+  "deployment_type": "SELF_HOSTED",
+  "input_types": [
+    "Code"
+  ],
+  "output_types": [
+    "Code"
+  ],
+  "hasTeamFeatures": true,
+  "noSignupRequired": true,
+  "worksOffline": true,
+  "requiresParentApp": false
+}

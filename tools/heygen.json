@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "heygen",
+  "name": "HeyGen",
+  "url": "https://intelloro.com/tools/heygen",
+  "tagline": "AI videos starring you, made in minutes",
+  "category_id": "video-generation",
+  "taskCategories": [
+    "video-generation",
+    "video-editing",
+    "text-processing"
+  ],
+  "capabilities": [
+    "video-gen",
+    "voice",
+    "translation",
+    "voice-cloning",
+    "image-gen",
+    "audio-gen",
+    "video-edit"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://www.heygen.com",
+  "documentationUrl": "https://developers.heygen.com/docs/quick-start",
+  "changelogUrl": "https://www.heygen.com/blog",
+  "status_page_url": "https://status.heygen.com/",
+  "companyName": "HeyGen",
+  "country": "United States",
+  "founding_year": 2020,
+  "launch_date": "2022-07-29",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "API",
+    "MOBILE"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "Spanish",
+    "French",
+    "German",
+    "Italian",
+    "Dutch",
+    "Arabic",
+    "Japanese",
+    "Korean",
+    "Indonesian",
+    "Turkish",
+    "Vietnamese",
+    "Polish",
+    "Swedish",
+    "Ukrainian",
+    "Irish"
+  ],
+  "input_types": [
+    "Text",
+    "Image",
+    "Audio",
+    "URL",
+    "PDF",
+    "Document"
+  ],
+  "output_types": [
+    "Video"
+  ],
+  "support_channels": [
+    "EMAIL",
+    "HELP_CENTER",
+    "COMMUNITY_FORUM"
+  ],
+  "mcpServerType": "STREAMABLE_HTTP",
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "app_store_url": "https://apps.apple.com/us/app/heygen-ai-avatar-video/id6711356409",
+  "play_store_url": "https://play.google.com/store/apps/details?id=com.heygen.app",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://developers.heygen.com/docs/quick-start"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta",
+        "Microsoft Entra ID"
+      ],
+      "protocol": "SAML",
+      "scim": true
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google"
+      ]
+    }
+  }
+}

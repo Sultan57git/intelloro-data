@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "tnc-quiz",
+  "name": "Waahey Quiz",
+  "url": "https://intelloro.com/tools/tnc-quiz",
+  "tagline": "Create quizzes with AI from PDFs, notes, and documents.",
+  "category_id": "education",
+  "taskCategories": [
+    "education-learning"
+  ],
+  "capabilities": [
+    "writing",
+    "summarization",
+    "data-analysis"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://www.waahey.com/quiz",
+  "companyName": "Waahey",
+  "country": "Global",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "PDF",
+    "Document",
+    "Spreadsheet",
+    "Image",
+    "Text"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "support_channels": [
+    "EMAIL"
+  ],
+  "noSignupRequired": true,
+  "requiresParentApp": false
+}

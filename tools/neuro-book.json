@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "neuro-book",
+  "name": "NeuroBook",
+  "url": "https://intelloro.com/tools/neuro-book",
+  "tagline": "The creative writing IDE for finishing long books",
+  "category_id": "writing",
+  "taskCategories": [
+    "general-writing"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://blog.notnotype.com/neuro-book/official/",
+  "documentationUrl": "https://blog.notnotype.com/neuro-book/en/",
+  "changelogUrl": "https://blog.notnotype.com/neuro-book/en/changelog/",
+  "githubUrl": "https://github.com/notnotype/neuro-book",
+  "githubStars": 773,
+  "openSource": true,
+  "license": [
+    "AGPL-3.0"
+  ],
+  "companyName": "Notype",
+  "country": "Global",
+  "founding_year": 2020,
+  "launch_date": "2026-01-01",
+  "pricing_type": "FREE",
+  "platforms": [
+    "WEB",
+    "DESKTOP"
+  ],
+  "deployment_type": "SELF_HOSTED",
+  "languages_supported": [
+    "English",
+    "Chinese"
+  ],
+  "output_types": [
+    "Text",
+    "Code"
+  ],
+  "noSignupRequired": true,
+  "requiresParentApp": false
+}

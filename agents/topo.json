@@ -1,0 +1,82 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "topo",
+  "name": "Topo",
+  "url": "https://intelloro.com/agents/topo",
+  "tagline": "AI Sales Platform to Automate Outbound",
+  "category_id": "sales",
+  "taskCategories": [
+    "sales-crm",
+    "marketing-general",
+    "email-communication",
+    "automation-agents"
+  ],
+  "capabilities": [
+    "automation",
+    "search",
+    "data-analysis",
+    "writing",
+    "extraction"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "AUTONOMOUS",
+  "website_url": "https://topo.io",
+  "documentationUrl": "https://docs.topo.io",
+  "status_page_url": "https://status.topo.io/",
+  "companyName": "Topo SAS",
+  "country": "France",
+  "founding_year": 2023,
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB",
+    "API",
+    "BROWSER_EXTENSION",
+    "SLACK"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "URL",
+    "CSV",
+    "JSON",
+    "API"
+  ],
+  "output_types": [
+    "Text",
+    "JSON"
+  ],
+  "data_export_formats": [
+    "CSV"
+  ],
+  "support_channels": [
+    "EMAIL",
+    "CHAT",
+    "IN_APP_CHAT",
+    "SLACK",
+    "PHONE"
+  ],
+  "mcpServerType": "STREAMABLE_HTTP",
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://docs.topo.io/api-reference/introduction.md"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "protocol": "SAML"
+    }
+  }
+}

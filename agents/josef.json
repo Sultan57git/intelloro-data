@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "josef",
+  "name": "Josef",
+  "url": "https://intelloro.com/agents/josef",
+  "tagline": "Legal AI that helps in-house teams drive the business.",
+  "category_id": "legal-agents",
+  "taskCategories": [
+    "legal-compliance",
+    "automation-agents",
+    "ai-chatbot"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "ASSISTANT",
+  "website_url": "https://joseflegal.com",
+  "status_page_url": "https://status.joseflegal.com/",
+  "githubUrl": "https://github.com/joseflegal",
+  "companyName": "Josef Legal Pty Ltd",
+  "country": "Australia",
+  "founding_year": 2019,
+  "launch_date": "2018-05-01",
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB",
+    "SLACK",
+    "MICROSOFT_TEAMS"
+  ],
+  "deployment_type": "CLOUD",
+  "input_types": [
+    "Text",
+    "Document"
+  ],
+  "output_types": [
+    "Text",
+    "Document"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "EMAIL"
+  ],
+  "hasTeamFeatures": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "webhook": {
+      "enabled": true
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta",
+        "Microsoft Entra ID"
+      ],
+      "protocol": "OIDC"
+    }
+  }
+}

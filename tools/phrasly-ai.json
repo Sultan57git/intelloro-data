@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "phrasly-ai",
+  "name": "Phrasly AI",
+  "url": "https://intelloro.com/tools/phrasly-ai",
+  "tagline": "Create and enhance writing that sounds genuinely human.",
+  "category_id": "writing",
+  "taskCategories": [
+    "general-writing",
+    "text-processing",
+    "ai-chatbot",
+    "ai-detection"
+  ],
+  "capabilities": [
+    "writing",
+    "summarization",
+    "translation",
+    "chat",
+    "file-upload",
+    "search",
+    "prompt-opt"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://phrasly.ai",
+  "documentationUrl": "https://phrasly.ai/ai-instructions",
+  "changelogUrl": "https://phrasly.ai/changelog",
+  "companyName": "Phrasly, LLC.",
+  "country": "United States",
+  "founding_year": 2023,
+  "launch_date": "2023-08-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "API",
+    "BROWSER_EXTENSION"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "Spanish",
+    "French",
+    "German",
+    "Portuguese",
+    "Chinese",
+    "Hindi",
+    "Arabic",
+    "Japanese",
+    "Korean",
+    "Russian"
+  ],
+  "input_types": [
+    "Text",
+    "PDF",
+    "URL"
+  ],
+  "output_types": [
+    "Text",
+    "Document",
+    "PDF",
+    "URL",
+    "JSON"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL"
+  ],
+  "mcpServerType": "STREAMABLE_HTTP",
+  "supportsBYOModel": false,
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://phrasly.ai/use-cases/formalizer",
+  "noSignupRequired": true,
+  "requiresParentApp": false,
+  "chromeStoreUrl": "https://chromewebstore.google.com/detail/phrasly-human-auto-typer/ekaehdifekfielghgakeoeejngamapbb",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://business.phrasly.ai/docs/humanization-api"
+    }
+  }
+}

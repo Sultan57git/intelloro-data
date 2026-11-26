@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "7ai",
+  "name": "7AI",
+  "url": "https://intelloro.com/agents/7ai",
+  "tagline": "Foundational AI security, shaped around how your team already works.",
+  "category_id": "security",
+  "taskCategories": [
+    "cybersecurity",
+    "it-ops-agents"
+  ],
+  "capabilities": [
+    "automation",
+    "threat-detection"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://7ai.com",
+  "status_page_url": "https://status.7ai.com",
+  "companyName": "7AI, Inc.",
+  "country": "United States",
+  "founding_year": 2023,
+  "launch_date": "2025-02-05",
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "responseTime": "SLOW",
+  "support_channels": [
+    "EMAIL"
+  ],
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "requiresParentApp": false
+}

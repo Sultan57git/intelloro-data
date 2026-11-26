@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "cerebrum",
+  "name": "Cerebrum",
+  "url": "https://intelloro.com/tools/cerebrum",
+  "tagline": "An agent SDK for AIOS to build and manage AI agents.",
+  "category_id": "agent-builders",
+  "taskCategories": [
+    "multi-agent-systems"
+  ],
+  "capabilities": [
+    "agent"
+  ],
+  "productType": "FRAMEWORK",
+  "website_url": "https://github.com/agiresearch/Cerebrum",
+  "documentationUrl": "https://docs.aios.foundation/aios-docs",
+  "changelogUrl": "https://github.com/agiresearch/Cerebrum/releases",
+  "githubUrl": "https://github.com/agiresearch/Cerebrum",
+  "githubStars": 163,
+  "openSource": true,
+  "license": [
+    "MIT"
+  ],
+  "companyName": "AGI Research",
+  "launch_date": "2024-11-23",
+  "pricing_type": "OPEN_SOURCE",
+  "platforms": [
+    "API",
+    "CLI"
+  ],
+  "deployment_type": "SELF_HOSTED",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Code",
+    "Text",
+    "API"
+  ],
+  "output_types": [
+    "Code",
+    "Text"
+  ],
+  "support_channels": [
+    "GITHUB",
+    "EMAIL",
+    "DOCUMENTATION",
+    "DISCORD"
+  ],
+  "mcp_compatible": true,
+  "functionCallingSupport": true,
+  "noSignupRequired": true,
+  "worksOffline": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "docsUrl": "https://docs.aios.foundation/aios-docs/aios-agent-sdk/overview"
+    },
+    "sdk": {
+      "available": false
+    }
+  }
+}

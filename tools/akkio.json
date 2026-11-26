@@ -1,0 +1,100 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "akkio",
+  "name": "Akkio",
+  "url": "https://intelloro.com/tools/akkio",
+  "tagline": "The AI platform that automates campaign workflows",
+  "category_id": "data-analytics",
+  "taskCategories": [
+    "data-analytics",
+    "automation-agents",
+    "marketing-general"
+  ],
+  "capabilities": [
+    "chat",
+    "data-analysis",
+    "forecasting",
+    "automation",
+    "embedding",
+    "classification",
+    "extraction",
+    "model-eval",
+    "prompt-opt"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://akkio.com",
+  "documentationUrl": "https://docs.akkio.com/akkio-help-center",
+  "companyName": "Akkio",
+  "country": "United States",
+  "founding_year": 2019,
+  "launch_date": "2019-01-01",
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "CSV",
+    "JSON",
+    "Spreadsheet",
+    "Document",
+    "API"
+  ],
+  "output_types": [
+    "Text",
+    "CSV",
+    "JSON",
+    "Spreadsheet",
+    "Document",
+    "API"
+  ],
+  "data_export_formats": [
+    "CSV"
+  ],
+  "maxFileUploadSize": "5 GB",
+  "responseTime": "FAST",
+  "support_channels": [
+    "CHAT",
+    "EMAIL",
+    "DOCUMENTATION"
+  ],
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://docs.akkio.com/akkio-docs/rest-api/api-introduction"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "Python",
+        "JavaScript"
+      ],
+      "name": "akkio",
+      "url": "https://pypi.org/project/akkio/"
+    },
+    "webhook": {
+      "enabled": false
+    },
+    "sandbox": {
+      "access": "NONE"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": false,
+      "scim": false
+    },
+    "oauth": {
+      "enabled": false
+    }
+  }
+}

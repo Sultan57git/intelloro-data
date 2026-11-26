@@ -1,0 +1,119 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "crisp",
+  "name": "Crisp",
+  "url": "https://intelloro.com/tools/crisp",
+  "tagline": "The AI Customer Support Platform for Every Business",
+  "category_id": "customer-support",
+  "taskCategories": [
+    "customer-support",
+    "ai-chatbot",
+    "search-discovery",
+    "sales-crm",
+    "data-analytics"
+  ],
+  "capabilities": [
+    "chat",
+    "writing",
+    "summarization",
+    "automation",
+    "agent",
+    "file-upload",
+    "data-analysis",
+    "ocr"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://crisp.chat",
+  "documentationUrl": "https://docs.crisp.chat/",
+  "changelogUrl": "https://docs.crisp.chat/changes/",
+  "status_page_url": "https://status.crisp.chat/",
+  "companyName": "Crisp IM SAS",
+  "country": "France",
+  "founding_year": 2015,
+  "launch_date": "2015-01-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "MOBILE",
+    "DESKTOP",
+    "API"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English",
+    "Czech",
+    "Danish",
+    "German",
+    "Spanish",
+    "Finnish",
+    "French",
+    "Hungarian",
+    "Indonesian",
+    "Italian",
+    "Japanese",
+    "Korean",
+    "Dutch",
+    "Polish",
+    "Portuguese",
+    "Romanian",
+    "Russian",
+    "Swedish",
+    "Thai",
+    "Turkish",
+    "Ukrainian",
+    "Vietnamese"
+  ],
+  "input_types": [
+    "Text",
+    "URL",
+    "PDF"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "data_export_formats": [
+    "CSV"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL",
+    "CHAT",
+    "SUPPORT_TICKET",
+    "HELP_CENTER",
+    "KNOWLEDGE_BASE",
+    "DOCUMENTATION"
+  ],
+  "mcp_compatible": true,
+  "mcpServerType": "STREAMABLE_HTTP",
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://crisp.chat/en/#crisp-demo",
+  "noSignupRequired": false,
+  "worksOffline": false,
+  "requiresParentApp": false,
+  "app_store_url": "https://apps.apple.com/us/app/crisp/id1085770229",
+  "play_store_url": "https://play.google.com/store/apps/details?id=im.crisp.app",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://docs.crisp.chat/references/rest-api/v1/"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "Go",
+        "JavaScript",
+        "PHP",
+        "Python",
+        "Ruby"
+      ],
+      "name": "node-crisp-api",
+      "url": "https://github.com/crisp-im/node-crisp-api"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  }
+}

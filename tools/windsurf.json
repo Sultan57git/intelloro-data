@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "windsurf",
+  "name": "Devin Desktop",
+  "url": "https://intelloro.com/tools/windsurf",
+  "tagline": "Devin Desktop — command center for coding agents (formerly Windsurf)",
+  "category_id": "coding",
+  "taskCategories": [
+    "code-assistant",
+    "multi-agent-systems",
+    "developer-platform",
+    "automation-agents"
+  ],
+  "capabilities": [
+    "code",
+    "code-review",
+    "writing",
+    "summarization",
+    "chat",
+    "browsing",
+    "memory",
+    "file-upload",
+    "data-analysis",
+    "automation",
+    "agent",
+    "rag",
+    "prompt-opt"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://devin.ai/desktop",
+  "documentationUrl": "https://docs.devin.ai",
+  "changelogUrl": "https://windsurf.com/changelog",
+  "status_page_url": "https://status.windsurf.com/",
+  "companyName": "Cognition",
+  "country": "United States",
+  "founding_year": 2021,
+  "launch_date": "2024-11-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "DESKTOP"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Code",
+    "Text",
+    "URL"
+  ],
+  "output_types": [
+    "Code",
+    "Text"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL",
+    "HELP_CENTER",
+    "DOCUMENTATION"
+  ],
+  "mcp_compatible": true,
+  "supportsBYOModel": true,
+  "hasTeamFeatures": true,
+  "maxTeamMembers": 200,
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "chromeStoreUrl": "https://chromewebstore.google.com/detail/codeium/hobjkcpmjhlegmobgonaagepfckjkceh",
+  "jetbrainsMarketplaceUrl": "https://plugins.jetbrains.com/plugin/20540-windsurf-plugin-for-python-js-java-go--",
+  "developerAccess": {
+    "api": {
+      "access": "ENTERPRISE",
+      "docsUrl": "https://docs.devin.ai/desktop/accounts/api-reference/api-introduction"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Google Workspace",
+        "Microsoft Entra ID",
+        "Okta"
+      ],
+      "protocol": "SAML",
+      "scim": true
+    }
+  }
+}

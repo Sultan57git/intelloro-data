@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "glia",
+  "name": "Glia",
+  "url": "https://intelloro.com/agents/glia",
+  "tagline": "The banking AI platform — voice, digital & unified CX",
+  "category_id": "customer-support",
+  "taskCategories": [
+    "customer-support",
+    "automation-agents"
+  ],
+  "capabilities": [
+    "automation",
+    "chat",
+    "voice",
+    "data-analysis",
+    "forecasting"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "AUTONOMOUS",
+  "website_url": "https://glia.com",
+  "status_page_url": "https://status.glia.com",
+  "companyName": "Glia Technologies, Inc.",
+  "country": "United States",
+  "founding_year": 2012,
+  "launch_date": "2012-01-01",
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "Spanish"
+  ],
+  "input_types": [
+    "Text",
+    "Audio"
+  ],
+  "output_types": [
+    "Text",
+    "Audio"
+  ],
+  "responseTime": "FAST",
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://www.glia.com/request-a-demo",
+  "noSignupRequired": false,
+  "worksOffline": false,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "ENTERPRISE"
+    },
+    "sdk": {
+      "available": false
+    },
+    "webhook": {
+      "enabled": false
+    },
+    "sandbox": {
+      "access": "PUBLIC"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": false,
+      "scim": false
+    },
+    "oauth": {
+      "enabled": false
+    }
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "workable-ai",
+  "name": "Workable AI",
+  "url": "https://intelloro.com/tools/workable-ai",
+  "tagline": "All-in-one HR software with an AI recruiting agent",
+  "category_id": "hr-recruitment",
+  "taskCategories": [
+    "hr-recruiting"
+  ],
+  "capabilities": [
+    "chat",
+    "writing",
+    "summarization",
+    "automation",
+    "agent",
+    "data-analysis",
+    "extraction"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://workable.com",
+  "documentationUrl": "https://www.workable.com/developers",
+  "status_page_url": "https://workable.statuspage.io/",
+  "companyName": "Workable",
+  "country": "United States",
+  "founding_year": 2012,
+  "launch_date": "2012-01-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "MOBILE",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "Danish",
+    "Dutch",
+    "French",
+    "Greek",
+    "Spanish"
+  ],
+  "input_types": [
+    "Text",
+    "Document",
+    "URL"
+  ],
+  "output_types": [
+    "Text",
+    "Document",
+    "CSV",
+    "PDF"
+  ],
+  "data_export_formats": [
+    "CSV",
+    "PDF"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "HELP_CENTER"
+  ],
+  "mcpServerType": "STREAMABLE_HTTP",
+  "supportsBYOModel": true,
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "chromeStoreUrl": "https://chromewebstore.google.com/detail/workable-extension-email/fomgcolbgdjbmnabgijnbmmmoimhlidi",
+  "app_store_url": "https://apps.apple.com/us/app/workable/id1164841670",
+  "play_store_url": "https://play.google.com/store/apps/details?id=com.workable.ats",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://workable.readme.io/reference/generate-an-access-token"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "OneLogin",
+        "Okta",
+        "Microsoft Entra ID",
+        "Google Workspace",
+        "Auth0",
+        "Ping Identity"
+      ],
+      "protocol": "SAML"
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "Microsoft",
+        "LinkedIn"
+      ]
+    }
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "codex-cli",
+  "name": "Codex CLI",
+  "url": "https://intelloro.com/tools/codex-cli",
+  "tagline": "Lightweight coding agent that runs in your terminal",
+  "category_id": "coding",
+  "taskCategories": [
+    "code-assistant",
+    "developer-platform"
+  ],
+  "capabilities": [
+    "code",
+    "code-review",
+    "automation",
+    "agent",
+    "search"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://github.com/openai/codex",
+  "documentationUrl": "https://learn.chatgpt.com/docs/codex/cli",
+  "changelogUrl": "https://github.com/openai/codex/blob/main/CHANGELOG.md",
+  "status_page_url": "https://status.openai.com",
+  "githubUrl": "https://github.com/openai/codex",
+  "githubStars": 129443,
+  "openSource": true,
+  "license": [
+    "Apache-2.0"
+  ],
+  "companyName": "OpenAI",
+  "country": "United States",
+  "founding_year": 2015,
+  "launch_date": "2025-04-16",
+  "pricing_type": "OPEN_SOURCE",
+  "platforms": [
+    "CLI",
+    "API"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Code",
+    "Text"
+  ],
+  "output_types": [
+    "Code",
+    "Text"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "GITHUB"
+  ],
+  "mcp_compatible": true,
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "worksOffline": true,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "vscodeMarketplaceUrl": "https://marketplace.visualstudio.com/items?itemName=openai.chatgpt",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "TypeScript",
+        "Python"
+      ],
+      "name": "Codex SDK",
+      "url": "https://www.npmjs.com/package/@openai/codex-sdk"
+    }
+  },
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "Microsoft",
+        "Apple"
+      ]
+    }
+  }
+}

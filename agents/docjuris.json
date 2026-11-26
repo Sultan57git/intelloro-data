@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "docjuris",
+  "name": "DocJuris",
+  "url": "https://intelloro.com/agents/docjuris",
+  "tagline": "AI Contract Review & Contract Negotiation Software",
+  "category_id": "legal-agents",
+  "taskCategories": [
+    "legal-compliance",
+    "finance-accounting",
+    "automation-agents"
+  ],
+  "capabilities": [
+    "writing",
+    "summarization",
+    "data-analysis",
+    "automation",
+    "search",
+    "extraction",
+    "rag"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "WORKFLOW",
+  "website_url": "https://www.docjuris.com",
+  "changelogUrl": "https://www.docjuris.com/blog",
+  "companyName": "DocJuris, Inc.",
+  "country": "United States",
+  "founding_year": 2017,
+  "launch_date": "2026-07-20",
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "input_types": [
+    "Document",
+    "Text",
+    "PDF"
+  ],
+  "output_types": [
+    "Document",
+    "Text",
+    "Spreadsheet"
+  ],
+  "data_export_formats": [
+    "DOCX",
+    "XLSX"
+  ],
+  "responseTime": "SLOW",
+  "support_channels": [
+    "SUPPORT_TICKET",
+    "HELP_CENTER",
+    "KNOWLEDGE_BASE",
+    "DOCUMENTATION"
+  ],
+  "hasTeamFeatures": true,
+  "noSignupRequired": true,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "docsUrl": "https://support.docjuris.com/hc/en-us/articles/4410284847245-API-Guide"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta"
+      ],
+      "protocol": "OIDC"
+    }
+  }
+}

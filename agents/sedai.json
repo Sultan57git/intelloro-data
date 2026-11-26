@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "sedai",
+  "name": "Sedai",
+  "url": "https://intelloro.com/agents/sedai",
+  "tagline": "The Optimization Platform for Cloud & AI",
+  "category_id": "it-ops-agents",
+  "taskCategories": [
+    "it-ops-agents"
+  ],
+  "capabilities": [
+    "automation",
+    "data-analysis",
+    "observability"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "AUTONOMOUS",
+  "website_url": "https://sedai.io",
+  "documentationUrl": "https://docs.sedai.io/get-started",
+  "companyName": "Sedai Inc.",
+  "country": "United States",
+  "founding_year": 2018,
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "API"
+  ],
+  "support_channels": [
+    "EMAIL",
+    "HELP_CENTER",
+    "DOCUMENTATION",
+    "SUPPORT_TICKET"
+  ],
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://sedai.io/demo",
+  "worksOffline": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "webhook": {
+      "enabled": true
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta"
+      ],
+      "protocol": "OIDC"
+    }
+  }
+}

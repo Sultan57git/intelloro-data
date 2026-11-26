@@ -1,0 +1,121 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "remove-bg",
+  "name": "Remove.bg",
+  "url": "https://intelloro.com/tools/remove-bg",
+  "tagline": "Remove Image Background — 100% automatic and free",
+  "category_id": "image-editing",
+  "taskCategories": [
+    "image-editing",
+    "image-generation",
+    "design-graphics",
+    "ecommerce"
+  ],
+  "capabilities": [
+    "image-gen",
+    "image-edit",
+    "automation"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://www.remove.bg/",
+  "documentationUrl": "https://www.remove.bg/api",
+  "changelogUrl": "https://www.remove.bg/api#api-changelog",
+  "status_page_url": "http://status.kaleido.ai",
+  "companyName": "Canva Austria GmbH",
+  "country": "Austria",
+  "founding_year": 2018,
+  "launch_date": "2018-01-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "DESKTOP",
+    "MOBILE",
+    "BROWSER_EXTENSION",
+    "API"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "Indonesian",
+    "German",
+    "English",
+    "Spanish",
+    "French",
+    "Italian",
+    "Portuguese",
+    "Russian",
+    "Korean",
+    "Japanese",
+    "Chinese (Simplified)",
+    "Chinese (Traditional)",
+    "Polish",
+    "Hungarian",
+    "Thai",
+    "Danish",
+    "Greek",
+    "Ukrainian",
+    "Malay",
+    "Vietnamese",
+    "Swedish",
+    "Turkish",
+    "Czech",
+    "Romanian",
+    "Latvian",
+    "Finnish",
+    "Bulgarian",
+    "Serbian",
+    "Slovenian"
+  ],
+  "input_types": [
+    "Image",
+    "URL"
+  ],
+  "output_types": [
+    "Image"
+  ],
+  "data_export_formats": [
+    "PNG",
+    "JPG",
+    "WebP",
+    "ZIP"
+  ],
+  "maxFileUploadSize": "22 MB",
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "HELP_CENTER",
+    "EMAIL"
+  ],
+  "hasDemo": true,
+  "demoUrl": "https://www.remove.bg/upload",
+  "noSignupRequired": true,
+  "worksOffline": false,
+  "requiresParentApp": false,
+  "play_store_url": "https://play.google.com/store/apps/details?id=bg.remove.android",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://www.remove.bg/api"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "Ruby",
+        "PHP",
+        "Python",
+        "JavaScript"
+      ],
+      "name": "Official Ruby Gem",
+      "url": "https://github.com/remove-bg/ruby"
+    }
+  },
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "Facebook"
+      ]
+    }
+  }
+}

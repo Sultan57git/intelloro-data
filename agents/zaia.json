@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "zaia",
+  "name": "Zaia",
+  "url": "https://intelloro.com/agents/zaia",
+  "tagline": "A plataforma para empresas que criam e vendem agentes de IA.",
+  "category_id": "customer-support",
+  "taskCategories": [
+    "multi-agent-systems",
+    "customer-support",
+    "automation-agents",
+    "sales-crm"
+  ],
+  "capabilities": [
+    "automation",
+    "chat",
+    "memory",
+    "data-analysis",
+    "search",
+    "voice",
+    "writing",
+    "extraction",
+    "rag"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://zaia.app",
+  "documentationUrl": "https://zaia.app/docs/",
+  "companyName": "Zaia",
+  "country": "Brazil",
+  "founding_year": 2023,
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB",
+    "API",
+    "MICROSOFT_TEAMS"
+  ],
+  "deployment_type": "CLOUD",
+  "input_types": [
+    "Text",
+    "Image",
+    "Audio",
+    "PDF",
+    "API"
+  ],
+  "output_types": [
+    "Text",
+    "Audio"
+  ],
+  "data_export_formats": [
+    "JSON"
+  ],
+  "support_channels": [
+    "DOCUMENTATION"
+  ],
+  "mcp_compatible": true,
+  "mcpServerType": "STREAMABLE_HTTP",
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://endless.zaia.app/platform/authenticate?utm_source=zaia-app&utm_medium=landing&utm_campaign=agencia",
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://zaia.app/api-reference/"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  }
+}

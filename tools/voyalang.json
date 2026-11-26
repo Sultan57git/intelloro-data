@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "voyalang",
+  "name": "VoyaLang",
+  "url": "https://intelloro.com/tools/voyalang",
+  "tagline": "Grade your IELTS Writing free. In seconds.",
+  "category_id": "education",
+  "taskCategories": [
+    "text-processing",
+    "education-learning"
+  ],
+  "capabilities": [
+    "writing",
+    "summarization"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://voyalang.com/",
+  "companyName": "VoyaLang",
+  "country": "Germany",
+  "founding_year": 2026,
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text"
+  ],
+  "output_types": [
+    "Text",
+    "PDF"
+  ],
+  "data_export_formats": [
+    "PDF"
+  ],
+  "responseTime": "SLOW",
+  "support_channels": [
+    "EMAIL",
+    "IN_APP_CHAT"
+  ],
+  "hasTeamFeatures": true,
+  "noSignupRequired": true,
+  "worksOffline": false,
+  "requiresParentApp": false
+}

@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "posit",
+  "name": "Posit",
+  "url": "https://intelloro.com/tools/posit",
+  "tagline": "Turn data science into business impact with an enterprise platform for the AI era.",
+  "category_id": "data-analytics",
+  "taskCategories": [
+    "data-analytics",
+    "automation-agents",
+    "developer-platform",
+    "code-assistant",
+    "mlops-training"
+  ],
+  "capabilities": [
+    "data-analysis",
+    "code",
+    "automation",
+    "rag"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://posit.co",
+  "documentationUrl": "https://docs.posit.co/",
+  "changelogUrl": "https://trust.posit.co/updates",
+  "status_page_url": "https://status.posit.co",
+  "companyName": "Posit Software, PBC",
+  "country": "United States",
+  "founding_year": 2009,
+  "launch_date": "2009-01-01",
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB",
+    "API",
+    "CLI"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Code",
+    "API"
+  ],
+  "output_types": [
+    "Code",
+    "Document"
+  ],
+  "support_channels": [
+    "SUPPORT_PORTAL",
+    "COMMUNITY_FORUM",
+    "KNOWLEDGE_BASE",
+    "DOCUMENTATION"
+  ],
+  "mcp_compatible": true,
+  "mcpServerType": "STREAMABLE_HTTP",
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://posit.co/demo-gallery",
+  "worksOffline": true,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://docs.posit.co/connect/api/"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "Python"
+      ],
+      "name": "posit-sdk",
+      "url": "https://github.com/posit-dev/posit-sdk-py/"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta",
+        "Microsoft Entra ID"
+      ],
+      "protocol": "SAML",
+      "scim": true
+    }
+  }
+}

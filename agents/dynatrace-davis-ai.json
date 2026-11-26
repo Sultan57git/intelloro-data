@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "dynatrace-davis-ai",
+  "name": "Dynatrace Intelligence",
+  "url": "https://intelloro.com/agents/dynatrace-davis-ai",
+  "tagline": "AI-powered observability built for the age of AI",
+  "category_id": "it-ops-agents",
+  "taskCategories": [
+    "ai-observability",
+    "it-ops-agents",
+    "automation-agents"
+  ],
+  "capabilities": [
+    "observability",
+    "automation",
+    "anomaly-detection",
+    "threat-detection",
+    "data-analysis",
+    "forecasting",
+    "extraction",
+    "code-review",
+    "chat"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "AUTONOMOUS",
+  "website_url": "https://www.dynatrace.com",
+  "documentationUrl": "https://docs.dynatrace.com/docs/analyze-explore-automate/dashboards-and-notebooks/dashboards-new/",
+  "status_page_url": "https://dynatrace.status.io/",
+  "companyName": "Dynatrace",
+  "country": "United States",
+  "founding_year": 2005,
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "Italian",
+    "Spanish",
+    "Japanese",
+    "French",
+    "German",
+    "Korean",
+    "Arabic",
+    "Portuguese",
+    "Chinese"
+  ],
+  "input_types": [
+    "Text",
+    "Code",
+    "API"
+  ],
+  "output_types": [
+    "Text",
+    "Code",
+    "JSON"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "EMAIL",
+    "COMMUNITY_FORUM",
+    "DOCUMENTATION"
+  ],
+  "mcpServerType": "STREAMABLE_HTTP",
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "docsUrl": "https://docs.dynatrace.com/docs/dynatrace-api"
+    },
+    "webhook": {
+      "enabled": true
+    },
+    "sandbox": {
+      "access": "LOGIN_REQUIRED"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta"
+      ],
+      "protocol": "SAML",
+      "scim": true
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google"
+      ]
+    }
+  }
+}

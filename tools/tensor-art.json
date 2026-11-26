@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "tensor-art",
+  "name": "Tensor.Art",
+  "url": "https://intelloro.com/tools/tensor-art",
+  "tagline": "FREE online image generator and model hosting site!",
+  "category_id": "image-generation",
+  "taskCategories": [
+    "image-generation",
+    "video-generation",
+    "image-editing"
+  ],
+  "capabilities": [
+    "image-gen",
+    "video-gen",
+    "image-edit",
+    "3d-gen"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://tensor.art",
+  "changelogUrl": "https://tensor.art/updates",
+  "companyName": "ECHO INTERNATIONAL HK LIMITED",
+  "country": "Hong Kong",
+  "founding_year": 2023,
+  "launch_date": "2023-01-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "API",
+    "MOBILE"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Image",
+    "Text"
+  ],
+  "output_types": [
+    "Image",
+    "Video"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "EMAIL"
+  ],
+  "hasDemo": true,
+  "demoUrl": "https://tensor.art/forge",
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "app_store_url": "https://apps.apple.com/us/app/tensorart-ai-model-generator/id6464487033",
+  "play_store_url": "https://play.google.com/store/apps/details?id=tech.echoing.tensor",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://tams-docs.tensor.art/docs/api/intro"
+    }
+  }
+}

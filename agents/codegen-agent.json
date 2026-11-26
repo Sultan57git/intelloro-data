@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "codegen-agent",
+  "name": "Codegen",
+  "url": "https://intelloro.com/agents/codegen-agent",
+  "tagline": "Find tools. Build agents.",
+  "category_id": "coding",
+  "taskCategories": [
+    "code-assistant",
+    "automation-agents"
+  ],
+  "capabilities": [
+    "code",
+    "automation",
+    "agent",
+    "data-analysis",
+    "writing",
+    "search"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "AUTONOMOUS",
+  "website_url": "https://clickup.com/brain/agents/codegen",
+  "documentationUrl": "https://docs.codegen.com/",
+  "status_page_url": "https://status.clickup.com/",
+  "companyName": "ClickUp",
+  "country": "United States",
+  "founding_year": 2023,
+  "launch_date": "2023-01-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "CLI",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Code",
+    "Text",
+    "URL",
+    "API"
+  ],
+  "output_types": [
+    "Code",
+    "Text",
+    "API"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "SLACK",
+    "DOCUMENTATION"
+  ],
+  "mcp_compatible": true,
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "auditLogs": true,
+  "requiresParentApp": true,
+  "parentPlatform": "ClickUp",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "Python"
+      ],
+      "url": "https://github.com/codegen-sh/codegen-sdk"
+    },
+    "webhook": {
+      "enabled": false
+    },
+    "sandbox": {
+      "access": "NONE"
+    }
+  },
+  "authCapabilities": {
+    "oauth": {
+      "enabled": false
+    }
+  }
+}

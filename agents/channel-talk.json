@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "channel-talk",
+  "name": "Channel Talk",
+  "url": "https://intelloro.com/agents/channel-talk",
+  "tagline": "An AI Business OS that puts your customers at the center of your business.",
+  "category_id": "customer-support",
+  "taskCategories": [
+    "customer-support",
+    "marketing-general",
+    "data-analytics",
+    "automation-agents",
+    "search-discovery"
+  ],
+  "capabilities": [
+    "chat",
+    "automation",
+    "data-analysis",
+    "rag",
+    "voice",
+    "search"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "ASSISTANT",
+  "website_url": "https://channel.io",
+  "documentationUrl": "https://docs.channel.io/help/en",
+  "changelogUrl": "https://docs.channel.io/updates/en",
+  "status_page_url": "https://status.channel.io",
+  "companyName": "Channel Corp.",
+  "country": "South Korea",
+  "founding_year": 2014,
+  "launch_date": "2026-01-19",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "MOBILE",
+    "API"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English",
+    "Korean",
+    "Japanese"
+  ],
+  "input_types": [
+    "Text",
+    "URL",
+    "API"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "support_channels": [
+    "EMAIL",
+    "CHAT",
+    "PHONE",
+    "SUPPORT_TICKET",
+    "HELP_CENTER",
+    "KNOWLEDGE_BASE",
+    "DOCUMENTATION"
+  ],
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://channel.io/us/",
+  "requiresParentApp": false,
+  "app_store_url": "https://apps.apple.com/us/app/channel-works/id1088828788",
+  "play_store_url": "https://play.google.com/store/apps/details?id=com.zoyi.channel.desk.android",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "docsUrl": "https://api-doc.channel.io"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "JavaScript"
+      ],
+      "name": "@channel.io/channel-web-sdk-loader",
+      "url": "https://www.npmjs.com/package/@channel.io/channel-web-sdk-loader"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta"
+      ],
+      "protocol": "SAML"
+    }
+  }
+}

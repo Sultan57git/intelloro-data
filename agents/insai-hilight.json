@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "insai-hilight",
+  "name": "inSai Hilight",
+  "url": "https://intelloro.com/agents/insai-hilight",
+  "tagline": "Turn your product into a marketing video.",
+  "category_id": "marketing",
+  "taskCategories": [
+    "marketing-general",
+    "video-generation",
+    "social-media"
+  ],
+  "capabilities": [
+    "video-gen",
+    "image-gen",
+    "automation",
+    "writing",
+    "translation"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://hi-light.ai",
+  "companyName": "Donson Marketing Technology pte. Ltd.",
+  "country": "Singapore",
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "Chinese"
+  ],
+  "input_types": [
+    "Image",
+    "URL",
+    "Text"
+  ],
+  "output_types": [
+    "Video",
+    "Image"
+  ],
+  "responseTime": "SLOW",
+  "support_channels": [
+    "EMAIL",
+    "ACCOUNT_MANAGER"
+  ],
+  "mcpServerType": "STREAMABLE_HTTP",
+  "hasDemo": true,
+  "demoUrl": "https://www.hi-light.ai/en/demo",
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC"
+    }
+  },
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google"
+      ]
+    }
+  }
+}

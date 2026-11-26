@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "ai-room-design",
+  "name": "AI Room Design",
+  "url": "https://intelloro.com/tools/ai-room-design",
+  "tagline": "Redesign your room free from your photo with AI Room Design.",
+  "category_id": "design",
+  "taskCategories": [
+    "design-graphics",
+    "image-generation"
+  ],
+  "capabilities": [
+    "image-gen",
+    "image-edit"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://airoommaker.com/",
+  "companyName": "AI Room Design",
+  "founding_year": 2026,
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "German",
+    "Spanish",
+    "French",
+    "Japanese",
+    "Korean"
+  ],
+  "input_types": [
+    "Image",
+    "Text"
+  ],
+  "output_types": [
+    "Image"
+  ],
+  "support_channels": [
+    "EMAIL"
+  ],
+  "hasDemo": true,
+  "demoUrl": "https://airoommaker.com/#design-studio",
+  "requiresParentApp": false
+}

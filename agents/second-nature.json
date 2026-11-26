@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "second-nature",
+  "name": "Second Nature",
+  "url": "https://intelloro.com/agents/second-nature",
+  "tagline": "AI Role Plays and Coaching that Turn Training into Go-To-Market Execution",
+  "category_id": "sales",
+  "taskCategories": [
+    "sales-crm",
+    "education-learning"
+  ],
+  "capabilities": [
+    "chat",
+    "writing",
+    "data-analysis",
+    "automation"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://secondnature.ai/",
+  "companyName": "Second Nature",
+  "country": "Israel",
+  "founding_year": 2019,
+  "launch_date": "2022-01-12",
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "Portuguese",
+    "Spanish",
+    "Hebrew",
+    "Dutch",
+    "German",
+    "French",
+    "Japanese",
+    "Polish",
+    "Italian",
+    "Swedish",
+    "Norwegian",
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Video",
+    "Document"
+  ],
+  "output_types": [
+    "Text",
+    "Audio"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL"
+  ],
+  "hasTeamFeatures": true,
+  "worksOffline": false,
+  "requiresParentApp": false,
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta",
+        "Microsoft Entra ID",
+        "Ping Identity"
+      ],
+      "protocol": "SAML",
+      "scim": true
+    }
+  }
+}

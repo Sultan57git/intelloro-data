@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "slidesai",
+  "name": "SlidesAI",
+  "url": "https://intelloro.com/tools/slidesai",
+  "tagline": "Turn Text, Docs & Prompts into Presentations in Seconds",
+  "category_id": "presentations",
+  "taskCategories": [
+    "design-graphics",
+    "general-writing",
+    "education-learning",
+    "data-analytics"
+  ],
+  "capabilities": [
+    "writing",
+    "image-gen",
+    "translation"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://www.slidesai.io",
+  "documentationUrl": "https://help.slidesai.io",
+  "changelogUrl": "https://help.slidesai.io/changelogs",
+  "companyName": "Zesterv FZE LLC",
+  "country": "United Arab Emirates",
+  "founding_year": 2023,
+  "launch_date": "2023-01-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "Spanish",
+    "French",
+    "German",
+    "Japanese",
+    "Arabic",
+    "Chinese",
+    "Russian",
+    "Indonesian",
+    "Korean",
+    "Czech",
+    "Vietnamese",
+    "Turkish",
+    "Swedish",
+    "Polish",
+    "Greek",
+    "Dutch",
+    "Estonian",
+    "Romanian",
+    "Slovenian",
+    "Italian",
+    "Portuguese"
+  ],
+  "input_types": [
+    "Text",
+    "Document",
+    "PDF"
+  ],
+  "output_types": [
+    "Document",
+    "PDF"
+  ],
+  "data_export_formats": [
+    "PPTX",
+    "PDF"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL",
+    "HELP_CENTER",
+    "KNOWLEDGE_BASE"
+  ],
+  "hasTeamFeatures": true,
+  "requiresParentApp": false,
+  "chromeStoreUrl": "https://chromewebstore.google.com/detail/quickanimate-for-google-s/nanlcljhllcmindpmieapjjbkchjkpgb",
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google"
+      ]
+    }
+  }
+}

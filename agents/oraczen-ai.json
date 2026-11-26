@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "oraczen-ai",
+  "name": "Oraczen Ai",
+  "url": "https://intelloro.com/agents/oraczen-ai",
+  "tagline": "The future of B2B commerce is agentic.",
+  "category_id": "autonomous",
+  "taskCategories": [
+    "multi-agent-systems",
+    "sales-crm",
+    "automation-agents",
+    "data-analytics",
+    "legal-compliance"
+  ],
+  "capabilities": [
+    "automation",
+    "data-analysis",
+    "memory",
+    "observability",
+    "summarization",
+    "translation"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://oraczen.ai",
+  "companyName": "Oraczen Inc.",
+  "country": "United States",
+  "founding_year": 2021,
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB",
+    "MOBILE",
+    "API"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text"
+  ],
+  "output_types": [
+    "Text",
+    "Document",
+    "Spreadsheet"
+  ],
+  "support_channels": [
+    "EMAIL"
+  ],
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "app_store_url": "https://apps.apple.com/us/app/auron-ai/id6763039033",
+  "play_store_url": "https://play.google.com/store/apps/details?id=ai.useauron.app",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://docs.useauron.ai/developer-resources/api-reference"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true
+    }
+  }
+}

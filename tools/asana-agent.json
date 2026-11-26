@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "asana-agent",
+  "name": "Asana AI Agent",
+  "url": "https://intelloro.com/tools/asana-agent",
+  "tagline": "Work & project management for human-agent teams",
+  "category_id": "project-management",
+  "taskCategories": [
+    "project-management",
+    "automation-agents",
+    "multi-agent-systems",
+    "data-analytics"
+  ],
+  "capabilities": [
+    "chat",
+    "writing",
+    "summarization",
+    "automation",
+    "agent",
+    "file-upload",
+    "data-analysis"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://asana.com",
+  "documentationUrl": "https://developers.asana.com/",
+  "changelogUrl": "https://asana.com/whats-new",
+  "status_page_url": "https://status.asana.com/",
+  "companyName": "Asana",
+  "country": "United States",
+  "founding_year": 2008,
+  "launch_date": "2024-01-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "MOBILE",
+    "DESKTOP",
+    "API",
+    "SLACK",
+    "MICROSOFT_TEAMS"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English",
+    "Indonesian",
+    "German",
+    "Spanish",
+    "French",
+    "Italian",
+    "Japanese",
+    "Korean",
+    "Dutch",
+    "Polish",
+    "Portuguese",
+    "Russian",
+    "Swedish",
+    "Traditional Chinese"
+  ],
+  "input_types": [
+    "Text",
+    "URL",
+    "Document",
+    "Spreadsheet",
+    "Image",
+    "PDF"
+  ],
+  "output_types": [
+    "Text",
+    "Document",
+    "Spreadsheet"
+  ],
+  "data_export_formats": [
+    "CSV",
+    "PDF",
+    "JSON"
+  ],
+  "maxFileUploadSize": "100MB",
+  "support_channels": [
+    "HELP_CENTER",
+    "COMMUNITY_FORUM",
+    "SUPPORT_TICKET",
+    "ACCOUNT_MANAGER"
+  ],
+  "mcpServerType": "STREAMABLE_HTTP",
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "auditLogs": true,
+  "requiresParentApp": true,
+  "parentPlatform": "Asana",
+  "chromeStoreUrl": "https://chromewebstore.google.com/detail/asana/khnpeclbnipcdacdkhejifenadikeghk",
+  "app_store_url": "https://apps.apple.com/us/app/asana-work-management/id489969512",
+  "play_store_url": "https://play.google.com/store/apps/details?id=com.asana.app",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://developers.asana.com/reference/rest-api-reference"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "JavaScript",
+        "Python"
+      ],
+      "name": "asana",
+      "url": "https://github.com/Asana/node-asana"
+    },
+    "webhook": {
+      "enabled": true
+    },
+    "sandbox": {
+      "access": "LOGIN_REQUIRED"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta",
+        "Microsoft Entra ID",
+        "Google Workspace",
+        "OneLogin"
+      ],
+      "protocol": "SAML",
+      "scim": true
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "Microsoft"
+      ]
+    }
+  }
+}

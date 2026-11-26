@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "typli-ai",
+  "name": "Typli.ai",
+  "url": "https://intelloro.com/tools/typli-ai",
+  "tagline": "Access all the best AI tools with one subscription.",
+  "category_id": "writing",
+  "taskCategories": [
+    "general-writing",
+    "image-generation",
+    "ai-chatbot",
+    "productivity",
+    "email-communication"
+  ],
+  "capabilities": [
+    "chat",
+    "writing",
+    "image-gen",
+    "summarization",
+    "translation"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://typli.ai",
+  "companyName": "Errante Group LLC",
+  "country": "United States",
+  "founding_year": 2021,
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "MOBILE",
+    "BROWSER_EXTENSION"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "Spanish",
+    "French",
+    "German",
+    "Chinese",
+    "Japanese",
+    "Korean",
+    "Italian",
+    "Portuguese"
+  ],
+  "input_types": [
+    "Text",
+    "Image",
+    "PDF"
+  ],
+  "output_types": [
+    "Text",
+    "Image",
+    "Document",
+    "PDF"
+  ],
+  "data_export_formats": [
+    "PDF"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL"
+  ],
+  "hasDemo": true,
+  "demoUrl": "https://typli.ai/ai-text-generator",
+  "noSignupRequired": true,
+  "requiresParentApp": false,
+  "firefoxUrl": "https://addons.mozilla.org/en-US/firefox/addon/typli-ai/",
+  "app_store_url": "https://apps.apple.com/app/typli/id6759199625",
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google"
+      ]
+    }
+  }
+}

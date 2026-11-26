@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "smart-meet",
+  "name": "Meetup",
+  "url": "https://intelloro.com/tools/smart-meet",
+  "tagline": "Meetings that write their own minutes.",
+  "category_id": "meeting-assistants",
+  "taskCategories": [
+    "productivity",
+    "text-processing",
+    "voice-speech"
+  ],
+  "capabilities": [
+    "chat",
+    "writing",
+    "summarization",
+    "speech-to-text",
+    "automation",
+    "file-upload"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://meetup.tanmaymirgal.dev",
+  "githubUrl": "https://github.com/Tanmay-Mirgal/Smart-Meet",
+  "githubStars": 1,
+  "companyName": "Meetup",
+  "country": "India",
+  "founding_year": 2026,
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "Hindi",
+    "Marathi"
+  ],
+  "input_types": [
+    "Audio"
+  ],
+  "output_types": [
+    "Text",
+    "Document"
+  ],
+  "data_export_formats": [
+    "PDF"
+  ],
+  "responseTime": "FAST",
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://meetup.tanmaymirgal.dev",
+  "noSignupRequired": false,
+  "requiresParentApp": false
+}

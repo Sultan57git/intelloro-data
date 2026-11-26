@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "article-forge",
+  "name": "Article Forge",
+  "url": "https://intelloro.com/tools/article-forge",
+  "tagline": "Get high-quality, SEO-optimized content in one click using advanced AI.",
+  "category_id": "writing",
+  "taskCategories": [
+    "general-writing",
+    "copywriting-marketing"
+  ],
+  "capabilities": [
+    "writing",
+    "seo-opt"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://www.articleforge.com",
+  "documentationUrl": "https://www.articleforge.com/how-it-works",
+  "companyName": "Glimpse.ai",
+  "country": "United States",
+  "founding_year": 2020,
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "responseTime": "SLOW",
+  "support_channels": [
+    "EMAIL"
+  ],
+  "hasTeamFeatures": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC"
+    }
+  }
+}

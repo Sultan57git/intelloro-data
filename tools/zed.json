@@ -1,0 +1,82 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "zed",
+  "name": "Zed",
+  "url": "https://intelloro.com/tools/zed",
+  "tagline": "Minimal, fast code editor for speed & AI collaboration",
+  "category_id": "coding",
+  "taskCategories": [
+    "code-assistant",
+    "developer-platform",
+    "automation-agents"
+  ],
+  "capabilities": [
+    "code",
+    "code-review",
+    "writing",
+    "chat",
+    "agent",
+    "file-upload",
+    "data-analysis",
+    "fine-tuning",
+    "embedding"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://zed.dev",
+  "documentationUrl": "https://zed.dev/docs",
+  "changelogUrl": "https://zed.dev/releases/stable",
+  "status_page_url": "https://status.zed.dev",
+  "githubUrl": "https://github.com/zed-industries/zed",
+  "githubStars": 91512,
+  "openSource": true,
+  "license": [
+    "GPL-3.0",
+    "Apache-2.0"
+  ],
+  "companyName": "Zed Industries",
+  "country": "United States",
+  "founding_year": 2021,
+  "pricing_type": "OPEN_SOURCE",
+  "platforms": [
+    "DESKTOP",
+    "CLI"
+  ],
+  "deployment_type": "SELF_HOSTED",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Code",
+    "Text"
+  ],
+  "output_types": [
+    "Code",
+    "Text"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL",
+    "COMMUNITY_FORUM",
+    "DISCORD",
+    "GITHUB",
+    "SUPPORT_TICKET",
+    "HELP_CENTER",
+    "KNOWLEDGE_BASE",
+    "DOCUMENTATION"
+  ],
+  "mcp_compatible": true,
+  "supportsBYOModel": true,
+  "hasTeamFeatures": true,
+  "noSignupRequired": true,
+  "worksOffline": true,
+  "requiresParentApp": false,
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "GitHub"
+      ]
+    }
+  }
+}

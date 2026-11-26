@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "uniphore",
+  "name": "Uniphore",
+  "url": "https://intelloro.com/agents/uniphore",
+  "tagline": "Unify data, knowledge, models, and agents to power AI execution",
+  "category_id": "conversational-interface-agents",
+  "taskCategories": [
+    "multi-agent-systems",
+    "ai-governance",
+    "customer-support",
+    "marketing-general",
+    "sales-crm"
+  ],
+  "capabilities": [
+    "automation",
+    "data-analysis",
+    "search",
+    "writing",
+    "summarization",
+    "extraction",
+    "forecasting",
+    "classification",
+    "rag",
+    "fine-tuning"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "AUTONOMOUS",
+  "website_url": "https://uniphore.com",
+  "companyName": "Uniphore",
+  "country": "United States",
+  "founding_year": 2008,
+  "launch_date": "2025-06-09",
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Audio"
+  ],
+  "output_types": [
+    "Text",
+    "Audio"
+  ],
+  "support_channels": [
+    "EMAIL"
+  ],
+  "mcp_compatible": true,
+  "functionCallingSupport": true,
+  "hasTeamFeatures": true,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "ENTERPRISE",
+      "type": "REST",
+      "docsUrl": "https://docs.businessai.uniphorecloud.com/api-reference/api"
+    },
+    "sandbox": {
+      "access": "LOGIN_REQUIRED"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "scim": true
+    }
+  }
+}

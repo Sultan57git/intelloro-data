@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "say",
+  "name": "say",
+  "url": "https://intelloro.com/tools/say",
+  "tagline": "Easily record and transcribe audio files into text using AI.",
+  "category_id": "voice-speech",
+  "taskCategories": [
+    "voice-speech",
+    "productivity"
+  ],
+  "capabilities": [
+    "speech-to-text",
+    "summarization"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://say.addy.ie",
+  "githubUrl": "https://github.com/addyosmani/say",
+  "githubStars": 400,
+  "openSource": true,
+  "license": [
+    "MIT"
+  ],
+  "companyName": "say",
+  "country": "Global",
+  "pricing_type": "OPEN_SOURCE",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Audio"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "data_export_formats": [
+    "TXT"
+  ],
+  "runtimeType": [
+    "wasm"
+  ],
+  "noSignupRequired": true,
+  "worksOffline": true,
+  "requiresParentApp": false
+}

@@ -1,0 +1,120 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "pulumi",
+  "name": "Pulumi",
+  "url": "https://intelloro.com/agents/pulumi",
+  "tagline": "The infrastructure as code platform for the AI era",
+  "category_id": "devops",
+  "taskCategories": [
+    "developer-platform",
+    "cybersecurity",
+    "automation-agents",
+    "multi-agent-systems"
+  ],
+  "capabilities": [
+    "automation",
+    "code",
+    "data-analysis",
+    "search"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://pulumi.com",
+  "documentationUrl": "https://www.pulumi.com/docs/",
+  "changelogUrl": "https://www.pulumi.com/releases/",
+  "status_page_url": "https://pulumi.statuspage.io/",
+  "githubUrl": "https://github.com/pulumi/pulumi",
+  "githubStars": 25905,
+  "openSource": true,
+  "license": [
+    "Apache-2.0"
+  ],
+  "companyName": "Pulumi Corp.",
+  "country": "United States",
+  "founding_year": 2017,
+  "launch_date": "2018-01-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "API",
+    "CLI"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Code",
+    "Text",
+    "API"
+  ],
+  "output_types": [
+    "Code",
+    "Text"
+  ],
+  "data_export_formats": [
+    "JSON"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "SUPPORT_TICKET",
+    "SLACK",
+    "EMAIL",
+    "CHAT",
+    "SUPPORT_PORTAL",
+    "HELP_CENTER",
+    "DOCUMENTATION"
+  ],
+  "mcp_compatible": true,
+  "mcpServerType": "STREAMABLE_HTTP",
+  "supportsBYOModel": true,
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "worksOffline": true,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://www.pulumi.com/docs/reference/cloud-rest-api/"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "JavaScript",
+        "TypeScript",
+        "Python",
+        "Go",
+        "C#"
+      ],
+      "name": "Pulumi ESC SDK",
+      "url": "https://www.npmjs.com/package/@pulumi/esc-sdk"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta",
+        "Microsoft Entra ID",
+        "Google Workspace",
+        "Auth0",
+        "OneLogin",
+        "JumpCloud"
+      ],
+      "protocol": "SAML",
+      "scim": true
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "GitHub",
+        "Google"
+      ]
+    }
+  }
+}

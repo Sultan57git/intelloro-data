@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "gamma",
+  "name": "Gamma",
+  "url": "https://intelloro.com/tools/gamma",
+  "tagline": "Your AI design partner for presentations, websites, and more",
+  "category_id": "presentations",
+  "taskCategories": [
+    "design-graphics",
+    "general-writing",
+    "productivity",
+    "social-media"
+  ],
+  "capabilities": [
+    "writing",
+    "image-gen",
+    "summarization",
+    "file-upload",
+    "data-analysis",
+    "automation",
+    "agent"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://gamma.app",
+  "documentationUrl": "https://developers.gamma.app/",
+  "changelogUrl": "https://developers.gamma.app/reference/changelog",
+  "status_page_url": "https://status.gamma.app",
+  "companyName": "Gamma Tech, Inc.",
+  "country": "United States",
+  "founding_year": 2020,
+  "launch_date": "2023-03-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "API",
+    "MOBILE"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Image",
+    "PDF",
+    "URL",
+    "Document",
+    "API"
+  ],
+  "output_types": [
+    "Text",
+    "Image",
+    "PDF",
+    "Document"
+  ],
+  "data_export_formats": [
+    "PDF",
+    "PPTX",
+    "PNG",
+    "Google Slides"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL",
+    "HELP_CENTER",
+    "COMMUNITY_FORUM",
+    "DOCUMENTATION"
+  ],
+  "mcp_compatible": true,
+  "mcpServerType": "STREAMABLE_HTTP",
+  "hasTeamFeatures": true,
+  "requiresParentApp": false,
+  "app_store_url": "https://apps.apple.com/us/app/gamma-app/id6768404578",
+  "play_store_url": "https://play.google.com/store/apps/details?id=app.gamma.mobile",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://developers.gamma.app/get-started/understanding-the-api-options"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta",
+        "Microsoft Entra ID",
+        "Google Workspace",
+        "OneLogin",
+        "Ping Identity",
+        "Auth0",
+        "JumpCloud"
+      ],
+      "protocol": "SAML",
+      "scim": true
+    }
+  }
+}

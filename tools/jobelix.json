@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "jobelix",
+  "name": "jobelix",
+  "url": "https://intelloro.com/tools/jobelix",
+  "tagline": "Land Your Dream Job While You Sleep",
+  "category_id": "hr-recruitment",
+  "taskCategories": [
+    "hr-recruiting",
+    "automation-agents"
+  ],
+  "capabilities": [
+    "writing",
+    "automation",
+    "search",
+    "data-analysis"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://www.jobelix.fr",
+  "githubUrl": "https://github.com/jobelix-dev/jobelix",
+  "githubStars": 1,
+  "license": [
+    "NOASSERTION"
+  ],
+  "companyName": "Jobelix",
+  "country": "France",
+  "founding_year": 2025,
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "DESKTOP"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Document"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "support_channels": [
+    "EMAIL"
+  ],
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "LinkedIn",
+        "GitHub"
+      ]
+    }
+  }
+}

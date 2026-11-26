@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "costrict",
+  "name": "costrict",
+  "url": "https://intelloro.com/agents/costrict",
+  "tagline": "AI infrastructure built for organization-wide R&D",
+  "category_id": "coding",
+  "taskCategories": [
+    "code-assistant",
+    "developer-platform",
+    "automation-agents",
+    "multi-agent-systems"
+  ],
+  "capabilities": [
+    "code",
+    "code-review",
+    "automation"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "COPILOT",
+  "website_url": "https://costrict.ai",
+  "documentationUrl": "https://docs.costrict.ai/en",
+  "githubUrl": "https://github.com/zgsm-ai/costrict",
+  "githubStars": 4451,
+  "license": [
+    "Apache-2.0"
+  ],
+  "companyName": "CoStrict",
+  "country": "Global",
+  "founding_year": 2000,
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB",
+    "CLI"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English",
+    "Chinese"
+  ],
+  "input_types": [
+    "Code"
+  ],
+  "output_types": [
+    "Code",
+    "Text"
+  ],
+  "mcp_compatible": true,
+  "hasTeamFeatures": true,
+  "worksOffline": true,
+  "requiresParentApp": false,
+  "vscodeMarketplaceUrl": "https://marketplace.visualstudio.com/items?itemName=zgsm-ai.zgsm",
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "GitHub"
+      ]
+    }
+  }
+}

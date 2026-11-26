@@ -1,0 +1,110 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "huggingface-agent",
+  "name": "HuggingFace Agent",
+  "url": "https://intelloro.com/tools/huggingface-agent",
+  "tagline": "Build and run agents in a few lines of code",
+  "category_id": "agent-builders",
+  "taskCategories": [
+    "orchestration-agents",
+    "multi-agent-systems",
+    "automation-agents",
+    "developer-platform"
+  ],
+  "capabilities": [
+    "agent",
+    "code",
+    "fine-tuning",
+    "model-eval",
+    "data-analysis",
+    "embedding",
+    "synthetic-data-gen"
+  ],
+  "productType": "FRAMEWORK",
+  "website_url": "https://huggingface.co/docs/smolagents",
+  "documentationUrl": "https://huggingface.co/docs",
+  "changelogUrl": "https://huggingface.co/changelog",
+  "status_page_url": "https://status.huggingface.co/",
+  "githubUrl": "https://github.com/huggingface/smolagents",
+  "githubStars": 29696,
+  "openSource": true,
+  "license": [
+    "Apache-2.0"
+  ],
+  "companyName": "Hugging Face",
+  "country": "United States",
+  "founding_year": 2016,
+  "launch_date": "2024-12-31",
+  "pricing_type": "OPEN_SOURCE",
+  "platforms": [
+    "API"
+  ],
+  "deployment_type": "SELF_HOSTED",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Image",
+    "Video",
+    "Audio",
+    "Code",
+    "API"
+  ],
+  "output_types": [
+    "Text",
+    "Image",
+    "Video",
+    "Audio",
+    "Code",
+    "API"
+  ],
+  "maxFileUploadSize": "500GB",
+  "runtimeType": [
+    "cuda",
+    "cpu",
+    "rocm"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "DISCORD",
+    "COMMUNITY_FORUM",
+    "GITHUB"
+  ],
+  "mcp_compatible": true,
+  "functionCallingSupport": true,
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://huggingface.co/spaces",
+  "noSignupRequired": false,
+  "worksOffline": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "docsUrl": "https://huggingface.co/docs"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "Python",
+        "JavaScript"
+      ],
+      "name": "huggingface_hub",
+      "url": "https://huggingface.co/docs/huggingface_hub"
+    },
+    "webhook": {
+      "enabled": false
+    },
+    "sandbox": {
+      "access": "PUBLIC"
+    }
+  },
+  "authCapabilities": {
+    "oauth": {
+      "enabled": false
+    }
+  }
+}

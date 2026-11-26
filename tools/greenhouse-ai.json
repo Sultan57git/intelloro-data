@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "greenhouse-ai",
+  "name": "Greenhouse",
+  "url": "https://intelloro.com/tools/greenhouse-ai",
+  "tagline": "Applicant tracking software & hiring platform",
+  "category_id": "hr-recruitment",
+  "taskCategories": [
+    "hr-recruiting",
+    "data-analytics",
+    "personal-assistant"
+  ],
+  "capabilities": [
+    "chat",
+    "writing",
+    "summarization",
+    "data-analysis",
+    "automation",
+    "agent",
+    "file-upload"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://greenhouse.com",
+  "changelogUrl": "https://www.greenhouse.com/greenhouse-latest-features",
+  "status_page_url": "https://status.greenhouse.io/",
+  "companyName": "Greenhouse Software, Inc.",
+  "country": "United States",
+  "founding_year": 2012,
+  "launch_date": "2013-01-01",
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB",
+    "API",
+    "MOBILE"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "German"
+  ],
+  "input_types": [
+    "Text"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "support_channels": [
+    "SUPPORT_PORTAL",
+    "HELP_CENTER",
+    "DOCUMENTATION"
+  ],
+  "hasTeamFeatures": true,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "chromeStoreUrl": "https://chromewebstore.google.com/detail/greenhouse-recruiting-chr/naooopefdfeangnkgmjpklgblnfmbaea",
+  "app_store_url": "https://apps.apple.com/us/app/greenhouse-recruiting/id1112028249",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://developers.greenhouse.io/harvest.html"
+    },
+    "webhook": {
+      "enabled": true
+    },
+    "sandbox": {
+      "access": "LOGIN_REQUIRED"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta",
+        "OneLogin",
+        "Google Workspace",
+        "Microsoft Entra ID",
+        "Ping Identity"
+      ],
+      "protocol": "SAML",
+      "scim": true
+    }
+  }
+}

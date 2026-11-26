@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "carbonchain",
+  "name": "CarbonChain",
+  "url": "https://intelloro.com/tools/carbonchain",
+  "tagline": "Track emissions. Accelerate climate action.",
+  "category_id": "climate-esg",
+  "taskCategories": [
+    "legal-compliance",
+    "data-analytics"
+  ],
+  "capabilities": [
+    "data-analysis",
+    "automation",
+    "forecasting"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://carbonchain.com/",
+  "changelogUrl": "https://www.carbonchain.com/product-releases/summer-2024",
+  "companyName": "CarbonChain.io Limited",
+  "country": "United Kingdom",
+  "founding_year": 2019,
+  "launch_date": "2019-01-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "API",
+    "Document",
+    "Spreadsheet"
+  ],
+  "output_types": [
+    "Document",
+    "Text",
+    "CSV"
+  ],
+  "support_channels": [
+    "EMAIL",
+    "SUPPORT_TICKET"
+  ],
+  "hasTeamFeatures": true,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "protocol": "SAML"
+    }
+  }
+}

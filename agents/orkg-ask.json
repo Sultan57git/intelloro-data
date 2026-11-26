@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "orkg-ask",
+  "name": "ORKG Ask",
+  "url": "https://intelloro.com/agents/orkg-ask",
+  "tagline": "Find research you are actually looking for",
+  "category_id": "research",
+  "taskCategories": [
+    "research-science",
+    "search-discovery"
+  ],
+  "capabilities": [
+    "search",
+    "rag",
+    "summarization",
+    "extraction"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://ask.orkg.org",
+  "documentationUrl": "https://api.ask.orkg.org/docs",
+  "changelogUrl": "https://ask.orkg.org/whats-new",
+  "status_page_url": "https://status.ask.orkg.org/status/ask",
+  "openSource": true,
+  "license": [
+    "MIT"
+  ],
+  "companyName": "Technische Informationsbibliothek (TIB)",
+  "country": "Germany",
+  "launch_date": "2025-05-26",
+  "pricing_type": "OPEN_SOURCE",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text"
+  ],
+  "output_types": [
+    "Text",
+    "CSV"
+  ],
+  "data_export_formats": [
+    "CSV",
+    "BibTeX"
+  ],
+  "support_channels": [
+    "EMAIL"
+  ],
+  "mcpServerType": "SSE",
+  "noSignupRequired": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://api.ask.orkg.org/docs"
+    }
+  }
+}

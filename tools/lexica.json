@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "lexica",
+  "name": "Lexica",
+  "url": "https://intelloro.com/tools/lexica",
+  "tagline": "Generate AI images and explore a vast gallery of prompts and creations.",
+  "category_id": "image-generation",
+  "taskCategories": [
+    "image-generation",
+    "search-discovery"
+  ],
+  "capabilities": [
+    "image-gen"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://lexica.art",
+  "documentationUrl": "https://lexica.art/docs",
+  "companyName": "Lexica",
+  "country": "United States",
+  "founding_year": 2022,
+  "launch_date": "2022-01-01",
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "input_types": [
+    "Text",
+    "URL"
+  ],
+  "output_types": [
+    "Image",
+    "JSON"
+  ],
+  "support_channels": [
+    "DISCORD"
+  ],
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://lexica.art/docs"
+    }
+  }
+}

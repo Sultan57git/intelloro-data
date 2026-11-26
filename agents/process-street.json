@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "process-street",
+  "name": "Process Street",
+  "url": "https://intelloro.com/agents/process-street",
+  "tagline": "Systemize execution. Prove compliance.",
+  "category_id": "workflow",
+  "taskCategories": [
+    "automation-agents",
+    "legal-compliance",
+    "productivity",
+    "hr-recruiting"
+  ],
+  "capabilities": [
+    "automation",
+    "data-analysis",
+    "writing",
+    "search",
+    "memory"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://www.process.st/",
+  "documentationUrl": "https://www.process.st/product/docs/",
+  "changelogUrl": "https://www.process.st/help/blog/",
+  "status_page_url": "https://status.process.st/",
+  "companyName": "Process Street",
+  "country": "United States",
+  "founding_year": 2014,
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB",
+    "MOBILE",
+    "API",
+    "SLACK",
+    "MICROSOFT_TEAMS"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Document",
+    "Spreadsheet",
+    "API"
+  ],
+  "output_types": [
+    "Text",
+    "Document",
+    "Spreadsheet"
+  ],
+  "maxFileUploadSize": "100MB/file",
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "HELP_CENTER"
+  ],
+  "mcpServerType": "STREAMABLE_HTTP",
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "worksOffline": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "chromeStoreUrl": "https://chromewebstore.google.com/detail/process-street/mhlmgdokcbbhhpcdnlnejokcjhdphagf",
+  "app_store_url": "https://apps.apple.com/us/app/process-street/id1523499559",
+  "play_store_url": "https://play.google.com/store/apps/details?id=st.process.mobile",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://public-api.process.st/api/v1.1/docs/index.html"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta",
+        "Microsoft Entra ID",
+        "OneLogin",
+        "Salesforce"
+      ],
+      "protocol": "SAML",
+      "scim": true
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "Microsoft"
+      ]
+    }
+  }
+}

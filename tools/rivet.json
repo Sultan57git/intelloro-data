@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "rivet",
+  "name": "Rivet",
+  "url": "https://intelloro.com/tools/rivet",
+  "tagline": "The Open-Source Visual AI Programming Environment",
+  "category_id": "agent-builders",
+  "taskCategories": [
+    "automation-agents",
+    "multi-agent-systems",
+    "developer-platform",
+    "prompt-engineering"
+  ],
+  "capabilities": [
+    "chat",
+    "code",
+    "writing",
+    "automation",
+    "agent",
+    "rag",
+    "prompt-opt"
+  ],
+  "productType": "FRAMEWORK",
+  "website_url": "https://rivet.ironcladapp.com",
+  "documentationUrl": "https://rivet.ironcladapp.com/docs",
+  "changelogUrl": "https://github.com/Ironclad/rivet/releases",
+  "githubUrl": "https://github.com/Ironclad/rivet",
+  "githubStars": 4702,
+  "openSource": true,
+  "license": [
+    "MIT"
+  ],
+  "companyName": "Ironclad, Inc.",
+  "country": "United States",
+  "founding_year": 2014,
+  "launch_date": "2023-09-08",
+  "pricing_type": "OPEN_SOURCE",
+  "platforms": [
+    "DESKTOP",
+    "API"
+  ],
+  "deployment_type": "SELF_HOSTED",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Code"
+  ],
+  "output_types": [
+    "Text",
+    "Code"
+  ],
+  "data_export_formats": [
+    "YAML"
+  ],
+  "support_channels": [
+    "DISCORD",
+    "GITHUB",
+    "DOCUMENTATION"
+  ],
+  "mcp_compatible": true,
+  "functionCallingSupport": true,
+  "hasTeamFeatures": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://rivet.ironcladapp.com/docs/cli/serve"
+    },
+    "sdk": {
+      "available": false
+    }
+  }
+}

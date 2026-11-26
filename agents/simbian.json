@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "simbian",
+  "name": "Simbian",
+  "url": "https://intelloro.com/agents/simbian",
+  "tagline": "Self-improving SecOps — AI agents to stop AI attacks",
+  "category_id": "security",
+  "taskCategories": [
+    "cybersecurity",
+    "legal-compliance"
+  ],
+  "capabilities": [
+    "automation",
+    "data-analysis",
+    "threat-detection",
+    "anomaly-detection"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "AUTONOMOUS",
+  "website_url": "https://www.simbian.ai",
+  "status_page_url": "https://status.simbian.ai/",
+  "companyName": "Simbian, Inc.",
+  "country": "United States",
+  "founding_year": 2023,
+  "launch_date": "2024-10-10",
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "HYBRID",
+  "input_types": [
+    "Text",
+    "PDF",
+    "Document",
+    "URL"
+  ],
+  "output_types": [
+    "Text",
+    "Document"
+  ],
+  "responseTime": "SLOW",
+  "support_channels": [
+    "HELP_CENTER",
+    "KNOWLEDGE_BASE"
+  ],
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "worksOffline": true,
+  "requiresParentApp": false
+}

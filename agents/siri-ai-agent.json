@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "siri-ai-agent",
+  "name": "Siri AI Agent",
+  "url": "https://intelloro.com/agents/siri-ai-agent",
+  "tagline": "Apple Intelligence and Siri — your personal AI assistant",
+  "category_id": "assistant",
+  "taskCategories": [
+    "personal-assistant",
+    "voice-speech",
+    "email-communication",
+    "search-discovery"
+  ],
+  "capabilities": [
+    "chat",
+    "voice",
+    "automation",
+    "search",
+    "memory"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "ASSISTANT",
+  "website_url": "https://apple.com/siri",
+  "documentationUrl": "https://support.apple.com/guide/security/welcome/web",
+  "status_page_url": "https://www.apple.com/support/systemstatus/",
+  "companyName": "Apple",
+  "country": "United States",
+  "founding_year": 1976,
+  "launch_date": "2011-10-04",
+  "pricing_type": "FREE",
+  "platforms": [
+    "MOBILE",
+    "DESKTOP"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Audio"
+  ],
+  "output_types": [
+    "Text",
+    "Audio"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "CHAT",
+    "PHONE"
+  ],
+  "mcp_compatible": false,
+  "noSignupRequired": false,
+  "worksOffline": true,
+  "requiresParentApp": true,
+  "app_store_url": "https://apps.apple.com/us/app/siri/id6758482875",
+  "developerAccess": {
+    "api": {
+      "access": "NONE"
+    },
+    "sdk": {
+      "available": false
+    },
+    "webhook": {
+      "enabled": false
+    },
+    "sandbox": {
+      "access": "NONE"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": false,
+      "scim": false
+    },
+    "oauth": {
+      "enabled": false
+    }
+  }
+}

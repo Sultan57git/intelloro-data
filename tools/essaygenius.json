@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "essaygenius",
+  "name": "EssayGenius",
+  "url": "https://intelloro.com/tools/essaygenius",
+  "tagline": "Research, draft, and cite in one place with AI that sharpens your argument without taking over your voice.",
+  "category_id": "writing",
+  "taskCategories": [
+    "general-writing",
+    "research-science",
+    "text-processing",
+    "productivity"
+  ],
+  "capabilities": [
+    "writing",
+    "summarization",
+    "search",
+    "rag",
+    "file-upload",
+    "data-analysis",
+    "prompt-opt"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://essaygenius.ai",
+  "documentationUrl": "https://essaygenius.ai/guide",
+  "companyName": "EssayGenius",
+  "country": "Global",
+  "founding_year": 2026,
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "Spanish",
+    "Portuguese",
+    "German",
+    "French",
+    "Japanese",
+    "Korean",
+    "Italian",
+    "Indonesian",
+    "Dutch",
+    "Polish",
+    "Turkish",
+    "Vietnamese"
+  ],
+  "input_types": [
+    "Text",
+    "PDF",
+    "URL"
+  ],
+  "output_types": [
+    "Text",
+    "PDF",
+    "Document",
+    "CSV",
+    "JSON"
+  ],
+  "data_export_formats": [
+    "DOCX",
+    "PDF",
+    "MARKDOWN",
+    "HTML",
+    "TXT"
+  ],
+  "support_channels": [
+    "EMAIL",
+    "HELP_CENTER"
+  ],
+  "noSignupRequired": true,
+  "worksOffline": true,
+  "requiresParentApp": false
+}

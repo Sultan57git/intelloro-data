@@ -1,0 +1,94 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "ai-flow-eu",
+  "name": "AI-Flow.eu",
+  "url": "https://intelloro.com/agents/ai-flow-eu",
+  "tagline": "Grounded AI agents for your company's data",
+  "category_id": "conversational-interface-agents",
+  "taskCategories": [
+    "multi-agent-systems",
+    "automation-agents",
+    "search-discovery",
+    "data-analytics",
+    "ai-evaluation"
+  ],
+  "capabilities": [
+    "chat",
+    "search",
+    "browsing",
+    "memory",
+    "file-upload",
+    "data-analysis",
+    "automation",
+    "agent",
+    "rag",
+    "extraction",
+    "model-eval",
+    "observability"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://ai-flow.eu",
+  "documentationUrl": "https://ai-flow.eu/user-guide",
+  "companyName": "Fundation GmbH",
+  "country": "Germany",
+  "founding_year": 2022,
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "API",
+    "MICROSOFT_TEAMS"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "German"
+  ],
+  "input_types": [
+    "Text",
+    "Document",
+    "Spreadsheet",
+    "URL",
+    "API"
+  ],
+  "output_types": [
+    "Text",
+    "Document",
+    "Spreadsheet"
+  ],
+  "data_export_formats": [
+    "XLSX"
+  ],
+  "support_channels": [
+    "EMAIL",
+    "ACCOUNT_MANAGER"
+  ],
+  "mcp_compatible": true,
+  "supportsBYOModel": true,
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://ai-flow.eu/p/tvoed-hr-expert",
+  "noSignupRequired": true,
+  "worksOffline": true,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://ai-flow.eu/api/docs#workflow"
+    },
+    "sandbox": {
+      "access": "LOGIN_REQUIRED"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Microsoft Entra ID"
+      ],
+      "protocol": "SAML"
+    }
+  }
+}

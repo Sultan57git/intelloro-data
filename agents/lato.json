@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "lato",
+  "name": "LATO",
+  "url": "https://intelloro.com/agents/lato",
+  "tagline": "Agent-native research for investors",
+  "category_id": "research",
+  "taskCategories": [
+    "marketing-general",
+    "data-analytics",
+    "legal-compliance"
+  ],
+  "capabilities": [
+    "search",
+    "browsing",
+    "data-analysis",
+    "automation",
+    "voice",
+    "writing",
+    "summarization",
+    "extraction",
+    "memory"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://www.latolabs.io",
+  "companyName": "LATO Tec Inc.",
+  "country": "United States",
+  "founding_year": 2026,
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Document",
+    "Spreadsheet"
+  ],
+  "output_types": [
+    "Text",
+    "Audio",
+    "Document",
+    "Spreadsheet"
+  ],
+  "responseTime": "SLOW",
+  "support_channels": [
+    "EMAIL"
+  ],
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://www.latolabs.io/book",
+  "noSignupRequired": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "WorkOS"
+      ],
+      "protocol": "SAML",
+      "scim": true
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "Microsoft"
+      ]
+    }
+  }
+}

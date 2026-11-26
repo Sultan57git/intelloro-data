@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "tesla-fsd",
+  "name": "Tesla FSD",
+  "url": "https://intelloro.com/agents/tesla-fsd",
+  "tagline": "Makes every drive easier with advanced driver-assistance features under active supervision.",
+  "category_id": "physical-agents",
+  "taskCategories": [
+    "physical-agents"
+  ],
+  "capabilities": [
+    "automation",
+    "vision"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://tesla.com",
+  "changelogUrl": "https://www.tesla.com/updates",
+  "companyName": "Tesla",
+  "country": "United States",
+  "founding_year": 2003,
+  "pricing_type": "PAID",
+  "platforms": [
+    "MOBILE"
+  ],
+  "languages_supported": [
+    "English",
+    "French",
+    "Spanish",
+    "Hebrew",
+    "Arabic",
+    "Chinese",
+    "Japanese",
+    "Thai",
+    "Korean",
+    "Dutch",
+    "Czech",
+    "Danish",
+    "Estonian",
+    "German",
+    "Greek",
+    "Croatian",
+    "Hungarian",
+    "Icelandic",
+    "Italian",
+    "Latvian",
+    "Lithuanian",
+    "Norwegian",
+    "Polish",
+    "Portuguese",
+    "Romanian",
+    "Slovak",
+    "Slovenian",
+    "Swedish",
+    "Finnish",
+    "Turkish"
+  ],
+  "support_channels": [
+    "EMAIL",
+    "SUPPORT_TICKET"
+  ],
+  "noSignupRequired": false,
+  "worksOffline": true,
+  "app_store_url": "https://apps.apple.com/us/app/tesla/id582007913",
+  "play_store_url": "https://play.google.com/store/apps/details?id=com.teslamotors.tesla"
+}

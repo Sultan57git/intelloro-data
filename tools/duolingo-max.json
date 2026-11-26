@@ -1,0 +1,96 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "duolingo-max",
+  "name": "Duolingo Max",
+  "url": "https://intelloro.com/tools/duolingo-max",
+  "tagline": "The most fun way to learn languages, chess, and more",
+  "category_id": "education",
+  "taskCategories": [
+    "education-learning",
+    "personal-assistant"
+  ],
+  "capabilities": [
+    "chat",
+    "writing",
+    "translation",
+    "voice",
+    "speech-to-text"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://duolingo.com",
+  "documentationUrl": "https://www.duolingo.com/help",
+  "status_page_url": "https://status.duolingo.com/",
+  "companyName": "Duolingo, Inc.",
+  "country": "United States",
+  "founding_year": 2011,
+  "launch_date": "2023-03-14",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "MOBILE"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "Arabic",
+    "Bangla",
+    "Czech",
+    "German",
+    "Greek",
+    "English",
+    "Spanish",
+    "French",
+    "Hindi",
+    "Hungarian",
+    "Indonesian",
+    "Italian",
+    "Japanese",
+    "Kannada",
+    "Korean",
+    "Marathi",
+    "Dutch",
+    "Punjabi",
+    "Polish",
+    "Portuguese",
+    "Romanian",
+    "Russian",
+    "Swedish",
+    "Tamil",
+    "Telugu",
+    "Thai",
+    "Filipino",
+    "Turkish",
+    "Ukrainian",
+    "Urdu",
+    "Vietnamese",
+    "Chinese"
+  ],
+  "input_types": [
+    "Text",
+    "Audio"
+  ],
+  "output_types": [
+    "Text",
+    "Audio"
+  ],
+  "data_export_formats": [
+    "JSON"
+  ],
+  "support_channels": [
+    "EMAIL",
+    "HELP_CENTER"
+  ],
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "app_store_url": "https://itunes.apple.com/app/duolingo-learn-spanish-french/id570060128",
+  "play_store_url": "https://play.google.com/store/apps/details?id=com.duolingo",
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "Facebook"
+      ]
+    }
+  }
+}

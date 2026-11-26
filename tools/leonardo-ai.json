@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "leonardo-ai",
+  "name": "Leonardo.ai",
+  "url": "https://intelloro.com/tools/leonardo-ai",
+  "tagline": "The Creator-First Generative AI Platform",
+  "category_id": "image-generation",
+  "productType": "STANDALONE",
+  "website_url": "https://leonardo.ai",
+  "documentationUrl": "https://docs.leonardo.ai/docs",
+  "changelogUrl": "https://app.leonardo.ai/changelog",
+  "companyName": "Leonardo Interactive Pty Ltd",
+  "country": "Australia",
+  "founding_year": 2022,
+  "launch_date": "2022-01-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "MOBILE",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "HELP_CENTER",
+    "EMAIL"
+  ],
+  "hasTeamFeatures": true,
+  "requiresParentApp": false,
+  "app_store_url": "https://apps.apple.com/us/app/leonardo-ai-image-generator/id1662773014",
+  "play_store_url": "https://play.google.com/store/apps/details?id=ai.leonardo.leonardo",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://docs.leonardo.ai/reference/getuserself"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "Python",
+        "TypeScript"
+      ],
+      "name": "Leonardo Python SDK",
+      "url": "https://github.com/Leonardo-Interactive/leonardo-python-sdk"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  }
+}

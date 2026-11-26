@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "mode-analytics",
+  "name": "Mode Analytics",
+  "url": "https://intelloro.com/tools/mode-analytics",
+  "tagline": "Modern Business Intelligence — better data, better decisions",
+  "category_id": "data-analytics",
+  "taskCategories": [
+    "data-analytics"
+  ],
+  "capabilities": [
+    "data-analysis",
+    "file-upload",
+    "automation",
+    "embedding"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://mode.com",
+  "documentationUrl": "https://mode.com/developer/api-reference/introduction/",
+  "changelogUrl": "https://updates.mode.com/",
+  "status_page_url": "https://status.modeanalytics.com/",
+  "companyName": "ThoughtSpot",
+  "country": "United States",
+  "founding_year": 2013,
+  "launch_date": "2013-01-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Code",
+    "API"
+  ],
+  "output_types": [
+    "Text",
+    "Document"
+  ],
+  "support_channels": [
+    "HELP_CENTER",
+    "SUPPORT_PORTAL",
+    "IN_APP_CHAT",
+    "EMAIL",
+    "DOCUMENTATION"
+  ],
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://mode.com/developer/api-reference/introduction/"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta",
+        "Microsoft Entra ID"
+      ],
+      "protocol": "SAML",
+      "scim": true
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "Microsoft"
+      ]
+    }
+  }
+}

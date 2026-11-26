@@ -1,0 +1,122 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "smartsheet-ai",
+  "name": "Smartsheet AI",
+  "url": "https://intelloro.com/tools/smartsheet-ai",
+  "tagline": "Intelligent Work Management Platform",
+  "category_id": "project-management",
+  "taskCategories": [
+    "project-management",
+    "automation-agents",
+    "data-analytics"
+  ],
+  "capabilities": [
+    "automation",
+    "chat",
+    "data-analysis",
+    "writing",
+    "summarization",
+    "translation",
+    "vision"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://smartsheet.com",
+  "documentationUrl": "https://developers.smartsheet.com/",
+  "changelogUrl": "https://www.smartsheet.com/content-center/product-news/release-notes",
+  "status_page_url": "https://status.smartsheet.com",
+  "companyName": "Smartsheet",
+  "country": "United States",
+  "founding_year": 2005,
+  "launch_date": "2006-01-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "MOBILE",
+    "DESKTOP",
+    "API"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English",
+    "French",
+    "German",
+    "Italian",
+    "Japanese",
+    "Portuguese",
+    "Russian",
+    "Spanish"
+  ],
+  "input_types": [
+    "Text",
+    "Image",
+    "Video",
+    "Document",
+    "Spreadsheet",
+    "API"
+  ],
+  "output_types": [
+    "Text",
+    "Document",
+    "Spreadsheet"
+  ],
+  "data_export_formats": [
+    "XLSX",
+    "PDF",
+    "PNG"
+  ],
+  "maxFileUploadSize": "250 MB",
+  "support_channels": [
+    "HELP_CENTER"
+  ],
+  "mcpServerType": "STREAMABLE_HTTP",
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "worksOffline": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "app_store_url": "https://apps.apple.com/us/app/smartsheet-projects-teams/id568421135",
+  "play_store_url": "https://play.google.com/store/apps/details?id=com.smartsheet.android",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://developers.smartsheet.com/api/smartsheet/openapi"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "JavaScript",
+        "Python",
+        "Java",
+        "C#"
+      ],
+      "name": "smartsheet-python-sdk",
+      "url": "https://github.com/smartsheet/smartsheet-python-sdk"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Google Workspace",
+        "Microsoft Entra ID",
+        "Okta",
+        "Ping Identity"
+      ],
+      "protocol": "SAML",
+      "scim": true
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "Microsoft",
+        "Apple"
+      ]
+    }
+  }
+}

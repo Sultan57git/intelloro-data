@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "pravraha",
+  "name": "PravRaha",
+  "url": "https://intelloro.com/agents/pravraha",
+  "tagline": "Pipeline is engineered. Not prayed for.",
+  "category_id": "sales",
+  "taskCategories": [
+    "sales-crm",
+    "automation-agents",
+    "email-communication"
+  ],
+  "capabilities": [
+    "data-analysis",
+    "automation",
+    "writing",
+    "forecasting",
+    "extraction",
+    "recommendation",
+    "search"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "AUTONOMOUS",
+  "website_url": "https://pravraha.com",
+  "documentationUrl": "https://pravraha.com/how-it-works",
+  "companyName": "Pravraha Software Technology Private Limited",
+  "country": "India",
+  "founding_year": 2025,
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Document",
+    "API"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "data_export_formats": [
+    "CSV",
+    "JSON"
+  ],
+  "support_channels": [
+    "EMAIL"
+  ],
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "authCapabilities": {
+    "sso": {
+      "enabled": true
+    }
+  }
+}

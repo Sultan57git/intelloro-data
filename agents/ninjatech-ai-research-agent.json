@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "ninjatech-ai-research-agent",
+  "name": "NinjaTech AI Research Agent",
+  "url": "https://intelloro.com/agents/ninjatech-ai-research-agent",
+  "tagline": "Infinite Automation & SaaS Factory",
+  "category_id": "research",
+  "taskCategories": [
+    "research-science",
+    "automation-agents",
+    "data-analytics",
+    "code-assistant",
+    "general-writing"
+  ],
+  "capabilities": [
+    "search",
+    "data-analysis",
+    "automation",
+    "writing",
+    "code",
+    "memory",
+    "browsing",
+    "file-upload",
+    "extraction"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "AUTONOMOUS",
+  "website_url": "https://www.ninjatech.ai/product/ai-research-agent",
+  "documentationUrl": "https://support.ninjatech.ai/",
+  "companyName": "NinjaTech AI, Inc.",
+  "country": "United States",
+  "founding_year": 2023,
+  "launch_date": "2024-05-21",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "SLACK",
+    "MICROSOFT_TEAMS",
+    "API",
+    "MOBILE"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English",
+    "Chinese",
+    "Spanish",
+    "Japanese",
+    "German",
+    "Korean",
+    "Hindi",
+    "Portuguese",
+    "French",
+    "Arabic",
+    "Italian"
+  ],
+  "input_types": [
+    "Text",
+    "Image",
+    "PDF",
+    "Code",
+    "URL",
+    "CSV",
+    "Spreadsheet",
+    "Document"
+  ],
+  "output_types": [
+    "Text",
+    "Code",
+    "Image",
+    "Document",
+    "Spreadsheet",
+    "JSON",
+    "CSV"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "EMAIL",
+    "IN_APP_CHAT"
+  ],
+  "mcp_compatible": true,
+  "supportsBYOModel": true,
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "worksOffline": true,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "play_store_url": "https://play.google.com/store/apps/details?id=ai.ninjatech.mobile",
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "scim": true
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "Apple",
+        "Microsoft",
+        "LinkedIn"
+      ]
+    }
+  }
+}

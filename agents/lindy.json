@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "lindy",
+  "name": "Lindy",
+  "url": "https://intelloro.com/agents/lindy",
+  "tagline": "The AI teammate that lets you do more",
+  "category_id": "workflow",
+  "taskCategories": [
+    "automation-agents",
+    "personal-assistant",
+    "customer-support",
+    "data-analytics",
+    "search-discovery",
+    "email-communication",
+    "productivity",
+    "marketing-general",
+    "sales-crm",
+    "code-assistant"
+  ],
+  "capabilities": [
+    "automation",
+    "data-analysis",
+    "scheduling",
+    "chat",
+    "summarization",
+    "search",
+    "writing"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "WORKFLOW",
+  "website_url": "https://www.lindy.ai",
+  "documentationUrl": "https://docs.lindy.ai/",
+  "changelogUrl": "https://www.lindy.ai/changelog",
+  "status_page_url": "https://status.lindy.ai/",
+  "companyName": "Lindy",
+  "country": "United States",
+  "founding_year": 2023,
+  "launch_date": "2023-01-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Document",
+    "Spreadsheet",
+    "URL",
+    "Audio"
+  ],
+  "output_types": [
+    "Text",
+    "Document",
+    "Spreadsheet",
+    "Image",
+    "PDF",
+    "Code",
+    "URL",
+    "JSON"
+  ],
+  "data_export_formats": [
+    "PDF"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "EMAIL"
+  ],
+  "mcp_compatible": true,
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "worksOffline": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "chromeStoreUrl": "https://chromewebstore.google.com/detail/lindy/fohjedcmhibnopejedjaffgmmkoflbam",
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "scim": true
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "Microsoft"
+      ]
+    }
+  }
+}

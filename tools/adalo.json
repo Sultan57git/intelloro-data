@@ -1,0 +1,96 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "adalo",
+  "name": "Adalo",
+  "url": "https://intelloro.com/tools/adalo",
+  "tagline": "Visual no-code app builder — now powered by AI",
+  "category_id": "no-code",
+  "taskCategories": [
+    "nocode-builder",
+    "design-graphics",
+    "automation-agents"
+  ],
+  "capabilities": [
+    "automation",
+    "chat"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://adalo.com",
+  "documentationUrl": "https://developers.adalo.com/docs/basics/introduction",
+  "changelogUrl": "https://adalo.canny.io/",
+  "status_page_url": "https://status.adalo.com/",
+  "companyName": "Adalo",
+  "country": "United States",
+  "founding_year": 2018,
+  "launch_date": "2019-01-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "Spanish",
+    "French",
+    "Russian",
+    "Portuguese",
+    "Japanese"
+  ],
+  "input_types": [
+    "Text",
+    "Image",
+    "URL",
+    "CSV",
+    "Spreadsheet",
+    "Document",
+    "API"
+  ],
+  "output_types": [
+    "Text",
+    "Image",
+    "Document",
+    "API"
+  ],
+  "data_export_formats": [
+    "CSV"
+  ],
+  "maxFileUploadSize": "50MB",
+  "responseTime": "FAST",
+  "support_channels": [
+    "SUPPORT_TICKET",
+    "DOCUMENTATION",
+    "HELP_CENTER",
+    "COMMUNITY_FORUM",
+    "EMAIL"
+  ],
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "worksOffline": false,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://help.adalo.com/integrations/the-adalo-api"
+    },
+    "sdk": {
+      "available": false
+    },
+    "webhook": {
+      "enabled": false
+    },
+    "sandbox": {
+      "access": "NONE"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "scim": false
+    },
+    "oauth": {
+      "enabled": false
+    }
+  }
+}

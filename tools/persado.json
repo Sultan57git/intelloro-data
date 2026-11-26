@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "persado",
+  "name": "Persado",
+  "url": "https://intelloro.com/tools/persado",
+  "tagline": "The Marketing Performance Intelligence Layer",
+  "category_id": "marketing",
+  "taskCategories": [
+    "general-writing",
+    "seo-content",
+    "email-communication",
+    "legal-compliance",
+    "marketing-general"
+  ],
+  "capabilities": [
+    "writing",
+    "summarization",
+    "data-analysis",
+    "automation",
+    "agent",
+    "prompt-opt",
+    "seo-opt"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://persado.com",
+  "githubUrl": "https://github.com/persado/stevia",
+  "githubStars": 72,
+  "license": [
+    "BSD-3-Clause"
+  ],
+  "companyName": "Persado Inc.",
+  "country": "United States",
+  "founding_year": 2012,
+  "launch_date": "2012-01-01",
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB",
+    "API",
+    "BROWSER_EXTENSION"
+  ],
+  "deployment_type": "CLOUD",
+  "input_types": [
+    "Text",
+    "URL",
+    "Document",
+    "PDF"
+  ],
+  "output_types": [
+    "Text",
+    "Document",
+    "API"
+  ],
+  "data_export_formats": [
+    "HTML",
+    "PDF",
+    "DOCX",
+    "XLSX"
+  ],
+  "maxFileUploadSize": "20MB",
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL",
+    "PHONE",
+    "ACCOUNT_MANAGER"
+  ],
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "chromeStoreUrl": "https://chromewebstore.google.com/detail/persado/mlofbnfloabdjknlolddaiheojhndaac",
+  "developerAccess": {
+    "api": {
+      "access": "ENTERPRISE"
+    }
+  }
+}

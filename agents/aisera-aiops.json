@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "aisera-aiops",
+  "name": "Aisera AIOps",
+  "url": "https://intelloro.com/agents/aisera-aiops",
+  "tagline": "Agentic AI for the enterprise — IT, HR, finance & CX",
+  "category_id": "it-ops-agents",
+  "taskCategories": [
+    "it-ops-agents",
+    "automation-agents"
+  ],
+  "capabilities": [
+    "automation",
+    "data-analysis",
+    "anomaly-detection",
+    "chat"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "AUTONOMOUS",
+  "website_url": "https://aisera.com",
+  "documentationUrl": "https://docs.automationanywhere.com/",
+  "status_page_url": "https://status.aisera.com/",
+  "companyName": "Aisera",
+  "country": "United States",
+  "founding_year": 2017,
+  "launch_date": "2025-11-04",
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB",
+    "API",
+    "SLACK",
+    "MICROSOFT_TEAMS"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "Portuguese",
+    "German",
+    "Japanese",
+    "Spanish",
+    "Korean",
+    "Chinese",
+    "French",
+    "Arabic"
+  ],
+  "input_types": [
+    "Text"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "PHONE",
+    "SUPPORT_PORTAL",
+    "HELP_CENTER",
+    "DOCUMENTATION"
+  ],
+  "hasTeamFeatures": true,
+  "noSignupRequired": false
+}

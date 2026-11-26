@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "davinci-resolve",
+  "name": "DaVinci Resolve",
+  "url": "https://intelloro.com/tools/davinci-resolve",
+  "tagline": "Professional Editing, Color, Effects and Audio Post in one tool",
+  "category_id": "video-editing",
+  "taskCategories": [
+    "video-editing",
+    "music-audio",
+    "image-editing",
+    "video-generation"
+  ],
+  "capabilities": [
+    "video-edit",
+    "image-edit",
+    "audio-edit"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://www.blackmagicdesign.com/products/davinciresolve",
+  "documentationUrl": "https://www.blackmagicdesign.com/developer",
+  "changelogUrl": "https://www.blackmagicdesign.com/products/davinciresolve/whatsnew",
+  "companyName": "Blackmagic Design",
+  "country": "Australia",
+  "founding_year": 2001,
+  "launch_date": "2004-01-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "DESKTOP",
+    "MOBILE"
+  ],
+  "deployment_type": "SELF_HOSTED",
+  "languages_supported": [
+    "English",
+    "German",
+    "Spanish",
+    "French",
+    "Italian",
+    "Japanese",
+    "Korean",
+    "Portuguese",
+    "Polish",
+    "Russian",
+    "Turkish",
+    "Ukrainian",
+    "Chinese"
+  ],
+  "input_types": [
+    "Video",
+    "Audio"
+  ],
+  "output_types": [
+    "Video",
+    "Audio"
+  ],
+  "support_channels": [
+    "EMAIL",
+    "PHONE",
+    "COMMUNITY_FORUM",
+    "HELP_CENTER"
+  ],
+  "hasTeamFeatures": true,
+  "requiresParentApp": false,
+  "app_store_url": "https://apps.apple.com/us/app/davinci-resolve-for-ipad/id1581363826"
+}

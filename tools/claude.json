@@ -1,0 +1,158 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "claude",
+  "name": "Claude",
+  "url": "https://intelloro.com/tools/claude",
+  "tagline": "The AI for problem solvers",
+  "category_id": "chatbots",
+  "taskCategories": [
+    "ai-chatbot",
+    "code-assistant",
+    "general-writing",
+    "data-analytics"
+  ],
+  "capabilities": [
+    "chat",
+    "code",
+    "writing",
+    "data-analysis",
+    "search",
+    "memory",
+    "file-upload",
+    "automation",
+    "agent"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://claude.ai",
+  "documentationUrl": "https://platform.claude.com/docs",
+  "changelogUrl": "https://www.anthropic.com/support/release-notes",
+  "status_page_url": "https://status.claude.com/",
+  "companyName": "Anthropic PBC",
+  "country": "United States",
+  "founding_year": 2021,
+  "launch_date": "2023-03-14",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "DESKTOP",
+    "MOBILE",
+    "API",
+    "BROWSER_EXTENSION",
+    "SLACK"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English",
+    "Amharic",
+    "Bangla",
+    "Bhojpuri",
+    "Danish",
+    "Dutch",
+    "Filipino",
+    "Finnish",
+    "French",
+    "German",
+    "Gujarati",
+    "Hausa",
+    "Hindi",
+    "Indonesian",
+    "Italian",
+    "Japanese",
+    "Kannada",
+    "Korean",
+    "Malayalam",
+    "Marathi",
+    "Norwegian",
+    "Portuguese",
+    "Russian",
+    "Chinese",
+    "Spanish",
+    "Swahili",
+    "Swedish",
+    "Tamil",
+    "Telugu",
+    "Thai",
+    "Turkish",
+    "Ukrainian",
+    "Vietnamese"
+  ],
+  "input_types": [
+    "Text",
+    "Code",
+    "Document"
+  ],
+  "output_types": [
+    "Text",
+    "Code",
+    "Document"
+  ],
+  "data_export_formats": [
+    "JSON",
+    "MD",
+    "PDF",
+    "PNG",
+    "TXT",
+    "DOCX"
+  ],
+  "maxFileUploadSize": "30MB",
+  "responseTime": "FAST",
+  "support_channels": [
+    "HELP_CENTER"
+  ],
+  "mcp_compatible": true,
+  "functionCallingSupport": true,
+  "hasTeamFeatures": true,
+  "maxTeamMembers": 150,
+  "noSignupRequired": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "chromeStoreUrl": "https://chromewebstore.google.com/detail/claude/fcoeoabgfenejglbffodgkkbkcdhcgfn",
+  "app_store_url": "https://apps.apple.com/app/id6473753684",
+  "play_store_url": "https://play.google.com/store/apps/details?id=com.anthropic.claude",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://platform.claude.com/docs/en/api/overview"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "Python",
+        "TypeScript",
+        "Java",
+        "Go",
+        "Ruby",
+        "C#",
+        "PHP"
+      ],
+      "name": "anthropic",
+      "url": "https://pypi.org/project/anthropic/"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta",
+        "Microsoft Entra ID",
+        "Google Workspace",
+        "OneLogin",
+        "JumpCloud",
+        "Duo"
+      ],
+      "protocol": "SAML",
+      "scim": true
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google"
+      ]
+    }
+  }
+}

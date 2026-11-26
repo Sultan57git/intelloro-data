@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "ai-chatbot",
+  "name": "AI-CHATBOT",
+  "url": "https://intelloro.com/tools/ai-chatbot",
+  "tagline": "Access top AI models and 309+ free AI tools in one fast, no-signup platform.",
+  "category_id": "chatbots",
+  "taskCategories": [
+    "ai-chatbot",
+    "general-writing",
+    "code-assistant",
+    "seo-content"
+  ],
+  "capabilities": [
+    "chat",
+    "writing",
+    "code",
+    "summarization",
+    "translation"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://chatgbt.us",
+  "githubUrl": "https://github.com/vimu11/AI-CHATBOT",
+  "githubStars": 1,
+  "companyName": "ChatGBT PVT Ltd",
+  "country": "Sri Lanka",
+  "pricing_type": "FREE",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "Spanish",
+    "Portuguese",
+    "French",
+    "German",
+    "Italian",
+    "Chinese",
+    "Japanese",
+    "Hindi",
+    "Indonesian",
+    "Arabic",
+    "Russian",
+    "Polish",
+    "Vietnamese"
+  ],
+  "input_types": [
+    "Text"
+  ],
+  "output_types": [
+    "Text",
+    "Code"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL",
+    "HELP_CENTER"
+  ],
+  "hasDemo": true,
+  "demoUrl": "https://chatgbt.us/chat",
+  "noSignupRequired": true,
+  "requiresParentApp": false
+}

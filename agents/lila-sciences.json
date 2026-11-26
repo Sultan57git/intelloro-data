@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "lila-sciences",
+  "name": "Lila Sciences",
+  "url": "https://intelloro.com/agents/lila-sciences",
+  "tagline": "Building Scientific Superintelligence",
+  "category_id": "research",
+  "taskCategories": [
+    "research-science",
+    "automation-agents"
+  ],
+  "capabilities": [
+    "automation",
+    "data-analysis"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "AUTONOMOUS",
+  "website_url": "https://www.lila.ai",
+  "changelogUrl": "https://www.lila.ai/news",
+  "companyName": "Lila Sciences, Inc.",
+  "country": "United States",
+  "founding_year": 2023,
+  "launch_date": "2025-01-01",
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "EMAIL"
+  ],
+  "hasTeamFeatures": true,
+  "requiresParentApp": false
+}

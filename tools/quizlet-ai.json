@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "quizlet-ai",
+  "name": "Quizlet AI",
+  "url": "https://intelloro.com/tools/quizlet-ai",
+  "tagline": "Flashcards, practice tests & AI study tools",
+  "category_id": "education",
+  "taskCategories": [
+    "education-learning",
+    "productivity"
+  ],
+  "capabilities": [
+    "chat",
+    "writing",
+    "summarization",
+    "search",
+    "file-upload",
+    "data-analysis"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://quizlet.com",
+  "documentationUrl": "https://quizlet.com/help",
+  "companyName": "Quizlet, Inc.",
+  "country": "United States",
+  "founding_year": 2005,
+  "launch_date": "2023-03-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "MOBILE"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "German",
+    "English",
+    "Spanish",
+    "French",
+    "Indonesian",
+    "Italian",
+    "Dutch",
+    "Polish",
+    "Portuguese",
+    "Russian",
+    "Turkish",
+    "Ukrainian",
+    "Vietnamese",
+    "Korean",
+    "Chinese",
+    "Japanese"
+  ],
+  "input_types": [
+    "Text",
+    "Audio"
+  ],
+  "output_types": [
+    "Text",
+    "Document"
+  ],
+  "data_export_formats": [
+    "CSV"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "HELP_CENTER"
+  ],
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "worksOffline": true,
+  "requiresParentApp": false,
+  "app_store_url": "https://apps.apple.com/us/app/quizlet-more-than-flashcards/id546473125",
+  "play_store_url": "https://play.google.com/store/apps/details?id=com.quizlet.quizletandroid"
+}

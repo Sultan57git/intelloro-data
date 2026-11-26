@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "praisonai",
+  "name": "PraisonAI",
+  "url": "https://intelloro.com/tools/praisonai",
+  "tagline": "Multi-Agent Systems, Managed — the developer's infrastructure for agents",
+  "category_id": "agent-builders",
+  "taskCategories": [
+    "multi-agent-systems",
+    "developer-platform",
+    "automation-agents",
+    "code-assistant",
+    "data-analytics"
+  ],
+  "capabilities": [
+    "chat",
+    "browsing",
+    "agent",
+    "code",
+    "writing",
+    "summarization",
+    "search",
+    "memory",
+    "file-upload",
+    "data-analysis",
+    "automation",
+    "rag",
+    "fine-tuning",
+    "image-gen",
+    "text-to-speech",
+    "speech-to-text",
+    "ocr",
+    "embedding",
+    "forecasting",
+    "classification"
+  ],
+  "productType": "FRAMEWORK",
+  "website_url": "https://praison.ai",
+  "documentationUrl": "https://docs.praison.ai",
+  "githubUrl": "https://github.com/MervinPraison/PraisonAI",
+  "githubStars": 9216,
+  "openSource": true,
+  "license": [
+    "MIT"
+  ],
+  "companyName": "Praison AI Limited",
+  "country": "United Kingdom",
+  "founding_year": 2023,
+  "launch_date": "2024-01-01",
+  "pricing_type": "OPEN_SOURCE",
+  "platforms": [
+    "WEB",
+    "CLI",
+    "API",
+    "DESKTOP"
+  ],
+  "deployment_type": "SELF_HOSTED",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Code",
+    "URL",
+    "PDF",
+    "API"
+  ],
+  "output_types": [
+    "Text",
+    "Code",
+    "Image",
+    "Document"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL",
+    "GITHUB",
+    "COMMUNITY_FORUM",
+    "DOCUMENTATION"
+  ],
+  "mcp_compatible": true,
+  "mcpServerType": "STDIO",
+  "functionCallingSupport": true,
+  "supportsBYOModel": true,
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://praison.ai/docs/playground",
+  "noSignupRequired": true,
+  "worksOffline": true,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://praison.ai/docs/deploy/api/index/"
+    },
+    "sdk": {
+      "available": false
+    },
+    "webhook": {
+      "enabled": true
+    }
+  }
+}

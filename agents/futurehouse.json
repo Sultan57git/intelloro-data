@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "futurehouse",
+  "name": "FutureHouse",
+  "url": "https://intelloro.com/agents/futurehouse",
+  "tagline": "Automating scientific discovery.",
+  "category_id": "research",
+  "taskCategories": [
+    "research-science",
+    "multi-agent-systems"
+  ],
+  "capabilities": [
+    "automation",
+    "data-analysis",
+    "code",
+    "writing",
+    "summarization",
+    "extraction"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "AUTONOMOUS",
+  "website_url": "https://www.futurehouse.org",
+  "companyName": "Future House, Inc.",
+  "country": "United States",
+  "founding_year": 2023,
+  "launch_date": "2025-01-01",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "support_channels": [
+    "EMAIL",
+    "PHONE"
+  ],
+  "requiresParentApp": false
+}

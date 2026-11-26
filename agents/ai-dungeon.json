@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "ai-dungeon",
+  "name": "AI Dungeon",
+  "url": "https://intelloro.com/agents/ai-dungeon",
+  "tagline": "A text-based adventure-story game you direct (and star in) while the AI brings it to life.",
+  "category_id": "gaming-agents",
+  "taskCategories": [
+    "gaming",
+    "creative-writing"
+  ],
+  "capabilities": [
+    "chat",
+    "writing",
+    "image-gen",
+    "memory"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "ASSISTANT",
+  "website_url": "https://aidungeon.com",
+  "documentationUrl": "https://help.aidungeon.com/",
+  "changelogUrl": "https://aidungeon.com/updates",
+  "status_page_url": "https://help.aidungeon.com/status",
+  "companyName": "Latitude, Inc.",
+  "country": "United States",
+  "founding_year": 2019,
+  "launch_date": "2019-01-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "MOBILE"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text"
+  ],
+  "output_types": [
+    "Text",
+    "Image"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "EMAIL",
+    "DISCORD",
+    "HELP_CENTER",
+    "KNOWLEDGE_BASE"
+  ],
+  "noSignupRequired": false,
+  "worksOffline": false,
+  "requiresParentApp": false,
+  "app_store_url": "https://apps.apple.com/us/app/ai-dungeon/id1491268416",
+  "play_store_url": "https://play.google.com/store/apps/details?id=com.aidungeon",
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "Apple"
+      ]
+    }
+  }
+}

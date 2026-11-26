@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "moin-ai",
+  "name": "moin.ai",
+  "url": "https://intelloro.com/agents/moin-ai",
+  "tagline": "The Agentic AI Platform for digital customer communication.",
+  "category_id": "customer-support",
+  "taskCategories": [
+    "customer-support",
+    "ai-chatbot",
+    "sales-crm",
+    "marketing-general",
+    "search-discovery"
+  ],
+  "capabilities": [
+    "chat",
+    "data-analysis",
+    "automation",
+    "rag",
+    "writing",
+    "memory",
+    "extraction",
+    "classification"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "ASSISTANT",
+  "website_url": "https://www.moin.ai",
+  "documentationUrl": "https://helpcenter.moin.ai/",
+  "changelogUrl": "https://www.moin.ai/resources/produktnewsletter",
+  "status_page_url": "https://status.moin.ai",
+  "companyName": "knowhere GmbH",
+  "country": "Germany",
+  "founding_year": 2015,
+  "launch_date": "2015-01-01",
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "German",
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "PDF",
+    "URL",
+    "CSV",
+    "Document"
+  ],
+  "output_types": [
+    "Text",
+    "Code",
+    "JSON"
+  ],
+  "data_export_formats": [
+    "PDF",
+    "CSV"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "HELP_CENTER"
+  ],
+  "mcpServerType": "STREAMABLE_HTTP",
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://www.moin.ai/demo",
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "ENTERPRISE"
+    },
+    "webhook": {
+      "enabled": true
+    },
+    "sandbox": {
+      "access": "LOGIN_REQUIRED"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Microsoft Entra ID"
+      ],
+      "protocol": "OIDC"
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "Microsoft"
+      ]
+    }
+  }
+}

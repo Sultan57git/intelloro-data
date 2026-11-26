@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "serafis",
+  "name": "Serafis",
+  "url": "https://intelloro.com/agents/serafis",
+  "tagline": "Deep intelligence for private markets",
+  "category_id": "research",
+  "taskCategories": [
+    "data-analytics",
+    "research-science"
+  ],
+  "capabilities": [
+    "search",
+    "browsing",
+    "data-analysis",
+    "extraction"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://www.serafis.ai",
+  "companyName": "R9A Labs Inc.",
+  "country": "United States",
+  "founding_year": 2025,
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB",
+    "MOBILE",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "URL"
+  ],
+  "output_types": [
+    "Text",
+    "JSON",
+    "API"
+  ],
+  "hasDemo": true,
+  "demoUrl": "https://tally.so/r/gD0xxK",
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "app_store_url": "https://apps.apple.com/us/app/serafis/id6751523936",
+  "play_store_url": "https://play.google.com/store/apps/details?id=com.r9a.serafis.mobileui",
+  "developerAccess": {
+    "api": {
+      "access": "ENTERPRISE",
+      "type": "REST"
+    }
+  },
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google"
+      ]
+    }
+  }
+}

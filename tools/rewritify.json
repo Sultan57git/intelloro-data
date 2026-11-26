@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "rewritify",
+  "name": "Rewritify",
+  "url": "https://intelloro.com/tools/rewritify",
+  "tagline": "Humanize AI content to make it undetectable and engaging.",
+  "category_id": "writing",
+  "taskCategories": [
+    "general-writing"
+  ],
+  "capabilities": [
+    "writing",
+    "text-to-speech",
+    "summarization",
+    "translation",
+    "prompt-opt",
+    "seo-opt"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://rewritify.ai",
+  "companyName": "Teaching Writing Online Limited",
+  "country": "United Kingdom",
+  "founding_year": 2015,
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "Spanish",
+    "French",
+    "Portuguese",
+    "Italian",
+    "Japanese",
+    "Thai",
+    "Korean",
+    "German",
+    "Russian",
+    "Arabic",
+    "Dutch",
+    "Indonesian",
+    "Chinese",
+    "Turkish"
+  ],
+  "input_types": [
+    "Text"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL"
+  ],
+  "hasDemo": true,
+  "demoUrl": "https://rewritify.ai/bypass-ai",
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "Facebook"
+      ]
+    }
+  }
+}

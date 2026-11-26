@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "yotpo",
+  "name": "Yotpo",
+  "url": "https://intelloro.com/tools/yotpo",
+  "tagline": "Loyalty, reviews & AI visibility for ecommerce",
+  "category_id": "e-commerce",
+  "taskCategories": [
+    "ecommerce",
+    "seo-content",
+    "marketing-general"
+  ],
+  "capabilities": [
+    "chat",
+    "writing",
+    "summarization",
+    "translation",
+    "data-analysis",
+    "automation",
+    "rag"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://www.yotpo.com",
+  "documentationUrl": "https://core-api.yotpo.com/reference/",
+  "changelogUrl": "https://www.yotpo.com/product-releases/",
+  "status_page_url": "https://status.yotpo.com",
+  "companyName": "Yotpo",
+  "country": "Israel",
+  "founding_year": 2011,
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "French",
+    "Portuguese",
+    "German",
+    "Italian",
+    "Spanish"
+  ],
+  "input_types": [
+    "Text",
+    "Image",
+    "Video",
+    "URL"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "support_channels": [
+    "EMAIL",
+    "CHAT",
+    "HELP_CENTER",
+    "DOCUMENTATION"
+  ],
+  "mcpServerType": "STREAMABLE_HTTP",
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "worksOffline": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://core-api.yotpo.com/reference/"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta",
+        "OneLogin"
+      ],
+      "protocol": "SAML"
+    }
+  }
+}

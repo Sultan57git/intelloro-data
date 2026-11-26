@@ -1,0 +1,67 @@
+# Correction check — runs when a "correction" issue is opened or edited.
+#
+# Safety rules (GitHub's own guidance on untrusted input in workflows):
+#  - The issue text is never pasted into a shell command or into the script source; it is read from
+#    context.payload inside the script and sent as JSON data. Nothing from the issue is executed.
+#  - Trigger is `issues` (no pull_request_target, no checkout of contributed code).
+#  - Least permissions: read the repo, write issue comments only.
+#  - The bot never changes data. It forwards the issue to intelloro.com, which checks the link and the quote;
+#    a person approves on /admin/corrections before anything changes.
+#  - Set the repository secret CORRECTIONS_GITHUB_SECRET to the same value as on Vercel.
+#  - actions/github-script is pinned to a full commit SHA (the v7 tag on 2026-11-26).
+name: Correction check
+
+on:
+  issues:
+    types: [opened, edited]
+
+permissions:
+  contents: read
+  issues: write
+
+concurrency:
+  group: correction-${{ github.event.issue.number }}
+  cancel-in-progress: true
+
+jobs:
+  check:
+    if: contains(github.event.issue.labels.*.name, 'correction')
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Send to Intelloro and comment the result
+        uses: actions/github-script@f28e40c7f34bde8b3046d885e986cb6290c5673b # v7
+        env:
+          CORRECTIONS_SECRET: ${{ secrets.CORRECTIONS_GITHUB_SECRET }}
+        with:
+          script: |
+            const issue = context.payload.issue
+            let text
+            try {
+              const res = await fetch("https://intelloro.com/api/corrections/github", {
+                method: "POST",
+                headers: {
+                  "Authorization": `Bearer ${process.env.CORRECTIONS_SECRET}`,
+                  "Content-Type": "application/json",
+                },
+                body: JSON.stringify({ issueNumber: issue.number, login: issue.user.login, body: issue.body || "" }),
+                signal: AbortSignal.timeout(150000),
+              })
+              const data = await res.json().catch(() => ({}))
+              if (res.status === 404 || res.status >= 500) {
+                text = "The check could not run right now. A person will look at this correction."
+              } else if (!res.ok) {
+                text = `This correction was not accepted: ${String(data.error || res.status).slice(0, 500)}`
+              } else if (data.duplicate) {
+                text = "This correction was already received. A person will review it."
+              } else if (data.checkStatus === "quote-found") {
+                text = "The quote was found on the linked page. A person will review this correction before anything changes."
+              } else if (data.checkStatus === "quote-not-found") {
+                text = "The linked page was read, but this exact quote is not on it. Please edit the issue with the sentence copied word for word."
+              } else {
+                text = "The linked page could not be read right now. A person will try again before deciding."
+              }
+            } catch (e) {
+              text = "The check could not run right now. A person will look at this correction."
+            }
+            await github.rest.issues.createComment({ owner: context.repo.owner, repo: context.repo.repo, issue_number: issue.number, body: text })

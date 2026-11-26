@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "glavior",
+  "name": "Glavior",
+  "url": "https://intelloro.com/tools/glavior",
+  "tagline": "Trade before the market reaches consensus.",
+  "category_id": "finance",
+  "taskCategories": [
+    "automation-agents",
+    "finance-accounting",
+    "data-analytics"
+  ],
+  "capabilities": [
+    "chat",
+    "automation",
+    "agent"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://glavior.ai/",
+  "documentationUrl": "https://glavior.ai/how-it-works",
+  "status_page_url": "https://status.glavior.ai",
+  "companyName": "Glavior",
+  "country": "Global",
+  "founding_year": 2025,
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "MOBILE"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "Spanish",
+    "Chinese",
+    "Hindi",
+    "Arabic",
+    "French",
+    "German",
+    "Japanese",
+    "Korean",
+    "Portuguese",
+    "Russian",
+    "Italian",
+    "Turkish",
+    "Indonesian",
+    "Vietnamese",
+    "Thai",
+    "Polish",
+    "Dutch"
+  ],
+  "input_types": [
+    "Text",
+    "Image",
+    "API"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL"
+  ],
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://glavior.ai/developers",
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "Apple"
+      ]
+    }
+  }
+}

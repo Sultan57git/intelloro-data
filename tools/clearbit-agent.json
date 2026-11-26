@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "clearbit-agent",
+  "name": "Clearbit Agent",
+  "url": "https://intelloro.com/tools/clearbit-agent",
+  "tagline": "The best B2B data provider is now part of the best B2B customer platform",
+  "category_id": "marketing",
+  "taskCategories": [
+    "data-analytics",
+    "sales-crm",
+    "marketing-general"
+  ],
+  "capabilities": [
+    "data-analysis",
+    "extraction",
+    "forecasting",
+    "automation",
+    "data-labeling",
+    "classification"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://clearbit.com",
+  "documentationUrl": "https://clearbit.com/docs",
+  "changelogUrl": "https://clearbit.com/changelog",
+  "status_page_url": "https://status.clearbit.com/uptime",
+  "companyName": "HubSpot (Clearbit)",
+  "country": "United States",
+  "founding_year": 2015,
+  "launch_date": "2015-01-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "URL",
+    "API"
+  ],
+  "output_types": [
+    "Text",
+    "JSON",
+    "API"
+  ],
+  "data_export_formats": [
+    "CSV"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL",
+    "KNOWLEDGE_BASE",
+    "SUPPORT_TICKET"
+  ],
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "worksOffline": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "docsUrl": "https://clearbit.com/docs"
+    },
+    "sdk": {
+      "available": false
+    },
+    "webhook": {
+      "enabled": true
+    },
+    "sandbox": {
+      "access": "NONE"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta",
+        "Microsoft Entra ID",
+        "JumpCloud",
+        "Google Workspace"
+      ],
+      "protocol": "SAML",
+      "scim": false
+    },
+    "oauth": {
+      "enabled": false
+    }
+  }
+}

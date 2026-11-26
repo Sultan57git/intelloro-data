@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "latenode",
+  "name": "Latenode",
+  "url": "https://intelloro.com/tools/latenode",
+  "tagline": "AI Workflow Automation with 335+ LLMs Built In",
+  "category_id": "automation",
+  "taskCategories": [
+    "automation-agents",
+    "chatbot-builder",
+    "nocode-builder",
+    "sales-crm",
+    "marketing-general",
+    "developer-platform"
+  ],
+  "capabilities": [
+    "automation",
+    "agent",
+    "rag",
+    "browsing",
+    "file-upload",
+    "data-analysis",
+    "code",
+    "writing",
+    "summarization",
+    "chat",
+    "image-gen",
+    "video-gen",
+    "audio-gen",
+    "text-to-speech",
+    "speech-to-text",
+    "ocr",
+    "embedding"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://latenode.com",
+  "documentationUrl": "https://documentation.latenode.com",
+  "companyName": "Nocode LTD",
+  "country": "Cyprus",
+  "founding_year": 2022,
+  "launch_date": "2023-01-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "German",
+    "Spanish",
+    "French",
+    "Portuguese"
+  ],
+  "input_types": [
+    "Text",
+    "URL",
+    "API"
+  ],
+  "output_types": [
+    "Text",
+    "Code",
+    "Image",
+    "Video",
+    "Audio",
+    "Document",
+    "Spreadsheet"
+  ],
+  "maxFileUploadSize": "16 MB",
+  "responseTime": "FAST",
+  "support_channels": [
+    "COMMUNITY_FORUM",
+    "DISCORD",
+    "EMAIL",
+    "HELP_CENTER",
+    "DOCUMENTATION"
+  ],
+  "mcpServerType": "STREAMABLE_HTTP",
+  "functionCallingSupport": true,
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://vibe-dev.latenode.com/?utm_source=latenode.com&utm_medium=homepage&utm_campaign=ai_app_builder&utm_content=home_section",
+  "noSignupRequired": false,
+  "worksOffline": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "docsUrl": "https://documentation.latenode.com/white-label/api-usage"
+    },
+    "webhook": {
+      "enabled": false
+    }
+  }
+}

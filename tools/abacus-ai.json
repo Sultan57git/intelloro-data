@@ -1,0 +1,131 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "abacus-ai",
+  "name": "Abacus.AI",
+  "url": "https://intelloro.com/tools/abacus-ai",
+  "tagline": "AI super assistant for professionals & enterprises — ChatLLM, agents & ML",
+  "category_id": "data-analytics",
+  "taskCategories": [
+    "automation-agents",
+    "data-analytics",
+    "code-assistant",
+    "nocode-builder",
+    "general-writing",
+    "marketing-general",
+    "music-audio",
+    "computer-vision",
+    "text-processing",
+    "developer-platform"
+  ],
+  "capabilities": [
+    "chat",
+    "agent",
+    "image-gen",
+    "video-gen",
+    "audio-gen",
+    "code",
+    "code-review",
+    "writing",
+    "summarization",
+    "translation",
+    "data-analysis",
+    "automation",
+    "rag",
+    "forecasting",
+    "classification",
+    "extraction",
+    "synthetic-data-gen",
+    "recommendation",
+    "prompt-opt",
+    "seo-opt"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://abacus.ai",
+  "documentationUrl": "https://abacus.ai/help/",
+  "changelogUrl": "https://abacus.ai/help/platform-updates",
+  "companyName": "Abacus.AI",
+  "country": "United States",
+  "founding_year": 2019,
+  "launch_date": "2020-07-14",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "DESKTOP",
+    "API",
+    "MOBILE"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Image",
+    "PDF",
+    "Code",
+    "URL",
+    "CSV",
+    "JSON",
+    "Spreadsheet",
+    "Document",
+    "API"
+  ],
+  "output_types": [
+    "Text",
+    "Image",
+    "Video",
+    "Audio",
+    "Code",
+    "URL",
+    "CSV",
+    "JSON",
+    "Spreadsheet",
+    "Document",
+    "API",
+    "3D"
+  ],
+  "data_export_formats": [
+    "CSV"
+  ],
+  "maxFileUploadSize": "100MB",
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL"
+  ],
+  "mcp_compatible": true,
+  "functionCallingSupport": true,
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "worksOffline": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "chromeStoreUrl": "https://chromewebstore.google.com/detail/abacusai/dnlbfebpeemnjlnehbalkhkmghljjbbi",
+  "vscodeMarketplaceUrl": "https://marketplace.visualstudio.com/items?itemName=AbacusAI.abacusai-agent",
+  "app_store_url": "https://apps.apple.com/us/app/chatllm-ai-chat-bot-agent/id6502844681",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://abacus.ai/help/route-llm/chat-completions/"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "Python"
+      ],
+      "name": "abacusai",
+      "url": "https://pypi.org/project/abacusai/"
+    }
+  },
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "Microsoft",
+        "Apple"
+      ]
+    }
+  }
+}

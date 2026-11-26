@@ -1,0 +1,116 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "penpot",
+  "name": "Penpot",
+  "url": "https://intelloro.com/tools/penpot",
+  "tagline": "The open-source design platform for teams",
+  "category_id": "design",
+  "taskCategories": [
+    "design-graphics",
+    "automation-agents"
+  ],
+  "capabilities": [
+    "automation"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://penpot.app",
+  "documentationUrl": "https://help.penpot.app/",
+  "changelogUrl": "https://penpot.app/release-notes",
+  "githubUrl": "https://github.com/penpot/penpot",
+  "githubStars": 61202,
+  "openSource": true,
+  "license": [
+    "MPL-2.0"
+  ],
+  "companyName": "Kaleidos",
+  "country": "Spain",
+  "founding_year": 2011,
+  "launch_date": "2021-02-02",
+  "pricing_type": "OPEN_SOURCE",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English",
+    "Spanish",
+    "Catalan",
+    "German",
+    "Dutch",
+    "Basque",
+    "French",
+    "Galician",
+    "Hausa",
+    "Croatian",
+    "Italian",
+    "Norwegian Bokmål",
+    "Polish",
+    "Portuguese",
+    "Indonesian",
+    "Romanian",
+    "Turkish",
+    "Greek",
+    "Russian",
+    "Ukrainian",
+    "Czech",
+    "Latvian",
+    "Serbian",
+    "Faroese",
+    "Korean",
+    "Hebrew",
+    "Hindi",
+    "Arabic",
+    "Persian",
+    "Japanese",
+    "Chinese"
+  ],
+  "input_types": [
+    "Image",
+    "Code",
+    "JSON"
+  ],
+  "output_types": [
+    "Image",
+    "Code",
+    "JSON",
+    "Document"
+  ],
+  "data_export_formats": [
+    "SVG",
+    "JSON",
+    "HTML"
+  ],
+  "support_channels": [
+    "EMAIL",
+    "COMMUNITY_FORUM"
+  ],
+  "mcpServerType": "STREAMABLE_HTTP",
+  "hasTeamFeatures": true,
+  "worksOffline": true,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "docsUrl": "https://help.penpot.app/technical-guide/integration/"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "protocol": "SAML"
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "GitHub"
+      ]
+    }
+  }
+}

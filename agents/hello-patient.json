@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "hello-patient",
+  "name": "Hello Patient",
+  "url": "https://intelloro.com/agents/hello-patient",
+  "tagline": "AI Agents for Patient Conversations",
+  "category_id": "customer-support",
+  "taskCategories": [
+    "customer-support",
+    "healthcare",
+    "personal-assistant",
+    "finance-accounting"
+  ],
+  "capabilities": [
+    "chat",
+    "voice",
+    "automation",
+    "scheduling",
+    "data-analysis",
+    "extraction",
+    "text-to-speech",
+    "speech-to-text"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "ASSISTANT",
+  "website_url": "https://www.hellopatient.com",
+  "companyName": "Patient Engagement Technologies, Inc.",
+  "country": "United States",
+  "founding_year": 2024,
+  "launch_date": "2024-01-01",
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Audio"
+  ],
+  "output_types": [
+    "Text",
+    "Audio"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL",
+    "PHONE"
+  ],
+  "hasDemo": true,
+  "demoUrl": "https://www.hellopatient.com/live-demo",
+  "requiresParentApp": false
+}

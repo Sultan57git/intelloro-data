@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "extruct-ai",
+  "name": "Extruct AI",
+  "url": "https://intelloro.com/agents/extruct-ai",
+  "tagline": "The company research API for AI",
+  "category_id": "research",
+  "taskCategories": [
+    "research-science",
+    "data-analytics",
+    "automation-agents",
+    "sales-crm"
+  ],
+  "capabilities": [
+    "search",
+    "data-analysis",
+    "automation",
+    "rag",
+    "extraction"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "ASSISTANT",
+  "website_url": "https://www.extruct.ai",
+  "documentationUrl": "https://docs.extruct.ai/",
+  "status_page_url": "https://status.extruct.ai/",
+  "githubUrl": "https://github.com/extruct-ai",
+  "companyName": "Extruct AI, Inc.",
+  "country": "United States",
+  "founding_year": 2024,
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "API",
+    "BROWSER_EXTENSION"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "URL",
+    "API"
+  ],
+  "output_types": [
+    "Text",
+    "JSON"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL",
+    "SLACK"
+  ],
+  "mcpServerType": "STREAMABLE_HTTP",
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "chromeStoreUrl": "https://chromewebstore.google.com/detail/extruct/fopcmacjcafkpcommjlaoijokbcbpang",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://docs.extruct.ai/api-reference/introduction"
+    }
+  },
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Facebook"
+      ]
+    }
+  }
+}

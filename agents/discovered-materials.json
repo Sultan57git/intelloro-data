@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "discovered-materials",
+  "name": "Discovered Materials",
+  "url": "https://intelloro.com/agents/discovered-materials",
+  "tagline": "Accelerating the lab-to-fab timeline for new semiconductor materials with AI agents",
+  "category_id": "research",
+  "taskCategories": [
+    "research-science",
+    "automation-agents"
+  ],
+  "capabilities": [
+    "data-analysis",
+    "automation"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://discoveredmaterials.com",
+  "openSource": true,
+  "companyName": "Matforge Inc.",
+  "country": "United States",
+  "founding_year": 2026,
+  "launch_date": "2026-08-10",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "support_channels": [
+    "EMAIL"
+  ],
+  "hasDemo": true,
+  "demoUrl": "https://discoveredmaterials.com/models/hbm_thermal_resistance/",
+  "requiresParentApp": false,
+  "authCapabilities": {
+    "sso": {
+      "enabled": false
+    },
+    "oauth": {
+      "enabled": false
+    }
+  }
+}

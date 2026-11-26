@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "synthflow-ai",
+  "name": "Synthflow AI",
+  "url": "https://intelloro.com/agents/synthflow-ai",
+  "tagline": "Enterprise-ready voice AI agents for automated phone calls",
+  "category_id": "voice-agents",
+  "taskCategories": [
+    "voice-agents",
+    "customer-support",
+    "automation-agents"
+  ],
+  "capabilities": [
+    "automation",
+    "voice",
+    "chat",
+    "memory",
+    "data-analysis",
+    "extraction",
+    "rag",
+    "fine-tuning"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "ASSISTANT",
+  "website_url": "https://synthflow.ai",
+  "documentationUrl": "https://docs.synthflow.ai/getting-started",
+  "changelogUrl": "https://feedback.synthflow.ai/changelog",
+  "status_page_url": "https://status.synthflow.ai",
+  "companyName": "Synthflow AI",
+  "country": "Germany",
+  "founding_year": 2023,
+  "launch_date": "2023-01-01",
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "German"
+  ],
+  "input_types": [
+    "Audio",
+    "Text",
+    "API"
+  ],
+  "output_types": [
+    "Audio",
+    "Text"
+  ],
+  "data_export_formats": [
+    "CSV"
+  ],
+  "responseTime": "INSTANT",
+  "support_channels": [
+    "DOCUMENTATION",
+    "HELP_CENTER"
+  ],
+  "mcp_compatible": true,
+  "functionCallingSupport": true,
+  "supportsBYOModel": true,
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://docs.synthflow.ai/getting-started-with-your-api"
+    },
+    "webhook": {
+      "enabled": true
+    },
+    "sandbox": {
+      "access": "LOGIN_REQUIRED"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta",
+        "Microsoft Entra ID",
+        "Auth0",
+        "Google Workspace"
+      ]
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google"
+      ]
+    }
+  }
+}

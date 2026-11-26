@@ -1,0 +1,94 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "murf-ai",
+  "name": "Murf AI",
+  "url": "https://intelloro.com/tools/murf-ai",
+  "tagline": "Leading AI Voice & Conversational Agent Platform",
+  "category_id": "voice-speech",
+  "taskCategories": [
+    "voice-speech",
+    "text-processing",
+    "ai-chatbot"
+  ],
+  "capabilities": [
+    "text-to-speech",
+    "voice",
+    "voice-cloning",
+    "translation",
+    "speech-to-text"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://murf.ai",
+  "documentationUrl": "https://murf.ai/api/docs/introduction/overview",
+  "changelogUrl": "https://murf.ai/api/docs/changelog",
+  "companyName": "Murf AI",
+  "country": "United States",
+  "founding_year": 2020,
+  "launch_date": "2022-10-10",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Audio"
+  ],
+  "output_types": [
+    "Audio"
+  ],
+  "data_export_formats": [
+    "MP3",
+    "WAV"
+  ],
+  "responseTime": "INSTANT",
+  "support_channels": [
+    "CHAT",
+    "EMAIL",
+    "HELP_CENTER"
+  ],
+  "mcpServerType": "STDIO",
+  "functionCallingSupport": true,
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://murf.ai/text-to-speech",
+  "noSignupRequired": true,
+  "worksOffline": true,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://murf.ai/api/docs/introduction/overview"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "Python",
+        "JavaScript"
+      ],
+      "name": "murf",
+      "url": "https://pypi.org/project/murf/"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta",
+        "Microsoft Entra ID",
+        "Google Workspace"
+      ],
+      "protocol": "SAML"
+    }
+  }
+}

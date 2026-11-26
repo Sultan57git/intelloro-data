@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "durable-ai",
+  "name": "Durable",
+  "url": "https://intelloro.com/tools/durable-ai",
+  "tagline": "The complete AI business builder",
+  "category_id": "no-code",
+  "taskCategories": [
+    "nocode-builder",
+    "marketing-general",
+    "sales-crm",
+    "seo-content",
+    "image-generation"
+  ],
+  "capabilities": [
+    "writing",
+    "image-gen",
+    "seo-opt",
+    "data-analysis",
+    "automation",
+    "chat"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://durable.com",
+  "documentationUrl": "https://help.durable.com",
+  "status_page_url": "https://status.durable.com/",
+  "companyName": "Durable Technologies Inc",
+  "country": "Canada",
+  "founding_year": 2021,
+  "launch_date": "2022-01-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text"
+  ],
+  "output_types": [
+    "Text",
+    "Image",
+    "URL",
+    "Document",
+    "Video"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "HELP_CENTER"
+  ],
+  "hasTeamFeatures": true,
+  "worksOffline": false,
+  "requiresParentApp": false
+}

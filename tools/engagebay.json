@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "engagebay",
+  "name": "EngageBay",
+  "url": "https://intelloro.com/tools/engagebay",
+  "tagline": "AI-powered CRM software for small businesses to automate marketing, sales, and support.",
+  "category_id": "marketing",
+  "taskCategories": [
+    "marketing-general",
+    "sales-crm",
+    "customer-support",
+    "email-communication"
+  ],
+  "capabilities": [
+    "chat",
+    "writing",
+    "summarization",
+    "automation",
+    "rag",
+    "data-analysis",
+    "scheduling"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://www.engagebay.com",
+  "documentationUrl": "https://www.engagebay.com/support",
+  "companyName": "EngageBay",
+  "country": "United States",
+  "founding_year": 2018,
+  "launch_date": "2017-01-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "MOBILE",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "Spanish"
+  ],
+  "input_types": [
+    "Text",
+    "URL",
+    "Document"
+  ],
+  "output_types": [
+    "Text",
+    "Document",
+    "URL",
+    "API",
+    "Image"
+  ],
+  "support_channels": [
+    "EMAIL",
+    "CHAT",
+    "PHONE"
+  ],
+  "mcpServerType": "STREAMABLE_HTTP",
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "worksOffline": false,
+  "requiresParentApp": false,
+  "chromeStoreUrl": "https://chromewebstore.google.com/detail/email-tracker-for-gmail-b/fjhkaepnddjhebachlonooioaiomfdel",
+  "app_store_url": "https://apps.apple.com/us/app/engagebay/id1497843957",
+  "play_store_url": "https://play.google.com/store/apps/details?id=com.engagebay.engagebay",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://github.com/engagebay/restapi"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "Microsoft"
+      ]
+    }
+  }
+}

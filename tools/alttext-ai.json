@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "alttext-ai",
+  "name": "AltText.ai",
+  "url": "https://intelloro.com/tools/alttext-ai",
+  "tagline": "Generate accurate, accessibility-friendly image descriptions for better SEO—in 130+ languages, on autopilot.",
+  "category_id": "ai-accessibility",
+  "taskCategories": [
+    "ai-accessibility",
+    "seo-content",
+    "automation-agents",
+    "ecommerce optimization",
+    "image-accessibility"
+  ],
+  "capabilities": [
+    "writing",
+    "translation",
+    "image-edit",
+    "seo-opt",
+    "automation",
+    "rag"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://alttext.ai/",
+  "documentationUrl": "https://alttext.ai/docs/",
+  "githubUrl": "https://github.com/alttextai/alttext-mcp",
+  "githubStars": 0,
+  "openSource": true,
+  "license": [
+    "MIT"
+  ],
+  "companyName": "AltText.ai",
+  "country": "United States",
+  "launch_date": "2022-11-05",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "API",
+    "BROWSER_EXTENSION"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "Spanish",
+    "French",
+    "German"
+  ],
+  "input_types": [
+    "Image",
+    "URL",
+    "CSV"
+  ],
+  "output_types": [
+    "Text",
+    "CSV"
+  ],
+  "data_export_formats": [
+    "CSV"
+  ],
+  "maxFileUploadSize": "16MB",
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "EMAIL",
+    "CHAT",
+    "SUPPORT_TICKET",
+    "HELP_CENTER",
+    "KNOWLEDGE_BASE",
+    "DOCUMENTATION"
+  ],
+  "mcpServerType": "STREAMABLE_HTTP",
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://alttext.ai/crawl-analyzer",
+  "noSignupRequired": true,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "chromeStoreUrl": "https://chromewebstore.google.com/detail/alttextai/hhedjnckjdclgflodngblaiepkpedeab",
+  "firefoxUrl": "https://addons.mozilla.org/en-US/firefox/addon/alttext-ai-alt-text-generator/",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://alttext.ai/apidocs"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "crew-ai-enterprise",
+  "name": "crewAI",
+  "url": "https://intelloro.com/tools/crew-ai-enterprise",
+  "tagline": "The Enterprise Agent Build & Runtime for the work your business runs on",
+  "category_id": "agent-builders",
+  "taskCategories": [
+    "automation-agents",
+    "multi-agent-systems",
+    "developer-platform",
+    "ai-governance"
+  ],
+  "capabilities": [
+    "agent",
+    "automation",
+    "model-eval",
+    "observability",
+    "fine-tuning",
+    "rag"
+  ],
+  "productType": "FRAMEWORK",
+  "website_url": "https://crewai.com",
+  "documentationUrl": "https://docs.crewai.com/",
+  "changelogUrl": "https://docs.crewai.com/changelog/",
+  "status_page_url": "https://status.crewai.com/",
+  "githubUrl": "https://github.com/crewAIInc/crewAI",
+  "githubStars": 57347,
+  "openSource": true,
+  "license": [
+    "MIT"
+  ],
+  "companyName": "CrewAI",
+  "country": "United States",
+  "founding_year": 2023,
+  "launch_date": "2023-12-04",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "API",
+    "CLI"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "API"
+  ],
+  "output_types": [
+    "API",
+    "Text"
+  ],
+  "maxFileUploadSize": "50MB",
+  "responseTime": "FAST",
+  "support_channels": [
+    "COMMUNITY_FORUM",
+    "SLACK"
+  ],
+  "mcp_compatible": true,
+  "mcpServerType": "STREAMABLE_HTTP",
+  "functionCallingSupport": true,
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "worksOffline": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://docs.crewai.com/en/api-reference/introduction"
+    },
+    "sdk": {
+      "available": false
+    },
+    "webhook": {
+      "enabled": true
+    },
+    "sandbox": {
+      "access": "PUBLIC"
+    }
+  },
+  "authCapabilities": {
+    "oauth": {
+      "enabled": false
+    }
+  }
+}

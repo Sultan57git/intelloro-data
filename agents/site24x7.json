@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "site24x7",
+  "name": "Site24x7",
+  "url": "https://intelloro.com/agents/site24x7",
+  "tagline": "AI-powered monitoring for modern IT",
+  "category_id": "it-ops-agents",
+  "taskCategories": [
+    "it-ops-agents",
+    "ai-observability",
+    "developer-platform"
+  ],
+  "capabilities": [
+    "automation",
+    "observability",
+    "data-analysis",
+    "anomaly-detection",
+    "forecasting"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "WORKFLOW",
+  "website_url": "https://site24x7.com",
+  "documentationUrl": "https://www.site24x7.com/help/",
+  "changelogUrl": "https://www.site24x7.com/whats-new-in-site24x7.html",
+  "status_page_url": "https://status.site24x7.com",
+  "githubUrl": "https://github.com/site24x7/plugins",
+  "githubStars": 13,
+  "license": [
+    "BSD-2-Clause"
+  ],
+  "companyName": "Zoho Corporation Pvt. Ltd.",
+  "country": "India",
+  "founding_year": 1996,
+  "launch_date": "2007-01-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "MOBILE",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "API",
+    "URL"
+  ],
+  "output_types": [
+    "Text",
+    "JSON"
+  ],
+  "data_export_formats": [
+    "CSV",
+    "PDF"
+  ],
+  "support_channels": [
+    "EMAIL",
+    "CHAT",
+    "PHONE",
+    "COMMUNITY_FORUM",
+    "HELP_CENTER",
+    "KNOWLEDGE_BASE",
+    "DOCUMENTATION"
+  ],
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://www.site24x7.com/app/demo",
+  "noSignupRequired": false,
+  "worksOffline": false,
+  "requiresParentApp": false,
+  "chromeStoreUrl": "https://chrome.google.com/webstore/detail/site24x7-web-transaction/igeibjcgmjjglmjkehpeepggejgbpjnk",
+  "firefoxUrl": "https://addons.mozilla.org/en-US/firefox/addon/site24x7-transaction-recorder/",
+  "edgeStoreUrl": "https://microsoftedge.microsoft.com/addons/detail/site24x7-web-transaction-/offbnochpocidnbjhibohhaliiepabnh",
+  "app_store_url": "https://apps.apple.com/us/app/site24x7/id538759565",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://www.site24x7.com/help/api/"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta",
+        "Microsoft Entra ID",
+        "OneLogin"
+      ],
+      "protocol": "SAML"
+    }
+  }
+}

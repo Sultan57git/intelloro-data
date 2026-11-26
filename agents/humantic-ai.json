@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "humantic-ai",
+  "name": "Humantic AI",
+  "url": "https://intelloro.com/agents/humantic-ai",
+  "tagline": "Complete Buyer Intelligence. Account, people, visitor, intent and signals, all inside one unified platform.",
+  "category_id": "sales",
+  "taskCategories": [
+    "sales-crm"
+  ],
+  "capabilities": [
+    "automation",
+    "writing",
+    "search",
+    "data-analysis",
+    "extraction"
+  ],
+  "productType": "MCP_SERVER",
+  "agent_type": "AUTONOMOUS",
+  "website_url": "https://humantic.ai",
+  "documentationUrl": "https://humantic.ai/library",
+  "changelogUrl": "https://humantic.ai/release-notes",
+  "companyName": "Humantic AI, INC.",
+  "country": "United States",
+  "founding_year": 2021,
+  "launch_date": "2021-01-01",
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB",
+    "DESKTOP",
+    "API",
+    "BROWSER_EXTENSION",
+    "MICROSOFT_TEAMS"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "URL",
+    "Text",
+    "API"
+  ],
+  "output_types": [
+    "Text",
+    "PDF",
+    "JSON"
+  ],
+  "data_export_formats": [
+    "PDF",
+    "CSV",
+    "MD",
+    "HTML",
+    "JSON",
+    "DOCX",
+    "PPTX"
+  ],
+  "maxFileUploadSize": "10MB",
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "EMAIL"
+  ],
+  "mcpServerType": "STREAMABLE_HTTP",
+  "hasTeamFeatures": true,
+  "requiresParentApp": false,
+  "chromeStoreUrl": "https://chromewebstore.google.com/detail/humantic-ai/iklikkgplppchknjhfkmkjnnopomaifc",
+  "firefoxUrl": "https://addons.mozilla.org/en-US/firefox/addon/humantic-ai/",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "docsUrl": "https://api.humantic.ai"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "protocol": "SAML",
+      "scim": true
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "Microsoft"
+      ]
+    }
+  }
+}

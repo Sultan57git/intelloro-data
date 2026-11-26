@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "cognii",
+  "name": "Cognii",
+  "url": "https://intelloro.com/tools/cognii",
+  "tagline": "Artificial Intelligence for Education and Training",
+  "category_id": "education",
+  "taskCategories": [
+    "education-learning",
+    "data-analytics",
+    "ai-chatbot"
+  ],
+  "capabilities": [
+    "chat",
+    "data-analysis"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://cognii.com",
+  "companyName": "Cognii, Inc.",
+  "country": "United States",
+  "founding_year": 2013,
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "support_channels": [
+    "EMAIL"
+  ],
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "ENTERPRISE"
+    }
+  }
+}

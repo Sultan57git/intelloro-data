@@ -1,0 +1,122 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "phrase-ai",
+  "name": "Phrase AI",
+  "url": "https://intelloro.com/tools/phrase-ai",
+  "tagline": "AI-Powered Localization & Translation Platform",
+  "category_id": "translation",
+  "taskCategories": [
+    "text-processing",
+    "automation-agents"
+  ],
+  "capabilities": [
+    "chat",
+    "voice",
+    "translation",
+    "automation",
+    "writing",
+    "summarization",
+    "video-gen",
+    "audio-gen",
+    "fine-tuning",
+    "data-analysis",
+    "search",
+    "file-upload"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://phrase.com",
+  "documentationUrl": "https://developers.phrase.com/en/home",
+  "changelogUrl": "https://phrase.com/news/",
+  "status_page_url": "https://status.phrase.com",
+  "companyName": "Phrase",
+  "country": "Czech Republic",
+  "founding_year": 2010,
+  "launch_date": "2010-01-01",
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB",
+    "API",
+    "CLI",
+    "DESKTOP"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "German",
+    "French",
+    "Spanish",
+    "Japanese",
+    "Chinese"
+  ],
+  "input_types": [
+    "Text",
+    "Code",
+    "Video",
+    "Audio"
+  ],
+  "output_types": [
+    "Text",
+    "Video",
+    "Audio",
+    "Code"
+  ],
+  "maxFileUploadSize": "20 GB",
+  "responseTime": "FAST",
+  "support_channels": [
+    "HELP_CENTER",
+    "DOCUMENTATION",
+    "EMAIL",
+    "PHONE"
+  ],
+  "mcpServerType": "STREAMABLE_HTTP",
+  "supportsBYOModel": true,
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "worksOffline": true,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://developers.phrase.com/en/api/overview"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "Ruby",
+        "Python",
+        "PHP",
+        "TypeScript",
+        "Java",
+        "Go"
+      ],
+      "name": "Phrase Strings API Clients",
+      "url": "https://developers.phrase.com/en/developer-tools/strings-api-clients"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Microsoft Entra ID",
+        "Okta",
+        "Google Workspace"
+      ],
+      "protocol": "SAML",
+      "scim": true
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "Microsoft",
+        "GitHub"
+      ]
+    }
+  }
+}

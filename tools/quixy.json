@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "quixy",
+  "name": "Quixy",
+  "url": "https://intelloro.com/tools/quixy",
+  "tagline": "Build faster, manage easier, and adapt quicker with an AI-powered no-code platform.",
+  "category_id": "no-code",
+  "taskCategories": [
+    "nocode-builder",
+    "automation-agents"
+  ],
+  "capabilities": [
+    "automation",
+    "data-analysis"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://quixy.com",
+  "documentationUrl": "https://quixy.com/help-center/",
+  "companyName": "VividMinds Technologies Pvt. Ltd.",
+  "country": "India",
+  "founding_year": 2019,
+  "launch_date": "2019-10-01",
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB",
+    "MOBILE"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text"
+  ],
+  "output_types": [
+    "Document"
+  ],
+  "support_channels": [
+    "EMAIL"
+  ],
+  "hasTeamFeatures": true,
+  "maxTeamMembers": 500000,
+  "noSignupRequired": false,
+  "worksOffline": true,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "app_store_url": "https://apps.apple.com/in/app/quixy/id1511706046",
+  "play_store_url": "https://play.google.com/store/apps/details?id=com.quixy.app&hl=en_IN",
+  "developerAccess": {
+    "sandbox": {
+      "access": "LOGIN_REQUIRED"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "protocol": "SAML"
+    }
+  }
+}

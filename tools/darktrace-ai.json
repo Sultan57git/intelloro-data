@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "darktrace-ai",
+  "name": "Darktrace",
+  "url": "https://intelloro.com/tools/darktrace-ai",
+  "tagline": "The Essential AI Cybersecurity Platform",
+  "category_id": "cybersecurity",
+  "taskCategories": [
+    "cybersecurity"
+  ],
+  "capabilities": [
+    "threat-detection",
+    "anomaly-detection",
+    "automation",
+    "observability"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://darktrace.com",
+  "companyName": "Darktrace Holdings Limited",
+  "country": "United Kingdom",
+  "founding_year": 2013,
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB",
+    "MOBILE"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English",
+    "German",
+    "Spanish",
+    "Japanese",
+    "French"
+  ],
+  "support_channels": [
+    "SUPPORT_TICKET",
+    "SUPPORT_PORTAL"
+  ],
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "app_store_url": "https://apps.apple.com/us/app/darktrace/id1259931105",
+  "play_store_url": "https://play.google.com/store/apps/details?id=com.darktrace.darktrace",
+  "developerAccess": {
+    "api": {
+      "access": "ENTERPRISE",
+      "type": "REST"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "protocol": "SAML"
+    }
+  }
+}

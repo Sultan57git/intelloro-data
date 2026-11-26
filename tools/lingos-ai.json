@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "lingos-ai",
+  "name": "lingos-ai",
+  "url": "https://intelloro.com/tools/lingos-ai",
+  "tagline": "Stop practicing English. Start improving it.",
+  "category_id": "education",
+  "taskCategories": [
+    "education-learning",
+    "text-processing",
+    "voice-speech"
+  ],
+  "capabilities": [
+    "writing",
+    "summarization",
+    "translation",
+    "voice",
+    "speech-to-text",
+    "data-analysis",
+    "fine-tuning",
+    "prompt-opt"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://www.lingosai.com",
+  "githubUrl": "https://github.com/orbin123/lingos-ai",
+  "githubStars": 7,
+  "license": [
+    "MIT"
+  ],
+  "companyName": "LingosAI",
+  "country": "Global",
+  "founding_year": 2026,
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Audio"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL"
+  ],
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "sdk": {
+      "available": false
+    }
+  },
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google"
+      ]
+    }
+  }
+}

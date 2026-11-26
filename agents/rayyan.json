@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "rayyan",
+  "name": "Rayyan",
+  "url": "https://intelloro.com/agents/rayyan",
+  "tagline": "AI-Powered Systematic Review & Literature Review Platform",
+  "category_id": "research",
+  "taskCategories": [
+    "research-science",
+    "data-analytics",
+    "automation-agents"
+  ],
+  "capabilities": [
+    "data-analysis",
+    "automation",
+    "search",
+    "extraction",
+    "summarization",
+    "rag"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "ASSISTANT",
+  "website_url": "https://www.rayyan.ai",
+  "documentationUrl": "https://help.rayyan.ai/",
+  "companyName": "Rayyan Systems, Inc.",
+  "country": "United States",
+  "founding_year": 2020,
+  "launch_date": "2014-01-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "MOBILE",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "Portuguese"
+  ],
+  "input_types": [
+    "Text",
+    "PDF",
+    "CSV",
+    "Document"
+  ],
+  "output_types": [
+    "Text",
+    "PDF",
+    "CSV",
+    "Spreadsheet"
+  ],
+  "data_export_formats": [
+    "XLSX",
+    "CSV"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "EMAIL",
+    "SUPPORT_TICKET",
+    "HELP_CENTER",
+    "COMMUNITY_FORUM"
+  ],
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "worksOffline": true,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "app_store_url": "https://apps.apple.com/us/app/rayyan/id1581620841",
+  "play_store_url": "https://play.google.com/store/apps/details?id=ai.rayyan.mobileapp",
+  "developerAccess": {
+    "api": {
+      "access": "ENTERPRISE",
+      "docsUrl": "https://github.com/rayyansys/rayyan-api-docs"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "Python"
+      ],
+      "name": "rayyan-sdk",
+      "url": "https://github.com/rayyansys/rayyan-python-sdk"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "protocol": "SAML"
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "Apple",
+        "Microsoft"
+      ]
+    }
+  }
+}

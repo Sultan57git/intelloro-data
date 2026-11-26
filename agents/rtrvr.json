@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "rtrvr",
+  "name": "Rtrvr",
+  "url": "https://intelloro.com/agents/rtrvr",
+  "tagline": "Your free AI browser agent.",
+  "category_id": "browser-agents",
+  "taskCategories": [
+    "search-discovery",
+    "sales-crm",
+    "automation-agents",
+    "research-science",
+    "social-media"
+  ],
+  "capabilities": [
+    "automation",
+    "search",
+    "browsing",
+    "data-analysis",
+    "extraction",
+    "writing"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "AUTONOMOUS",
+  "website_url": "https://rtrvr.ai",
+  "documentationUrl": "https://rtrvr.ai/docs",
+  "changelogUrl": "https://rtrvr.ai/changelog",
+  "githubUrl": "https://github.com/rtrvr-ai/rtrvr-cli",
+  "githubStars": 32,
+  "openSource": true,
+  "companyName": "Retriever AI",
+  "country": "United States",
+  "founding_year": 2025,
+  "launch_date": "2026-10-24",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "API",
+    "CLI",
+    "BROWSER_EXTENSION"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English",
+    "Spanish",
+    "Italian",
+    "Portuguese",
+    "Vietnamese",
+    "Indonesian",
+    "Hindi",
+    "Bangla"
+  ],
+  "input_types": [
+    "Text",
+    "URL",
+    "CSV",
+    "JSON",
+    "Spreadsheet",
+    "API"
+  ],
+  "output_types": [
+    "Text",
+    "URL",
+    "CSV",
+    "JSON",
+    "Spreadsheet",
+    "PDF"
+  ],
+  "data_export_formats": [
+    "CSV",
+    "JSON"
+  ],
+  "support_channels": [
+    "EMAIL",
+    "DISCORD"
+  ],
+  "mcp_compatible": true,
+  "mcpServerType": "STREAMABLE_HTTP",
+  "functionCallingSupport": true,
+  "supportsBYOModel": true,
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "chromeStoreUrl": "https://chromewebstore.google.com/detail/retriever-ai-web-agent/jldogdgepmcedfdhgnmclgemehfhpomg",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://rtrvr.ai/docs/api"
+    },
+    "webhook": {
+      "enabled": true
+    },
+    "sandbox": {
+      "access": "LOGIN_REQUIRED"
+    }
+  },
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google"
+      ]
+    }
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "mixo-ai",
+  "name": "Mixo AI",
+  "url": "https://intelloro.com/tools/mixo-ai",
+  "tagline": "AI Website Builder for Small Business",
+  "category_id": "no-code",
+  "taskCategories": [
+    "nocode-builder",
+    "general-writing",
+    "seo-content"
+  ],
+  "capabilities": [
+    "seo-opt"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://mixo.io",
+  "documentationUrl": "https://www.mixo.io/help",
+  "companyName": "Mixo",
+  "country": "Australia",
+  "founding_year": 2023,
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "French",
+    "German",
+    "Italian",
+    "Portuguese",
+    "Spanish",
+    "Dutch",
+    "Japanese",
+    "Chinese",
+    "Arabic"
+  ],
+  "input_types": [
+    "Text"
+  ],
+  "output_types": [
+    "Text",
+    "Image",
+    "Video",
+    "URL"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "EMAIL",
+    "HELP_CENTER"
+  ],
+  "functionCallingSupport": false,
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://app.mixo.io/ai-website-builder",
+  "noSignupRequired": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "NONE"
+    }
+  },
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google"
+      ]
+    }
+  }
+}

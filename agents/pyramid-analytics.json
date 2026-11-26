@@ -1,0 +1,121 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "pyramid-analytics",
+  "name": "Pyramid Analytics",
+  "url": "https://intelloro.com/agents/pyramid-analytics",
+  "tagline": "Advanced analytics on an enterprise scale with zero complexity.",
+  "category_id": "agentic-analytics",
+  "taskCategories": [
+    "data-analytics",
+    "automation-agents"
+  ],
+  "capabilities": [
+    "data-analysis",
+    "forecasting",
+    "automation",
+    "chat",
+    "agent"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "ASSISTANT",
+  "website_url": "https://www.pyramidanalytics.com",
+  "documentationUrl": "https://help.pyramidanalytics.com",
+  "companyName": "Pyramid Analytics BV",
+  "country": "Netherlands",
+  "founding_year": 2009,
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB",
+    "MOBILE"
+  ],
+  "deployment_type": "SELF_HOSTED",
+  "languages_supported": [
+    "English",
+    "Spanish",
+    "German",
+    "French",
+    "Dutch",
+    "Italian",
+    "Russian",
+    "Portuguese",
+    "Japanese",
+    "Chinese",
+    "Turkish",
+    "Hebrew",
+    "Arabic"
+  ],
+  "input_types": [
+    "Text",
+    "CSV",
+    "JSON",
+    "Spreadsheet",
+    "Document"
+  ],
+  "output_types": [
+    "Text",
+    "PDF",
+    "JSON",
+    "Spreadsheet",
+    "Document"
+  ],
+  "data_export_formats": [
+    "PDF",
+    "DOCX",
+    "XLSX",
+    "PPTX",
+    "JSON"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "SUPPORT_PORTAL",
+    "EMAIL"
+  ],
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://www.pyramidanalytics.com/tour/",
+  "noSignupRequired": false,
+  "worksOffline": true,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "app_store_url": "https://apps.apple.com/us/app/pyramid-analytics/id1355475947",
+  "play_store_url": "https://play.google.com/store/apps/details?id=pyramid.analytics",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://help.pyramidanalytics.com/Content/Root/developer/reference/APIs/REST%20API/APIs%20and%20SDKs.htm"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "C#",
+        "Java",
+        "JavaScript",
+        "TypeScript",
+        "Python",
+        "PHP"
+      ],
+      "name": "@pyramid-embed/embed-js and Pyramid API 3 client SDKs",
+      "url": "https://www.npmjs.com/package/@pyramid-embed/embed-js"
+    },
+    "webhook": {
+      "enabled": true
+    },
+    "sandbox": {
+      "access": "LOGIN_REQUIRED"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta",
+        "Microsoft Entra ID",
+        "Google Workspace",
+        "Ping Identity"
+      ],
+      "protocol": "SAML"
+    }
+  }
+}

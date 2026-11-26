@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "klaviyo-ai",
+  "name": "Klaviyo AI",
+  "url": "https://intelloro.com/tools/klaviyo-ai",
+  "tagline": "AI Marketing Platform & B2C CRM",
+  "category_id": "marketing",
+  "taskCategories": [
+    "marketing-general",
+    "email-communication",
+    "customer-support",
+    "data-analytics"
+  ],
+  "capabilities": [
+    "writing",
+    "summarization",
+    "automation",
+    "data-analysis",
+    "recommendation",
+    "chat",
+    "agent"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://klaviyo.com",
+  "documentationUrl": "https://developers.klaviyo.com/en",
+  "changelogUrl": "https://www.klaviyo.com/whats-new",
+  "status_page_url": "https://status.klaviyo.com/",
+  "companyName": "Klaviyo",
+  "country": "United States",
+  "founding_year": 2012,
+  "launch_date": "2024-02-27",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "MOBILE",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "French",
+    "German",
+    "Spanish",
+    "Italian",
+    "Korean",
+    "Portuguese",
+    "Swedish",
+    "Polish",
+    "Dutch",
+    "Japanese"
+  ],
+  "input_types": [
+    "Text",
+    "URL"
+  ],
+  "output_types": [
+    "Text",
+    "URL",
+    "API"
+  ],
+  "support_channels": [
+    "EMAIL",
+    "HELP_CENTER",
+    "COMMUNITY_FORUM",
+    "DOCUMENTATION"
+  ],
+  "mcp_compatible": true,
+  "mcpServerType": "STREAMABLE_HTTP",
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://developers.klaviyo.com/en/reference/api_overview"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "Python",
+        "PHP",
+        "Ruby",
+        "JavaScript",
+        "Swift"
+      ],
+      "name": "Klaviyo API SDKs",
+      "url": "https://github.com/klaviyo/klaviyo-api-python"
+    },
+    "webhook": {
+      "enabled": true
+    },
+    "sandbox": {
+      "access": "LOGIN_REQUIRED"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta",
+        "OneLogin",
+        "Microsoft Entra ID"
+      ],
+      "protocol": "SAML",
+      "scim": true
+    }
+  }
+}

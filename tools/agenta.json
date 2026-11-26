@@ -1,0 +1,113 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "agenta",
+  "name": "Agenta",
+  "url": "https://intelloro.com/tools/agenta",
+  "tagline": "The open-source workspace for your agents",
+  "category_id": "agent-builders",
+  "taskCategories": [
+    "multi-agent-systems",
+    "automation-agents"
+  ],
+  "capabilities": [
+    "agent",
+    "automation",
+    "code",
+    "data-analysis",
+    "fine-tuning",
+    "memory",
+    "model-eval",
+    "rag",
+    "writing"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://agenta.ai",
+  "documentationUrl": "https://docs.agenta.ai/",
+  "changelogUrl": "https://agenta.ai/docs/changelog/main",
+  "status_page_url": "https://status.agenta.ai",
+  "githubUrl": "https://github.com/Agenta-AI/agenta",
+  "githubStars": 4484,
+  "openSource": true,
+  "license": [
+    "MIT"
+  ],
+  "companyName": "Agentatech UG",
+  "country": "Germany",
+  "founding_year": 2023,
+  "launch_date": "2023-01-01",
+  "pricing_type": "OPEN_SOURCE",
+  "platforms": [
+    "WEB",
+    "CLI",
+    "API"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Code",
+    "URL",
+    "Document"
+  ],
+  "output_types": [
+    "Text",
+    "Code",
+    "Document"
+  ],
+  "data_export_formats": [
+    "CSV"
+  ],
+  "maxFileUploadSize": "8MB (PDF), 5MB (Image)",
+  "responseTime": "FAST",
+  "support_channels": [
+    "SLACK",
+    "GITHUB"
+  ],
+  "mcp_compatible": true,
+  "functionCallingSupport": true,
+  "hasTeamFeatures": true,
+  "maxTeamMembers": 2,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://agenta.ai/docs/reference/api-guide/overview"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "Python"
+      ],
+      "name": "agenta",
+      "url": "https://docs.agenta.ai"
+    },
+    "webhook": {
+      "enabled": true
+    },
+    "sandbox": {
+      "access": "NONE"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta",
+        "Auth0",
+        "Microsoft Entra ID",
+        "Google Workspace",
+        "OneLogin"
+      ],
+      "protocol": "OIDC",
+      "scim": false
+    },
+    "oauth": {
+      "enabled": false
+    }
+  }
+}

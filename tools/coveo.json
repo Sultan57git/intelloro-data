@@ -1,0 +1,110 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "coveo",
+  "name": "Coveo",
+  "url": "https://intelloro.com/tools/coveo",
+  "tagline": "AI-Search & Conversational Discovery built for enterprise ROI.",
+  "category_id": "search",
+  "taskCategories": [
+    "search-discovery",
+    "customer-support",
+    "ecommerce",
+    "data-analytics"
+  ],
+  "capabilities": [
+    "search",
+    "rag",
+    "recommendation",
+    "data-analysis",
+    "agent",
+    "chat",
+    "fine-tuning",
+    "embedding",
+    "forecasting",
+    "classification",
+    "extraction"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://www.coveo.com",
+  "documentationUrl": "https://docs.coveo.com/",
+  "changelogUrl": "https://www.coveo.com/en/platform/whats-new",
+  "status_page_url": "https://status.cloud.coveo.com/",
+  "companyName": "Coveo Solutions Inc.",
+  "country": "Canada",
+  "founding_year": 2025,
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "French",
+    "German"
+  ],
+  "input_types": [
+    "Text",
+    "Document",
+    "URL",
+    "API"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "data_export_formats": [
+    "CSV",
+    "JSON"
+  ],
+  "support_channels": [
+    "SUPPORT_PORTAL",
+    "HELP_CENTER",
+    "DOCUMENTATION"
+  ],
+  "supportsBYOModel": true,
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://docs.coveo.com/en/4/"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "JavaScript"
+      ],
+      "name": "Coveo Headless",
+      "url": "https://www.npmjs.com/package/@coveo/headless"
+    },
+    "webhook": {
+      "enabled": true
+    },
+    "sandbox": {
+      "access": "PUBLIC"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta",
+        "Microsoft Entra ID",
+        "OneLogin",
+        "Ping Identity"
+      ],
+      "protocol": "SAML"
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "Microsoft"
+      ]
+    }
+  }
+}

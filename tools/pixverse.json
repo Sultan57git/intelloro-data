@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "pixverse",
+  "name": "PixVerse",
+  "url": "https://intelloro.com/tools/pixverse",
+  "tagline": "The Generative Core Behind Digital Worlds and Experiences",
+  "category_id": "video-generation",
+  "taskCategories": [
+    "video-generation",
+    "image-generation",
+    "automation-agents",
+    "marketing-general",
+    "real-estate"
+  ],
+  "capabilities": [
+    "video-gen",
+    "image-gen",
+    "audio-gen",
+    "automation",
+    "agent",
+    "file-upload"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://pixverse.ai",
+  "documentationUrl": "https://docs.platform.pixverse.ai/",
+  "changelogUrl": "https://pixverse.ai/en/news",
+  "companyName": "AIVORA PTE. LTD.",
+  "country": "Singapore",
+  "founding_year": 2023,
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "API",
+    "CLI",
+    "MOBILE"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English",
+    "German",
+    "Spanish",
+    "French",
+    "Indonesian",
+    "Japanese",
+    "Korean",
+    "Portuguese",
+    "Russian",
+    "Thai",
+    "Turkish",
+    "Vietnamese",
+    "Chinese"
+  ],
+  "input_types": [
+    "Text",
+    "Image",
+    "Audio"
+  ],
+  "output_types": [
+    "Video",
+    "Image",
+    "Audio"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "EMAIL",
+    "DISCORD"
+  ],
+  "mcpServerType": "STDIO",
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://app.pixverse.ai",
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "app_store_url": "https://apps.apple.com/us/app/pixverse-lite/id6767802142",
+  "play_store_url": "https://play.google.com/store/apps/details?id=com.pixverseai.pixverse",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://docs.platform.pixverse.ai"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  }
+}

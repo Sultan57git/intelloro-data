@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "citetrue",
+  "name": "CiteTrue",
+  "url": "https://intelloro.com/agents/citetrue",
+  "tagline": "Verify and find authentic academic citations — catch AI-hallucinated references and check sources in seconds.",
+  "category_id": "research",
+  "taskCategories": [
+    "research-science",
+    "general-writing"
+  ],
+  "capabilities": [
+    "search",
+    "writing",
+    "summarization",
+    "data-analysis",
+    "automation",
+    "extraction"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "ASSISTANT",
+  "website_url": "https://citetrue.com",
+  "documentationUrl": "https://citetrue.com/docs/api",
+  "status_page_url": "https://citetrue.com/status",
+  "companyName": "DocumentMind LLC",
+  "country": "United States",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "API",
+    "BROWSER_EXTENSION",
+    "DESKTOP"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English",
+    "Chinese",
+    "Spanish",
+    "French",
+    "German",
+    "Italian",
+    "Portuguese",
+    "Japanese",
+    "Korean",
+    "Russian",
+    "Arabic"
+  ],
+  "input_types": [
+    "Text",
+    "Document",
+    "URL"
+  ],
+  "output_types": [
+    "Text",
+    "CSV",
+    "PDF"
+  ],
+  "data_export_formats": [
+    "CSV",
+    "PDF"
+  ],
+  "maxFileUploadSize": "10MB",
+  "support_channels": [
+    "EMAIL"
+  ],
+  "mcpServerType": "STDIO",
+  "hasTeamFeatures": true,
+  "maxTeamMembers": 500,
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "chromeStoreUrl": "https://chromewebstore.google.com/detail/citetrue-citation-checker/niaoinkkgpddgabmgkiicdpdcpmfcikj",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://citetrue.com/docs/api"
+    }
+  },
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google"
+      ]
+    }
+  }
+}

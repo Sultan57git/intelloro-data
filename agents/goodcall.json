@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "goodcall",
+  "name": "Goodcall",
+  "url": "https://intelloro.com/agents/goodcall",
+  "tagline": "Your AI voice agent answers every call.",
+  "category_id": "voice-agents",
+  "taskCategories": [
+    "voice-agents",
+    "customer-support",
+    "sales-crm",
+    "automation-agents",
+    "personal-assistant"
+  ],
+  "capabilities": [
+    "voice",
+    "automation",
+    "scheduling",
+    "data-analysis",
+    "extraction",
+    "memory"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "ASSISTANT",
+  "website_url": "https://goodcall.com",
+  "documentationUrl": "https://help.goodcall.com/en",
+  "companyName": "Goodcall",
+  "country": "United States",
+  "founding_year": 2021,
+  "launch_date": "2021-09-01",
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Audio",
+    "Text",
+    "URL",
+    "Document"
+  ],
+  "output_types": [
+    "Text",
+    "Audio"
+  ],
+  "support_channels": [
+    "HELP_CENTER"
+  ],
+  "mcp_compatible": true,
+  "hasTeamFeatures": true,
+  "maxTeamMembers": 10,
+  "hasDemo": true,
+  "demoUrl": "https://ai.goodcall.com/agent/onboard",
+  "requiresParentApp": false,
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google"
+      ]
+    }
+  }
+}

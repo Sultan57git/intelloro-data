@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "bgx",
+  "name": "bgx",
+  "url": "https://intelloro.com/tools/bgx",
+  "tagline": "Remove image backgrounds instantly with a free, privacy-first AI tool.",
+  "category_id": "image-editing",
+  "taskCategories": [
+    "image-editing"
+  ],
+  "capabilities": [
+    "image-edit"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://bgx.itea.dev/",
+  "changelogUrl": "https://github.com/isixe/bgx/releases",
+  "githubUrl": "https://github.com/isixe/bgx",
+  "githubStars": 50,
+  "openSource": true,
+  "license": [
+    "MIT"
+  ],
+  "companyName": "bgx",
+  "country": "Global",
+  "pricing_type": "FREE",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "Chinese"
+  ],
+  "input_types": [
+    "Image"
+  ],
+  "output_types": [
+    "Image"
+  ],
+  "data_export_formats": [
+    "PNG",
+    "JPG",
+    "WEBP"
+  ],
+  "maxFileUploadSize": "30MB",
+  "runtimeType": [
+    "wasm",
+    "webgpu"
+  ],
+  "hasDemo": true,
+  "demoUrl": "https://bgx.itea.dev/",
+  "noSignupRequired": true,
+  "worksOffline": true,
+  "requiresParentApp": false
+}

@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "arcookie",
+  "name": "ARCOOKIE",
+  "url": "https://intelloro.com/tools/arcookie",
+  "tagline": "AI로 3D 콘텐츠를 만들고 바로 보는 증강현실 플랫폼",
+  "category_id": "3d-generation",
+  "taskCategories": [
+    "3d-spatial",
+    "3d generation"
+  ],
+  "capabilities": [
+    "3d-gen"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://arcookie.com/",
+  "documentationUrl": "https://arcookie.com/%ec%82%ac%ec%9a%a9%ec%9e%90-%ea%b0%80%ec%9d%b4%eb%93%9c/",
+  "companyName": "ARCOOKIE",
+  "country": "South Korea",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "MOBILE"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "Korean",
+    "English"
+  ],
+  "input_types": [
+    "Text"
+  ],
+  "output_types": [
+    "3D"
+  ],
+  "maxFileUploadSize": "200MB",
+  "support_channels": [
+    "EMAIL"
+  ],
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "app_store_url": "https://apps.apple.com/us/app/arcookie-ai-3d-model-maker/id1608105327",
+  "play_store_url": "https://play.google.com/store/apps/details?id=com.arcookie"
+}

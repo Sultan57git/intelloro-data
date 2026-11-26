@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "humanly",
+  "name": "Humanly",
+  "url": "https://intelloro.com/tools/humanly",
+  "tagline": "Talk with every candidate. Keep every role staffed.",
+  "category_id": "hr-recruitment",
+  "taskCategories": [
+    "hr-recruiting",
+    "automation-agents",
+    "sales-crm"
+  ],
+  "capabilities": [
+    "chat",
+    "voice",
+    "automation",
+    "scheduling",
+    "data-analysis"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://humanly.io",
+  "companyName": "Humanly",
+  "country": "United States",
+  "founding_year": 2019,
+  "launch_date": "2019-01-01",
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "Spanish"
+  ],
+  "input_types": [
+    "Text",
+    "Audio",
+    "Video"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "support_channels": [
+    "EMAIL",
+    "PHONE"
+  ],
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://www.humanly.io/try-an-ai-interview",
+  "noSignupRequired": true,
+  "requiresParentApp": false
+}

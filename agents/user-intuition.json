@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "user-intuition",
+  "name": "User Intuition",
+  "url": "https://intelloro.com/agents/user-intuition",
+  "tagline": "The depth of a senior researcher. The scale of a survey.",
+  "category_id": "research",
+  "taskCategories": [
+    "marketing-general",
+    "research-science",
+    "customer-support",
+    "legal-compliance"
+  ],
+  "capabilities": [
+    "data-analysis",
+    "automation",
+    "search",
+    "writing",
+    "extraction",
+    "rag"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "ASSISTANT",
+  "website_url": "https://www.userintuition.ai",
+  "documentationUrl": "https://docs.userintuition.ai/",
+  "status_page_url": "https://status.userintuition.ai/",
+  "companyName": "User Intuition",
+  "country": "United States",
+  "founding_year": 2024,
+  "launch_date": "2025-01-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Audio",
+    "Video",
+    "URL",
+    "API"
+  ],
+  "output_types": [
+    "Text",
+    "Audio",
+    "Video",
+    "Document",
+    "JSON"
+  ],
+  "data_export_formats": [
+    "JSON",
+    "CSV",
+    "PDF"
+  ],
+  "support_channels": [
+    "EMAIL",
+    "SLACK"
+  ],
+  "mcpServerType": "STREAMABLE_HTTP",
+  "supportsBYOModel": true,
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://www.userintuition.ai/demo/",
+  "noSignupRequired": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://docs.userintuition.ai/api-reference/introduction"
+    },
+    "webhook": {
+      "enabled": true
+    },
+    "sandbox": {
+      "access": "LOGIN_REQUIRED"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google"
+      ]
+    }
+  }
+}

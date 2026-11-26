@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "enjo",
+  "name": "Enjo",
+  "url": "https://intelloro.com/agents/enjo",
+  "tagline": "Your AI support agent resolves first. Your team handles the rest.",
+  "category_id": "customer-support",
+  "taskCategories": [
+    "customer-support",
+    "it-ops-agents",
+    "automation-agents",
+    "chatbot-builder"
+  ],
+  "capabilities": [
+    "automation",
+    "chat",
+    "data-analysis",
+    "extraction",
+    "memory",
+    "rag",
+    "summarization",
+    "translation",
+    "writing"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "AUTONOMOUS",
+  "website_url": "https://www.enjo.ai",
+  "documentationUrl": "https://docs.enjo.ai/",
+  "changelogUrl": "https://new.enjo.ai/",
+  "companyName": "Troopr Labs Inc.",
+  "country": "United States",
+  "founding_year": 2019,
+  "launch_date": "2023-01-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "SLACK",
+    "MICROSOFT_TEAMS"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "URL",
+    "Document",
+    "CSV",
+    "JSON",
+    "API"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "data_export_formats": [
+    "CSV"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL",
+    "CHAT",
+    "SLACK"
+  ],
+  "mcp_compatible": true,
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://www.enjo.ai/demo",
+  "noSignupRequired": false,
+  "worksOffline": true,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "docsUrl": "https://docs.enjo.ai/enjo-api"
+    },
+    "sandbox": {
+      "access": "LOGIN_REQUIRED"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "protocol": "SAML",
+      "scim": true
+    },
+    "oauth": {
+      "enabled": true
+    }
+  }
+}

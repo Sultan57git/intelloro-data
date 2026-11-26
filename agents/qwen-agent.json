@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "qwen-agent",
+  "name": "Qwen Agent",
+  "url": "https://intelloro.com/agents/qwen-agent",
+  "tagline": "Agent framework built on Qwen — function calling, MCP, code interpreter, RAG",
+  "category_id": "orchestration-agents",
+  "taskCategories": [
+    "multi-agent-systems",
+    "developer-platform"
+  ],
+  "capabilities": [
+    "code",
+    "automation",
+    "code-review"
+  ],
+  "productType": "FRAMEWORK",
+  "agent_type": "AUTONOMOUS",
+  "website_url": "https://github.com/QwenLM/Qwen-Agent",
+  "documentationUrl": "https://qwenlm.github.io/Qwen-Agent/en/",
+  "githubUrl": "https://github.com/QwenLM/Qwen-Agent",
+  "githubStars": 16993,
+  "openSource": true,
+  "license": [
+    "Apache-2.0"
+  ],
+  "companyName": "Alibaba Cloud",
+  "country": "China",
+  "founding_year": 1999,
+  "launch_date": "2023-09-01",
+  "pricing_type": "OPEN_SOURCE",
+  "platforms": [
+    "WEB",
+    "CLI",
+    "API"
+  ],
+  "deployment_type": "SELF_HOSTED",
+  "languages_supported": [
+    "English",
+    "Chinese"
+  ],
+  "input_types": [
+    "Code",
+    "Text",
+    "API"
+  ],
+  "output_types": [
+    "Code",
+    "Text",
+    "API"
+  ],
+  "support_channels": [
+    "DISCORD",
+    "GITHUB",
+    "DOCUMENTATION"
+  ],
+  "mcp_compatible": true,
+  "functionCallingSupport": true,
+  "worksOffline": true,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "sdk": {
+      "available": false
+    }
+  }
+}

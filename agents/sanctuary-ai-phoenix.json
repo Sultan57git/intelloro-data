@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "sanctuary-ai-phoenix",
+  "name": "Sanctuary AI Phoenix",
+  "url": "https://intelloro.com/agents/sanctuary-ai-phoenix",
+  "tagline": "Production-ready Physical AI for industrial work",
+  "category_id": "physical-agents",
+  "taskCategories": [
+    "physical-agents",
+    "automation-agents"
+  ],
+  "capabilities": [
+    "automation",
+    "robotics",
+    "vision"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "AUTONOMOUS",
+  "website_url": "https://www.sanctuary.ai",
+  "changelogUrl": "https://sanctuary.ai/news/",
+  "companyName": "Sanctuary Cognitive Systems Corporation",
+  "country": "Canada",
+  "founding_year": 2018,
+  "launch_date": "2018-01-01",
+  "pricing_type": "ENTERPRISE",
+  "deployment_type": "ON_PREMISE",
+  "languages_supported": [
+    "English"
+  ],
+  "support_channels": [
+    "EMAIL"
+  ],
+  "requiresParentApp": false
+}

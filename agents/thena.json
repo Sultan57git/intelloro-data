@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "thena",
+  "name": "Thena",
+  "url": "https://intelloro.com/agents/thena",
+  "tagline": "Resolve customer issues, right where they start.",
+  "category_id": "customer-support",
+  "taskCategories": [
+    "customer-support",
+    "automation-agents",
+    "chatbot-builder",
+    "search-discovery"
+  ],
+  "capabilities": [
+    "chat",
+    "automation",
+    "data-analysis",
+    "search",
+    "writing",
+    "rag"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "WORKFLOW",
+  "website_url": "https://thena.ai",
+  "documentationUrl": "https://docs.thena.ai/changelog/all",
+  "changelogUrl": "https://docs.thena.ai/changelog/all",
+  "companyName": "Pivoting Owl Inc",
+  "country": "United States",
+  "founding_year": 2022,
+  "launch_date": "2025-04-10",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "API",
+    "SLACK",
+    "MICROSOFT_TEAMS"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "URL",
+    "API"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "data_export_formats": [
+    "CSV"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "EMAIL"
+  ],
+  "mcp_compatible": true,
+  "mcpServerType": "SSE",
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "docsUrl": "https://docs.thena.ai/api-reference/introduction"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "terra-quantum",
+  "name": "Terra Quantum",
+  "url": "https://intelloro.com/tools/terra-quantum",
+  "tagline": "Leading the 2nd quantum revolution",
+  "category_id": "quantum-ai",
+  "taskCategories": [
+    "quantum-ai",
+    "research-science",
+    "cryptography"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://terraquantum.swiss/",
+  "documentationUrl": "https://terra-quantum-public.github.io/tq42-pqc-oss",
+  "githubUrl": "https://github.com/terra-quantum-public/tq42-pqc-oss",
+  "githubStars": 53,
+  "openSource": true,
+  "license": [
+    "AGPL-3.0"
+  ],
+  "companyName": "Terra Quantum",
+  "country": "Switzerland",
+  "founding_year": 2019,
+  "pricing_type": "OPEN_SOURCE",
+  "platforms": [
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "input_types": [
+    "Code"
+  ],
+  "output_types": [
+    "Code"
+  ],
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "sdk": {
+      "available": true,
+      "languages": [
+        "Python"
+      ],
+      "name": "TQ42 Python SDK",
+      "url": "https://pypi.org/project/tq42/"
+    }
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "frase",
+  "name": "Frase",
+  "url": "https://intelloro.com/tools/frase",
+  "tagline": "Run the whole content loop in one place",
+  "category_id": "marketing",
+  "taskCategories": [
+    "seo-content",
+    "general-writing"
+  ],
+  "capabilities": [
+    "writing",
+    "summarization",
+    "search",
+    "browsing",
+    "file-upload",
+    "data-analysis",
+    "automation",
+    "agent",
+    "rag",
+    "prompt-opt",
+    "seo-opt"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://www.frase.io",
+  "documentationUrl": "https://docs.frase.io",
+  "changelogUrl": "https://docs.frase.io/whats-new",
+  "status_page_url": "https://status.frase.io/",
+  "companyName": "Copysmith AI, Inc.",
+  "country": "United States",
+  "founding_year": 2010,
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB",
+    "API",
+    "CLI"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "URL",
+    "Document"
+  ],
+  "output_types": [
+    "Text",
+    "PDF",
+    "Document",
+    "JSON",
+    "API"
+  ],
+  "data_export_formats": [
+    "HTML",
+    "MD",
+    "PDF",
+    "TXT"
+  ],
+  "support_channels": [
+    "EMAIL",
+    "HELP_CENTER",
+    "DOCUMENTATION"
+  ],
+  "mcpServerType": "STREAMABLE_HTTP",
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "chromeStoreUrl": "https://chromewebstore.google.com/detail/frase-your-ai-writing-sup/aobfdmffblkbjcbdppaackahbjbcpgaf",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://next.frase.io/api/docs"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "protocol": "SAML"
+    }
+  }
+}

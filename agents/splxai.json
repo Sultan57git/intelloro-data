@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "splxai",
+  "name": "SplxAI",
+  "url": "https://intelloro.com/agents/splxai",
+  "tagline": "End-to-End Security for AI from development through deployment",
+  "category_id": "security",
+  "taskCategories": [
+    "legal-compliance",
+    "cybersecurity",
+    "ai-governance"
+  ],
+  "capabilities": [
+    "automation",
+    "data-analysis",
+    "observability",
+    "threat-detection",
+    "anomaly-detection",
+    "code-review"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "WORKFLOW",
+  "website_url": "https://splx.ai",
+  "documentationUrl": "https://docs.probe.splx.ai/",
+  "githubUrl": "https://github.com/splx-ai/agentic-radar",
+  "githubStars": 1070,
+  "license": [
+    "Apache-2.0"
+  ],
+  "companyName": "SplxAI Inc.",
+  "country": "United States",
+  "founding_year": 2023,
+  "launch_date": "2024-09-12",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Image",
+    "Audio",
+    "API"
+  ],
+  "output_types": [
+    "Text",
+    "PDF"
+  ],
+  "data_export_formats": [
+    "PDF"
+  ],
+  "support_channels": [
+    "EMAIL"
+  ],
+  "hasTeamFeatures": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://docs.probe.splx.ai/platform-api/api-reference"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Microsoft Entra ID"
+      ],
+      "protocol": "SAML"
+    }
+  }
+}

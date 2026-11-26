@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "smol-ai",
+  "name": "smol-ai",
+  "url": "https://intelloro.com/agents/smol-ai",
+  "tagline": "Embed a developer agent directly into your own application",
+  "category_id": "coding",
+  "taskCategories": [
+    "code-assistant"
+  ],
+  "capabilities": [
+    "code",
+    "code-review",
+    "automation"
+  ],
+  "productType": "FRAMEWORK",
+  "agent_type": "COPILOT",
+  "website_url": "https://github.com/smol-ai/developer",
+  "documentationUrl": "https://docs.github.com",
+  "changelogUrl": "https://github.blog/changelog",
+  "status_page_url": "https://www.githubstatus.com",
+  "githubUrl": "https://github.com/smol-ai/developer",
+  "githubStars": 12187,
+  "openSource": true,
+  "license": [
+    "MIT"
+  ],
+  "companyName": "GitHub, Inc.",
+  "country": "United States",
+  "launch_date": "2023-05-13",
+  "pricing_type": "OPEN_SOURCE",
+  "platforms": [
+    "API",
+    "CLI"
+  ],
+  "deployment_type": "SELF_HOSTED",
+  "input_types": [
+    "Code",
+    "Text"
+  ],
+  "output_types": [
+    "Code",
+    "Text"
+  ],
+  "responseTime": "SLOW",
+  "support_channels": [
+    "COMMUNITY_FORUM",
+    "HELP_CENTER",
+    "DOCUMENTATION"
+  ],
+  "functionCallingSupport": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC"
+    },
+    "sdk": {
+      "available": false
+    }
+  }
+}

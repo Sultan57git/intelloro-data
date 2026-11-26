@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "openscholar",
+  "name": "Ai2 Asta",
+  "url": "https://intelloro.com/agents/openscholar",
+  "tagline": "A scholarly research assistant combining literature understanding and data-driven discovery (Ai2 Asta)",
+  "category_id": "research",
+  "taskCategories": [
+    "research-science",
+    "search-discovery",
+    "text-processing"
+  ],
+  "capabilities": [
+    "search",
+    "summarization",
+    "data-analysis"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "ASSISTANT",
+  "website_url": "https://asta.allen.ai",
+  "githubUrl": "https://github.com/AkariAsai/OpenScholar",
+  "githubStars": 1577,
+  "openSource": true,
+  "license": [
+    "Apache-2.0"
+  ],
+  "companyName": "Allen Institute for AI",
+  "country": "United States",
+  "founding_year": 2014,
+  "launch_date": "2025-08-26",
+  "pricing_type": "OPEN_SOURCE",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "responseTime": "MODERATE",
+  "mcpServerType": "STREAMABLE_HTTP",
+  "hasDemo": true,
+  "demoUrl": "https://asta.allen.ai/",
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "authCapabilities": {
+    "sso": {
+      "enabled": false,
+      "scim": false
+    },
+    "oauth": {
+      "enabled": false
+    }
+  }
+}

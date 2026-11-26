@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "kontext-agent",
+  "name": "Kontext-Agent",
+  "url": "https://intelloro.com/tools/kontext-agent",
+  "tagline": "Capture meetings, chat with documents, and get AI summaries on your own server.",
+  "category_id": "meeting-assistants",
+  "taskCategories": [
+    "productivity",
+    "text-processing",
+    "voice-speech",
+    "search-discovery"
+  ],
+  "capabilities": [
+    "chat",
+    "writing",
+    "summarization",
+    "speech-to-text",
+    "rag",
+    "file-upload",
+    "automation",
+    "agent"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://kontextagent.xyz/",
+  "githubUrl": "https://github.com/abeenoch/Kontext-Agent",
+  "githubStars": 7,
+  "openSource": true,
+  "license": [
+    "MIT"
+  ],
+  "companyName": "Kontext-Agent",
+  "country": "Global",
+  "pricing_type": "OPEN_SOURCE",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "SELF_HOSTED",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Audio",
+    "Text",
+    "PDF"
+  ],
+  "output_types": [
+    "Text",
+    "Document",
+    "Code",
+    "JSON",
+    "PDF",
+    "CSV",
+    "API"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "GITHUB"
+  ],
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://github.com/abeenoch/Kontext-Agent#api-documentation"
+    }
+  }
+}

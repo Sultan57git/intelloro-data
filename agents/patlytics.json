@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "patlytics",
+  "name": "Patlytics",
+  "url": "https://intelloro.com/agents/patlytics",
+  "tagline": "The Premier AI-Powered Patent Platform",
+  "category_id": "legal-agents",
+  "taskCategories": [
+    "legal-compliance",
+    "automation-agents",
+    "data-analytics",
+    "patent drafting",
+    "legal compliance"
+  ],
+  "capabilities": [
+    "writing",
+    "summarization",
+    "search",
+    "data-analysis",
+    "automation",
+    "agent",
+    "rag",
+    "extraction"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "ASSISTANT",
+  "website_url": "https://patlytics.ai",
+  "changelogUrl": "https://www.patlytics.ai/product-updates/may-2-2025",
+  "status_page_url": "https://status.patlytics.ai/",
+  "companyName": "Patlytics, Inc.",
+  "country": "United States",
+  "founding_year": 2024,
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "Japanese",
+    "Korean",
+    "Chinese"
+  ],
+  "input_types": [
+    "Text",
+    "Document",
+    "PDF"
+  ],
+  "output_types": [
+    "Text",
+    "Document",
+    "Spreadsheet",
+    "Image",
+    "PDF",
+    "Code",
+    "URL",
+    "JSON",
+    "CSV"
+  ],
+  "data_export_formats": [
+    "DOCX",
+    "XLSX"
+  ],
+  "responseTime": "SLOW",
+  "support_channels": [
+    "EMAIL"
+  ],
+  "mcpServerType": "STREAMABLE_HTTP",
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "requiresParentApp": false
+}

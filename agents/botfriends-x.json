@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "botfriends-x",
+  "name": "BOTfriends X",
+  "url": "https://intelloro.com/agents/botfriends-x",
+  "tagline": "Multi AI Agent Plattform für Voicebot, Chatbot & E-Mail",
+  "category_id": "customer-support",
+  "taskCategories": [
+    "customer-support",
+    "automation-agents",
+    "ai-chatbot",
+    "voice-speech",
+    "email-communication"
+  ],
+  "capabilities": [
+    "chat",
+    "voice",
+    "automation",
+    "memory",
+    "rag",
+    "data-analysis",
+    "translation",
+    "text-to-speech",
+    "speech-to-text",
+    "extraction",
+    "classification"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://www.botfriends.de",
+  "companyName": "BOTfriends GmbH",
+  "country": "Germany",
+  "founding_year": 2017,
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "German"
+  ],
+  "input_types": [
+    "Text",
+    "Audio",
+    "URL",
+    "Document",
+    "API"
+  ],
+  "output_types": [
+    "Text",
+    "Audio"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "EMAIL",
+    "PHONE",
+    "HELP_CENTER",
+    "KNOWLEDGE_BASE",
+    "DOCUMENTATION"
+  ],
+  "functionCallingSupport": true,
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://botfriends.de/demo-vereinbaren/",
+  "noSignupRequired": false,
+  "worksOffline": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://app.botfriendsx.com/docs"
+    }
+  },
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "Microsoft"
+      ]
+    }
+  }
+}

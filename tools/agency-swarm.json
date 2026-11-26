@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "agency-swarm",
+  "name": "Agency Swarm",
+  "url": "https://intelloro.com/tools/agency-swarm",
+  "tagline": "Open-source framework for building reliable multi-agent swarms",
+  "category_id": "agent-builders",
+  "taskCategories": [
+    "automation-agents",
+    "multi-agent-systems"
+  ],
+  "capabilities": [
+    "code",
+    "code-review",
+    "automation",
+    "agent"
+  ],
+  "productType": "FRAMEWORK",
+  "website_url": "https://github.com/VRSEN/agency-swarm",
+  "documentationUrl": "https://docs.github.com",
+  "changelogUrl": "https://github.blog/changelog",
+  "githubUrl": "https://github.com/VRSEN/agency-swarm",
+  "githubStars": 4528,
+  "openSource": true,
+  "license": [
+    "MIT"
+  ],
+  "companyName": "VRSEN",
+  "country": "United States",
+  "founding_year": 2008,
+  "launch_date": "2024-01-19",
+  "pricing_type": "OPEN_SOURCE",
+  "platforms": [
+    "CLI"
+  ],
+  "deployment_type": "SELF_HOSTED",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Code",
+    "Text",
+    "API"
+  ],
+  "output_types": [
+    "Code",
+    "Text",
+    "API"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "DISCORD",
+    "GITHUB",
+    "DOCUMENTATION"
+  ],
+  "mcp_compatible": true,
+  "functionCallingSupport": true,
+  "noSignupRequired": false,
+  "worksOffline": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "sdk": {
+      "available": false
+    }
+  },
+  "authCapabilities": {
+    "oauth": {
+      "enabled": false
+    }
+  }
+}

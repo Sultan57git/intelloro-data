@@ -1,0 +1,108 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "airtable-ai",
+  "name": "Airtable AI",
+  "url": "https://intelloro.com/tools/airtable-ai",
+  "tagline": "Build enterprise-ready AI workflows, apps & agents",
+  "category_id": "no-code",
+  "taskCategories": [
+    "nocode-builder",
+    "automation-agents",
+    "data-analytics",
+    "project-management",
+    "general-writing"
+  ],
+  "capabilities": [
+    "chat",
+    "automation",
+    "data-analysis",
+    "agent",
+    "writing",
+    "image-gen",
+    "prompt-opt",
+    "forecasting",
+    "classification",
+    "extraction"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://www.airtable.com/platform/ai",
+  "documentationUrl": "https://airtable.com/developers/web/api/introduction",
+  "changelogUrl": "https://www.airtable.com/whatsnew",
+  "status_page_url": "https://status.airtable.com/",
+  "companyName": "Airtable",
+  "country": "United States",
+  "founding_year": 2012,
+  "launch_date": "2012-01-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "MOBILE",
+    "DESKTOP",
+    "API"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Image",
+    "Spreadsheet",
+    "Document",
+    "API"
+  ],
+  "output_types": [
+    "Text",
+    "Spreadsheet",
+    "Document",
+    "API"
+  ],
+  "data_export_formats": [
+    "HTML"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "HELP_CENTER",
+    "SUPPORT_TICKET",
+    "COMMUNITY_FORUM",
+    "DOCUMENTATION"
+  ],
+  "mcpServerType": "STREAMABLE_HTTP",
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "worksOffline": false,
+  "auditLogs": true,
+  "requiresParentApp": true,
+  "parentPlatform": "Airtable",
+  "app_store_url": "https://apps.apple.com/us/app/airtable/id914172636",
+  "play_store_url": "https://play.google.com/store/apps/details?id=com.formagrid.airtable",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://airtable.com/developers/web/api/introduction"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "JavaScript"
+      ],
+      "name": "airtable.js",
+      "url": "https://www.npmjs.com/package/airtable"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta"
+      ],
+      "protocol": "SAML",
+      "scim": true
+    }
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "promethium",
+  "name": "Promethium",
+  "url": "https://intelloro.com/agents/promethium",
+  "tagline": "Wire your enterprise for trusted agentic analytics with AI-ready data.",
+  "category_id": "agentic-analytics",
+  "taskCategories": [
+    "data-analytics",
+    "search-discovery"
+  ],
+  "capabilities": [
+    "data-analysis",
+    "automation",
+    "agent",
+    "rag",
+    "extraction"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "AUTONOMOUS",
+  "website_url": "https://promethium.ai",
+  "documentationUrl": "https://docs.promethium.ai",
+  "companyName": "Promethium, Inc.",
+  "country": "United States",
+  "founding_year": 2018,
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "API"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "support_channels": [
+    "EMAIL",
+    "SUPPORT_TICKET",
+    "SUPPORT_PORTAL"
+  ],
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://docs.promethium.ai/docs/api-intro"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta",
+        "Microsoft Entra ID",
+        "Ping Identity"
+      ],
+      "protocol": "SAML"
+    }
+  }
+}

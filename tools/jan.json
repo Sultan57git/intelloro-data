@@ -1,0 +1,108 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "jan",
+  "name": "Jan",
+  "url": "https://intelloro.com/tools/jan",
+  "tagline": "Open-Source ChatGPT Replacement — personal intelligence that answers only to you",
+  "category_id": "chatbots",
+  "taskCategories": [
+    "ai-chatbot",
+    "general-writing",
+    "research-science",
+    "code-assistant",
+    "multi-agent-systems"
+  ],
+  "capabilities": [
+    "chat",
+    "code",
+    "writing",
+    "summarization",
+    "search",
+    "browsing",
+    "file-upload",
+    "data-analysis",
+    "automation",
+    "agent",
+    "rag",
+    "vision",
+    "embedding"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://jan.ai",
+  "documentationUrl": "https://www.jan.ai/docs",
+  "changelogUrl": "https://www.jan.ai/changelog",
+  "githubUrl": "https://github.com/janhq/jan",
+  "githubStars": 44867,
+  "openSource": true,
+  "license": [
+    "Apache-2.0"
+  ],
+  "companyName": "Menlo Research",
+  "country": "Singapore",
+  "founding_year": 2023,
+  "launch_date": "2023-10-13",
+  "pricing_type": "OPEN_SOURCE",
+  "platforms": [
+    "DESKTOP",
+    "API"
+  ],
+  "deployment_type": "SELF_HOSTED",
+  "languages_supported": [
+    "English",
+    "Spanish",
+    "French",
+    "Italian",
+    "Hindi",
+    "Indonesian",
+    "Polish",
+    "Vietnamese",
+    "Chinese",
+    "German",
+    "Czech",
+    "Portuguese",
+    "Korean",
+    "Japanese",
+    "Russian",
+    "Catalan"
+  ],
+  "input_types": [
+    "Text",
+    "Image",
+    "Video",
+    "Code",
+    "URL"
+  ],
+  "output_types": [
+    "Text",
+    "Code"
+  ],
+  "runtimeType": [
+    "cpu",
+    "cuda",
+    "vulkan",
+    "metal",
+    "rocm"
+  ],
+  "support_channels": [
+    "DISCORD",
+    "GITHUB",
+    "EMAIL",
+    "HELP_CENTER",
+    "DOCUMENTATION"
+  ],
+  "mcp_compatible": true,
+  "functionCallingSupport": true,
+  "supportsBYOModel": true,
+  "noSignupRequired": true,
+  "worksOffline": true,
+  "requiresParentApp": false,
+  "chromeStoreUrl": "https://chromewebstore.google.com/detail/jan-browser-mcp/mkciifcjehgnpaigoiaakdgabbpfppal",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://www.jan.ai/docs/desktop/api-preference"
+    }
+  }
+}

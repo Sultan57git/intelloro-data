@@ -1,0 +1,81 @@
+name: Data correction
+description: A value on Intelloro is wrong and the vendor's own page shows the right one.
+title: "Correction: <item> — <field>"
+labels: ["correction"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Link a page on the vendor's OWN website (or a government / standards register such as fda.gov or iso.org)
+        and copy the exact sentence that shows the correct value. Community forums, blogs and other directories are
+        not accepted. A bot re-reads the page and comments whether the sentence is on it; a person reviews every
+        correction before anything changes.
+  - type: dropdown
+    id: item_type
+    attributes:
+      label: Item type
+      options: ["tool", "agent"]
+    validations:
+      required: true
+  - type: input
+    id: item_slug
+    attributes:
+      label: Item slug
+      description: The last part of the item's Intelloro URL, e.g. "chatgpt" for intelloro.com/tools/chatgpt
+    validations:
+      required: true
+  - type: dropdown
+    id: field
+    attributes:
+      label: Field
+      options:
+        - trainsOnUserData
+        - trainingOptOut
+        - dataRetentionPolicy
+        - dataDeletionSupport
+        - PIIHandling
+        - modelIsolationType
+        - copyrightPolicy
+        - worksOffline
+        - noSignupRequired
+        - status_page_url
+        - complianceJson.soc2.certified
+        - complianceJson.gdpr.compliant
+        - complianceJson.hipaa.compliant
+        - complianceJson.iso.27001
+        - complianceJson.iso.42001
+    validations:
+      required: true
+  - type: input
+    id: value
+    attributes:
+      label: Correct value
+      description: >-
+        yes / no for yes-or-no fields; for the others one of the listed values, e.g. dataRetentionPolicy:
+        NO_RETENTION, 7_DAYS, 30_DAYS, 90_DAYS, 180_DAYS, 1_YEAR, 2_YEARS, 5_YEARS, 7_YEARS, UNTIL_DELETED, UNKNOWN;
+        dataDeletionSupport: INSTANT, 7_DAYS, 30_DAYS, 45_DAYS, UPON_REQUEST, NO; PIIHandling: ALLOWED,
+        AUTO_REDACTED, FULLY_BLOCKED; modelIsolationType: SHARED, DEDICATED, AIR_GAPPED, HYBRID; copyrightPolicy:
+        OPT_OUT, USER_OWNS_OUTPUT, LICENSED_ONLY; status_page_url: a full https:// link.
+    validations:
+      required: true
+  - type: input
+    id: source_url
+    attributes:
+      label: Source URL
+      description: A full https:// link to the page on the vendor's own website.
+    validations:
+      required: true
+  - type: textarea
+    id: quote
+    attributes:
+      label: Exact quote from that page
+      description: Copy and paste the sentence word for word (12 to 600 characters).
+    validations:
+      required: true
+  - type: textarea
+    id: note
+    attributes:
+      label: Note
+      description: Optional.
+    validations:
+      required: false

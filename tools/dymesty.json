@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "dymesty",
+  "name": "Dymesty",
+  "url": "https://intelloro.com/tools/dymesty",
+  "tagline": "World's First Titanium Smart Glasses with 100+AI Real-time Translation",
+  "category_id": "ai-wearables-personal-ai",
+  "taskCategories": [
+    "ai-wearables",
+    "text-processing",
+    "productivity",
+    "voice-agents"
+  ],
+  "capabilities": [
+    "translation",
+    "voice",
+    "summarization"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://dymesty.com/",
+  "documentationUrl": "https://dymesty.com/pages/faqs",
+  "companyName": "Dymesty",
+  "country": "United States",
+  "launch_date": "2026-01-14",
+  "pricing_type": "PAID",
+  "platforms": [
+    "MOBILE"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "German",
+    "French"
+  ],
+  "input_types": [
+    "Audio"
+  ],
+  "output_types": [
+    "Text",
+    "Audio"
+  ],
+  "support_channels": [
+    "EMAIL",
+    "HELP_CENTER"
+  ],
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "app_store_url": "https://apps.apple.com/us/app/dymesty/id6745878367",
+  "play_store_url": "https://play.google.com/store/apps/details?id=com.dymesty.dymestyandroid"
+}

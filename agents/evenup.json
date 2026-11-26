@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "evenup",
+  "name": "EvenUp",
+  "url": "https://intelloro.com/agents/evenup",
+  "tagline": "Leading AI for Personal Injury Lawyers",
+  "category_id": "legal-agents",
+  "taskCategories": [
+    "legal-compliance",
+    "automation-agents",
+    "email-communication",
+    "data-analytics"
+  ],
+  "capabilities": [
+    "writing",
+    "summarization",
+    "data-analysis",
+    "automation",
+    "agent",
+    "extraction",
+    "scheduling"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://evenuplaw.com",
+  "changelogUrl": "https://www.evenuplaw.com/newsroom/",
+  "companyName": "EvenUp Inc",
+  "country": "United States",
+  "founding_year": 2019,
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB",
+    "BROWSER_EXTENSION"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Document"
+  ],
+  "output_types": [
+    "Text",
+    "Document"
+  ],
+  "support_channels": [
+    "EMAIL"
+  ],
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "authCapabilities": {
+    "oauth": {
+      "enabled": false
+    }
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "adobe-firefly",
+  "name": "Adobe Firefly",
+  "url": "https://intelloro.com/tools/adobe-firefly",
+  "tagline": "Generative AI for creatives — images, video, audio & more",
+  "category_id": "image-generation",
+  "productType": "STANDALONE",
+  "website_url": "https://www.adobe.com/products/firefly.html",
+  "documentationUrl": "https://www.adobe.com/products/firefly.html",
+  "companyName": "Adobe",
+  "country": "United States",
+  "founding_year": 1982,
+  "launch_date": "2023-03-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "MOBILE"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "French",
+    "Spanish",
+    "German",
+    "Japanese",
+    "Korean",
+    "Chinese",
+    "Hindi"
+  ],
+  "data_export_formats": [
+    "PNG",
+    "JPG",
+    "MP4"
+  ],
+  "support_channels": [
+    "HELP_CENTER"
+  ],
+  "mcpServerType": "STREAMABLE_HTTP",
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://www.adobe.com/products/firefly.html",
+  "noSignupRequired": false,
+  "worksOffline": false,
+  "requiresParentApp": false,
+  "app_store_url": "https://apps.apple.com/us/app/adobe-firefly-ai-generator/id6742595426",
+  "play_store_url": "https://play.google.com/store/apps/details?id=com.adobe.firefly",
+  "developerAccess": {
+    "api": {
+      "access": "ENTERPRISE",
+      "type": "REST",
+      "docsUrl": "https://developer.adobe.com/firefly-services/docs/firefly-api/"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta",
+        "Microsoft Entra ID",
+        "Google Workspace"
+      ],
+      "protocol": "SAML"
+    }
+  }
+}

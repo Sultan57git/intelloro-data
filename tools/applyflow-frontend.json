@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "applyflow-frontend",
+  "name": "ApplyFlow-Frontend",
+  "url": "https://intelloro.com/tools/applyflow-frontend",
+  "tagline": "Land interviews on autopilot with AI-powered resume auditing and automated outreach.",
+  "category_id": "hr-recruitment",
+  "taskCategories": [
+    "hr-recruiting",
+    "email-communication"
+  ],
+  "capabilities": [
+    "writing",
+    "summarization",
+    "automation",
+    "agent",
+    "data-analysis"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://applyflow.live",
+  "githubUrl": "https://github.com/Va09joshi/ApplyFlow-Frontend",
+  "githubStars": 1,
+  "companyName": "ApplyFlow AI Inc.",
+  "country": "Global",
+  "founding_year": 2026,
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text"
+  ],
+  "output_types": [
+    "Text",
+    "Document",
+    "Code",
+    "URL",
+    "API"
+  ],
+  "data_export_formats": [
+    "PDF"
+  ],
+  "support_channels": [
+    "EMAIL"
+  ],
+  "noSignupRequired": false,
+  "requiresParentApp": false
+}

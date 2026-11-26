@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "paraphrasing",
+  "name": "Paraphrasing",
+  "url": "https://intelloro.com/tools/paraphrasing",
+  "tagline": "Rephrase content while preserving original meaning and enhancing clarity.",
+  "category_id": "writing",
+  "taskCategories": [
+    "text-processing",
+    "general-writing"
+  ],
+  "capabilities": [
+    "writing",
+    "summarization",
+    "chat",
+    "classification"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://paraphrasing.io",
+  "companyName": "Paraphrasing.io",
+  "country": "Pakistan",
+  "founding_year": 2021,
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "MOBILE"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "Indonesian",
+    "Danish",
+    "German",
+    "Spanish",
+    "French",
+    "Italian",
+    "Polish",
+    "Portuguese",
+    "Romanian",
+    "Swedish",
+    "Vietnamese",
+    "Czech",
+    "Russian",
+    "Thai",
+    "Korean",
+    "Arabic"
+  ],
+  "input_types": [
+    "Text",
+    "Document"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "data_export_formats": [
+    "TXT",
+    "DOCX"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "CHAT",
+    "EMAIL"
+  ],
+  "noSignupRequired": true,
+  "requiresParentApp": false,
+  "firefoxUrl": "https://addons.mozilla.org/en-US/firefox/addon/paraphrasing-io/",
+  "app_store_url": "https://apps.apple.com/us/app/paraphrase-plagiarism-checker/id1602361661"
+}

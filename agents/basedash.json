@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "basedash",
+  "name": "Basedash",
+  "url": "https://intelloro.com/agents/basedash",
+  "tagline": "The Most Accurate AI Analyst",
+  "category_id": "agentic-analytics",
+  "taskCategories": [
+    "data-analytics",
+    "automation-agents"
+  ],
+  "capabilities": [
+    "data-analysis",
+    "automation",
+    "embedding",
+    "anomaly-detection",
+    "chat"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "ASSISTANT",
+  "website_url": "https://basedash.com",
+  "documentationUrl": "https://www.basedash.com/docs",
+  "changelogUrl": "https://www.basedash.com/changelog",
+  "status_page_url": "https://status.basedash.com",
+  "companyName": "BaseDash Inc.",
+  "country": "Canada",
+  "founding_year": 2020,
+  "launch_date": "2025-01-01",
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB",
+    "DESKTOP",
+    "SLACK"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English",
+    "French",
+    "Spanish",
+    "Portuguese"
+  ],
+  "input_types": [
+    "Text",
+    "API"
+  ],
+  "output_types": [
+    "Text",
+    "Code",
+    "CSV",
+    "JSON",
+    "Spreadsheet"
+  ],
+  "data_export_formats": [
+    "CSV"
+  ],
+  "responseTime": "SLOW",
+  "support_channels": [
+    "EMAIL",
+    "SLACK",
+    "DOCUMENTATION"
+  ],
+  "mcp_compatible": true,
+  "mcpServerType": "STREAMABLE_HTTP",
+  "supportsBYOModel": true,
+  "hasTeamFeatures": true,
+  "maxTeamMembers": 25,
+  "noSignupRequired": false,
+  "worksOffline": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://www.basedash.com/docs/api-reference/overview"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "TypeScript"
+      ],
+      "name": "@basedash/embed",
+      "url": "https://github.com/Basedash/embed"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta",
+        "OneLogin",
+        "JumpCloud",
+        "Ping Identity",
+        "Auth0",
+        "Microsoft Entra ID",
+        "Google Workspace"
+      ],
+      "protocol": "SAML",
+      "scim": true
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google"
+      ]
+    }
+  }
+}

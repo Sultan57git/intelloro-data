@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "plutoclaw",
+  "name": "plutoclaw",
+  "url": "https://intelloro.com/tools/plutoclaw",
+  "tagline": "Intelligence at the Edge. Automation Without Limits.",
+  "category_id": "edge-ai",
+  "taskCategories": [
+    "edge-ai",
+    "automation-agents",
+    "physical-agents"
+  ],
+  "capabilities": [
+    "automation",
+    "agent",
+    "chat",
+    "data-analysis",
+    "vision"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://plutoedge.com",
+  "documentationUrl": "https://plutoedge.com/docs",
+  "githubUrl": "https://github.com/plutoedge-dev/plutoclaw",
+  "githubStars": 8,
+  "openSource": true,
+  "license": [
+    "MIT"
+  ],
+  "companyName": "Pluto",
+  "country": "Indonesia",
+  "founding_year": 2026,
+  "pricing_type": "OPEN_SOURCE",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "SELF_HOSTED",
+  "languages_supported": [
+    "English",
+    "Indonesian"
+  ],
+  "input_types": [
+    "Text"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "data_export_formats": [
+    "JSONL"
+  ],
+  "runtimeType": [
+    "cpu",
+    "metal"
+  ],
+  "support_channels": [
+    "DISCORD",
+    "GITHUB",
+    "EMAIL"
+  ],
+  "noSignupRequired": true,
+  "worksOffline": true,
+  "requiresParentApp": false
+}

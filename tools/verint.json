@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "verint",
+  "name": "Verint",
+  "url": "https://intelloro.com/tools/verint",
+  "tagline": "Elevate CX while lowering costs for real P&L results, not empty promises.",
+  "category_id": "customer-support",
+  "taskCategories": [
+    "customer-support",
+    "ai-chatbot",
+    "search-discovery",
+    "legal-compliance"
+  ],
+  "capabilities": [
+    "chat",
+    "data-analysis",
+    "automation",
+    "agent",
+    "speech-to-text",
+    "text-to-speech",
+    "summarization",
+    "classification",
+    "extraction",
+    "forecasting",
+    "rag"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://www.verint.com",
+  "companyName": "Verint Systems Inc.",
+  "country": "United States",
+  "founding_year": 1994,
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB",
+    "MICROSOFT_TEAMS",
+    "MOBILE"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English",
+    "Portuguese",
+    "Chinese",
+    "Dutch",
+    "French",
+    "German",
+    "Japanese",
+    "Spanish"
+  ],
+  "input_types": [
+    "Text",
+    "Audio",
+    "Video"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "SUPPORT_PORTAL",
+    "COMMUNITY_FORUM",
+    "HELP_CENTER"
+  ],
+  "hasTeamFeatures": true,
+  "requiresParentApp": false,
+  "app_store_url": "https://apps.apple.com/us/app/verint-workview/id1159868631",
+  "play_store_url": "https://play.google.com/store/apps/details?id=com.verint.myday",
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta"
+      ],
+      "protocol": "SAML",
+      "scim": true
+    }
+  }
+}

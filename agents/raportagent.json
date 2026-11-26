@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "raportagent",
+  "name": "RaportAgent",
+  "url": "https://intelloro.com/agents/raportagent",
+  "tagline": "Automated market research · 7 AI agents",
+  "category_id": "research",
+  "taskCategories": [
+    "data-analytics",
+    "research-science",
+    "marketing-general"
+  ],
+  "capabilities": [
+    "search",
+    "data-analysis",
+    "automation",
+    "extraction",
+    "writing",
+    "summarization"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://raportagent.com",
+  "documentationUrl": "https://raportagent.com/api-docs",
+  "githubUrl": "https://github.com/raportagent/raportagent-mcp",
+  "githubStars": 0,
+  "openSource": true,
+  "companyName": "RaportAgent",
+  "country": "Poland",
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text"
+  ],
+  "output_types": [
+    "Text",
+    "PDF",
+    "Document",
+    "Spreadsheet",
+    "API"
+  ],
+  "data_export_formats": [
+    "PDF",
+    "DOCX",
+    "PPTX",
+    "MD"
+  ],
+  "responseTime": "SLOW",
+  "support_channels": [
+    "EMAIL"
+  ],
+  "mcpServerType": "STDIO",
+  "supportsBYOModel": true,
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://raportagent.com/brief-check",
+  "noSignupRequired": true,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://raportagent.com/api-docs"
+    },
+    "sdk": {
+      "available": false
+    },
+    "webhook": {
+      "enabled": true
+    }
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "pega",
+  "name": "Pega",
+  "url": "https://intelloro.com/agents/pega",
+  "tagline": "The leading AI-powered platform for enterprise transformation",
+  "category_id": "workflow",
+  "taskCategories": [
+    "automation-agents",
+    "customer-support",
+    "sales-crm",
+    "nocode-builder"
+  ],
+  "capabilities": [
+    "automation",
+    "agent",
+    "data-analysis"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "WORKFLOW",
+  "website_url": "https://www.pega.com",
+  "documentationUrl": "https://docs.pega.com",
+  "changelogUrl": "https://docs.pega.com/bundle/keeping-current/page/keeping-current/kc/keeping-current-with-pega.html",
+  "status_page_url": "https://status.pega.net/",
+  "companyName": "Pegasystems Inc.",
+  "country": "United States",
+  "founding_year": 1983,
+  "launch_date": "1983-01-01",
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB",
+    "MOBILE"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "French",
+    "German",
+    "Italian",
+    "Japanese",
+    "Portuguese",
+    "Spanish"
+  ],
+  "input_types": [
+    "Text",
+    "Document",
+    "API"
+  ],
+  "output_types": [
+    "Text",
+    "Document"
+  ],
+  "support_channels": [
+    "PHONE"
+  ],
+  "mcp_compatible": true,
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://www.pega.com/platform-trial",
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "app_store_url": "https://apps.apple.com/us/app/pega-blueprint/id6737984401",
+  "developerAccess": {
+    "api": {
+      "access": "ENTERPRISE",
+      "type": "REST",
+      "docsUrl": "https://docs.pega.com/bundle/platform/page/platform/data-integration/pega-api-services.html"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Google Workspace",
+        "Microsoft Entra ID",
+        "Okta"
+      ],
+      "protocol": "SAML"
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "Microsoft",
+        "Facebook",
+        "GitHub"
+      ]
+    }
+  }
+}

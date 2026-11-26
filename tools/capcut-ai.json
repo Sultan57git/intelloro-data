@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "capcut-ai",
+  "name": "CapCut",
+  "url": "https://intelloro.com/tools/capcut-ai",
+  "tagline": "AI video editor — smart online video editing",
+  "category_id": "video-editing",
+  "taskCategories": [
+    "video-editing",
+    "image-generation",
+    "video-generation",
+    "music-audio",
+    "social-media"
+  ],
+  "capabilities": [
+    "video-gen",
+    "image-gen",
+    "video-edit",
+    "image-edit",
+    "text-to-speech",
+    "speech-to-text",
+    "audio-edit"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://capcut.com",
+  "documentationUrl": "https://www.capcut.com/help",
+  "companyName": "ByteDance",
+  "country": "China",
+  "founding_year": 2012,
+  "launch_date": "2020-01-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "MOBILE",
+    "DESKTOP"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English",
+    "Arabic",
+    "Czech",
+    "German",
+    "Greek",
+    "Spanish",
+    "Finnish",
+    "Filipino",
+    "French",
+    "Hebrew",
+    "Hungarian",
+    "Indonesian",
+    "Italian",
+    "Japanese",
+    "Korean",
+    "Malay",
+    "Dutch",
+    "Polish",
+    "Portuguese",
+    "Romanian",
+    "Russian",
+    "Swedish",
+    "Thai",
+    "Turkish",
+    "Ukrainian",
+    "Vietnamese",
+    "Chinese"
+  ],
+  "input_types": [
+    "Text",
+    "Image",
+    "Video",
+    "Audio"
+  ],
+  "output_types": [
+    "Video",
+    "Image",
+    "Audio",
+    "Text"
+  ],
+  "data_export_formats": [
+    "MP4"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "HELP_CENTER",
+    "COMMUNITY_FORUM"
+  ],
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "worksOffline": true,
+  "requiresParentApp": false,
+  "app_store_url": "https://apps.apple.com/us/app/capcut-photo-video-editor/id1500855883",
+  "play_store_url": "https://play.google.com/store/apps/details?id=com.lemon.lvoverseas",
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Facebook"
+      ]
+    }
+  }
+}

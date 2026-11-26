@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "wonderful",
+  "name": "Wonderful",
+  "url": "https://intelloro.com/agents/wonderful",
+  "tagline": "Applied AI for the enterprise",
+  "category_id": "customer-support",
+  "taskCategories": [
+    "multi-agent-systems",
+    "automation-agents",
+    "customer-support",
+    "legal-compliance"
+  ],
+  "capabilities": [
+    "automation",
+    "data-analysis",
+    "observability",
+    "extraction",
+    "text-to-speech",
+    "speech-to-text"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://www.wonderful.ai",
+  "changelogUrl": "https://trust.wonderful.ai/updates",
+  "status_page_url": "https://status.wonderful.ai/",
+  "companyName": "Wonderful AI B.V.",
+  "country": "Israel",
+  "founding_year": 2025,
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "input_types": [
+    "Text",
+    "Audio",
+    "Video",
+    "Image",
+    "Document",
+    "API"
+  ],
+  "output_types": [
+    "Text",
+    "Audio"
+  ],
+  "support_channels": [
+    "EMAIL"
+  ],
+  "mcp_compatible": true,
+  "hasTeamFeatures": true,
+  "worksOffline": true,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "ENTERPRISE",
+      "type": "REST"
+    }
+  }
+}

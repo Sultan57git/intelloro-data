@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "blinkshot",
+  "name": "Blinkshot",
+  "url": "https://intelloro.com/tools/blinkshot",
+  "tagline": "Generate AI images in real-time as you type.",
+  "category_id": "image-generation",
+  "taskCategories": [
+    "image-generation"
+  ],
+  "capabilities": [
+    "image-gen"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://blinkshot.io/",
+  "openSource": true,
+  "companyName": "Blinkshot",
+  "pricing_type": "OPEN_SOURCE",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "input_types": [
+    "Text"
+  ],
+  "output_types": [
+    "Image"
+  ],
+  "responseTime": "FAST",
+  "hasDemo": true,
+  "demoUrl": "https://blinkshot.io/",
+  "noSignupRequired": true,
+  "requiresParentApp": false
+}

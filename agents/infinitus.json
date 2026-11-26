@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "infinitus",
+  "name": "Infinitus",
+  "url": "https://intelloro.com/agents/infinitus",
+  "tagline": "Agentic AI for Healthcare Patient Support",
+  "category_id": "voice-agents",
+  "taskCategories": [
+    "voice-agents",
+    "healthcare",
+    "automation-agents",
+    "customer-support"
+  ],
+  "capabilities": [
+    "automation",
+    "voice",
+    "data-analysis",
+    "extraction",
+    "chat"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "AUTONOMOUS",
+  "website_url": "https://infinitus.ai",
+  "companyName": "Infinitus Systems, Inc.",
+  "country": "United States",
+  "founding_year": 2019,
+  "launch_date": "2021-01-01",
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Audio",
+    "API"
+  ],
+  "output_types": [
+    "Text",
+    "Audio"
+  ],
+  "responseTime": "MODERATE",
+  "hasTeamFeatures": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "ENTERPRISE"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "protocol": "SAML"
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "Microsoft"
+      ]
+    }
+  }
+}

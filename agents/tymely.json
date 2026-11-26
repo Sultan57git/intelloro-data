@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "tymely",
+  "name": "Tymely",
+  "url": "https://intelloro.com/agents/tymely",
+  "tagline": "The only AI solution that acts exactly like your best agents.",
+  "category_id": "customer-support",
+  "taskCategories": [
+    "customer-support",
+    "automation-agents",
+    "ai-chatbot"
+  ],
+  "capabilities": [
+    "automation",
+    "chat",
+    "writing"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://tymely.ai",
+  "companyName": "Tymely Inc.",
+  "country": "United States",
+  "founding_year": 2021,
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "input_types": [
+    "Text",
+    "API"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL"
+  ],
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google"
+      ]
+    }
+  }
+}

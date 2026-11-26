@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "sumo-logic",
+  "name": "Sumo Logic",
+  "url": "https://intelloro.com/agents/sumo-logic",
+  "tagline": "Agents you can trust start with AI-ready data.",
+  "category_id": "it-ops-agents",
+  "taskCategories": [
+    "it-ops-agents",
+    "cybersecurity",
+    "ai-observability",
+    "developer-platform"
+  ],
+  "capabilities": [
+    "data-analysis",
+    "automation",
+    "agent",
+    "search",
+    "threat-detection",
+    "anomaly-detection",
+    "observability"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "AUTONOMOUS",
+  "website_url": "https://sumologic.com",
+  "documentationUrl": "https://www.sumologic.com/help/",
+  "changelogUrl": "https://www.sumologic.com/help/docs/release-notes/",
+  "status_page_url": "https://status.sumologic.com/",
+  "githubUrl": "https://github.com/SumoLogic/sumologic-content",
+  "githubStars": 110,
+  "openSource": true,
+  "license": [
+    "Apache-2.0"
+  ],
+  "companyName": "Sumo Logic",
+  "country": "United States",
+  "founding_year": 2010,
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "German",
+    "Japanese",
+    "Korean"
+  ],
+  "input_types": [
+    "Text",
+    "API"
+  ],
+  "output_types": [
+    "Text",
+    "JSON"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "SUPPORT_PORTAL",
+    "EMAIL",
+    "CHAT",
+    "PHONE",
+    "ACCOUNT_MANAGER",
+    "COMMUNITY_FORUM",
+    "HELP_CENTER",
+    "KNOWLEDGE_BASE",
+    "DOCUMENTATION"
+  ],
+  "mcpServerType": "STREAMABLE_HTTP",
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://www.sumologic.com/demo/mobot-walkthrough",
+  "noSignupRequired": false,
+  "worksOffline": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://api.sumologic.com/docs/"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta",
+        "Microsoft Entra ID",
+        "OneLogin"
+      ],
+      "protocol": "SAML",
+      "scim": true
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google"
+      ]
+    }
+  }
+}

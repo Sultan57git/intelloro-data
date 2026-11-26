@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "docyt",
+  "name": "Docyt",
+  "url": "https://intelloro.com/agents/docyt",
+  "tagline": "Put Profit Maximization on Autopilot",
+  "category_id": "finance-agents",
+  "taskCategories": [
+    "finance-accounting",
+    "data-analytics",
+    "automation-agents"
+  ],
+  "capabilities": [
+    "automation",
+    "data-analysis",
+    "forecasting",
+    "extraction",
+    "classification",
+    "chat",
+    "memory"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "AUTONOMOUS",
+  "website_url": "https://docyt.com",
+  "documentationUrl": "https://www.docyt.com/knowledge-center/",
+  "status_page_url": "https://docyt.statuspage.io/",
+  "companyName": "Docyt, Inc.",
+  "country": "United States",
+  "founding_year": 2017,
+  "launch_date": "2017-01-01",
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB",
+    "MOBILE"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Document",
+    "Image",
+    "CSV",
+    "Spreadsheet"
+  ],
+  "output_types": [
+    "Text",
+    "Document",
+    "Spreadsheet",
+    "JSON"
+  ],
+  "data_export_formats": [
+    "CSV",
+    "JSON"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL",
+    "IN_APP_CHAT"
+  ],
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "app_store_url": "https://apps.apple.com/us/app/docyt-real-time-bookkeeping/id995800612",
+  "play_store_url": "https://play.google.com/store/apps/details?id=com.docyt.docyt",
+  "developerAccess": {
+    "api": {
+      "access": "ENTERPRISE"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true
+    }
+  }
+}

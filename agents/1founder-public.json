@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "1founder-public",
+  "name": "1Founder",
+  "url": "https://intelloro.com/agents/1founder-public",
+  "tagline": "AI Boardroom for Startup Validation",
+  "category_id": "research",
+  "taskCategories": [
+    "data-analytics",
+    "finance-accounting",
+    "legal-compliance",
+    "marketing-general"
+  ],
+  "capabilities": [
+    "data-analysis",
+    "automation",
+    "agent",
+    "forecasting"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://1founder.ai",
+  "documentationUrl": "https://1founder.ai/agents-public",
+  "githubUrl": "https://github.com/1founderai/1founder-public",
+  "githubStars": 2,
+  "openSource": true,
+  "license": [
+    "MIT"
+  ],
+  "companyName": "1Founder",
+  "country": "India",
+  "founding_year": 2025,
+  "launch_date": "2025-01-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "PDF"
+  ],
+  "output_types": [
+    "Text",
+    "Document"
+  ],
+  "data_export_formats": [
+    "PDF"
+  ],
+  "responseTime": "SLOW",
+  "support_channels": [
+    "EMAIL"
+  ],
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://1founder.ai/session/new",
+  "noSignupRequired": true,
+  "requiresParentApp": false,
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google"
+      ]
+    }
+  }
+}

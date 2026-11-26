@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "pixmod-ai",
+  "name": "PixMod AI",
+  "url": "https://intelloro.com/tools/pixmod-ai",
+  "tagline": "From product to AI photoshoot & videoshoot in just 2 clicks.",
+  "category_id": "image-generation",
+  "taskCategories": [
+    "image-generation",
+    "video-generation",
+    "design-graphics"
+  ],
+  "capabilities": [
+    "image-gen",
+    "video-gen",
+    "image-edit"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://pixmodai.com/",
+  "companyName": "Beparr Technology Private Limited",
+  "country": "India",
+  "founding_year": 2022,
+  "launch_date": "2025-12-15",
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Image"
+  ],
+  "output_types": [
+    "Image",
+    "Video"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "EMAIL"
+  ],
+  "hasDemo": true,
+  "demoUrl": "https://pixmodai.com/generate",
+  "noSignupRequired": false,
+  "worksOffline": false,
+  "requiresParentApp": false
+}

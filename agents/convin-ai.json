@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "convin-ai",
+  "name": "Convin.ai",
+  "url": "https://intelloro.com/agents/convin-ai",
+  "tagline": "AI Agent Platform for Customer Conversations",
+  "category_id": "voice-agents",
+  "taskCategories": [
+    "voice-agents",
+    "customer-support",
+    "automation-agents",
+    "sales-crm"
+  ],
+  "capabilities": [
+    "voice",
+    "chat",
+    "automation",
+    "data-analysis",
+    "summarization",
+    "extraction",
+    "classification"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://convin.ai",
+  "status_page_url": "https://status.convin.ai/",
+  "companyName": "Feed Forward Technologies Pvt Ltd.",
+  "country": "India",
+  "founding_year": 2020,
+  "launch_date": "2021-01-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "MOBILE"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Audio",
+    "URL"
+  ],
+  "output_types": [
+    "Text",
+    "Audio"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL",
+    "SUPPORT_TICKET"
+  ],
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "app_store_url": "https://apps.apple.com/in/app/convin/id6451365247"
+}

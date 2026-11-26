@@ -1,0 +1,116 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "braze",
+  "name": "Braze",
+  "url": "https://intelloro.com/tools/braze",
+  "tagline": "Create customer experiences people actually want by bringing your data and messaging channels into one AI platform built for outcomes, not just output.",
+  "category_id": "marketing",
+  "taskCategories": [
+    "marketing-general",
+    "customer-support",
+    "automation-agents",
+    "data-analytics"
+  ],
+  "capabilities": [
+    "chat",
+    "writing",
+    "summarization",
+    "data-analysis",
+    "automation",
+    "agent",
+    "rag",
+    "fine-tuning",
+    "recommendation",
+    "prompt-opt"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://www.braze.com",
+  "documentationUrl": "https://www.braze.com/docs",
+  "changelogUrl": "https://www.braze.com/docs/releases/home/",
+  "status_page_url": "https://braze.statuspage.io/",
+  "companyName": "Braze",
+  "country": "United States",
+  "founding_year": 2011,
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB",
+    "MOBILE",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "German",
+    "Japanese",
+    "Portuguese",
+    "Spanish",
+    "French",
+    "Korean"
+  ],
+  "input_types": [
+    "Text",
+    "URL",
+    "API"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "SUPPORT_PORTAL",
+    "EMAIL",
+    "PHONE",
+    "CHAT",
+    "ACCOUNT_MANAGER",
+    "COMMUNITY_FORUM",
+    "KNOWLEDGE_BASE",
+    "DOCUMENTATION"
+  ],
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "app_store_url": "https://apps.apple.com/us/app/braze-pilot/id1592752787",
+  "play_store_url": "https://play.google.com/store/apps/details?id=com.braze.pilot",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://www.braze.com/docs/api/home/"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "Swift",
+        "Kotlin",
+        "Java",
+        "JavaScript",
+        "C#",
+        "Dart"
+      ],
+      "name": "Braze SDK",
+      "url": "https://github.com/braze-inc"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Microsoft Entra ID",
+        "Okta",
+        "OneLogin"
+      ],
+      "protocol": "SAML",
+      "scim": true
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google"
+      ]
+    }
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "artbreeder",
+  "name": "Artbreeder",
+  "url": "https://intelloro.com/tools/artbreeder",
+  "tagline": "Create characters, artworks & more, powered by AI",
+  "category_id": "image-generation",
+  "taskCategories": [
+    "image-generation",
+    "image-editing",
+    "video-generation",
+    "creative-writing"
+  ],
+  "capabilities": [
+    "image-gen",
+    "image-edit",
+    "video-gen"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://artbreeder.com",
+  "documentationUrl": "https://artbreeder.com/support",
+  "changelogUrl": "https://www.artbreeder.com/updates",
+  "companyName": "Morphogen, Inc.",
+  "country": "United States",
+  "founding_year": 2019,
+  "launch_date": "2019-01-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Image",
+    "Text"
+  ],
+  "output_types": [
+    "Image",
+    "Video"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "EMAIL"
+  ],
+  "mcp_compatible": false,
+  "functionCallingSupport": false,
+  "hasDemo": true,
+  "demoUrl": "https://www.artbreeder.com/tools/splicer2",
+  "noSignupRequired": false,
+  "worksOffline": false,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "NONE"
+    },
+    "sdk": {
+      "available": false
+    },
+    "webhook": {
+      "enabled": false
+    },
+    "sandbox": {
+      "access": "NONE"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": false,
+      "scim": false
+    },
+    "oauth": {
+      "enabled": false
+    }
+  }
+}

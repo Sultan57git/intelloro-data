@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "corgea",
+  "name": "Corgea",
+  "url": "https://intelloro.com/agents/corgea",
+  "tagline": "Application security that actually fixes the work, not just reports it.",
+  "category_id": "security",
+  "taskCategories": [
+    "code-assistant",
+    "cybersecurity",
+    "developer-platform"
+  ],
+  "capabilities": [
+    "code",
+    "code-review",
+    "automation",
+    "threat-detection",
+    "anomaly-detection",
+    "extraction"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://corgea.com",
+  "changelogUrl": "https://corgea.com/blog/corgea-q3-2026-product-update",
+  "status_page_url": "https://status.corgea.app/",
+  "githubUrl": "https://github.com/Corgea/Sighthound",
+  "githubStars": 290,
+  "openSource": true,
+  "license": [
+    "MIT"
+  ],
+  "companyName": "Corgea",
+  "country": "United States",
+  "founding_year": 2023,
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "CLI"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English",
+    "German",
+    "Japanese",
+    "French",
+    "Spanish",
+    "Portuguese"
+  ],
+  "input_types": [
+    "Code"
+  ],
+  "output_types": [
+    "Code",
+    "Text"
+  ],
+  "data_export_formats": [
+    "CSV",
+    "JSON"
+  ],
+  "responseTime": "SLOW",
+  "support_channels": [
+    "EMAIL",
+    "SUPPORT_TICKET",
+    "HELP_CENTER",
+    "DOCUMENTATION"
+  ],
+  "mcpServerType": "STREAMABLE_HTTP",
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://corgea.com/demo",
+  "noSignupRequired": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "vscodeMarketplaceUrl": "https://marketplace.visualstudio.com/items?itemName=Corgea.corgea",
+  "jetbrainsMarketplaceUrl": "https://plugins.jetbrains.com/plugin/33252-corgea",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "docsUrl": "https://docs.corgea.app/api-reference"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta",
+        "Microsoft Entra ID"
+      ],
+      "protocol": "SAML",
+      "scim": true
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "GitHub"
+      ]
+    }
+  }
+}

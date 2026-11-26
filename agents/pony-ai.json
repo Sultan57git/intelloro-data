@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "pony-ai",
+  "name": "Pony.ai",
+  "url": "https://intelloro.com/agents/pony-ai",
+  "tagline": "Autonomous Mobility Everywhere",
+  "category_id": "physical-agents",
+  "taskCategories": [
+    "physical-agents",
+    "automation-agents"
+  ],
+  "capabilities": [
+    "automation",
+    "vision",
+    "robotics"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "AUTONOMOUS",
+  "website_url": "https://pony.ai",
+  "companyName": "Pony.ai",
+  "country": "China",
+  "founding_year": 2016,
+  "launch_date": "2016-01-01",
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "MOBILE"
+  ],
+  "languages_supported": [
+    "English",
+    "Chinese"
+  ],
+  "support_channels": [
+    "EMAIL"
+  ],
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "app_store_url": "https://apps.apple.com/us/app/ponypilot/id1488620923"
+}

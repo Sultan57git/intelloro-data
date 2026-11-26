@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "hyperexponential",
+  "name": "hyperexponential",
+  "url": "https://intelloro.com/tools/hyperexponential",
+  "tagline": "The #1 pricing and underwriting platform for commercial P&C insurance.",
+  "category_id": "insurance-insurtech",
+  "taskCategories": [
+    "finance-accounting",
+    "legal-compliance",
+    "automation-agents",
+    "data-analytics",
+    "multi-agent-systems"
+  ],
+  "capabilities": [
+    "agent",
+    "automation",
+    "data-analysis",
+    "extraction",
+    "forecasting",
+    "summarization"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://hyperexponential.com/",
+  "companyName": "hyperexponential",
+  "country": "United Kingdom",
+  "founding_year": 2017,
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "PDF",
+    "Spreadsheet",
+    "Document",
+    "Image"
+  ],
+  "output_types": [
+    "Text",
+    "Document",
+    "Spreadsheet"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL",
+    "SUPPORT_PORTAL"
+  ],
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "worksOffline": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "ENTERPRISE"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true
+    }
+  }
+}

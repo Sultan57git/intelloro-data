@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "lumiverse",
+  "name": "Lumiverse",
+  "url": "https://intelloro.com/tools/lumiverse",
+  "tagline": "Continue your story. On your terms.",
+  "category_id": "chatbots",
+  "taskCategories": [
+    "ai-chatbot",
+    "creative-writing",
+    "image-generation",
+    "multi-agent-systems"
+  ],
+  "capabilities": [
+    "chat",
+    "image-gen",
+    "memory",
+    "file-upload",
+    "text-to-speech",
+    "speech-to-text"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://lumiverse.chat",
+  "documentationUrl": "https://docs.lumiverse.chat",
+  "githubUrl": "https://github.com/prolix-oc/Lumiverse",
+  "githubStars": 211,
+  "license": [
+    "LicenseRef-Source-Available"
+  ],
+  "companyName": "Lumiverse",
+  "country": "Global",
+  "founding_year": 2026,
+  "pricing_type": "FREE",
+  "platforms": [
+    "WEB",
+    "DESKTOP",
+    "API",
+    "MOBILE"
+  ],
+  "deployment_type": "SELF_HOSTED",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Image"
+  ],
+  "output_types": [
+    "Text",
+    "Image"
+  ],
+  "support_channels": [
+    "GITHUB",
+    "DISCORD",
+    "DOCUMENTATION"
+  ],
+  "mcp_compatible": true,
+  "functionCallingSupport": true,
+  "supportsBYOModel": true,
+  "hasTeamFeatures": true,
+  "worksOffline": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://docs.lumiverse.chat/rest-api/"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Keycloak"
+      ],
+      "protocol": "OIDC"
+    }
+  }
+}

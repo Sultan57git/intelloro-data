@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "seaart-ai",
+  "name": "SeaArt AI",
+  "url": "https://intelloro.com/tools/seaart-ai",
+  "tagline": "AI image & video generation — art, avatars & edits",
+  "category_id": "image-generation",
+  "taskCategories": [
+    "image-generation",
+    "video-generation",
+    "image-editing"
+  ],
+  "capabilities": [
+    "image-gen",
+    "video-gen",
+    "chat",
+    "image-edit",
+    "text-to-speech",
+    "speech-to-text",
+    "file-upload"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://seaart.ai",
+  "documentationUrl": "https://docs.seaart.ai/guide-1",
+  "companyName": "SeaArt, Inc.",
+  "country": "Singapore",
+  "founding_year": 2020,
+  "launch_date": "2023-03-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "MOBILE",
+    "API",
+    "CLI"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "Chinese",
+    "Japanese",
+    "Korean",
+    "Arabic",
+    "German",
+    "French",
+    "Russian",
+    "Spanish",
+    "Portuguese",
+    "Thai",
+    "Indonesian",
+    "Italian",
+    "Vietnamese",
+    "Turkish"
+  ],
+  "input_types": [
+    "Text",
+    "Image",
+    "Video",
+    "Audio"
+  ],
+  "output_types": [
+    "Image",
+    "Video",
+    "Audio"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "DISCORD",
+    "HELP_CENTER"
+  ],
+  "hasDemo": true,
+  "demoUrl": "https://www.seaart.ai/create/image",
+  "requiresParentApp": false,
+  "app_store_url": "https://apps.apple.com/us/app/seaart/id6478189868",
+  "play_store_url": "https://play.google.com/store/apps/details?id=ai.seaart.app.global",
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "Facebook"
+      ]
+    }
+  }
+}

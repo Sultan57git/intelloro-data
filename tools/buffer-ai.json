@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "buffer-ai",
+  "name": "Buffer",
+  "url": "https://intelloro.com/tools/buffer-ai",
+  "tagline": "Social media management for everyone",
+  "category_id": "social-media-management",
+  "taskCategories": [
+    "social-media",
+    "general-writing",
+    "data-analytics"
+  ],
+  "capabilities": [
+    "chat",
+    "writing",
+    "summarization",
+    "data-analysis",
+    "automation",
+    "image-edit",
+    "prompt-opt",
+    "seo-opt",
+    "scheduling"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://buffer.com",
+  "documentationUrl": "https://developers.buffer.com/",
+  "changelogUrl": "https://buffer.com/changelog",
+  "status_page_url": "https://status.buffer.com/",
+  "companyName": "Buffer",
+  "country": "United States",
+  "founding_year": 2010,
+  "launch_date": "2010-11-30",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "MOBILE",
+    "API",
+    "BROWSER_EXTENSION",
+    "CLI"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "Spanish",
+    "German",
+    "French",
+    "Arabic",
+    "Chinese",
+    "Hebrew",
+    "Hindi",
+    "Japanese",
+    "Korean",
+    "Romanian",
+    "Thai",
+    "Turkish",
+    "Vietnamese"
+  ],
+  "input_types": [
+    "Text",
+    "Image",
+    "Video",
+    "URL"
+  ],
+  "output_types": [
+    "Text",
+    "Image",
+    "Video"
+  ],
+  "data_export_formats": [
+    "CSV",
+    "PDF",
+    "MD"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL",
+    "HELP_CENTER",
+    "DISCORD"
+  ],
+  "mcpServerType": "STREAMABLE_HTTP",
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "chromeStoreUrl": "https://chromewebstore.google.com/detail/buffer/noojglkidnpfjbincgijbaiedldjfbhh",
+  "firefoxUrl": "https://addons.mozilla.org/en-US/firefox/addon/buffer-for-firefox/",
+  "app_store_url": "https://apps.apple.com/us/app/buffer-plan-schedule-posts/id490474324",
+  "play_store_url": "https://play.google.com/store/apps/details?id=org.buffer.android",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "GraphQL",
+      "docsUrl": "https://developers.buffer.com/"
+    },
+    "sandbox": {
+      "access": "LOGIN_REQUIRED"
+    }
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "storelocalizer",
+  "name": "StoreLocalizer",
+  "url": "https://intelloro.com/tools/storelocalizer",
+  "tagline": "Translate App Store and Google Play listings with AI.",
+  "category_id": "translation",
+  "taskCategories": [
+    "text-processing"
+  ],
+  "capabilities": [
+    "translation",
+    "image-gen",
+    "automation",
+    "agent"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://storelocalizer.com/",
+  "githubUrl": "https://github.com/fayharinn/StoreLocalizer",
+  "githubStars": 136,
+  "openSource": true,
+  "license": [
+    "AGPL-3.0"
+  ],
+  "companyName": "Fayhe",
+  "country": "Global",
+  "pricing_type": "OPEN_SOURCE",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "HYBRID",
+  "input_types": [
+    "Text",
+    "Code"
+  ],
+  "output_types": [
+    "Text",
+    "Image"
+  ],
+  "data_export_formats": [
+    "ZIP"
+  ],
+  "support_channels": [
+    "GITHUB"
+  ],
+  "supportsBYOModel": true,
+  "hasDemo": true,
+  "demoUrl": "https://localizer.fayhe.com",
+  "noSignupRequired": true,
+  "requiresParentApp": false
+}

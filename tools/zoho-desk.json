@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "zoho-desk",
+  "name": "Zoho Desk",
+  "url": "https://intelloro.com/tools/zoho-desk",
+  "tagline": "Helpdesk software to deliver great customer support.",
+  "category_id": "customer-support",
+  "taskCategories": [
+    "customer-support",
+    "automation-agents"
+  ],
+  "capabilities": [
+    "chat",
+    "automation",
+    "agent",
+    "data-analysis"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://www.zoho.com/desk/",
+  "documentationUrl": "https://help.zoho.com/portal/en/kb/desk",
+  "changelogUrl": "https://www.zoho.com/desk/release-notes.html",
+  "status_page_url": "https://zohostatus.com/",
+  "companyName": "Zoho Corporation",
+  "country": "India",
+  "founding_year": 1996,
+  "launch_date": "2016-01-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "MOBILE",
+    "BROWSER_EXTENSION"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "Spanish",
+    "Portuguese",
+    "German",
+    "French",
+    "Dutch",
+    "Japanese",
+    "Arabic",
+    "Indonesian",
+    "Thai",
+    "Vietnamese",
+    "Chinese",
+    "Hebrew",
+    "Korean"
+  ],
+  "input_types": [
+    "Text",
+    "URL",
+    "Document"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "support_channels": [
+    "KNOWLEDGE_BASE",
+    "EMAIL",
+    "SUPPORT_TICKET"
+  ],
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "app_store_url": "https://apps.apple.com/us/app/zoho-desk/id692742510",
+  "play_store_url": "https://play.google.com/store/apps/details?id=com.zoho.support",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://desk.zoho.com/DeskAPIDocument"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "Java"
+      ],
+      "name": "Zoho Desk Java SDK",
+      "url": "https://www.zoho.com/desk/developers/javasdk/maven.html"
+    },
+    "webhook": {
+      "enabled": true
+    },
+    "sandbox": {
+      "access": "LOGIN_REQUIRED"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta",
+        "OneLogin",
+        "Auth0",
+        "Google Workspace"
+      ],
+      "protocol": "SAML"
+    }
+  }
+}

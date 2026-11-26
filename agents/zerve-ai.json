@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "zerve-ai",
+  "name": "Zerve AI",
+  "url": "https://intelloro.com/agents/zerve-ai",
+  "tagline": "Autonomous Research at Institutional Scale",
+  "category_id": "agentic-analytics",
+  "taskCategories": [
+    "multi-agent-systems",
+    "data-analytics",
+    "research-science",
+    "automation-agents"
+  ],
+  "capabilities": [
+    "data-analysis",
+    "automation",
+    "agent",
+    "code",
+    "search",
+    "chat"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "AUTONOMOUS",
+  "website_url": "https://zerve.ai",
+  "documentationUrl": "https://docs.zerve.ai/guide",
+  "companyName": "Zerve AI Ltd.",
+  "country": "Ireland",
+  "founding_year": 2023,
+  "launch_date": "2024-01-01",
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Code",
+    "API"
+  ],
+  "output_types": [
+    "Code",
+    "Text"
+  ],
+  "data_export_formats": [
+    "CSV",
+    "JSON"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "ACCOUNT_MANAGER"
+  ],
+  "mcp_compatible": true,
+  "supportsBYOModel": true,
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "worksOffline": true,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Auth0",
+        "Okta",
+        "Microsoft Entra ID",
+        "AWS Cognito",
+        "Keycloak"
+      ],
+      "protocol": "OIDC"
+    }
+  }
+}

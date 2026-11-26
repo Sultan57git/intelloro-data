@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "surfer-seo",
+  "name": "Surfer",
+  "url": "https://intelloro.com/tools/surfer-seo",
+  "tagline": "AI Visibility Platform for maximum organic growth",
+  "category_id": "marketing",
+  "taskCategories": [
+    "seo-content",
+    "general-writing"
+  ],
+  "capabilities": [
+    "writing",
+    "summarization",
+    "search",
+    "data-analysis",
+    "automation",
+    "prompt-opt",
+    "seo-opt"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://surfer.ai",
+  "documentationUrl": "https://docs.surferseo.com/en/",
+  "changelogUrl": "https://surferseo.com/updates/",
+  "companyName": "Surfer Sp. z o.o.",
+  "country": "Poland",
+  "founding_year": 2017,
+  "launch_date": "2018-01-01",
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB",
+    "BROWSER_EXTENSION",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "Polish",
+    "French"
+  ],
+  "input_types": [
+    "Text",
+    "URL"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "data_export_formats": [
+    "CSV",
+    "JSON"
+  ],
+  "responseTime": "SLOW",
+  "support_channels": [
+    "EMAIL",
+    "CHAT",
+    "SUPPORT_TICKET",
+    "KNOWLEDGE_BASE",
+    "DOCUMENTATION"
+  ],
+  "mcpServerType": "STREAMABLE_HTTP",
+  "hasTeamFeatures": true,
+  "maxTeamMembers": 10,
+  "noSignupRequired": false,
+  "worksOffline": false,
+  "requiresParentApp": false,
+  "chromeStoreUrl": "https://chromewebstore.google.com/detail/keyword-surfer/bafijghppfhdpldihckdcadbcobikaca",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://app.surferseo.com/api/v2/docs"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google"
+      ]
+    }
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "logdna-mezmo",
+  "name": "Mezmo",
+  "url": "https://intelloro.com/agents/logdna-mezmo",
+  "tagline": "Governed SRE Agents for Production Operations",
+  "category_id": "it-ops-agents",
+  "taskCategories": [
+    "it-ops-agents",
+    "multi-agent-systems",
+    "ai-observability"
+  ],
+  "capabilities": [
+    "automation",
+    "data-analysis",
+    "observability",
+    "extraction",
+    "rag"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "AUTONOMOUS",
+  "website_url": "https://www.mezmo.com",
+  "status_page_url": "https://status.mezmo.com/",
+  "companyName": "Mezmo Inc.",
+  "country": "United States",
+  "founding_year": 2015,
+  "launch_date": "2013-01-01",
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB",
+    "API",
+    "CLI",
+    "SLACK"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Code",
+    "API"
+  ],
+  "output_types": [
+    "Text",
+    "Code"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "EMAIL",
+    "ACCOUNT_MANAGER",
+    "SUPPORT_TICKET"
+  ],
+  "mcp_compatible": true,
+  "mcpServerType": "STREAMABLE_HTTP",
+  "functionCallingSupport": true,
+  "supportsBYOModel": true,
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://app.mezmo.com/account/onboarding/lvr",
+  "worksOffline": true,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://docs.mezmo.com/docs/api"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "Go",
+        "JavaScript",
+        "Python",
+        "Ruby",
+        "Rust"
+      ],
+      "name": "Mezmo official code libraries",
+      "url": "https://github.com/logdna/logger-node"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta",
+        "OneLogin",
+        "Microsoft Entra ID"
+      ],
+      "protocol": "SAML",
+      "scim": true
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "GitHub"
+      ]
+    }
+  }
+}

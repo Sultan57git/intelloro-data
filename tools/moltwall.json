@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "moltwall",
+  "name": "moltwall",
+  "url": "https://intelloro.com/tools/moltwall",
+  "tagline": "Secure every AI agent action before it fires with a production-grade security firewall.",
+  "category_id": "cybersecurity",
+  "taskCategories": [
+    "cybersecurity",
+    "ai-governance",
+    "multi-agent-systems"
+  ],
+  "capabilities": [
+    "agent",
+    "data-analysis",
+    "automation",
+    "observability",
+    "threat-detection",
+    "anomaly-detection"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://moltwall.xyz",
+  "documentationUrl": "https://www.moltwall.xyz/docs",
+  "githubUrl": "https://github.com/moltwall/moltwall",
+  "githubStars": 2,
+  "openSource": true,
+  "companyName": "MoltWall",
+  "country": "United States",
+  "founding_year": 2026,
+  "launch_date": "2026-03-19",
+  "pricing_type": "FREE",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Code",
+    "JSON",
+    "API"
+  ],
+  "output_types": [
+    "Text",
+    "JSON"
+  ],
+  "data_export_formats": [
+    "JSON"
+  ],
+  "responseTime": "INSTANT",
+  "support_channels": [
+    "EMAIL"
+  ],
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "webhook": {
+      "enabled": true
+    }
+  },
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "GitHub"
+      ]
+    }
+  }
+}

@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "azure-ai-foundry",
+  "name": "Microsoft Foundry",
+  "url": "https://intelloro.com/tools/azure-ai-foundry",
+  "tagline": "The enterprise AI platform to build, ground & govern AI apps and agents",
+  "category_id": "agent-builders",
+  "taskCategories": [
+    "orchestration-agents",
+    "multi-agent-systems",
+    "automation-agents",
+    "developer-platform",
+    "ai-governance",
+    "ai-observability"
+  ],
+  "capabilities": [
+    "agent",
+    "automation",
+    "observability",
+    "rag",
+    "fine-tuning",
+    "model-eval",
+    "prompt-opt"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://ai.azure.com",
+  "documentationUrl": "https://learn.microsoft.com/azure/foundry/",
+  "changelogUrl": "https://learn.microsoft.com/en-us/azure/foundry/whats-new-foundry",
+  "status_page_url": "https://status.azure.com",
+  "companyName": "Microsoft",
+  "country": "United States",
+  "founding_year": 1975,
+  "launch_date": "2024-01-01",
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB",
+    "API",
+    "CLI"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Code",
+    "API"
+  ],
+  "output_types": [
+    "Text",
+    "Image",
+    "API"
+  ],
+  "data_export_formats": [
+    "JSON"
+  ],
+  "maxFileUploadSize": "512MB",
+  "responseTime": "FAST",
+  "support_channels": [
+    "DOCUMENTATION",
+    "SUPPORT_TICKET",
+    "DISCORD",
+    "GITHUB"
+  ],
+  "mcp_compatible": true,
+  "functionCallingSupport": true,
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "worksOffline": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "vscodeMarketplaceUrl": "https://marketplace.visualstudio.com/items?itemName=ms-windows-ai-studio.windows-ai-studio",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://ai.azure.com/api-reference"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "Python",
+        "JavaScript",
+        "C#",
+        "Java"
+      ],
+      "url": "https://learn.microsoft.com/azure/foundry/how-to/develop/sdk-overview?view=foundry&pivots=programming-language-python"
+    },
+    "webhook": {
+      "enabled": false
+    },
+    "sandbox": {
+      "access": "LOGIN_REQUIRED"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Microsoft Entra ID"
+      ],
+      "scim": false
+    },
+    "oauth": {
+      "enabled": false
+    }
+  }
+}

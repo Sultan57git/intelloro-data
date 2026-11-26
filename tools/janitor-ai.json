@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "janitor-ai",
+  "name": "Janitor AI",
+  "url": "https://intelloro.com/tools/janitor-ai",
+  "tagline": "Be anyone. Build anything.",
+  "category_id": "chatbots",
+  "taskCategories": [
+    "ai-chatbot",
+    "creative-writing"
+  ],
+  "capabilities": [
+    "chat",
+    "writing",
+    "memory"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://janitorai.com",
+  "documentationUrl": "https://help.janitorai.com/",
+  "changelogUrl": "https://janitorai.com/news/changelog",
+  "status_page_url": "https://status.janitorai.com/",
+  "companyName": "JanitorAI Inc.",
+  "country": "United States",
+  "founding_year": 2023,
+  "launch_date": "2023-06-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "MOBILE"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "support_channels": [
+    "HELP_CENTER",
+    "EMAIL"
+  ],
+  "requiresParentApp": false,
+  "app_store_url": "https://apps.apple.com/us/app/janitor-interactive-stories/id6692609366",
+  "play_store_url": "https://play.google.com/store/apps/details?id=com.janitor.ai",
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google"
+      ]
+    }
+  }
+}

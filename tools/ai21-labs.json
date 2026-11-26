@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "ai21-labs",
+  "name": "AI21 Labs",
+  "url": "https://intelloro.com/tools/ai21-labs",
+  "tagline": "AI systems built for the enterprise — Jamba LLMs & Maestro agents",
+  "category_id": "large-language-models",
+  "taskCategories": [
+    "mlops-training",
+    "multi-agent-systems",
+    "data-analytics",
+    "prompt-engineering"
+  ],
+  "capabilities": [
+    "fine-tuning",
+    "rag",
+    "chat",
+    "writing",
+    "data-analysis",
+    "model-eval",
+    "embedding"
+  ],
+  "productType": "INFERENCE_API",
+  "website_url": "https://ai21.com",
+  "documentationUrl": "https://www.ai21.com/developer-hub/",
+  "changelogUrl": "https://docs.ai21.com/changelog.md",
+  "status_page_url": "https://status.ai21.com/",
+  "companyName": "AI21 Labs",
+  "country": "Israel",
+  "founding_year": 2017,
+  "launch_date": "2021-01-01",
+  "pricing_type": "PAID",
+  "platforms": [
+    "API"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Document",
+    "Code",
+    "JSON"
+  ],
+  "output_types": [
+    "Text",
+    "Code",
+    "JSON"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL",
+    "SUPPORT_TICKET",
+    "ACCOUNT_MANAGER",
+    "HELP_CENTER",
+    "KNOWLEDGE_BASE",
+    "DOCUMENTATION"
+  ],
+  "mcp_compatible": true,
+  "functionCallingSupport": true,
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "worksOffline": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://docs.ai21.com/reference/"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "Python",
+        "TypeScript"
+      ],
+      "name": "ai21",
+      "url": "https://github.com/AI21Labs/ai21-python"
+    },
+    "sandbox": {
+      "access": "LOGIN_REQUIRED"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta",
+        "Google Workspace",
+        "OneLogin"
+      ]
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "GitHub"
+      ]
+    }
+  }
+}

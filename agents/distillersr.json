@@ -1,0 +1,82 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "distillersr",
+  "name": "DistillerSR",
+  "url": "https://intelloro.com/agents/distillersr",
+  "tagline": "AI-enabled software that automates literature reviews so you can deliver better research faster and share it across your organization.",
+  "category_id": "research",
+  "taskCategories": [
+    "research-science",
+    "data-analytics",
+    "automation-agents",
+    "legal-compliance"
+  ],
+  "capabilities": [
+    "automation",
+    "extraction",
+    "data-analysis",
+    "summarization",
+    "search",
+    "writing"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "WORKFLOW",
+  "website_url": "https://www.distillersr.com",
+  "documentationUrl": "https://learn.distillersr.com/",
+  "changelogUrl": "https://www.distillersr.com/resources#distillersr-updates",
+  "companyName": "DistillerSR Inc.",
+  "country": "Canada",
+  "founding_year": 2008,
+  "launch_date": "2008-01-01",
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "PDF",
+    "API"
+  ],
+  "output_types": [
+    "Text",
+    "Document"
+  ],
+  "data_export_formats": [
+    "JSON",
+    "CSV",
+    "XLSX",
+    "DOCX",
+    "PDF",
+    "RIS"
+  ],
+  "support_channels": [
+    "HELP_CENTER",
+    "DOCUMENTATION",
+    "EMAIL",
+    "PHONE",
+    "CHAT"
+  ],
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://apidocs.evidencepartners.com/"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "protocol": "SAML"
+    }
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "ga4-so",
+  "name": "GA4.so",
+  "url": "https://intelloro.com/agents/ga4-so",
+  "tagline": "AI Agent for Google Analytics 4",
+  "category_id": "agentic-analytics",
+  "taskCategories": [
+    "data-analytics",
+    "finance-accounting"
+  ],
+  "capabilities": [
+    "data-analysis",
+    "automation",
+    "forecasting"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://ga4.so",
+  "companyName": "Gigaparsec DataLab GmbH",
+  "country": "Germany",
+  "pricing_type": "FREE",
+  "platforms": [
+    "DESKTOP"
+  ],
+  "deployment_type": "SELF_HOSTED",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "API"
+  ],
+  "output_types": [
+    "Text",
+    "Document"
+  ],
+  "support_channels": [
+    "EMAIL"
+  ],
+  "supportsBYOModel": true,
+  "requiresParentApp": false,
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google"
+      ]
+    }
+  }
+}

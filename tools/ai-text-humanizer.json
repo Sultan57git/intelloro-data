@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "ai-text-humanizer",
+  "name": "AI-Text-Humanizer",
+  "url": "https://intelloro.com/tools/ai-text-humanizer",
+  "tagline": "Humanize AI text to bypass detectors and convince your readers.",
+  "category_id": "writing",
+  "taskCategories": [
+    "general-writing",
+    "text-processing"
+  ],
+  "capabilities": [
+    "writing",
+    "summarization"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://ai-text-humanizer.com",
+  "documentationUrl": "https://ai-text-humanizer.com/humanize-api/",
+  "companyName": "GabloMo.com",
+  "country": "Germany",
+  "launch_date": "2024-09-16",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "Spanish",
+    "French",
+    "German",
+    "Chinese",
+    "Japanese",
+    "Russian",
+    "Portuguese",
+    "Arabic",
+    "Hindi",
+    "Indonesian",
+    "Korean",
+    "Italian",
+    "Turkish",
+    "Thai",
+    "Polish",
+    "Dutch",
+    "Bengali",
+    "Filipino",
+    "Malay",
+    "Swedish",
+    "Hungarian",
+    "Hebrew",
+    "Persian",
+    "Danish",
+    "Finnish",
+    "Greek",
+    "Czech",
+    "Romanian",
+    "Ukrainian",
+    "Vietnamese",
+    "Swahili"
+  ],
+  "input_types": [
+    "Text"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "EMAIL"
+  ],
+  "hasDemo": true,
+  "demoUrl": "https://ai-text-humanizer.com/",
+  "noSignupRequired": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "docsUrl": "https://ai-text-humanizer.com/humanize-api/"
+    }
+  }
+}

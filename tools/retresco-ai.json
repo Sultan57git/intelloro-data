@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "retresco-ai",
+  "name": "Retresco",
+  "url": "https://intelloro.com/tools/retresco-ai",
+  "tagline": "Unlock the Full Potential of your Content with AI",
+  "category_id": "writing",
+  "taskCategories": [
+    "general-writing",
+    "seo-content",
+    "ai-chatbot",
+    "automation-agents",
+    "voice-speech"
+  ],
+  "capabilities": [
+    "writing",
+    "summarization",
+    "translation",
+    "chat",
+    "speech-to-text",
+    "seo-opt",
+    "automation",
+    "rag"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://www.retresco.de",
+  "companyName": "Retresco GmbH",
+  "country": "Germany",
+  "founding_year": 2008,
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "German",
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Document",
+    "Audio",
+    "API"
+  ],
+  "output_types": [
+    "Text",
+    "Document"
+  ],
+  "support_channels": [
+    "EMAIL",
+    "PHONE"
+  ],
+  "mcp_compatible": true,
+  "hasTeamFeatures": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "ENTERPRISE",
+      "type": "REST"
+    }
+  }
+}

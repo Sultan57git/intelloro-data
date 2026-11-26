@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "localstudio",
+  "name": "localstudio",
+  "url": "https://intelloro.com/tools/localstudio",
+  "tagline": "Browser-native AI design studio for presentations and image editing.",
+  "category_id": "design",
+  "taskCategories": [
+    "design-graphics",
+    "image-generation",
+    "image-editing",
+    "text-processing"
+  ],
+  "capabilities": [
+    "image-gen",
+    "writing",
+    "translation",
+    "image-edit",
+    "speech-to-text"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://localstudio.dev/",
+  "documentationUrl": "https://localstudio.dev/docs/guide/getting-started#getting-started",
+  "githubUrl": "https://github.com/ErickWendel/localstudio",
+  "githubStars": 635,
+  "openSource": true,
+  "license": [
+    "MIT"
+  ],
+  "companyName": "localstudio",
+  "country": "Global",
+  "pricing_type": "FREE",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Document",
+    "Image",
+    "Text"
+  ],
+  "output_types": [
+    "Document",
+    "Image",
+    "Text"
+  ],
+  "data_export_formats": [
+    "PPTX",
+    "PNG",
+    "ZIP"
+  ],
+  "runtimeType": [
+    "webgpu"
+  ],
+  "support_channels": [
+    "DOCUMENTATION",
+    "GITHUB"
+  ],
+  "hasDemo": true,
+  "demoUrl": "https://localstudio.dev/demo-bring-your-ppt.gif",
+  "noSignupRequired": true,
+  "worksOffline": true,
+  "requiresParentApp": false
+}

@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "iflytek-spark",
+  "name": "iFlytek Spark",
+  "url": "https://intelloro.com/tools/iflytek-spark",
+  "tagline": "The AI assistant that understands you.",
+  "category_id": "chatbots",
+  "taskCategories": [
+    "ai-chatbot",
+    "general-writing",
+    "text-processing",
+    "image-generation",
+    "productivity"
+  ],
+  "capabilities": [
+    "chat",
+    "writing",
+    "summarization",
+    "translation",
+    "voice",
+    "vision",
+    "code",
+    "image-gen",
+    "data-analysis",
+    "file-upload",
+    "text-to-speech",
+    "speech-to-text"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://xinghuo.xfyun.cn",
+  "documentationUrl": "https://developer.xfyun.cn/",
+  "changelogUrl": "https://xinghuo.xfyun.cn/changelog",
+  "companyName": "科大讯飞股份有限公司",
+  "country": "China",
+  "founding_year": 1999,
+  "launch_date": "2023-05-06",
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB",
+    "API",
+    "DESKTOP",
+    "MOBILE",
+    "BROWSER_EXTENSION"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "Chinese"
+  ],
+  "input_types": [
+    "Text",
+    "Image",
+    "Audio",
+    "Code",
+    "URL"
+  ],
+  "output_types": [
+    "Text",
+    "Image",
+    "Code",
+    "Audio",
+    "PDF",
+    "API"
+  ],
+  "support_channels": [
+    "PHONE",
+    "SUPPORT_TICKET",
+    "COMMUNITY_FORUM"
+  ],
+  "mcpServerType": "STDIO",
+  "functionCallingSupport": true,
+  "noSignupRequired": false,
+  "worksOffline": false,
+  "requiresParentApp": false,
+  "chromeStoreUrl": "https://chromewebstore.google.com/detail/klpomafbcmlgbpmkiafbiifkklipbinf",
+  "edgeStoreUrl": "https://microsoftedge.microsoft.com/addons/detail/dnhadojhifadimjnckeejegabfoodlgb",
+  "app_store_url": "https://apps.apple.com/cn/app/id6449919551",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://www.xfyun.cn/doc/spark/HTTP%E8%B0%83%E7%94%A8%E6%96%87%E6%A1%A3.html"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "Python"
+      ],
+      "name": "spark_ai_python",
+      "url": "https://github.com/iflytek/spark-ai-python"
+    }
+  },
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true
+    }
+  }
+}

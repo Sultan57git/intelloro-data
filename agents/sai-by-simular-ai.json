@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "sai-by-simular-ai",
+  "name": "Sai by Simular AI",
+  "url": "https://intelloro.com/agents/sai-by-simular-ai",
+  "tagline": "Your First Robosecretary",
+  "category_id": "autonomous",
+  "taskCategories": [
+    "automation-agents",
+    "personal-assistant",
+    "data-analytics"
+  ],
+  "capabilities": [
+    "automation",
+    "browsing",
+    "memory",
+    "data-analysis",
+    "extraction",
+    "writing",
+    "scheduling",
+    "file-upload"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "AUTONOMOUS",
+  "website_url": "https://www.sai.work",
+  "documentationUrl": "https://platform.simular.ai/documentation",
+  "companyName": "Simular Inc.",
+  "country": "United States",
+  "founding_year": 2023,
+  "launch_date": "2026-09-16",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "DESKTOP",
+    "API"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text"
+  ],
+  "output_types": [
+    "Text",
+    "Document",
+    "Spreadsheet"
+  ],
+  "responseTime": "SLOW",
+  "support_channels": [
+    "COMMUNITY_FORUM",
+    "ACCOUNT_MANAGER"
+  ],
+  "mcpServerType": "STDIO",
+  "supportsBYOModel": true,
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://platform.simular.ai/documentation/api-reference/message"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "Python",
+        "TypeScript"
+      ],
+      "name": "sai-sdk",
+      "url": "https://pypi.org/project/sai-sdk/"
+    },
+    "sandbox": {
+      "access": "LOGIN_REQUIRED"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "Apple"
+      ]
+    }
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "tray-io",
+  "name": "Tray.ai",
+  "url": "https://intelloro.com/tools/tray-io",
+  "tagline": "Enterprise orchestration for data and AI — iPaaS & agents",
+  "category_id": "automation",
+  "taskCategories": [
+    "automation-agents",
+    "data-analytics",
+    "multi-agent-systems",
+    "it-ops-agents",
+    "cybersecurity",
+    "ai-governance"
+  ],
+  "capabilities": [
+    "automation",
+    "agent",
+    "rag",
+    "data-analysis",
+    "observability"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://tray.ai",
+  "documentationUrl": "https://tray.ai/documentation",
+  "changelogUrl": "https://tray.ai/documentation/releases",
+  "status_page_url": "https://status.tray.ai",
+  "companyName": "Tray.ai",
+  "country": "United Kingdom",
+  "founding_year": 2012,
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB",
+    "API",
+    "CLI"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "API"
+  ],
+  "data_export_formats": [
+    "JSON"
+  ],
+  "support_channels": [
+    "SUPPORT_TICKET",
+    "KNOWLEDGE_BASE",
+    "COMMUNITY_FORUM",
+    "DOCUMENTATION",
+    "SLACK"
+  ],
+  "mcpServerType": "STREAMABLE_HTTP",
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "docsUrl": "https://tray.ai/documentation/developer/getting-started/introduction"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta",
+        "OneLogin",
+        "Duo"
+      ],
+      "protocol": "SAML"
+    }
+  }
+}

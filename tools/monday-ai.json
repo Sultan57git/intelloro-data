@@ -1,0 +1,124 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "monday-ai",
+  "name": "monday.com",
+  "url": "https://intelloro.com/tools/monday-ai",
+  "tagline": "The AI Work Platform for People & Agents",
+  "category_id": "project-management",
+  "taskCategories": [
+    "project-management",
+    "automation-agents",
+    "multi-agent-systems",
+    "data-analytics"
+  ],
+  "capabilities": [
+    "chat",
+    "writing",
+    "summarization",
+    "automation",
+    "agent",
+    "data-analysis",
+    "anomaly-detection",
+    "scheduling",
+    "extraction",
+    "observability"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://monday.com",
+  "documentationUrl": "https://monday.com/w/app-developers",
+  "changelogUrl": "https://monday.com/whats-new",
+  "status_page_url": "https://status.monday.com/",
+  "companyName": "monday.com",
+  "country": "Israel",
+  "founding_year": 2012,
+  "launch_date": "2014-01-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "MOBILE",
+    "API",
+    "DESKTOP"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English",
+    "Dutch",
+    "Turkish",
+    "Spanish",
+    "Italian",
+    "Swedish",
+    "French",
+    "Russian",
+    "Polish",
+    "German",
+    "Japanese",
+    "Portuguese",
+    "Korean",
+    "Chinese"
+  ],
+  "input_types": [
+    "Text",
+    "Document",
+    "URL"
+  ],
+  "output_types": [
+    "Text",
+    "Document",
+    "Spreadsheet"
+  ],
+  "support_channels": [
+    "HELP_CENTER"
+  ],
+  "mcp_compatible": true,
+  "mcpServerType": "STREAMABLE_HTTP",
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "chromeStoreUrl": "https://chromewebstore.google.com/detail/monday-crm/kefpncodjpjgihfakkgaepbcmfnfljdo",
+  "vscodeMarketplaceUrl": "https://marketplace.visualstudio.com/items?itemName=mondaydotcom.vscode-monday-extension",
+  "app_store_url": "https://apps.apple.com/us/app/monday-com-work-management/id1290128888",
+  "play_store_url": "https://play.google.com/store/apps/details?id=com.monday.monday",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "GraphQL",
+      "docsUrl": "https://developer.monday.com/api-reference/docs"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "JavaScript",
+        "TypeScript",
+        "Python"
+      ],
+      "name": "@mondaydotcomorg/api",
+      "url": "https://www.npmjs.com/package/@mondaydotcomorg/api"
+    },
+    "webhook": {
+      "enabled": true
+    },
+    "sandbox": {
+      "access": "LOGIN_REQUIRED"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta",
+        "Microsoft Entra ID",
+        "OneLogin"
+      ],
+      "protocol": "SAML",
+      "scim": true
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google"
+      ]
+    }
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "halliday",
+  "name": "Halliday",
+  "url": "https://intelloro.com/tools/halliday",
+  "tagline": "Display AI glasses built to enhance every moment.",
+  "category_id": "ai-wearables-personal-ai",
+  "taskCategories": [
+    "ai-wearables",
+    "productivity",
+    "text-processing",
+    "personal-assistant"
+  ],
+  "capabilities": [
+    "chat",
+    "translation",
+    "summarization",
+    "speech-to-text",
+    "browsing"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://hallidayglobal.com/",
+  "documentationUrl": "https://support.hallidayglobal.com",
+  "companyName": "Halliday",
+  "country": "China",
+  "founding_year": 2021,
+  "launch_date": "2026-01-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "MOBILE"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Audio"
+  ],
+  "output_types": [
+    "Text",
+    "Audio"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "HELP_CENTER",
+    "SUPPORT_TICKET"
+  ],
+  "requiresParentApp": false,
+  "app_store_url": "https://apps.apple.com/us/app/halliday-g2/id6771237314",
+  "play_store_url": "https://play.google.com/store/apps/details?id=com.halliday.oasis",
+  "developerAccess": {
+    "api": {
+      "access": "NONE"
+    },
+    "sandbox": {
+      "access": "NONE"
+    }
+  }
+}

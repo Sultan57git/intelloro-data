@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "cora",
+  "name": "Cora",
+  "url": "https://intelloro.com/agents/cora",
+  "tagline": "Give Cora your inbox. Take back your life.",
+  "category_id": "assistant",
+  "taskCategories": [
+    "email-communication",
+    "text-processing",
+    "general-writing",
+    "personal-assistant"
+  ],
+  "capabilities": [
+    "summarization",
+    "writing"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "ASSISTANT",
+  "website_url": "https://cora.computer",
+  "companyName": "Every Media, Inc.",
+  "country": "United States",
+  "founding_year": 2020,
+  "launch_date": "2025-06-26",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text"
+  ],
+  "output_types": [
+    "Text",
+    "Document"
+  ],
+  "support_channels": [
+    "EMAIL"
+  ],
+  "noSignupRequired": false,
+  "requiresParentApp": true,
+  "parentPlatform": "GoogleWorkspace",
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google"
+      ]
+    }
+  }
+}

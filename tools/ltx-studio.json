@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "ltx-studio",
+  "name": "LTX Studio",
+  "url": "https://intelloro.com/tools/ltx-studio",
+  "tagline": "The Creative Studio for AI Video Production",
+  "category_id": "video-generation",
+  "taskCategories": [
+    "video-generation",
+    "image-generation",
+    "video-editing"
+  ],
+  "capabilities": [
+    "video-gen",
+    "audio-gen",
+    "image-gen",
+    "video-edit",
+    "image-edit",
+    "fine-tuning"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://ltx.io/studio",
+  "documentationUrl": "https://docs.ltx.io/welcome",
+  "changelogUrl": "https://ltx.io/release-notes",
+  "status_page_url": "https://status.ltx.io/",
+  "githubUrl": "https://github.com/Lightricks/LTX-Video",
+  "githubStars": 11060,
+  "openSource": true,
+  "license": [
+    "Apache-2.0"
+  ],
+  "companyName": "Lightricks",
+  "country": "Israel",
+  "founding_year": 2013,
+  "launch_date": "2024-02-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Image",
+    "Audio",
+    "Video",
+    "3D"
+  ],
+  "output_types": [
+    "Video",
+    "Audio",
+    "Image"
+  ],
+  "data_export_formats": [
+    "MP4"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "HELP_CENTER"
+  ],
+  "supportsBYOModel": true,
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://docs.ltx.io/welcome"
+    },
+    "sandbox": {
+      "access": "LOGIN_REQUIRED"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "protocol": "SAML"
+    }
+  }
+}

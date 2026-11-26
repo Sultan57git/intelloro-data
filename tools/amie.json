@@ -1,0 +1,112 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "amie",
+  "name": "Amie",
+  "url": "https://intelloro.com/tools/amie",
+  "tagline": "AI note taker without a bot",
+  "category_id": "meeting-assistants",
+  "taskCategories": [
+    "productivity",
+    "text-processing",
+    "automation-agents",
+    "email-communication",
+    "personal-assistant"
+  ],
+  "capabilities": [
+    "chat",
+    "writing",
+    "summarization",
+    "translation",
+    "voice",
+    "file-upload",
+    "data-analysis",
+    "automation",
+    "agent",
+    "scheduling"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://amie.so",
+  "documentationUrl": "https://amie.so/documentation",
+  "changelogUrl": "https://amie.so/changelog",
+  "companyName": "Amie GmbH",
+  "country": "Germany",
+  "founding_year": 2020,
+  "launch_date": "2021-01-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "MOBILE",
+    "DESKTOP"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English",
+    "Spanish",
+    "French",
+    "German",
+    "Italian",
+    "Portuguese",
+    "Dutch",
+    "Hindi",
+    "Japanese",
+    "Chinese",
+    "Finnish",
+    "Korean",
+    "Polish",
+    "Russian",
+    "Turkish",
+    "Ukrainian",
+    "Vietnamese",
+    "Danish",
+    "Norwegian",
+    "Swedish",
+    "Arabic",
+    "Serbian",
+    "Croatian"
+  ],
+  "input_types": [
+    "Text",
+    "Audio",
+    "URL",
+    "Image",
+    "PDF"
+  ],
+  "output_types": [
+    "Text",
+    "Document",
+    "PDF",
+    "Audio",
+    "Image",
+    "URL",
+    "Code",
+    "JSON",
+    "CSV"
+  ],
+  "data_export_formats": [
+    "JSON",
+    "CSV",
+    "PDF",
+    "MD"
+  ],
+  "responseTime": "SLOW",
+  "support_channels": [
+    "EMAIL"
+  ],
+  "mcpServerType": "STREAMABLE_HTTP",
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "app_store_url": "https://apps.apple.com/us/app/amie-todos-calendar/id1548277133",
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "Apple",
+        "Microsoft"
+      ]
+    }
+  }
+}

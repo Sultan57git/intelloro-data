@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "nightcafe",
+  "name": "NightCafe",
+  "url": "https://intelloro.com/tools/nightcafe",
+  "tagline": "Free AI Art Generator — all the best AI models in one place",
+  "category_id": "image-generation",
+  "productType": "STANDALONE",
+  "website_url": "https://nightcafe.studio",
+  "documentationUrl": "https://help.nightcafe.studio/portal/en/kb",
+  "changelogUrl": "https://creator.nightcafe.studio/whats-new",
+  "companyName": "NightCafe Studio Pty Ltd",
+  "country": "Australia",
+  "founding_year": 2019,
+  "launch_date": "2019-01-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "MOBILE"
+  ],
+  "deployment_type": "CLOUD",
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "HELP_CENTER",
+    "SUPPORT_TICKET"
+  ],
+  "hasDemo": true,
+  "demoUrl": "https://creator.nightcafe.studio/studio?focus=create",
+  "requiresParentApp": false,
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "Apple",
+        "Facebook"
+      ]
+    }
+  }
+}

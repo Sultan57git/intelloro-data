@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "semantic-kernel",
+  "name": "Semantic Kernel",
+  "url": "https://intelloro.com/tools/semantic-kernel",
+  "tagline": "Microsoft's SDK to build AI agents and orchestrate models",
+  "category_id": "agent-builders",
+  "taskCategories": [
+    "multi-agent-systems",
+    "developer-platform",
+    "automation-agents"
+  ],
+  "capabilities": [
+    "agent",
+    "rag"
+  ],
+  "productType": "FRAMEWORK",
+  "website_url": "https://learn.microsoft.com/en-us/semantic-kernel",
+  "documentationUrl": "https://learn.microsoft.com/en-us/semantic-kernel",
+  "githubUrl": "https://github.com/microsoft/semantic-kernel",
+  "githubStars": 28638,
+  "openSource": true,
+  "license": [
+    "MIT"
+  ],
+  "companyName": "Microsoft",
+  "country": "United States",
+  "founding_year": 1975,
+  "launch_date": "2023-01-01",
+  "pricing_type": "OPEN_SOURCE",
+  "platforms": [
+    "API"
+  ],
+  "deployment_type": "SELF_HOSTED",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Code"
+  ],
+  "output_types": [
+    "Text",
+    "Code"
+  ],
+  "support_channels": [
+    "HELP_CENTER",
+    "COMMUNITY_FORUM"
+  ],
+  "mcp_compatible": true,
+  "functionCallingSupport": true,
+  "noSignupRequired": false,
+  "worksOffline": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC"
+    }
+  }
+}

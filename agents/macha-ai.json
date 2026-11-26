@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "macha-ai",
+  "name": "Macha AI",
+  "url": "https://intelloro.com/agents/macha-ai",
+  "tagline": "AI on your help desk, implemented by our team",
+  "category_id": "customer-support",
+  "taskCategories": [
+    "customer-support",
+    "automation-agents",
+    "multi-agent-systems",
+    "ai-evaluation",
+    "search-discovery"
+  ],
+  "capabilities": [
+    "automation",
+    "chat",
+    "data-analysis",
+    "extraction",
+    "memory",
+    "rag",
+    "search",
+    "summarization",
+    "translation",
+    "writing"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "ASSISTANT",
+  "website_url": "https://www.getmacha.com",
+  "documentationUrl": "https://www.getmacha.com/docs",
+  "changelogUrl": "https://www.getmacha.com/policies/changelog",
+  "companyName": "AGZ Technologies Private Limited",
+  "country": "United States",
+  "founding_year": 2023,
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB",
+    "API",
+    "BROWSER_EXTENSION",
+    "SLACK"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "Japanese",
+    "Spanish",
+    "French",
+    "German",
+    "Portuguese",
+    "Dutch"
+  ],
+  "input_types": [
+    "Text",
+    "Image",
+    "URL",
+    "CSV",
+    "JSON",
+    "Spreadsheet",
+    "Document",
+    "API"
+  ],
+  "output_types": [
+    "Text",
+    "CSV",
+    "JSON",
+    "Spreadsheet",
+    "Document"
+  ],
+  "data_export_formats": [
+    "CSV"
+  ],
+  "support_channels": [
+    "EMAIL"
+  ],
+  "functionCallingSupport": true,
+  "supportsBYOModel": true,
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "chromeStoreUrl": "https://chromewebstore.google.com/detail/macha-ai-ai-copilot-for-a/cokgekcfbaohpedgocmhiklkggmjohii",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://www.getmacha.com/docs/api"
+    },
+    "sandbox": {
+      "access": "LOGIN_REQUIRED"
+    }
+  }
+}

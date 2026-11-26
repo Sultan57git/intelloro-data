@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "rivalsense",
+  "name": "RivalSense",
+  "url": "https://intelloro.com/agents/rivalsense",
+  "tagline": "Uncover strategic signals with AI. Receive weekly curated updates.",
+  "category_id": "research",
+  "taskCategories": [
+    "marketing-general",
+    "data-analytics"
+  ],
+  "capabilities": [
+    "search",
+    "data-analysis",
+    "automation",
+    "extraction"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://rivalsense.co",
+  "companyName": "RivalSense",
+  "country": "United Kingdom",
+  "founding_year": 2023,
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text"
+  ],
+  "output_types": [
+    "Text",
+    "JSON"
+  ],
+  "responseTime": "SLOW",
+  "support_channels": [
+    "EMAIL"
+  ],
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "requiresParentApp": false
+}

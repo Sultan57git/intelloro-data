@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "tilly",
+  "name": "Tilly",
+  "url": "https://intelloro.com/agents/tilly",
+  "tagline": "Never forget to follow up again",
+  "category_id": "assistant",
+  "taskCategories": [
+    "personal-assistant",
+    "productivity"
+  ],
+  "capabilities": [
+    "memory",
+    "automation",
+    "chat",
+    "writing"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "ASSISTANT",
+  "website_url": "https://tilly.social",
+  "githubUrl": "https://github.com/carlassmann/tilly",
+  "githubStars": 65,
+  "openSource": true,
+  "license": [
+    "MIT"
+  ],
+  "companyName": "Carl Assmann",
+  "country": "Germany",
+  "founding_year": 2025,
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English",
+    "German"
+  ],
+  "input_types": [
+    "Text"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "data_export_formats": [
+    "JSON"
+  ],
+  "support_channels": [
+    "EMAIL"
+  ],
+  "hasDemo": true,
+  "demoUrl": "https://www.tilly.social/app",
+  "noSignupRequired": true,
+  "worksOffline": true,
+  "requiresParentApp": false
+}

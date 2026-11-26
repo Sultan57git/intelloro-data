@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "tooljet",
+  "name": "Tooljet",
+  "url": "https://intelloro.com/tools/tooljet",
+  "tagline": "Build and govern internal tools with AI, or ask your agent to.",
+  "category_id": "no-code",
+  "taskCategories": [
+    "nocode-builder",
+    "automation-agents",
+    "data-analytics",
+    "developer-platform"
+  ],
+  "capabilities": [
+    "chat",
+    "code",
+    "writing",
+    "summarization",
+    "automation",
+    "agent",
+    "rag",
+    "fine-tuning",
+    "data-analysis"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://tooljet.com",
+  "documentationUrl": "https://docs.tooljet.com/",
+  "changelogUrl": "https://app.tooljet.ai/applications/release-notes",
+  "status_page_url": "https://status.tooljet.com/",
+  "githubUrl": "https://github.com/ToolJet/ToolJet",
+  "githubStars": 41055,
+  "openSource": true,
+  "license": [
+    "AGPL-3.0"
+  ],
+  "companyName": "ToolJet Solutions Inc",
+  "country": "United States",
+  "founding_year": 2021,
+  "launch_date": "2021-06-07",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Code",
+    "API"
+  ],
+  "output_types": [
+    "Text",
+    "Code"
+  ],
+  "support_channels": [
+    "EMAIL",
+    "SLACK",
+    "SUPPORT_PORTAL",
+    "PHONE",
+    "CHAT"
+  ],
+  "mcpServerType": "STDIO",
+  "supportsBYOModel": true,
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "worksOffline": true,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://docs.tooljet.com/api/"
+    },
+    "webhook": {
+      "enabled": false
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta",
+        "Microsoft Entra ID",
+        "Auth0",
+        "OneLogin",
+        "Google Workspace"
+      ],
+      "protocol": "SAML",
+      "scim": true
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "GitHub"
+      ]
+    }
+  }
+}

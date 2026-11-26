@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "knowledge-base",
+  "name": "knowledge-base",
+  "url": "https://intelloro.com/tools/knowledge-base",
+  "tagline": "Local-first knowledge base desktop app with Markdown, AI Q&A, and graph visualization.",
+  "category_id": "productivity",
+  "taskCategories": [
+    "search-discovery",
+    "productivity",
+    "ai-chatbot",
+    "project-management"
+  ],
+  "capabilities": [
+    "writing",
+    "summarization",
+    "search",
+    "rag",
+    "file-upload",
+    "data-analysis",
+    "automation",
+    "agent"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://kb.ruoyi.plus",
+  "documentationUrl": "https://kb.ruoyi.plus/guide/getting-started.html",
+  "changelogUrl": "https://kb.ruoyi.plus/download.html#versions",
+  "githubUrl": "https://github.com/bkywksj/knowledge-base",
+  "githubStars": 345,
+  "openSource": true,
+  "license": [
+    "NOASSERTION"
+  ],
+  "companyName": "湛江智脑科技有限公司",
+  "country": "China",
+  "launch_date": "2026-04-23",
+  "pricing_type": "FREE",
+  "platforms": [
+    "DESKTOP",
+    "MOBILE"
+  ],
+  "deployment_type": "SELF_HOSTED",
+  "languages_supported": [
+    "Chinese"
+  ],
+  "input_types": [
+    "Text",
+    "Document",
+    "PDF"
+  ],
+  "output_types": [
+    "Text",
+    "Document"
+  ],
+  "data_export_formats": [
+    "MD"
+  ],
+  "support_channels": [
+    "PHONE"
+  ],
+  "mcp_compatible": true,
+  "mcpServerType": "STREAMABLE_HTTP",
+  "supportsBYOModel": true,
+  "noSignupRequired": true,
+  "worksOffline": true,
+  "requiresParentApp": false
+}

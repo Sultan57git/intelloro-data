@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "floqast",
+  "name": "FloQast",
+  "url": "https://intelloro.com/agents/floqast",
+  "tagline": "Auditable AI accounting automation",
+  "category_id": "finance-agents",
+  "taskCategories": [
+    "finance-accounting",
+    "automation-agents",
+    "legal-compliance"
+  ],
+  "capabilities": [
+    "automation",
+    "data-analysis",
+    "extraction",
+    "anomaly-detection",
+    "chat"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "WORKFLOW",
+  "website_url": "https://www.floqast.com",
+  "documentationUrl": "https://help.floqast.com/hc/en-us",
+  "changelogUrl": "https://developer.floqast.app/change-log",
+  "status_page_url": "https://status.floqast.com/",
+  "companyName": "FloQast, Inc.",
+  "country": "United States",
+  "founding_year": 2013,
+  "launch_date": "2013-01-01",
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "German",
+    "French"
+  ],
+  "input_types": [
+    "Text",
+    "Spreadsheet"
+  ],
+  "output_types": [
+    "Text",
+    "Document",
+    "Spreadsheet"
+  ],
+  "data_export_formats": [
+    "XLSX",
+    "PDF"
+  ],
+  "maxFileUploadSize": "100MB (Checklist uploads)",
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "EMAIL",
+    "SUPPORT_TICKET",
+    "HELP_CENTER"
+  ],
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "worksOffline": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://developer.floqast.app/api-reference/openapi"
+    },
+    "sandbox": {
+      "access": "LOGIN_REQUIRED"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta",
+        "Microsoft Entra ID",
+        "OneLogin",
+        "Google Workspace",
+        "JumpCloud"
+      ],
+      "protocol": "SAML",
+      "scim": true
+    }
+  }
+}

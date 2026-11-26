@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "soulaura",
+  "name": "Soulaura",
+  "url": "https://intelloro.com/tools/soulaura",
+  "tagline": "The conversation you wish you could have right now.",
+  "category_id": "healthcare",
+  "taskCategories": [
+    "healthcare",
+    "personal-assistant",
+    "ai-chatbot",
+    "lifestyle"
+  ],
+  "capabilities": [
+    "chat",
+    "summarization",
+    "voice",
+    "memory",
+    "data-analysis",
+    "forecasting"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://soulaurahealth.com/",
+  "companyName": "NanoX Tech Solutions Ltd",
+  "country": "United Kingdom",
+  "founding_year": 2024,
+  "pricing_type": "FREE",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Audio"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "support_channels": [
+    "EMAIL"
+  ],
+  "hasDemo": true,
+  "demoUrl": "https://soulaurahealth.com/#see-soulaura-in-2-minutes",
+  "noSignupRequired": true,
+  "requiresParentApp": false
+}

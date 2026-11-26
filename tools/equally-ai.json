@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "equally-ai",
+  "name": "Equally AI",
+  "url": "https://intelloro.com/tools/equally-ai",
+  "tagline": "Effortless accessibility, refined with AI.",
+  "category_id": "ai-accessibility",
+  "taskCategories": [
+    "ai-accessibility",
+    "legal-compliance"
+  ],
+  "capabilities": [
+    "writing",
+    "data-analysis",
+    "automation"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://equally.ai/",
+  "documentationUrl": "https://docs.equally.ai/flowy",
+  "companyName": "Equally AI",
+  "country": "Israel",
+  "founding_year": 2020,
+  "launch_date": "2021-08-10",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "BROWSER_EXTENSION"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "URL"
+  ],
+  "output_types": [
+    "Text",
+    "Code"
+  ],
+  "support_channels": [
+    "EMAIL",
+    "HELP_CENTER"
+  ],
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google"
+      ]
+    }
+  }
+}

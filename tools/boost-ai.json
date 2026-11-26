@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "boost-ai",
+  "name": "boost.ai",
+  "url": "https://intelloro.com/tools/boost-ai",
+  "tagline": "The conversational AI platform regulated industries trust",
+  "category_id": "customer-support",
+  "taskCategories": [
+    "customer-support",
+    "ai-chatbot",
+    "chatbot-builder",
+    "automation-agents"
+  ],
+  "capabilities": [
+    "chat",
+    "voice",
+    "agent",
+    "data-analysis",
+    "automation"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://boost.ai",
+  "documentationUrl": "https://boost.elevio.help/en",
+  "changelogUrl": "https://boost.elevio.help/en/categories/29-what-s-new",
+  "status_page_url": "https://status.boost.ai/",
+  "companyName": "Boost.ai",
+  "country": "Norway",
+  "founding_year": 2016,
+  "launch_date": "2016-01-01",
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Audio"
+  ],
+  "output_types": [
+    "Text",
+    "Audio"
+  ],
+  "data_export_formats": [
+    "CSV",
+    "JSON"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "DOCUMENTATION"
+  ],
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "worksOffline": false,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://boost.elevio.help/en/articles/952-custom-conversation-fields-api"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "Swift",
+        "Kotlin",
+        "JavaScript"
+      ],
+      "url": "https://github.com/BoostAI/mobile-sdk-ios"
+    },
+    "webhook": {
+      "enabled": false
+    },
+    "sandbox": {
+      "access": "NONE"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "scim": false
+    },
+    "oauth": {
+      "enabled": false
+    }
+  }
+}

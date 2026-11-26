@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "manifest-ai",
+  "name": "Manifest AI",
+  "url": "https://intelloro.com/agents/manifest-ai",
+  "tagline": "AI Agents to automate Support and Marketing",
+  "category_id": "customer-support",
+  "taskCategories": [
+    "customer-support",
+    "marketing-general",
+    "ecommerce",
+    "automation-agents",
+    "ai-chatbot"
+  ],
+  "capabilities": [
+    "automation",
+    "chat",
+    "search",
+    "recommendation",
+    "data-analysis",
+    "vision",
+    "memory"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://getmanifest.ai",
+  "companyName": "Manifest AI",
+  "country": "United States",
+  "founding_year": 2023,
+  "launch_date": "2023-01-01",
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB",
+    "MOBILE",
+    "API",
+    "SLACK"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Image",
+    "Video",
+    "URL"
+  ],
+  "output_types": [
+    "Text",
+    "Image",
+    "Video",
+    "URL"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL"
+  ],
+  "functionCallingSupport": true,
+  "hasDemo": true,
+  "demoUrl": "https://getmanifest.ai/demo",
+  "noSignupRequired": false,
+  "requiresParentApp": false
+}

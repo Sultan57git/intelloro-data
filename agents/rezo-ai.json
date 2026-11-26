@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "rezo-ai",
+  "name": "Rezo AI",
+  "url": "https://intelloro.com/agents/rezo-ai",
+  "tagline": "Unified CX Agentic AI Platform for Enterprises",
+  "category_id": "customer-support",
+  "taskCategories": [
+    "customer-support",
+    "automation-agents",
+    "sales-crm",
+    "marketing-general",
+    "data-analytics"
+  ],
+  "capabilities": [
+    "automation",
+    "chat",
+    "voice",
+    "data-analysis",
+    "extraction",
+    "summarization",
+    "classification",
+    "speech-to-text"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "AUTONOMOUS",
+  "website_url": "https://rezo.ai",
+  "companyName": "Corrz Technosolutions",
+  "country": "India",
+  "founding_year": 2018,
+  "launch_date": "2018-01-01",
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English",
+    "Bangla",
+    "Hindi"
+  ],
+  "input_types": [
+    "Text",
+    "Audio"
+  ],
+  "output_types": [
+    "Text",
+    "Audio"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL",
+    "PHONE",
+    "SUPPORT_TICKET",
+    "HELP_CENTER",
+    "KNOWLEDGE_BASE",
+    "DOCUMENTATION"
+  ],
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://www.rezo.ai/watch-rezos-demo",
+  "requiresParentApp": false
+}

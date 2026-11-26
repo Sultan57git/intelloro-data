@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "tracken",
+  "name": "Tracken",
+  "url": "https://intelloro.com/tools/tracken",
+  "tagline": "Know exactly how AI talks about your brand.",
+  "category_id": "ai-search-visibility",
+  "taskCategories": [
+    "seo-content",
+    "marketing-general",
+    "data-analytics"
+  ],
+  "capabilities": [
+    "data-analysis",
+    "automation",
+    "seo-opt",
+    "observability"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://trytracken.com/",
+  "documentationUrl": "https://trytracken.com/about",
+  "companyName": "Tracken",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "URL"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "EMAIL",
+    "CHAT"
+  ],
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://trytracken.com/audit",
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "ENTERPRISE",
+      "type": "REST"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "protocol": "SAML"
+    }
+  }
+}

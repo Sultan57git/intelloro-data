@@ -1,0 +1,100 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "fellow-ai",
+  "name": "Fellow.ai",
+  "url": "https://intelloro.com/tools/fellow-ai",
+  "tagline": "The secure AI meeting assistant for enterprise and regulated teams.",
+  "category_id": "meeting-assistants",
+  "taskCategories": [
+    "productivity",
+    "voice-speech",
+    "text-processing",
+    "automation-agents",
+    "legal-compliance"
+  ],
+  "capabilities": [
+    "chat",
+    "writing",
+    "summarization",
+    "translation",
+    "voice",
+    "file-upload",
+    "data-analysis",
+    "automation",
+    "agent",
+    "rag"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://fellow.ai",
+  "documentationUrl": "https://developers.fellow.ai/reference/introduction",
+  "changelogUrl": "https://news.fellow.app",
+  "status_page_url": "https://status.fellow.ai/",
+  "companyName": "Fellow",
+  "country": "Canada",
+  "founding_year": 2017,
+  "launch_date": "2019-01-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "MOBILE",
+    "DESKTOP",
+    "API"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Audio",
+    "Video",
+    "Text",
+    "URL"
+  ],
+  "output_types": [
+    "Text",
+    "Document"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "IN_APP_CHAT",
+    "EMAIL",
+    "ACCOUNT_MANAGER"
+  ],
+  "hasTeamFeatures": true,
+  "worksOffline": true,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "chromeStoreUrl": "https://chromewebstore.google.com/detail/fellow-your-secure-ai-mee/nomeamlnnhgiickcddocjalmlhdfknpo",
+  "firefoxUrl": "https://addons.mozilla.org/en-US/firefox/addon/fellow/",
+  "app_store_url": "https://apps.apple.com/us/app/fellow-ai-meeting-assistant/id1477264742",
+  "play_store_url": "https://play.google.com/store/apps/details?id=co.fellow.app",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://developers.fellow.ai/reference/introduction"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta",
+        "OneLogin"
+      ],
+      "protocol": "OIDC",
+      "scim": true
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "Microsoft"
+      ]
+    }
+  }
+}

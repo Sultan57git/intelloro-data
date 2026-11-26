@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "gradient-labs",
+  "name": "Gradient Labs",
+  "url": "https://intelloro.com/agents/gradient-labs",
+  "tagline": "AI-native customer operations for financial services.",
+  "category_id": "customer-support",
+  "taskCategories": [
+    "customer-support",
+    "finance-accounting",
+    "legal-compliance",
+    "automation-agents"
+  ],
+  "capabilities": [
+    "automation",
+    "chat",
+    "voice",
+    "data-analysis",
+    "extraction",
+    "classification"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "AUTONOMOUS",
+  "website_url": "https://gradient-labs.ai",
+  "changelogUrl": "https://gradient-labs.ai/blog",
+  "status_page_url": "https://statuspage.incident.io/gradient-labs",
+  "companyName": "Gradient Labs",
+  "country": "United Kingdom",
+  "founding_year": 2023,
+  "launch_date": "2024-01-01",
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "CSV",
+    "API"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "data_export_formats": [
+    "CSV"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "EMAIL",
+    "SUPPORT_TICKET",
+    "HELP_CENTER",
+    "KNOWLEDGE_BASE",
+    "DOCUMENTATION"
+  ],
+  "hasTeamFeatures": true,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "ENTERPRISE"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "Microsoft"
+      ]
+    }
+  }
+}

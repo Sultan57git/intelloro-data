@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "outsystems",
+  "name": "OutSystems",
+  "url": "https://intelloro.com/tools/outsystems",
+  "tagline": "Your AI development platform built for the enterprise.",
+  "category_id": "agent-builders",
+  "taskCategories": [
+    "multi-agent-systems",
+    "nocode-builder",
+    "automation-agents",
+    "code-assistant"
+  ],
+  "capabilities": [
+    "automation",
+    "agent",
+    "writing"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://outsystems.com",
+  "documentationUrl": "https://success.outsystems.com/documentation/",
+  "changelogUrl": "https://www.outsystems.com/product-updates",
+  "githubUrl": "https://github.com/OutSystems",
+  "companyName": "OutSystems",
+  "country": "United States",
+  "founding_year": 2001,
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English",
+    "Japanese",
+    "German",
+    "French",
+    "Portuguese"
+  ],
+  "input_types": [
+    "Text"
+  ],
+  "output_types": [
+    "Code",
+    "Text"
+  ],
+  "support_channels": [
+    "SUPPORT_PORTAL"
+  ],
+  "mcp_compatible": true,
+  "hasTeamFeatures": true,
+  "worksOffline": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "type": "REST"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Microsoft Entra ID",
+        "Okta"
+      ],
+      "protocol": "SAML"
+    }
+  }
+}

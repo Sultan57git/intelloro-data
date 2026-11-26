@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "writefull",
+  "name": "Writefull",
+  "url": "https://intelloro.com/tools/writefull",
+  "tagline": "AI-powered language help for academic writing.",
+  "category_id": "writing",
+  "taskCategories": [
+    "general-writing",
+    "text-processing"
+  ],
+  "capabilities": [
+    "writing",
+    "summarization",
+    "translation",
+    "code"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://writefull.com",
+  "documentationUrl": "https://www.writefull.com/language-api",
+  "companyName": "ThinqLab Ltd",
+  "country": "United Kingdom",
+  "founding_year": 2014,
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Document",
+    "Code"
+  ],
+  "output_types": [
+    "Text",
+    "Code"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "HELP_CENTER"
+  ],
+  "hasTeamFeatures": true,
+  "maxTeamMembers": 100,
+  "hasDemo": true,
+  "demoUrl": "https://x.writefull.com/paraphraser",
+  "noSignupRequired": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "ENTERPRISE"
+    }
+  }
+}

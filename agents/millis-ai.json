@@ -1,0 +1,123 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "millis-ai",
+  "name": "Millis AI",
+  "url": "https://intelloro.com/agents/millis-ai",
+  "tagline": "Build next-gen voice agents with ultra-low 600ms latency",
+  "category_id": "voice-agents",
+  "taskCategories": [
+    "voice-agents",
+    "chatbot-builder",
+    "customer-support",
+    "automation-agents",
+    "developer-platform"
+  ],
+  "capabilities": [
+    "voice",
+    "automation",
+    "chat",
+    "memory",
+    "file-upload"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "ASSISTANT",
+  "website_url": "https://www.millis.ai",
+  "documentationUrl": "https://docs.millis.ai",
+  "changelogUrl": "https://millis-ai.canny.io/changelog",
+  "companyName": "TMate Inc.",
+  "country": "United States",
+  "founding_year": 2024,
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "Bulgarian",
+    "Catalan",
+    "Czech",
+    "Danish",
+    "Dutch",
+    "Estonian",
+    "Finnish",
+    "French",
+    "German",
+    "Greek",
+    "Hindi",
+    "Hungarian",
+    "Indonesian",
+    "Italian",
+    "Japanese",
+    "Korean",
+    "Latvian",
+    "Lithuanian",
+    "Malay",
+    "Norwegian",
+    "Polish",
+    "Portuguese",
+    "Romanian",
+    "Russian",
+    "Slovak",
+    "Spanish",
+    "Swedish",
+    "Thai",
+    "Turkish",
+    "Ukrainian",
+    "Vietnamese"
+  ],
+  "input_types": [
+    "Audio",
+    "Text",
+    "API"
+  ],
+  "output_types": [
+    "Audio",
+    "Text"
+  ],
+  "data_export_formats": [
+    "CSV"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL",
+    "DOCUMENTATION"
+  ],
+  "functionCallingSupport": true,
+  "supportsBYOModel": true,
+  "hasDemo": true,
+  "demoUrl": "https://demo.millis.ai",
+  "noSignupRequired": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://docs.millis.ai/api-reference/endpoint/user/get-user-info"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "JavaScript"
+      ],
+      "name": "@millisai/web-sdk",
+      "url": "https://www.npmjs.com/package/@millisai/web-sdk"
+    },
+    "webhook": {
+      "enabled": true
+    },
+    "sandbox": {
+      "access": "LOGIN_REQUIRED"
+    }
+  },
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google"
+      ]
+    }
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "brainly",
+  "name": "Brainly",
+  "url": "https://intelloro.com/tools/brainly",
+  "tagline": "Always-on AI & human tutoring for students",
+  "category_id": "education",
+  "taskCategories": [
+    "education-learning"
+  ],
+  "capabilities": [
+    "chat",
+    "writing",
+    "summarization",
+    "data-analysis"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://brainly.com",
+  "documentationUrl": "https://faq.brainly.com/",
+  "companyName": "Brainly",
+  "country": "Poland",
+  "founding_year": 2009,
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "MOBILE",
+    "BROWSER_EXTENSION"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "French",
+    "Indonesian",
+    "Polish",
+    "Portuguese",
+    "Romanian",
+    "Russian",
+    "Spanish",
+    "Turkish",
+    "Ukrainian"
+  ],
+  "input_types": [
+    "Text"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "support_channels": [
+    "HELP_CENTER",
+    "COMMUNITY_FORUM"
+  ],
+  "requiresParentApp": false,
+  "chromeStoreUrl": "https://chromewebstore.google.com/detail/brainly-homework-help/gfecjpfhkebjjmanebmejoflhajdgbpa",
+  "edgeStoreUrl": "https://microsoftedge.microsoft.com/addons/detail/brainly-homework-help/lipggknefpjmdkilmnnmbkkkpiohlecb",
+  "app_store_url": "https://apps.apple.com/us/app/brainly-your-personal-tutor/id745089947",
+  "play_store_url": "https://play.google.com/store/apps/details?id=co.brainly",
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Apple",
+        "Google",
+        "Facebook"
+      ]
+    }
+  }
+}

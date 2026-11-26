@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "fafo-agentos",
+  "name": "FAFO™ AgentOS",
+  "url": "https://intelloro.com/agents/fafo-agentos",
+  "tagline": "The operating system for autonomous work",
+  "category_id": "autonomous",
+  "taskCategories": [
+    "multi-agent-systems",
+    "automation-agents",
+    "code-assistant",
+    "developer-platform"
+  ],
+  "capabilities": [
+    "automation",
+    "agent",
+    "memory",
+    "data-analysis",
+    "code",
+    "search",
+    "observability"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "AUTONOMOUS",
+  "website_url": "https://letsfafo.com",
+  "documentationUrl": "https://letsfafo.com/engineering-evidence.html",
+  "companyName": "Convergence Information Foundry Research Systems LLC",
+  "country": "United States",
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "SELF_HOSTED",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text"
+  ],
+  "output_types": [
+    "Text",
+    "Code",
+    "Document"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "EMAIL"
+  ],
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://letsfafo.com/evidence-explorer/index.html#/tour/1",
+  "noSignupRequired": false,
+  "worksOffline": true,
+  "auditLogs": true,
+  "requiresParentApp": false
+}

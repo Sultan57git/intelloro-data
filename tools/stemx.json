@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "stemx",
+  "name": "stemx",
+  "url": "https://intelloro.com/tools/stemx",
+  "tagline": "Extract clean vocals and instrumentals in seconds for remixing, sampling, and creative edits.",
+  "category_id": "audio-generation",
+  "taskCategories": [
+    "music-audio"
+  ],
+  "capabilities": [
+    "audio-gen",
+    "audio-edit"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://www.stemx.fr",
+  "githubUrl": "https://github.com/iamhmh/stemx",
+  "githubStars": 2,
+  "openSource": true,
+  "license": [
+    "MIT"
+  ],
+  "companyName": "StemX Inc.",
+  "country": "France",
+  "founding_year": 2026,
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Audio"
+  ],
+  "output_types": [
+    "Audio"
+  ],
+  "data_export_formats": [
+    "WAV"
+  ],
+  "responseTime": "SLOW",
+  "support_channels": [
+    "EMAIL"
+  ],
+  "hasDemo": true,
+  "demoUrl": "https://stemx.fr/#how-it-works",
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google"
+      ]
+    }
+  }
+}

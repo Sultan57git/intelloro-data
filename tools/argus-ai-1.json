@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "argus-ai-1",
+  "name": "argus-ai-1",
+  "url": "https://intelloro.com/tools/argus-ai-1",
+  "tagline": "Heuristic LLM Output Scoring for AI Agents",
+  "category_id": "ai-evaluation",
+  "taskCategories": [
+    "ai-evaluation",
+    "ai-observability"
+  ],
+  "capabilities": [
+    "model-eval",
+    "observability"
+  ],
+  "productType": "FRAMEWORK",
+  "website_url": "https://ambharii.com",
+  "documentationUrl": "https://ambharii.com/g-arvis/argus-ai/",
+  "githubUrl": "https://github.com/IlyasFardaouix/argus-ai-1",
+  "githubStars": 1,
+  "openSource": true,
+  "license": [
+    "Apache-2.0"
+  ],
+  "companyName": "Ambharii Labs",
+  "country": "United States",
+  "founding_year": 2009,
+  "launch_date": "2026-03-17",
+  "pricing_type": "OPEN_SOURCE",
+  "platforms": [
+    "API",
+    "CLI"
+  ],
+  "deployment_type": "SELF_HOSTED",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "responseTime": "INSTANT",
+  "support_channels": [
+    "EMAIL",
+    "GITHUB"
+  ],
+  "noSignupRequired": true,
+  "worksOffline": true,
+  "auditLogs": true,
+  "requiresParentApp": false
+}

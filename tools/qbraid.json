@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "qbraid",
+  "name": "qBraid",
+  "url": "https://intelloro.com/tools/qbraid",
+  "tagline": "The Quantum Cloud | One-Stop Quantum Computing Platform",
+  "category_id": "quantum-ai",
+  "taskCategories": [
+    "quantum-ai",
+    "code-assistant",
+    "developer-platform",
+    "education-learning"
+  ],
+  "capabilities": [
+    "code",
+    "writing",
+    "chat",
+    "agent",
+    "fine-tuning",
+    "data-analysis",
+    "automation"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://qbraid.com/",
+  "documentationUrl": "https://docs.qbraid.com",
+  "changelogUrl": "https://qbraid.com/changelog",
+  "status_page_url": "https://status.qbraid.com",
+  "githubUrl": "https://github.com/qBraid/qBraid",
+  "githubStars": 119,
+  "openSource": true,
+  "license": [
+    "Apache-2.0"
+  ],
+  "companyName": "qBraid Co.",
+  "country": "United States",
+  "founding_year": 2020,
+  "launch_date": "2020-01-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "API",
+    "CLI"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Code",
+    "Text",
+    "API"
+  ],
+  "output_types": [
+    "Code",
+    "Text"
+  ],
+  "data_export_formats": [
+    "CSV"
+  ],
+  "runtimeType": [
+    "cpu",
+    "cuda"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL",
+    "SUPPORT_TICKET",
+    "ACCOUNT_MANAGER",
+    "HELP_CENTER",
+    "DOCUMENTATION"
+  ],
+  "mcpServerType": "STREAMABLE_HTTP",
+  "functionCallingSupport": true,
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "worksOffline": true,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "vscodeMarketplaceUrl": "https://marketplace.visualstudio.com/items?itemName=qBraid.qbraid-environment-manager",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://docs.qbraid.com/v2/api-reference/user-guide/overview.md"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "Python",
+        "JavaScript"
+      ],
+      "name": "qbraid",
+      "url": "https://github.com/qBraid/qBraid"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "protocol": "SAML"
+    }
+  }
+}

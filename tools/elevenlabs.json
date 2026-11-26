@@ -1,0 +1,122 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "elevenlabs",
+  "name": "ElevenLabs",
+  "url": "https://intelloro.com/tools/elevenlabs",
+  "tagline": "Free AI Voice Generator & Voice Agents Platform",
+  "category_id": "voice-speech",
+  "taskCategories": [
+    "voice-speech",
+    "music-audio",
+    "ai-chatbot",
+    "chatbot-builder",
+    "text-processing"
+  ],
+  "capabilities": [
+    "text-to-speech",
+    "speech-to-text",
+    "voice-cloning",
+    "music-gen",
+    "audio-gen",
+    "voice",
+    "image-gen",
+    "video-gen",
+    "chat",
+    "automation",
+    "translation"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://elevenlabs.io",
+  "documentationUrl": "https://elevenlabs.io/api",
+  "changelogUrl": "https://elevenlabs.io/changelog",
+  "status_page_url": "https://status.elevenlabs.io/",
+  "companyName": "Eleven Labs Inc.",
+  "country": "United States",
+  "founding_year": 2022,
+  "launch_date": "2023-01-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "API",
+    "MOBILE"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "German",
+    "Spanish",
+    "French",
+    "Hindi",
+    "Italian",
+    "Japanese",
+    "Korean",
+    "Dutch",
+    "Polish",
+    "Portuguese",
+    "Swedish",
+    "Chinese"
+  ],
+  "input_types": [
+    "Text",
+    "Audio",
+    "Video"
+  ],
+  "output_types": [
+    "Audio",
+    "Text",
+    "Video",
+    "Image"
+  ],
+  "data_export_formats": [
+    "MP3"
+  ],
+  "maxFileUploadSize": "500MB",
+  "responseTime": "INSTANT",
+  "support_channels": [
+    "EMAIL",
+    "HELP_CENTER",
+    "DOCUMENTATION"
+  ],
+  "mcp_compatible": true,
+  "mcpServerType": "STREAMABLE_HTTP",
+  "functionCallingSupport": true,
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "app_store_url": "https://apps.apple.com/us/app/elevenlabs-ai-voice-generator/id6743162587",
+  "play_store_url": "https://play.google.com/store/apps/details?id=io.elevenlabs.coreapp",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://elevenlabs.io/docs/api-reference/introduction"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "TypeScript",
+        "Python"
+      ],
+      "name": "@elevenlabs/elevenlabs-js",
+      "url": "https://github.com/elevenlabs"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta",
+        "Microsoft Entra ID",
+        "OneLogin",
+        "Google Workspace"
+      ],
+      "protocol": "SAML",
+      "scim": true
+    }
+  }
+}

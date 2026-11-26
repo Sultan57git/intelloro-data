@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "looker-ai",
+  "name": "Looker AI",
+  "url": "https://intelloro.com/tools/looker-ai",
+  "tagline": "Agentic BI platform for organizations",
+  "category_id": "data-analytics",
+  "taskCategories": [
+    "data-analytics"
+  ],
+  "capabilities": [
+    "data-analysis",
+    "embedding"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://cloud.google.com/looker",
+  "documentationUrl": "https://docs.cloud.google.com/looker/docs/intro",
+  "changelogUrl": "https://cloud.google.com/looker/docs/release-notes",
+  "status_page_url": "https://status.cloud.google.com/looker",
+  "companyName": "Google",
+  "country": "United States",
+  "founding_year": 2012,
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB",
+    "API",
+    "MOBILE"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "German",
+    "Spanish",
+    "French",
+    "Italian",
+    "Portuguese",
+    "Japanese",
+    "Korean",
+    "Indonesian",
+    "Chinese"
+  ],
+  "input_types": [
+    "API"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "data_export_formats": [
+    "CSV",
+    "XLSX",
+    "JSON",
+    "PDF",
+    "PNG"
+  ],
+  "support_channels": [
+    "EMAIL",
+    "PHONE",
+    "SUPPORT_TICKET"
+  ],
+  "mcpServerType": "STREAMABLE_HTTP",
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "worksOffline": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "app_store_url": "https://apps.apple.com/us/app/looker/id1644381985",
+  "play_store_url": "https://play.google.com/store/apps/details?id=com.google.android.apps.cloud.cloudbi",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://docs.cloud.google.com/looker/docs/reference/looker-api/latest"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "Python",
+        "TypeScript",
+        "Ruby"
+      ],
+      "name": "Looker SDK",
+      "url": "https://github.com/looker-open-source/sdk-codegen"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  },
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google"
+      ]
+    }
+  }
+}

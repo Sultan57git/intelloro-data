@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "eliza",
+  "name": "eliza",
+  "url": "https://intelloro.com/agents/eliza",
+  "tagline": "Your personal agent and an open source operating system",
+  "category_id": "autonomous",
+  "taskCategories": [
+    "multi-agent-systems",
+    "automation-agents",
+    "personal-assistant",
+    "ai-chatbot"
+  ],
+  "capabilities": [
+    "memory",
+    "automation",
+    "rag",
+    "chat",
+    "voice",
+    "speech-to-text",
+    "text-to-speech",
+    "data-analysis",
+    "extraction",
+    "code"
+  ],
+  "productType": "FRAMEWORK",
+  "agent_type": "AUTONOMOUS",
+  "website_url": "https://elizaos.ai",
+  "documentationUrl": "https://docs.elizaos.ai",
+  "githubUrl": "https://github.com/elizaos/eliza",
+  "githubStars": 19629,
+  "openSource": true,
+  "license": [
+    "MIT"
+  ],
+  "companyName": "Eliza Research",
+  "country": "United States",
+  "pricing_type": "OPEN_SOURCE",
+  "platforms": [
+    "API",
+    "CLI",
+    "DISCORD",
+    "WEB"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Audio",
+    "API"
+  ],
+  "output_types": [
+    "Text",
+    "Audio"
+  ],
+  "support_channels": [
+    "EMAIL"
+  ],
+  "mcp_compatible": true,
+  "functionCallingSupport": true,
+  "worksOffline": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://docs.elizaos.ai/rest-reference/openapi.yaml"
+    },
+    "webhook": {
+      "enabled": false
+    }
+  },
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true
+    }
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "komo",
+  "name": "Komo",
+  "url": "https://intelloro.com/tools/komo",
+  "tagline": "AI Search Engine that provides answers with sources.",
+  "category_id": "search",
+  "taskCategories": [
+    "search-discovery",
+    "sales-crm",
+    "automation-agents"
+  ],
+  "capabilities": [
+    "search",
+    "rag",
+    "automation",
+    "agent"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://komo.ai",
+  "documentationUrl": "https://docs.komo.ai",
+  "companyName": "Komo AI",
+  "country": "Global",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "input_types": [
+    "Text"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "support_channels": [
+    "DOCUMENTATION"
+  ],
+  "mcpServerType": "STREAMABLE_HTTP",
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://docs.komo.ai/mcp/rest-api.md"
+    }
+  }
+}

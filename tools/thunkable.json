@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "thunkable",
+  "name": "Thunkable",
+  "url": "https://intelloro.com/tools/thunkable",
+  "tagline": "Vibe Code Native iOS & Android Apps",
+  "category_id": "no-code",
+  "taskCategories": [
+    "nocode-builder",
+    "image-generation",
+    "code-assistant"
+  ],
+  "capabilities": [
+    "writing",
+    "image-gen",
+    "code",
+    "data-analysis",
+    "automation",
+    "file-upload",
+    "text-to-speech",
+    "speech-to-text",
+    "translation",
+    "vision"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://thunkable.com",
+  "documentationUrl": "https://docs.thunkable.com/",
+  "changelogUrl": "https://docs.thunkable.com/additional-resources/release-notes",
+  "status_page_url": "https://status.thunkable.com",
+  "companyName": "Thunkable",
+  "country": "United States",
+  "founding_year": 2015,
+  "launch_date": "2016-01-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "MOBILE"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Image",
+    "API",
+    "URL"
+  ],
+  "output_types": [
+    "Code",
+    "Image",
+    "Text"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL",
+    "COMMUNITY_FORUM",
+    "DOCUMENTATION",
+    "CHAT"
+  ],
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "worksOffline": false,
+  "requiresParentApp": false,
+  "app_store_url": "https://apps.apple.com/us/app/thunkable-live/id1223262700",
+  "play_store_url": "https://play.google.com/store/apps/details?id=com.thunkable.live"
+}

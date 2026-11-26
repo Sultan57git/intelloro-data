@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "laser-ai",
+  "name": "LASER AI",
+  "url": "https://intelloro.com/agents/laser-ai",
+  "tagline": "Accelerate Evidence Synthesis with Secure AI",
+  "category_id": "research",
+  "taskCategories": [
+    "research-science",
+    "data-analytics"
+  ],
+  "capabilities": [
+    "search",
+    "data-analysis",
+    "extraction",
+    "automation",
+    "memory"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://laser.ai",
+  "documentationUrl": "https://help.laser.ai/support/home",
+  "companyName": "Evidence Prime",
+  "country": "Canada",
+  "founding_year": 2014,
+  "launch_date": "2022-01-01",
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "PDF"
+  ],
+  "output_types": [
+    "Text",
+    "Document",
+    "Spreadsheet"
+  ],
+  "data_export_formats": [
+    "CSV",
+    "XLSX",
+    "JSON",
+    "RIS",
+    "DOCX",
+    "PDF"
+  ],
+  "support_channels": [
+    "EMAIL",
+    "KNOWLEDGE_BASE"
+  ],
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://www.laser.ai/pricing",
+  "noSignupRequired": false,
+  "requiresParentApp": false
+}

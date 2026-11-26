@@ -1,0 +1,128 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "thoughtspot-spotter",
+  "name": "ThoughtSpot Spotter",
+  "url": "https://intelloro.com/agents/thoughtspot-spotter",
+  "tagline": "Agentic analytics platform — Spotter AI analyst",
+  "category_id": "agentic-analytics",
+  "taskCategories": [
+    "data-analytics",
+    "automation-agents"
+  ],
+  "capabilities": [
+    "data-analysis",
+    "automation",
+    "search",
+    "anomaly-detection",
+    "code",
+    "chat"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "ASSISTANT",
+  "website_url": "https://www.thoughtspot.com",
+  "documentationUrl": "https://docs.thoughtspot.com/home",
+  "changelogUrl": "https://www.thoughtspot.com/new-features",
+  "status_page_url": "https://trust.thoughtspot.cloud/",
+  "companyName": "ThoughtSpot",
+  "country": "United States",
+  "founding_year": 2012,
+  "launch_date": "2024-11-13",
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB",
+    "API",
+    "MOBILE",
+    "SLACK"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "Danish",
+    "German",
+    "Spanish",
+    "French",
+    "Italian",
+    "Dutch",
+    "Norwegian",
+    "Polish",
+    "Portuguese",
+    "Romanian",
+    "Russian",
+    "Finnish",
+    "Swedish",
+    "Turkish",
+    "Ukrainian",
+    "Chinese (Simplified)",
+    "Chinese (Traditional)",
+    "Japanese",
+    "Korean"
+  ],
+  "input_types": [
+    "Text",
+    "API"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "maxFileUploadSize": "5MB per file, 10 files per message",
+  "responseTime": "FAST",
+  "support_channels": [
+    "SUPPORT_PORTAL",
+    "COMMUNITY_FORUM",
+    "DOCUMENTATION",
+    "DISCORD"
+  ],
+  "mcp_compatible": true,
+  "mcpServerType": "STREAMABLE_HTTP",
+  "supportsBYOModel": true,
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "app_store_url": "https://apps.apple.com/us/app/thoughtspot/id1437983463",
+  "play_store_url": "https://play.google.com/store/apps/details?id=com.thoughtspot.client",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://developers.thoughtspot.com/docs/rest-apis"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "JavaScript",
+        "TypeScript",
+        "Python"
+      ],
+      "name": "@thoughtspot/visual-embed-sdk",
+      "url": "https://www.npmjs.com/package/@thoughtspot/visual-embed-sdk"
+    },
+    "webhook": {
+      "enabled": true
+    },
+    "sandbox": {
+      "access": "LOGIN_REQUIRED"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta",
+        "Microsoft Entra ID",
+        "Ping Identity",
+        "OneLogin"
+      ],
+      "protocol": "SAML",
+      "scim": true
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "Microsoft"
+      ]
+    }
+  }
+}

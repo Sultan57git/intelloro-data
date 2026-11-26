@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "udio",
+  "name": "Udio",
+  "url": "https://intelloro.com/tools/udio",
+  "tagline": "Create any song from text — AI music generation",
+  "category_id": "audio-generation",
+  "taskCategories": [
+    "music-audio"
+  ],
+  "capabilities": [
+    "music-gen",
+    "audio-edit"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://www.udio.com",
+  "documentationUrl": "https://help.udio.com",
+  "changelogUrl": "https://help.udio.com/en/articles/10748731-changelog-what-s-new-with-udio",
+  "status_page_url": "https://status.udio.com/",
+  "companyName": "Uncharted Labs, Inc.",
+  "country": "United States",
+  "founding_year": 2023,
+  "launch_date": "2024-04-10",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "MOBILE"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Audio"
+  ],
+  "output_types": [
+    "Audio"
+  ],
+  "support_channels": [
+    "EMAIL",
+    "IN_APP_CHAT",
+    "HELP_CENTER"
+  ],
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "app_store_url": "https://apps.apple.com/us/app/udio-ai-music-maker-studio/id6511211165",
+  "developerAccess": {
+    "api": {
+      "access": "NONE"
+    }
+  },
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "Discord",
+        "X",
+        "Apple"
+      ]
+    }
+  }
+}

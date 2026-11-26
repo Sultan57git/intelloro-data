@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "monica",
+  "name": "Monica",
+  "url": "https://intelloro.com/tools/monica",
+  "tagline": "All-in-one AI assistant for chat, writing, and research.",
+  "category_id": "chatbots",
+  "taskCategories": [
+    "ai-chatbot",
+    "general-writing",
+    "research-science",
+    "text-processing",
+    "image-generation"
+  ],
+  "capabilities": [
+    "chat",
+    "writing",
+    "summarization",
+    "translation",
+    "search",
+    "image-gen",
+    "video-gen",
+    "code",
+    "file-upload",
+    "data-analysis",
+    "agent",
+    "ocr"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://monica.im",
+  "documentationUrl": "https://platform.monica.im/docs",
+  "changelogUrl": "https://monica.im/help/Changelog/",
+  "companyName": "BUTTERFLY EFFECT PTE. LTD.",
+  "country": "Singapore",
+  "founding_year": 2022,
+  "launch_date": "2023-01-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "DESKTOP",
+    "MOBILE",
+    "BROWSER_EXTENSION"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English",
+    "Indonesian",
+    "Czech",
+    "German",
+    "Spanish",
+    "French",
+    "Italian",
+    "Dutch",
+    "Portuguese",
+    "Polish",
+    "Russian",
+    "Vietnamese",
+    "Turkish",
+    "Ukrainian",
+    "Chinese",
+    "Japanese",
+    "Korean",
+    "Arabic",
+    "Persian",
+    "Thai",
+    "Hindi"
+  ],
+  "input_types": [
+    "Text",
+    "Image",
+    "PDF",
+    "Audio",
+    "URL"
+  ],
+  "output_types": [
+    "Text",
+    "Image",
+    "Video",
+    "Audio",
+    "PDF",
+    "Document",
+    "Code",
+    "URL",
+    "JSON",
+    "Spreadsheet"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL"
+  ],
+  "functionCallingSupport": true,
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "chromeStoreUrl": "https://chromewebstore.google.com/detail/ofpnmcalabcbjgholdjcjblkibolbppb?utm_source=header_products",
+  "edgeStoreUrl": "https://microsoftedge.microsoft.com/addons/detail/monica-your-ai-copilot-/fhimbbbmdjiifimnepkibjfjbppnjble",
+  "vscodeMarketplaceUrl": "https://marketplace.visualstudio.com/items?itemName=MonicaIM.monica-code",
+  "jetbrainsMarketplaceUrl": "https://plugins.jetbrains.com/plugin/25891-monica-code",
+  "app_store_url": "https://apps.apple.com/us/app/monica-ai-ultimate-ai-assist/id6450770590",
+  "play_store_url": "https://play.google.com/store/apps/details?id=im.monica.app.monica",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://platform.monica.im/docs/en/chat/chat"
+    }
+  },
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "Apple"
+      ]
+    }
+  }
+}

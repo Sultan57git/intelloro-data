@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "kustomer",
+  "name": "Kustomer",
+  "url": "https://intelloro.com/tools/kustomer",
+  "tagline": "Turn customer interactions into lasting relationships and real business outcomes.",
+  "category_id": "customer-support",
+  "taskCategories": [
+    "customer-support",
+    "sales-crm",
+    "automation-agents",
+    "data-analytics"
+  ],
+  "capabilities": [
+    "chat",
+    "writing",
+    "summarization",
+    "data-analysis",
+    "automation",
+    "agent",
+    "rag",
+    "observability"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://kustomer.com",
+  "documentationUrl": "https://developer.kustomer.com/",
+  "changelogUrl": "https://www.kustomer.com/product-updates/",
+  "status_page_url": "https://status.kustomer.com/",
+  "companyName": "Kustomer",
+  "country": "United States",
+  "founding_year": 2015,
+  "launch_date": "2015-01-01",
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "URL"
+  ],
+  "output_types": [
+    "Text",
+    "Document"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL",
+    "SUPPORT_PORTAL",
+    "HELP_CENTER",
+    "DOCUMENTATION"
+  ],
+  "mcp_compatible": true,
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://capture.navattic.com/cmrz9ir9s000a0aks9btheptp",
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://developer.kustomer.com/kustomer-api-docs/reference/introduction"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "Swift",
+        "JavaScript"
+      ],
+      "name": "Kustomer Chat SDK",
+      "url": "https://github.com/kustomer/kustomer-ios"
+    },
+    "webhook": {
+      "enabled": true
+    },
+    "sandbox": {
+      "access": "LOGIN_REQUIRED"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta"
+      ],
+      "protocol": "SAML",
+      "scim": true
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "Microsoft"
+      ]
+    }
+  }
+}

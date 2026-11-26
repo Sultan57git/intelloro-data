@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "loop-engineering-ai",
+  "name": "Loop Engineering Ai",
+  "url": "https://intelloro.com/tools/loop-engineering-ai",
+  "tagline": "Engineer AI systems with visual graphs, structured execution loops, and reusable workflows.",
+  "category_id": "automation",
+  "taskCategories": [
+    "multi-agent-systems",
+    "prompt-engineering",
+    "automation-agents"
+  ],
+  "capabilities": [
+    "writing",
+    "code",
+    "automation",
+    "agent",
+    "prompt-opt"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://looptograph.site/",
+  "companyName": "Loop Engineering AI",
+  "founding_year": 2026,
+  "launch_date": "2026-06-30",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "MOBILE"
+  ],
+  "deployment_type": "SELF_HOSTED",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text"
+  ],
+  "output_types": [
+    "Text",
+    "Code"
+  ],
+  "data_export_formats": [
+    "MERMAID"
+  ],
+  "support_channels": [
+    "EMAIL"
+  ],
+  "supportsBYOModel": true,
+  "worksOffline": true,
+  "requiresParentApp": false,
+  "app_store_url": "https://apps.apple.com/pk/app/loop-engineering-ai/id6785467171",
+  "play_store_url": "https://play.google.com/store/apps/details?id=com.loop.engineering"
+}

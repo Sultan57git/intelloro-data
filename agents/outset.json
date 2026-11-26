@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "outset",
+  "name": "Outset",
+  "url": "https://intelloro.com/agents/outset",
+  "tagline": "The only AI-moderated research that listens, sees, and understands",
+  "category_id": "research",
+  "taskCategories": [
+    "research-science",
+    "data-analytics",
+    "marketing-general"
+  ],
+  "capabilities": [
+    "chat",
+    "data-analysis",
+    "automation",
+    "search",
+    "vision",
+    "writing"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "ASSISTANT",
+  "website_url": "https://outset.ai",
+  "companyName": "Parnassus Labs, Inc.",
+  "country": "United States",
+  "founding_year": 2022,
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Audio",
+    "Video",
+    "Image"
+  ],
+  "output_types": [
+    "Text",
+    "Video",
+    "PDF",
+    "Document",
+    "Spreadsheet"
+  ],
+  "data_export_formats": [
+    "CSV",
+    "PPTX",
+    "PDF"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "ACCOUNT_MANAGER",
+    "EMAIL",
+    "CHAT"
+  ],
+  "mcpServerType": "STREAMABLE_HTTP",
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "authCapabilities": {
+    "sso": {
+      "enabled": true
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google"
+      ]
+    }
+  }
+}

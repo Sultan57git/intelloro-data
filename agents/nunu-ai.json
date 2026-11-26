@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "nunu-ai",
+  "name": "nunu.ai",
+  "url": "https://intelloro.com/agents/nunu-ai",
+  "tagline": "Solve your game testing, app QA, market research, compliance checks with AI agents.",
+  "category_id": "autonomous",
+  "taskCategories": [
+    "gaming",
+    "developer-platform",
+    "automation-agents",
+    "marketing-general"
+  ],
+  "capabilities": [
+    "automation",
+    "vision",
+    "data-analysis",
+    "memory"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "AUTONOMOUS",
+  "website_url": "https://nunu.ai/",
+  "documentationUrl": "https://docs.nunu.ai/home/intro",
+  "companyName": "Generai AG",
+  "country": "Switzerland",
+  "founding_year": 2022,
+  "launch_date": "2023-12-12",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "maxFileUploadSize": "100GB",
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "SLACK"
+  ],
+  "mcpServerType": "STREAMABLE_HTTP",
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://api-docs.nunu.ai/api-reference/introduction"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta",
+        "Microsoft Entra ID",
+        "Google Workspace"
+      ],
+      "protocol": "SAML",
+      "scim": true
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "GitHub",
+        "Apple"
+      ]
+    }
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "sxored",
+  "name": "Sxored",
+  "url": "https://intelloro.com/agents/sxored",
+  "tagline": "AI Co-pilot for Credit Analysis",
+  "category_id": "finance-agents",
+  "taskCategories": [
+    "finance-accounting",
+    "data-analytics"
+  ],
+  "capabilities": [
+    "data-analysis",
+    "extraction",
+    "automation"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "COPILOT",
+  "website_url": "https://sxored.com",
+  "companyName": "PT Sxored Veritas Finansial",
+  "country": "Indonesia",
+  "founding_year": 2024,
+  "launch_date": "2024-01-01",
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "Indonesian"
+  ],
+  "input_types": [
+    "PDF",
+    "Image",
+    "Document"
+  ],
+  "output_types": [
+    "Text",
+    "Document",
+    "JSON"
+  ],
+  "responseTime": "SLOW",
+  "support_channels": [
+    "EMAIL",
+    "PHONE"
+  ],
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "ENTERPRISE"
+    }
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "voicemod",
+  "name": "Voicemod",
+  "url": "https://intelloro.com/tools/voicemod",
+  "tagline": "Real-time AI voice changer & soundboard",
+  "category_id": "voice-speech",
+  "taskCategories": [
+    "voice-speech",
+    "music-audio"
+  ],
+  "capabilities": [
+    "chat",
+    "voice",
+    "audio-gen",
+    "audio-edit"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://voicemod.net",
+  "documentationUrl": "https://www.voicemod.net/en/developers/",
+  "changelogUrl": "https://voicemod.net/changelog",
+  "companyName": "Voicemod",
+  "country": "Spain",
+  "founding_year": 2014,
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "DESKTOP",
+    "MOBILE"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English",
+    "Spanish",
+    "German",
+    "French",
+    "Italian",
+    "Portuguese",
+    "Chinese",
+    "Japanese",
+    "Korean"
+  ],
+  "input_types": [
+    "Audio"
+  ],
+  "output_types": [
+    "Audio"
+  ],
+  "maxFileUploadSize": "1.22 Gb",
+  "responseTime": "INSTANT",
+  "support_channels": [
+    "SUPPORT_TICKET",
+    "HELP_CENTER"
+  ],
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "app_store_url": "https://apps.apple.com/us/app/voicemod/id6473788687",
+  "play_store_url": "https://play.google.com/store/apps/details?id=net.voicemod.soundboard",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "WebSocket",
+      "docsUrl": "https://control-api.voicemod.net/getting-started"
+    }
+  }
+}

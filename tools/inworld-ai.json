@@ -1,0 +1,112 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "inworld-ai",
+  "name": "Inworld AI",
+  "url": "https://intelloro.com/tools/inworld-ai",
+  "tagline": "Realtime voice AI",
+  "category_id": "voice-speech",
+  "taskCategories": [
+    "voice-speech",
+    "ai-chatbot"
+  ],
+  "capabilities": [
+    "text-to-speech",
+    "speech-to-text",
+    "voice",
+    "voice-cloning",
+    "chat",
+    "vision",
+    "video-gen"
+  ],
+  "productType": "INFERENCE_API",
+  "website_url": "https://www.inworld.ai",
+  "documentationUrl": "https://docs.inworld.ai/docs/tts/tts",
+  "changelogUrl": "https://inworld.ai/productlog",
+  "status_page_url": "https://status.inworld.ai",
+  "githubUrl": "https://github.com/inworld-ai",
+  "companyName": "Inworld AI",
+  "country": "United States",
+  "founding_year": 2021,
+  "launch_date": "2021-01-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "German",
+    "Russian",
+    "Hindi"
+  ],
+  "input_types": [
+    "Text",
+    "Audio",
+    "Image",
+    "Video"
+  ],
+  "output_types": [
+    "Text",
+    "Audio",
+    "Video"
+  ],
+  "data_export_formats": [
+    "MP3"
+  ],
+  "maxFileUploadSize": "512MB",
+  "runtimeType": [
+    "cuda"
+  ],
+  "responseTime": "INSTANT",
+  "support_channels": [
+    "COMMUNITY_FORUM",
+    "EMAIL",
+    "ACCOUNT_MANAGER",
+    "SLACK"
+  ],
+  "mcpServerType": "STDIO",
+  "functionCallingSupport": true,
+  "supportsBYOModel": true,
+  "hasTeamFeatures": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://docs.inworld.ai/api-reference/introduction"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "Python",
+        "JavaScript"
+      ],
+      "name": "inworld-tts",
+      "url": "https://pypi.org/project/inworld-tts/"
+    },
+    "sandbox": {
+      "access": "LOGIN_REQUIRED"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta",
+        "Microsoft Entra ID",
+        "Google Workspace",
+        "OneLogin"
+      ],
+      "protocol": "SAML",
+      "scim": true
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "Microsoft"
+      ]
+    }
+  }
+}

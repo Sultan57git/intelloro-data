@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "phonely",
+  "name": "Phonely",
+  "url": "https://intelloro.com/agents/phonely",
+  "tagline": "Answer every call perfectly with AI",
+  "category_id": "voice-agents",
+  "taskCategories": [
+    "voice-speech",
+    "customer-support",
+    "automation-agents",
+    "email-communication",
+    "data-analytics"
+  ],
+  "capabilities": [
+    "voice",
+    "automation",
+    "chat",
+    "data-analysis",
+    "summarization",
+    "extraction",
+    "scheduling"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "AUTONOMOUS",
+  "website_url": "https://phonely.ai",
+  "documentationUrl": "https://docs.phonely.ai",
+  "changelogUrl": "https://www.phonely.ai/changelog",
+  "status_page_url": "https://status.phonely.ai/",
+  "companyName": "Phonely, Inc.",
+  "country": "United States",
+  "founding_year": 2023,
+  "launch_date": "2024-01-01",
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Audio",
+    "URL"
+  ],
+  "output_types": [
+    "Text",
+    "Audio",
+    "API",
+    "JSON",
+    "Code",
+    "URL",
+    "CSV",
+    "Image",
+    "Video",
+    "PDF",
+    "Spreadsheet",
+    "Document",
+    "3D"
+  ],
+  "data_export_formats": [
+    "CSV"
+  ],
+  "responseTime": "INSTANT",
+  "support_channels": [
+    "EMAIL",
+    "SLACK",
+    "PHONE",
+    "HELP_CENTER"
+  ],
+  "supportsBYOModel": true,
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://docs.phonely.ai/api-reference/introduction"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "TypeScript"
+      ],
+      "name": "@phonely-ai/web",
+      "url": "https://www.npmjs.com/package/@phonely-ai/web"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  },
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google"
+      ]
+    }
+  }
+}

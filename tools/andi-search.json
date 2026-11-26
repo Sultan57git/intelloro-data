@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "andi-search",
+  "name": "Andi Search",
+  "url": "https://intelloro.com/tools/andi-search",
+  "tagline": "AI search for the next generation — private, ad-free answers",
+  "category_id": "search",
+  "taskCategories": [
+    "search-discovery",
+    "general-writing"
+  ],
+  "capabilities": [
+    "search",
+    "writing",
+    "summarization",
+    "browsing"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://andisearch.com",
+  "documentationUrl": "https://docs.andiai.com",
+  "status_page_url": "https://status.andiai.com",
+  "companyName": "LazyWeb Inc.",
+  "country": "United States",
+  "founding_year": 2021,
+  "launch_date": "2022-01-01",
+  "pricing_type": "FREE",
+  "platforms": [
+    "WEB",
+    "BROWSER_EXTENSION"
+  ],
+  "deployment_type": "CLOUD",
+  "input_types": [
+    "Text",
+    "URL"
+  ],
+  "output_types": [
+    "Text",
+    "URL"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "HELP_CENTER"
+  ],
+  "mcpServerType": "STREAMABLE_HTTP",
+  "hasTeamFeatures": true,
+  "maxTeamMembers": 5,
+  "hasDemo": true,
+  "demoUrl": "https://andisearch.com/",
+  "noSignupRequired": true,
+  "requiresParentApp": false,
+  "chromeStoreUrl": "https://chromewebstore.google.com/detail/andi-ai-powered-search/bfdoibhpaoodkgapgiblgebjfohjalij",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://docs.andiai.com/api-reference/introduction"
+    }
+  }
+}

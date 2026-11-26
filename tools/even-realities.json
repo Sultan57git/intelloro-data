@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "even-realities",
+  "name": "Even Realities",
+  "url": "https://intelloro.com/tools/even-realities",
+  "tagline": "Smart Glasses & Wearable Technology that blends digital and physical.",
+  "category_id": "ai-wearables-personal-ai",
+  "taskCategories": [
+    "ai-wearables",
+    "personal-assistant",
+    "text-processing",
+    "voice-speech",
+    "productivity"
+  ],
+  "capabilities": [
+    "chat",
+    "translation",
+    "speech-to-text",
+    "summarization",
+    "voice"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://evenrealities.com/",
+  "documentationUrl": "https://even-support-com.zendesk.com/hc/en-us",
+  "companyName": "Even Realities",
+  "country": "China",
+  "founding_year": 2023,
+  "pricing_type": "PAID",
+  "platforms": [
+    "MOBILE"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English",
+    "Chinese",
+    "Korean",
+    "French",
+    "German",
+    "Spanish",
+    "Italian",
+    "Japanese"
+  ],
+  "input_types": [
+    "Audio",
+    "Text"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "HELP_CENTER",
+    "EMAIL"
+  ],
+  "requiresParentApp": false,
+  "app_store_url": "https://apps.apple.com/us/app/even-realities/id6747017725",
+  "play_store_url": "https://play.google.com/store/apps/details?id=com.even.sg",
+  "developerAccess": {
+    "sdk": {
+      "available": true,
+      "languages": [
+        "JavaScript",
+        "TypeScript"
+      ],
+      "name": "Even Hub SDK",
+      "url": "https://www.npmjs.com/package/@evenrealities/even_hub_sdk"
+    }
+  }
+}

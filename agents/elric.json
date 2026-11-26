@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "elric",
+  "name": "Elric",
+  "url": "https://intelloro.com/agents/elric",
+  "tagline": "Your secretary in your pocket",
+  "category_id": "assistant",
+  "taskCategories": [
+    "automation-agents",
+    "project-management",
+    "multi-agent-systems",
+    "search-discovery"
+  ],
+  "capabilities": [
+    "automation",
+    "memory",
+    "data-analysis",
+    "writing",
+    "summarization",
+    "extraction",
+    "scheduling",
+    "chat",
+    "file-upload"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "AUTONOMOUS",
+  "website_url": "https://elric-ia.com",
+  "documentationUrl": "https://www.elric-ia.com/docs",
+  "companyName": "Accelerhate SAS",
+  "country": "France",
+  "founding_year": 2025,
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "French"
+  ],
+  "input_types": [
+    "Text",
+    "PDF",
+    "Document",
+    "Image",
+    "URL",
+    "Spreadsheet"
+  ],
+  "output_types": [
+    "Text",
+    "Document",
+    "Spreadsheet",
+    "JSON",
+    "API",
+    "Code"
+  ],
+  "data_export_formats": [
+    "JSON"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "EMAIL",
+    "HELP_CENTER",
+    "KNOWLEDGE_BASE",
+    "DOCUMENTATION"
+  ],
+  "mcp_compatible": true,
+  "mcpServerType": "STREAMABLE_HTTP",
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  },
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "Microsoft"
+      ]
+    }
+  }
+}

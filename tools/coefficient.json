@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "coefficient",
+  "name": "Coefficient",
+  "url": "https://intelloro.com/tools/coefficient",
+  "tagline": "Data Connectors & AI Dashboards for Sheets & Excel",
+  "category_id": "data-analytics",
+  "taskCategories": [
+    "data-analytics",
+    "automation-agents",
+    "finance-accounting"
+  ],
+  "capabilities": [
+    "data-analysis",
+    "automation",
+    "forecasting",
+    "data-labeling"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://coefficient.io",
+  "documentationUrl": "https://help.coefficient.io/",
+  "companyName": "Coefficient",
+  "country": "United States",
+  "founding_year": 2020,
+  "launch_date": "2021-11-17",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Spreadsheet",
+    "API",
+    "URL"
+  ],
+  "output_types": [
+    "Spreadsheet",
+    "API",
+    "Text",
+    "Image"
+  ],
+  "data_export_formats": [
+    "CSV",
+    "XLSX"
+  ],
+  "maxFileUploadSize": "25MB",
+  "responseTime": "FAST",
+  "support_channels": [
+    "HELP_CENTER",
+    "SUPPORT_TICKET",
+    "CHAT",
+    "EMAIL"
+  ],
+  "mcp_compatible": true,
+  "hasTeamFeatures": true,
+  "maxTeamMembers": 5,
+  "noSignupRequired": false,
+  "worksOffline": false,
+  "requiresParentApp": true,
+  "parentPlatform": "GoogleWorkspace",
+  "chromeStoreUrl": "https://chromewebstore.google.com/detail/netsuite-agent-for-google/ejgabcfjiondjddajkfcpfdnoicncahn",
+  "developerAccess": {
+    "sdk": {
+      "available": false
+    },
+    "webhook": {
+      "enabled": false
+    },
+    "sandbox": {
+      "access": "NONE"
+    }
+  },
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "Microsoft"
+      ]
+    }
+  }
+}

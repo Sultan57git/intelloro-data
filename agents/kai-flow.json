@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "kai-flow",
+  "name": "KAI-Flow",
+  "url": "https://intelloro.com/agents/kai-flow",
+  "tagline": "Orchestrate AI Agents and Dynamic Workflows Visually",
+  "category_id": "workflow",
+  "taskCategories": [
+    "automation-agents",
+    "multi-agent-systems",
+    "chatbot-builder",
+    "ai-evaluation"
+  ],
+  "capabilities": [
+    "automation",
+    "rag",
+    "memory",
+    "chat",
+    "data-analysis"
+  ],
+  "productType": "FRAMEWORK",
+  "agent_type": "WORKFLOW",
+  "website_url": "https://kaiflow.io",
+  "documentationUrl": "https://www.kaiflow.io/docs/",
+  "githubUrl": "https://github.com/kafein-technology/kai-flow",
+  "githubStars": 55,
+  "openSource": true,
+  "license": [
+    "Apache-2.0"
+  ],
+  "companyName": "Kafein Technology Solutions",
+  "country": "Türkiye",
+  "founding_year": 2005,
+  "launch_date": "2025-12-26",
+  "pricing_type": "OPEN_SOURCE",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "SELF_HOSTED",
+  "languages_supported": [
+    "English",
+    "Turkish"
+  ],
+  "input_types": [
+    "Text",
+    "Code",
+    "CSV",
+    "JSON",
+    "PDF",
+    "URL",
+    "Document",
+    "Spreadsheet"
+  ],
+  "output_types": [
+    "Text",
+    "Code",
+    "CSV",
+    "JSON",
+    "PDF",
+    "Document",
+    "Spreadsheet"
+  ],
+  "data_export_formats": [
+    "CSV",
+    "JSON"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "GITHUB",
+    "DOCUMENTATION"
+  ],
+  "functionCallingSupport": true,
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST"
+    },
+    "webhook": {
+      "enabled": false
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Keycloak"
+      ],
+      "protocol": "OIDC"
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "GitHub"
+      ]
+    }
+  }
+}

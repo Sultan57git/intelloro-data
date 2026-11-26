@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "pumpapi-agent",
+  "name": "PumpApi Agent",
+  "url": "https://intelloro.com/agents/pumpapi-agent",
+  "tagline": "Your Own AI Agent for Trading & More",
+  "category_id": "autonomous",
+  "taskCategories": [
+    "automation-agents",
+    "nocode-builder",
+    "code-assistant",
+    "data-analytics"
+  ],
+  "capabilities": [
+    "automation",
+    "code",
+    "data-analysis",
+    "search",
+    "writing",
+    "browsing"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://pumpapi.ai",
+  "documentationUrl": "https://pumpapi.ai/docs",
+  "openSource": true,
+  "license": [
+    "Unlicense"
+  ],
+  "companyName": "PumpApi",
+  "country": "Global",
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB",
+    "API",
+    "DISCORD"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text"
+  ],
+  "output_types": [
+    "Text",
+    "Code",
+    "URL"
+  ],
+  "support_channels": [
+    "SUPPORT_TICKET"
+  ],
+  "mcp_compatible": true,
+  "noSignupRequired": false,
+  "requiresParentApp": false
+}

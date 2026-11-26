@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "curious-thing",
+  "name": "Curious Thing",
+  "url": "https://intelloro.com/agents/curious-thing",
+  "tagline": "Phone AI agents for you or your businesses",
+  "category_id": "voice-agents",
+  "taskCategories": [
+    "voice-agents",
+    "customer-support",
+    "finance-accounting",
+    "sales-crm",
+    "automation-agents"
+  ],
+  "capabilities": [
+    "voice",
+    "chat",
+    "automation",
+    "data-analysis",
+    "scheduling",
+    "extraction"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "ASSISTANT",
+  "website_url": "https://curiousthing.io",
+  "documentationUrl": "https://curiousthing.io/help",
+  "companyName": "Curious Thing",
+  "country": "Australia",
+  "founding_year": 2018,
+  "launch_date": "2018-01-01",
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "Spanish",
+    "French",
+    "Chinese",
+    "Korean",
+    "Portuguese"
+  ],
+  "input_types": [
+    "Audio",
+    "URL",
+    "Document"
+  ],
+  "output_types": [
+    "Text",
+    "Audio"
+  ],
+  "data_export_formats": [
+    "CSV",
+    "TXT"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL",
+    "HELP_CENTER"
+  ],
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "ENTERPRISE"
+    },
+    "webhook": {
+      "enabled": true
+    },
+    "sandbox": {
+      "access": "LOGIN_REQUIRED"
+    }
+  },
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google"
+      ]
+    }
+  }
+}

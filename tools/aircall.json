@@ -1,0 +1,126 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "aircall",
+  "name": "Aircall",
+  "url": "https://intelloro.com/tools/aircall",
+  "tagline": "Evolve customer communications with AI that handles interactions end-to-end.",
+  "category_id": "customer-support",
+  "taskCategories": [
+    "customer-support",
+    "sales-crm",
+    "automation-agents",
+    "data-analytics",
+    "voice-speech"
+  ],
+  "capabilities": [
+    "chat",
+    "voice",
+    "vision",
+    "browsing",
+    "agent",
+    "writing",
+    "summarization",
+    "translation",
+    "search",
+    "memory",
+    "file-upload",
+    "data-analysis",
+    "automation",
+    "rag",
+    "fine-tuning",
+    "image-edit",
+    "video-edit",
+    "music-gen",
+    "text-to-speech",
+    "speech-to-text"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://aircall.io",
+  "documentationUrl": "https://support.aircall.io/hc/en-gb",
+  "changelogUrl": "https://developer.aircall.io/#acx_newsflash",
+  "status_page_url": "https://status.aircall.io/",
+  "githubUrl": "https://github.com/aircall",
+  "companyName": "Aircall",
+  "country": "United States",
+  "founding_year": 2014,
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB",
+    "DESKTOP",
+    "MOBILE",
+    "API"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English",
+    "French",
+    "German",
+    "Spanish",
+    "Italian"
+  ],
+  "input_types": [
+    "Audio",
+    "Text",
+    "URL"
+  ],
+  "output_types": [
+    "Audio",
+    "Text",
+    "API"
+  ],
+  "data_export_formats": [
+    "CSV"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL",
+    "PHONE",
+    "HELP_CENTER",
+    "KNOWLEDGE_BASE",
+    "SUPPORT_PORTAL"
+  ],
+  "mcp_compatible": true,
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://aircall.io/get-started/",
+  "noSignupRequired": false,
+  "worksOffline": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "chromeStoreUrl": "https://chromewebstore.google.com/detail/aircall-dialer/bbejljcbaibhhacdpndojhkhckgdooff",
+  "app_store_url": "https://apps.apple.com/us/app/aircall/id1021338425",
+  "play_store_url": "https://play.google.com/store/apps/details?id=com.aircall",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://developers.aircall.io/api-references/"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "JavaScript"
+      ],
+      "name": "Aircall Everywhere",
+      "url": "https://github.com/aircall/aircall-everywhere"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta",
+        "Microsoft Entra ID",
+        "OneLogin",
+        "Google Workspace",
+        "JumpCloud"
+      ],
+      "protocol": "SAML",
+      "scim": true
+    }
+  }
+}

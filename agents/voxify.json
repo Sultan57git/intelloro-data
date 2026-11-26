@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "voxify",
+  "name": "Voxify",
+  "url": "https://intelloro.com/agents/voxify",
+  "tagline": "Your AI receptionist never misses a call.",
+  "category_id": "voice-agents",
+  "taskCategories": [
+    "voice-agents",
+    "customer-support",
+    "sales-crm",
+    "automation-agents",
+    "personal-assistant"
+  ],
+  "capabilities": [
+    "voice",
+    "automation",
+    "scheduling",
+    "search",
+    "writing"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "ASSISTANT",
+  "website_url": "https://voxify.ca",
+  "companyName": "Voxify S.E.N.C.",
+  "country": "Canada",
+  "founding_year": 2026,
+  "launch_date": "2026-05-20",
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "French",
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Audio"
+  ],
+  "output_types": [
+    "Text",
+    "Audio",
+    "JSON"
+  ],
+  "data_export_formats": [
+    "TXT"
+  ],
+  "support_channels": [
+    "EMAIL",
+    "PHONE"
+  ],
+  "auditLogs": true,
+  "requiresParentApp": false
+}

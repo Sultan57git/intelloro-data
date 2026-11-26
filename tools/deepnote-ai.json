@@ -1,0 +1,132 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "deepnote-ai",
+  "name": "Deepnote",
+  "url": "https://intelloro.com/tools/deepnote-ai",
+  "tagline": "Collaborative analytics & data science notebook",
+  "category_id": "data-analytics",
+  "taskCategories": [
+    "data-analytics",
+    "automation-agents",
+    "mlops-training"
+  ],
+  "capabilities": [
+    "chat",
+    "agent",
+    "code",
+    "code-review",
+    "writing",
+    "summarization",
+    "data-analysis",
+    "automation",
+    "fine-tuning",
+    "image-edit",
+    "embedding",
+    "forecasting",
+    "classification",
+    "extraction",
+    "model-eval",
+    "synthetic-data-gen",
+    "recommendation",
+    "moderation",
+    "prompt-opt",
+    "seo-opt"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://deepnote.com",
+  "documentationUrl": "https://deepnote.com/docs",
+  "changelogUrl": "https://deepnote.com/changelog",
+  "status_page_url": "https://status.deepnote.com",
+  "githubUrl": "https://github.com/deepnote/deepnote",
+  "githubStars": 2999,
+  "openSource": true,
+  "license": [
+    "Apache-2.0"
+  ],
+  "companyName": "Deepnote",
+  "country": "Czech Republic",
+  "founding_year": 2019,
+  "launch_date": "2019-01-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Code",
+    "CSV",
+    "Spreadsheet",
+    "Document",
+    "API"
+  ],
+  "output_types": [
+    "Text",
+    "Code",
+    "PDF",
+    "CSV",
+    "JSON",
+    "Spreadsheet",
+    "Document",
+    "API"
+  ],
+  "data_export_formats": [
+    "PDF",
+    "JSON"
+  ],
+  "maxFileUploadSize": "100MB",
+  "responseTime": "FAST",
+  "support_channels": [
+    "CHAT",
+    "EMAIL",
+    "ACCOUNT_MANAGER"
+  ],
+  "mcp_compatible": true,
+  "mcpServerType": "STREAMABLE_HTTP",
+  "hasTeamFeatures": true,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "vscodeMarketplaceUrl": "https://marketplace.visualstudio.com/items?itemName=Deepnote.vscode-deepnote",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://deepnote.com/docs/api-reference"
+    },
+    "sdk": {
+      "available": false
+    },
+    "webhook": {
+      "enabled": false
+    },
+    "sandbox": {
+      "access": "NONE"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta",
+        "Microsoft Entra ID",
+        "Google Workspace",
+        "OneLogin"
+      ],
+      "protocol": "SAML",
+      "scim": true
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "GitHub",
+        "Microsoft"
+      ]
+    }
+  }
+}

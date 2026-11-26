@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "seel-copilot",
+  "name": "Seel Copilot",
+  "url": "https://intelloro.com/agents/seel-copilot",
+  "tagline": "Automate Revenue Execution From First Touch to Closed Won.",
+  "category_id": "sales",
+  "taskCategories": [
+    "sales-crm"
+  ],
+  "capabilities": [
+    "automation",
+    "data-analysis",
+    "search",
+    "writing",
+    "forecasting"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "COPILOT",
+  "website_url": "https://seelhq.com",
+  "documentationUrl": "https://seelhq.com/contact-us",
+  "companyName": "Seel",
+  "country": "Ireland",
+  "founding_year": 2023,
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB",
+    "API",
+    "SLACK"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "URL",
+    "Document",
+    "API"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "support_channels": [
+    "EMAIL",
+    "HELP_CENTER"
+  ],
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "Microsoft"
+      ]
+    }
+  }
+}

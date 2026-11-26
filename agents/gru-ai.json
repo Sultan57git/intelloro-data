@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "gru-ai",
+  "name": "Gru AI",
+  "url": "https://intelloro.com/agents/gru-ai",
+  "tagline": "Your AGI Assistant",
+  "category_id": "assistant",
+  "taskCategories": [
+    "personal-assistant"
+  ],
+  "capabilities": [
+    "chat",
+    "memory",
+    "file-upload"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "ASSISTANT",
+  "website_url": "https://gru.ai",
+  "companyName": "Babelcloud Inc.",
+  "country": "United States",
+  "founding_year": 2023,
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Image",
+    "Audio",
+    "Document"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "support_channels": [
+    "EMAIL"
+  ],
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true
+    }
+  }
+}

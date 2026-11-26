@@ -1,0 +1,125 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "uipath-agent",
+  "name": "UiPath",
+  "url": "https://intelloro.com/agents/uipath-agent",
+  "tagline": "The agentic automation platform for business orchestration",
+  "category_id": "workflow",
+  "taskCategories": [
+    "automation-agents",
+    "multi-agent-systems",
+    "ai-governance",
+    "developer-platform",
+    "productivity"
+  ],
+  "capabilities": [
+    "automation",
+    "data-analysis",
+    "extraction"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "WORKFLOW",
+  "website_url": "https://uipath.com",
+  "documentationUrl": "https://docs.uipath.com/",
+  "changelogUrl": "https://docs.uipath.com/release-notes/other/latest/release-notes/cloud-platform-intro",
+  "status_page_url": "https://status.uipath.com/",
+  "companyName": "UiPath",
+  "country": "United States",
+  "founding_year": 2005,
+  "launch_date": "2015-01-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "DESKTOP",
+    "API"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English",
+    "German",
+    "French",
+    "Portuguese",
+    "Spanish",
+    "Chinese",
+    "Japanese",
+    "Korean"
+  ],
+  "input_types": [
+    "Document",
+    "Text",
+    "API"
+  ],
+  "output_types": [
+    "Document",
+    "Text",
+    "API"
+  ],
+  "data_export_formats": [
+    "JSON",
+    "DOCX",
+    "XML",
+    "CSV",
+    "XLSX"
+  ],
+  "maxFileUploadSize": "28.6MB",
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "SUPPORT_PORTAL",
+    "COMMUNITY_FORUM",
+    "DOCUMENTATION"
+  ],
+  "mcp_compatible": true,
+  "mcpServerType": "STREAMABLE_HTTP",
+  "functionCallingSupport": true,
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "worksOffline": true,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "chromeStoreUrl": "https://chromewebstore.google.com/detail/uipath-browser-automation/pgbnimfaaifjpebleldfhgcjdnaeafdi",
+  "edgeStoreUrl": "https://microsoftedge.microsoft.com/addons/detail/uipath-web-automation/cdfjcmjmgdnojgaojdnefhjjpaijapci",
+  "vscodeMarketplaceUrl": "https://marketplace.visualstudio.com/items?itemName=uipath.autopilot-vscode",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://docs.uipath.com/orchestrator/automation-cloud/latest/api-guide/about-odata-and-references"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "Python",
+        "TypeScript"
+      ],
+      "name": "uipath-python",
+      "url": "https://github.com/UiPath/uipath-python"
+    },
+    "webhook": {
+      "enabled": true
+    },
+    "sandbox": {
+      "access": "NONE"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta",
+        "Microsoft Entra ID",
+        "Ping Identity"
+      ],
+      "protocol": "SAML",
+      "scim": true
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "Microsoft",
+        "LinkedIn"
+      ]
+    }
+  }
+}

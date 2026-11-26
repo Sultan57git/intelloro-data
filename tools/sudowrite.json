@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "sudowrite",
+  "name": "Sudowrite",
+  "url": "https://intelloro.com/tools/sudowrite",
+  "tagline": "The non-judgemental AI writing partner you always wanted",
+  "category_id": "writing",
+  "taskCategories": [
+    "general-writing",
+    "creative-writing",
+    "image-generation"
+  ],
+  "capabilities": [
+    "writing",
+    "summarization",
+    "image-gen",
+    "chat"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://sudowrite.com",
+  "documentationUrl": "https://docs.sudowrite.com/",
+  "changelogUrl": "https://feedback.sudowrite.com/changelog/",
+  "status_page_url": "https://status.sudowrite.com/",
+  "companyName": "Sudowrite",
+  "country": "United States",
+  "founding_year": 2020,
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB",
+    "MOBILE"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text"
+  ],
+  "output_types": [
+    "Text",
+    "Image"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL",
+    "DISCORD",
+    "HELP_CENTER"
+  ],
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "app_store_url": "https://apps.apple.com/us/app/sudowrite-ai-novel-writing/id6740884542",
+  "play_store_url": "https://play.google.com/store/apps/details?id=com.humanplusplus.sudowrite",
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google"
+      ]
+    }
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "hashcortx",
+  "name": "HashCortX",
+  "url": "https://intelloro.com/agents/hashcortx",
+  "tagline": "One UI. A swarm of agents. Zero leaks.",
+  "category_id": "assistant",
+  "taskCategories": [
+    "automation-agents",
+    "code-assistant",
+    "data-analytics",
+    "cybersecurity"
+  ],
+  "capabilities": [
+    "chat",
+    "code",
+    "data-analysis",
+    "automation",
+    "agent",
+    "rag",
+    "3d-gen",
+    "threat-detection"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "AUTONOMOUS",
+  "website_url": "https://hashcortx.com",
+  "documentationUrl": "https://hashcortx.com/#install",
+  "changelogUrl": "https://github.com/Hash-7777/HashCortX/blob/main/CHANGELOG.md",
+  "githubUrl": "https://github.com/hash-7777/hashcortx",
+  "githubStars": 170,
+  "openSource": true,
+  "license": [
+    "MIT"
+  ],
+  "companyName": "HashCortX",
+  "country": "Egypt",
+  "founding_year": 2026,
+  "launch_date": "2026-05-19",
+  "pricing_type": "OPEN_SOURCE",
+  "platforms": [
+    "DESKTOP"
+  ],
+  "deployment_type": "SELF_HOSTED",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Image",
+    "PDF",
+    "Code",
+    "URL",
+    "CSV",
+    "Spreadsheet",
+    "Document"
+  ],
+  "output_types": [
+    "Text",
+    "Code",
+    "PDF",
+    "CSV",
+    "JSON",
+    "Spreadsheet",
+    "Document",
+    "3D",
+    "Image"
+  ],
+  "data_export_formats": [
+    "DOCX",
+    "XLSX",
+    "PDF",
+    "PNG"
+  ],
+  "support_channels": [
+    "EMAIL",
+    "GITHUB"
+  ],
+  "mcp_compatible": true,
+  "supportsBYOModel": true,
+  "noSignupRequired": true,
+  "worksOffline": true,
+  "auditLogs": true,
+  "requiresParentApp": false
+}

@@ -1,0 +1,100 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "paperguide",
+  "name": "Paperguide",
+  "url": "https://intelloro.com/agents/paperguide",
+  "tagline": "AI-native platform for scientific research workflows and evidence synthesis.",
+  "category_id": "research",
+  "taskCategories": [
+    "research-science",
+    "general-writing",
+    "text-processing"
+  ],
+  "capabilities": [
+    "search",
+    "data-analysis",
+    "writing",
+    "summarization",
+    "extraction",
+    "memory",
+    "rag",
+    "plagiarism-detection"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://paperguide.ai",
+  "documentationUrl": "https://helpcenter.paperguide.ai/",
+  "changelogUrl": "https://helpcenter.paperguide.ai/changelog",
+  "status_page_url": "https://status.paperguide.ai/",
+  "companyName": "Keevs Health Inc",
+  "country": "United States",
+  "founding_year": 2023,
+  "launch_date": "2024-08-23",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "API",
+    "BROWSER_EXTENSION"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "German",
+    "Spanish",
+    "French",
+    "Italian",
+    "Japanese",
+    "Chinese"
+  ],
+  "input_types": [
+    "Text",
+    "PDF",
+    "URL",
+    "CSV",
+    "Document"
+  ],
+  "output_types": [
+    "Text",
+    "CSV",
+    "PDF",
+    "Document",
+    "Spreadsheet"
+  ],
+  "data_export_formats": [
+    "RIS",
+    "CSV",
+    "BIBTEX",
+    "PDF",
+    "DOCX",
+    "XLSX"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "EMAIL",
+    "HELP_CENTER",
+    "IN_APP_CHAT"
+  ],
+  "mcpServerType": "STREAMABLE_HTTP",
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "chromeStoreUrl": "https://chromewebstore.google.com/detail/paperguide-ai-research-as/llnkphcipdghagcddfgockhpcaiheojh",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "docsUrl": "https://helpcenter.paperguide.ai/api"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google"
+      ]
+    }
+  }
+}

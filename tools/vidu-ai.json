@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "vidu-ai",
+  "name": "Vidu AI",
+  "url": "https://intelloro.com/tools/vidu-ai",
+  "tagline": "All-in-one AI image & video creation",
+  "category_id": "video-generation",
+  "taskCategories": [
+    "video-generation",
+    "image-generation"
+  ],
+  "capabilities": [
+    "video-gen",
+    "image-gen",
+    "audio-gen",
+    "text-to-speech",
+    "voice-cloning",
+    "image-edit",
+    "video-edit"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://vidu.com",
+  "documentationUrl": "https://platform.vidu.com/docs/introduction",
+  "companyName": "ShengShu AI HK Limited",
+  "country": "Global",
+  "founding_year": 2023,
+  "launch_date": "2024-07-30",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "API",
+    "MOBILE"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "Chinese",
+    "Japanese",
+    "Korean",
+    "German",
+    "French",
+    "Spanish",
+    "Portuguese",
+    "Russian"
+  ],
+  "input_types": [
+    "Text",
+    "Image",
+    "URL"
+  ],
+  "output_types": [
+    "Video",
+    "Image",
+    "Audio"
+  ],
+  "data_export_formats": [
+    "MP4"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "EMAIL",
+    "DISCORD",
+    "HELP_CENTER"
+  ],
+  "mcpServerType": "STREAMABLE_HTTP",
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "play_store_url": "https://play.google.com/store/apps/details?id=com.vidu.oversea",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://platform.vidu.com/docs/api-reference/video-models/vidu-q3/text-to-video"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  },
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "Apple"
+      ]
+    }
+  }
+}

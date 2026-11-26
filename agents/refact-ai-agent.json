@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "refact-ai-agent",
+  "name": "Refact.ai Agent",
+  "url": "https://intelloro.com/agents/refact-ai-agent",
+  "tagline": "Your open-source, autonomous AI coding agent",
+  "category_id": "coding",
+  "taskCategories": [
+    "code-assistant",
+    "developer-platform"
+  ],
+  "capabilities": [
+    "code",
+    "code-review",
+    "writing",
+    "summarization",
+    "memory",
+    "data-analysis",
+    "automation",
+    "agent",
+    "rag"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "AUTONOMOUS",
+  "website_url": "https://refact.ai",
+  "documentationUrl": "https://docs.refact.ai",
+  "changelogUrl": "https://github.com/JegernOUTT/refact/releases",
+  "githubUrl": "https://github.com/smallcloudai",
+  "githubStars": 69,
+  "openSource": true,
+  "license": [
+    "BSD-3-Clause"
+  ],
+  "companyName": "Small Magellanic Cloud Ai Ltd.",
+  "country": "United Kingdom",
+  "founding_year": 2021,
+  "launch_date": "2025-01-31",
+  "pricing_type": "OPEN_SOURCE",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "SELF_HOSTED",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Image",
+    "Code",
+    "URL"
+  ],
+  "output_types": [
+    "Code",
+    "Text"
+  ],
+  "responseTime": "MODERATE",
+  "mcp_compatible": true,
+  "hasDemo": true,
+  "demoUrl": "https://refact.ai/ai-code-generator/",
+  "noSignupRequired": true,
+  "worksOffline": true,
+  "requiresParentApp": false,
+  "vscodeMarketplaceUrl": "https://marketplace.visualstudio.com/items?itemName=smallcloud.codify",
+  "jetbrainsMarketplaceUrl": "https://plugins.jetbrains.com/plugin/20647-codify",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://github.com/JegernOUTT/refact/wiki/HTTP-API"
+    },
+    "sdk": {
+      "available": false
+    },
+    "sandbox": {
+      "access": "NONE"
+    }
+  }
+}

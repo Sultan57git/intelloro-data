@@ -1,0 +1,130 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "base44",
+  "name": "Base44",
+  "url": "https://intelloro.com/tools/base44",
+  "tagline": "Build your own apps, websites, products and AI agents on Base44 using your own words.",
+  "category_id": "coding",
+  "taskCategories": [
+    "nocode-builder",
+    "automation-agents",
+    "cybersecurity",
+    "data-analytics",
+    "seo-content"
+  ],
+  "capabilities": [
+    "chat",
+    "writing",
+    "code",
+    "image-gen",
+    "video-gen",
+    "data-analysis",
+    "automation",
+    "agent",
+    "file-upload",
+    "search",
+    "browsing"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://base44.com",
+  "documentationUrl": "https://docs.base44.com/",
+  "changelogUrl": "https://docs.base44.com/changelog/product",
+  "status_page_url": "https://status.base44.com/",
+  "companyName": "Base44, Inc.",
+  "country": "Israel",
+  "founding_year": 2024,
+  "launch_date": "2025-01-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "API",
+    "CLI",
+    "BROWSER_EXTENSION",
+    "DISCORD",
+    "MOBILE"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English",
+    "Portuguese",
+    "Spanish",
+    "French",
+    "German",
+    "Japanese",
+    "Italian"
+  ],
+  "input_types": [
+    "Text",
+    "Image",
+    "Video",
+    "Code",
+    "URL",
+    "Document"
+  ],
+  "output_types": [
+    "Text",
+    "Image",
+    "Video",
+    "Code",
+    "Document",
+    "API"
+  ],
+  "data_export_formats": [
+    "CSV"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL",
+    "SUPPORT_TICKET",
+    "DISCORD",
+    "HELP_CENTER",
+    "DOCUMENTATION"
+  ],
+  "mcp_compatible": true,
+  "mcpServerType": "STREAMABLE_HTTP",
+  "hasTeamFeatures": true,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "app_store_url": "https://apps.apple.com/us/app/base44-build-with-ai/id6757432427",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://docs.base44.com/Building-your-app/your-apps-api-page.md"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "JavaScript"
+      ],
+      "name": "@base44/sdk",
+      "url": "https://www.npmjs.com/package/@base44/sdk"
+    },
+    "webhook": {
+      "enabled": true
+    },
+    "sandbox": {
+      "access": "LOGIN_REQUIRED"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Google Workspace",
+        "Microsoft Entra ID",
+        "Okta"
+      ],
+      "protocol": "OIDC",
+      "scim": true
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "Apple"
+      ]
+    }
+  }
+}

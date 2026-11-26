@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "torq",
+  "name": "Torq",
+  "url": "https://intelloro.com/tools/torq",
+  "tagline": "AI SOC Platform — agentic AI for security operations",
+  "category_id": "cybersecurity",
+  "taskCategories": [
+    "cybersecurity",
+    "it-ops-agents",
+    "automation-agents"
+  ],
+  "capabilities": [
+    "chat",
+    "automation",
+    "agent",
+    "data-analysis",
+    "threat-detection",
+    "anomaly-detection"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://torq.io",
+  "documentationUrl": "https://kb.torq.io/en/",
+  "changelogUrl": "https://torq.io/product-updates/",
+  "status_page_url": "https://status.torq.io",
+  "companyName": "Torq",
+  "country": "United States",
+  "founding_year": 2020,
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "support_channels": [
+    "EMAIL"
+  ],
+  "mcp_compatible": true,
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "worksOffline": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://learn.torq.io/apidocs"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta",
+        "Microsoft Entra ID",
+        "OneLogin",
+        "JumpCloud",
+        "Auth0",
+        "Ping Identity",
+        "Duo"
+      ],
+      "protocol": "SAML"
+    }
+  }
+}

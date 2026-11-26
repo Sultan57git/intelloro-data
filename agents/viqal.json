@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "viqal",
+  "name": "Viqal",
+  "url": "https://intelloro.com/agents/viqal",
+  "tagline": "Automate Hotel Guest Communication",
+  "category_id": "customer-support",
+  "taskCategories": [
+    "customer-support",
+    "marketing-general",
+    "automation-agents",
+    "ai-chatbot",
+    "sales-crm"
+  ],
+  "capabilities": [
+    "chat",
+    "automation",
+    "writing",
+    "translation",
+    "search",
+    "data-analysis"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "ASSISTANT",
+  "website_url": "https://www.viqal.com",
+  "documentationUrl": "https://help.viqal.com/",
+  "companyName": "Localpepper B.V.",
+  "country": "Netherlands",
+  "founding_year": 2020,
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "Spanish",
+    "Italian",
+    "French",
+    "Dutch",
+    "German"
+  ],
+  "input_types": [
+    "Text",
+    "URL"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "HELP_CENTER"
+  ],
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://www.viqal.com/watch-recorded-demo",
+  "noSignupRequired": false,
+  "requiresParentApp": false
+}

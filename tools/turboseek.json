@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "turboseek",
+  "name": "turboseek",
+  "url": "https://intelloro.com/tools/turboseek",
+  "tagline": "Search smarter and faster with an open-source AI search engine.",
+  "category_id": "search",
+  "taskCategories": [
+    "search-discovery"
+  ],
+  "capabilities": [
+    "search"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://www.turboseek.io/",
+  "githubUrl": "https://github.com/Nutlope/turboseek",
+  "githubStars": 1662,
+  "openSource": true,
+  "companyName": "turboseek",
+  "country": "Global",
+  "pricing_type": "OPEN_SOURCE",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "support_channels": [
+    "GITHUB"
+  ],
+  "hasDemo": true,
+  "demoUrl": "https://www.turboseek.io/",
+  "noSignupRequired": true,
+  "requiresParentApp": false
+}

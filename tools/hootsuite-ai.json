@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "hootsuite-ai",
+  "name": "Hootsuite AI",
+  "url": "https://intelloro.com/tools/hootsuite-ai",
+  "tagline": "Social Media Marketing and Management Tool",
+  "category_id": "social-media-management",
+  "taskCategories": [
+    "social-media",
+    "general-writing",
+    "data-analytics",
+    "customer-support"
+  ],
+  "capabilities": [
+    "chat",
+    "writing",
+    "summarization",
+    "automation",
+    "agent",
+    "data-analysis",
+    "image-gen",
+    "forecasting",
+    "extraction"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://hootsuite.com",
+  "documentationUrl": "https://www.hootsuite.com/docs",
+  "changelogUrl": "https://hootsuite.com/whats-new",
+  "status_page_url": "https://status.hootsuite.com/",
+  "companyName": "Hootsuite",
+  "country": "Canada",
+  "founding_year": 2008,
+  "launch_date": "2008-01-01",
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB",
+    "MOBILE"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "French",
+    "German",
+    "Italian",
+    "Portuguese",
+    "Spanish"
+  ],
+  "input_types": [
+    "Text",
+    "Image",
+    "URL"
+  ],
+  "output_types": [
+    "Text",
+    "Image",
+    "URL"
+  ],
+  "data_export_formats": [
+    "CSV"
+  ],
+  "support_channels": [
+    "HELP_CENTER"
+  ],
+  "mcpServerType": "STREAMABLE_HTTP",
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "app_store_url": "https://apps.apple.com/us/app/hootsuite-social-media-tools/id341249709",
+  "play_store_url": "https://play.google.com/store/apps/details?id=com.hootsuite.droid.full",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://apidocs.hootsuite.com/docs/api/index.html"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta",
+        "Microsoft Entra ID"
+      ],
+      "protocol": "SAML",
+      "scim": true
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Facebook",
+        "LinkedIn",
+        "X",
+        "Google",
+        "Apple"
+      ]
+    }
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "dimensions",
+  "name": "Dimensions",
+  "url": "https://intelloro.com/agents/dimensions",
+  "tagline": "Intelligent discovery. Faster insight.",
+  "category_id": "research",
+  "taskCategories": [
+    "research-science",
+    "data-analytics"
+  ],
+  "capabilities": [
+    "search",
+    "data-analysis",
+    "automation",
+    "extraction"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "ASSISTANT",
+  "website_url": "https://www.dimensions.ai",
+  "changelogUrl": "https://updates.dimensions.ai/",
+  "status_page_url": "https://status.dimensions.ai/",
+  "companyName": "Digital Science & Research Solutions Inc.",
+  "country": "United States",
+  "founding_year": 2014,
+  "launch_date": "2018-01-15",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "API"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "data_export_formats": [
+    "BIBTEX",
+    "RIS"
+  ],
+  "support_channels": [
+    "SUPPORT_PORTAL"
+  ],
+  "mcpServerType": "STREAMABLE_HTTP",
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "ENTERPRISE",
+      "docsUrl": "https://docs.dimensions.ai/dsl/api.html"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "Python"
+      ],
+      "name": "Dimcli",
+      "url": "https://pypi.org/project/dimcli/"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true
+    }
+  }
+}

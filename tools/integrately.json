@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "integrately",
+  "name": "Integrately",
+  "url": "https://intelloro.com/tools/integrately",
+  "tagline": "Automate your apps with 20 Million+ ready automations for 1500+ apps.",
+  "category_id": "automation",
+  "taskCategories": [
+    "automation-agents",
+    "data-analytics"
+  ],
+  "capabilities": [
+    "automation",
+    "data-analysis",
+    "file-upload",
+    "search"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://integrately.com",
+  "documentationUrl": "https://integrately.com/docs",
+  "companyName": "CompanyHub",
+  "country": "India",
+  "founding_year": 2020,
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "URL",
+    "CSV",
+    "JSON",
+    "Spreadsheet",
+    "Document",
+    "API"
+  ],
+  "output_types": [
+    "Text",
+    "CSV",
+    "JSON",
+    "Spreadsheet",
+    "Document"
+  ],
+  "support_channels": [
+    "CHAT"
+  ],
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "webhook": {
+      "enabled": true
+    }
+  },
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google"
+      ]
+    }
+  }
+}

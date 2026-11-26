@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "undermind-agent",
+  "name": "Undermind",
+  "url": "https://intelloro.com/agents/undermind-agent",
+  "tagline": "Your AI co-researcher for the literature",
+  "category_id": "research",
+  "taskCategories": [
+    "research-science",
+    "search-discovery"
+  ],
+  "capabilities": [
+    "search",
+    "browsing",
+    "data-analysis",
+    "writing",
+    "memory",
+    "automation"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "ASSISTANT",
+  "website_url": "https://undermind.ai",
+  "documentationUrl": "https://www.undermind.ai/mcp/reference",
+  "companyName": "Undermind AI, Inc.",
+  "country": "United States",
+  "founding_year": 2023,
+  "launch_date": "2024-01-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "PDF",
+    "URL"
+  ],
+  "output_types": [
+    "Text",
+    "Document"
+  ],
+  "data_export_formats": [
+    "CSV",
+    "BIBTEX",
+    "RIS"
+  ],
+  "responseTime": "SLOW",
+  "support_channels": [
+    "EMAIL"
+  ],
+  "mcpServerType": "STREAMABLE_HTTP",
+  "functionCallingSupport": false,
+  "supportsBYOModel": true,
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "worksOffline": false,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "docsUrl": "https://www.undermind.ai/mcp/reference"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true
+    }
+  }
+}

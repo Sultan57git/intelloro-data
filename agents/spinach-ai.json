@@ -1,0 +1,82 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "spinach-ai",
+  "name": "Spinach AI",
+  "url": "https://intelloro.com/agents/spinach-ai",
+  "tagline": "Capture every word, automate meeting summaries, and turn conversations into action.",
+  "category_id": "assistant",
+  "taskCategories": [
+    "productivity",
+    "voice-speech",
+    "automation-agents",
+    "project-management",
+    "sales-crm"
+  ],
+  "capabilities": [
+    "speech-to-text",
+    "summarization",
+    "automation",
+    "chat",
+    "data-analysis",
+    "extraction"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "ASSISTANT",
+  "website_url": "https://www.spinach.ai",
+  "documentationUrl": "https://help.spinach.ai/",
+  "companyName": "StayIn, Inc.",
+  "country": "United States",
+  "founding_year": 2021,
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "SLACK"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Audio"
+  ],
+  "output_types": [
+    "Text",
+    "Document",
+    "JSON",
+    "API"
+  ],
+  "responseTime": "SLOW",
+  "support_channels": [
+    "EMAIL",
+    "CHAT",
+    "HELP_CENTER"
+  ],
+  "mcpServerType": "STREAMABLE_HTTP",
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "ENTERPRISE"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta"
+      ],
+      "protocol": "SAML",
+      "scim": true
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "Microsoft"
+      ]
+    }
+  }
+}

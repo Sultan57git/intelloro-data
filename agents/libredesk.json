@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "libredesk",
+  "name": "Libredesk",
+  "url": "https://intelloro.com/agents/libredesk",
+  "tagline": "Modern Open Source Omnichannel Customer Support Desk.",
+  "category_id": "customer-support",
+  "taskCategories": [
+    "customer-support",
+    "ai-chatbot",
+    "automation-agents",
+    "search-discovery"
+  ],
+  "capabilities": [
+    "chat",
+    "automation",
+    "search",
+    "data-analysis",
+    "writing"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "ASSISTANT",
+  "website_url": "https://libredesk.io",
+  "documentationUrl": "https://docs.libredesk.io",
+  "changelogUrl": "https://github.com/abhinavxd/libredesk/releases/tag/v2.8.0",
+  "openSource": true,
+  "companyName": "libredesk",
+  "country": "Global",
+  "launch_date": "2026-08-22",
+  "pricing_type": "OPEN_SOURCE",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "SELF_HOSTED",
+  "languages_supported": [
+    "English",
+    "Spanish",
+    "German"
+  ],
+  "input_types": [
+    "Text",
+    "API"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "data_export_formats": [
+    "JSON"
+  ],
+  "support_channels": [
+    "HELP_CENTER"
+  ],
+  "functionCallingSupport": true,
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://demo.libredesk.io/",
+  "worksOffline": true,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://docs.libredesk.io/api-reference/introduction"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Keycloak"
+      ],
+      "protocol": "OIDC"
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "Microsoft"
+      ]
+    }
+  }
+}

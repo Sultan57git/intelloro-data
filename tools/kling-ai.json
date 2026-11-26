@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "kling-ai",
+  "name": "Kling AI",
+  "url": "https://intelloro.com/tools/kling-ai",
+  "tagline": "Next-Gen AI Video & Image Generator",
+  "category_id": "video-generation",
+  "productType": "STANDALONE",
+  "website_url": "https://kling.ai",
+  "documentationUrl": "https://kling.ai/document-api/quickStart/productIntroduction/overview",
+  "changelogUrl": "https://kling.ai/release-note",
+  "companyName": "Kling AI Pte. Ltd.",
+  "country": "China",
+  "founding_year": 2011,
+  "launch_date": "2024-06-06",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "MOBILE",
+    "API",
+    "DESKTOP"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English",
+    "Spanish",
+    "Portuguese",
+    "German",
+    "French",
+    "Japanese",
+    "Korean",
+    "Italian",
+    "Russian",
+    "Indonesian",
+    "Arabic",
+    "Hindi",
+    "Thai",
+    "Vietnamese",
+    "Turkish",
+    "Dutch",
+    "Polish",
+    "Ukrainian",
+    "Malay",
+    "Filipino"
+  ],
+  "data_export_formats": [
+    "MP4"
+  ],
+  "responseTime": "SLOW",
+  "support_channels": [
+    "EMAIL"
+  ],
+  "hasTeamFeatures": true,
+  "maxTeamMembers": 15,
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "app_store_url": "https://apps.apple.com/us/app/kling-ai-ai-image-video-maker/id6738049229",
+  "play_store_url": "https://play.google.com/store/apps/details?id=kling.ai.video.chat",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://kling.ai/document-api/quickStart/productIntroduction/overview"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  }
+}

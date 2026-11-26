@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "closereply",
+  "name": "CloseReply",
+  "url": "https://intelloro.com/agents/closereply",
+  "tagline": "Never Miss A Lead.",
+  "category_id": "sales",
+  "taskCategories": [
+    "sales-crm",
+    "customer-support",
+    "email-communication",
+    "automation-agents",
+    "personal-assistant"
+  ],
+  "capabilities": [
+    "automation",
+    "chat",
+    "writing",
+    "memory",
+    "scheduling",
+    "extraction"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://closereply.com",
+  "companyName": "CloseReply",
+  "country": "United States",
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text"
+  ],
+  "output_types": [
+    "Text",
+    "URL"
+  ],
+  "support_channels": [
+    "EMAIL",
+    "SUPPORT_TICKET",
+    "HELP_CENTER",
+    "KNOWLEDGE_BASE"
+  ],
+  "noSignupRequired": false
+}

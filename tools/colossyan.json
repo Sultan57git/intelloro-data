@@ -1,0 +1,94 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "colossyan",
+  "name": "Colossyan",
+  "url": "https://intelloro.com/tools/colossyan",
+  "tagline": "Colossyan Creator - AI Video Generator",
+  "category_id": "video-generation",
+  "taskCategories": [
+    "video-generation",
+    "education-learning"
+  ],
+  "capabilities": [
+    "video-gen",
+    "audio-gen",
+    "translation",
+    "voice-cloning",
+    "data-analysis",
+    "automation",
+    "agent",
+    "image-gen"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://www.colossyan.com",
+  "documentationUrl": "https://docs.colossyan.com/",
+  "status_page_url": "https://status.colossyan.com/",
+  "companyName": "Colossyan Inc.",
+  "country": "Hungary",
+  "founding_year": 2020,
+  "launch_date": "2020-01-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "MOBILE",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Document",
+    "PDF",
+    "URL",
+    "Text",
+    "Video",
+    "Image",
+    "Audio"
+  ],
+  "output_types": [
+    "Video",
+    "Document",
+    "Audio"
+  ],
+  "data_export_formats": [
+    "MP4",
+    "PDF"
+  ],
+  "responseTime": "SLOW",
+  "support_channels": [
+    "EMAIL",
+    "SUPPORT_TICKET",
+    "ACCOUNT_MANAGER",
+    "HELP_CENTER",
+    "KNOWLEDGE_BASE"
+  ],
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "worksOffline": false,
+  "requiresParentApp": false,
+  "chromeStoreUrl": "https://chromewebstore.google.com/detail/colossyan-screen-capture/ecamdjjijnikcgnimhkegpppceenhkjk",
+  "edgeStoreUrl": "https://microsoftedge.microsoft.com/addons/detail/colossyan-screen-capture/jdoboebkcclcadfedhhojaaeeopkojha",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://docs.colossyan.com/"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta",
+        "Microsoft Entra ID",
+        "Google Workspace"
+      ],
+      "protocol": "SAML"
+    }
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "sintra-ai",
+  "name": "Sintra AI",
+  "url": "https://intelloro.com/agents/sintra-ai",
+  "tagline": "Hire AI employees — your 24/7 digital workers team",
+  "category_id": "assistant",
+  "taskCategories": [
+    "social-media",
+    "seo-content",
+    "sales-crm",
+    "email-communication",
+    "data-analytics"
+  ],
+  "capabilities": [
+    "writing",
+    "seo-opt",
+    "data-analysis",
+    "scheduling",
+    "image-edit",
+    "image-gen",
+    "automation",
+    "chat",
+    "browsing",
+    "memory"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "ASSISTANT",
+  "website_url": "https://sintra.ai",
+  "documentationUrl": "https://help.sintra.ai/",
+  "companyName": "PlayOS, Inc.",
+  "country": "Lithuania",
+  "founding_year": 2023,
+  "launch_date": "2023-01-01",
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB",
+    "MOBILE"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "Italian",
+    "German",
+    "Spanish",
+    "French"
+  ],
+  "input_types": [
+    "Text",
+    "URL",
+    "PDF",
+    "CSV",
+    "Document"
+  ],
+  "output_types": [
+    "Text",
+    "Image",
+    "Video",
+    "URL",
+    "Document",
+    "Spreadsheet"
+  ],
+  "data_export_formats": [
+    "PDF",
+    "TXT",
+    "CSV"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL",
+    "CHAT",
+    "HELP_CENTER"
+  ],
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "app_store_url": "https://apps.apple.com/us/app/sintra-ai-employees/id6737126864",
+  "play_store_url": "https://play.google.com/store/apps/details?id=com.anonymous.sintramobile",
+  "developerAccess": {
+    "api": {
+      "access": "NONE"
+    },
+    "sdk": {
+      "available": false
+    },
+    "webhook": {
+      "enabled": false
+    },
+    "sandbox": {
+      "access": "NONE"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": false,
+      "scim": false
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "Apple"
+      ]
+    }
+  }
+}

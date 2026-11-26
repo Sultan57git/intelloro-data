@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "avatarify-ai-com-old",
+  "name": "avatarify-ai.com_old",
+  "url": "https://intelloro.com/tools/avatarify-ai-com-old",
+  "tagline": "Create custom AI avatars from your photos.",
+  "category_id": "image-generation",
+  "taskCategories": [
+    "image-generation"
+  ],
+  "capabilities": [
+    "image-gen"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "http://avatarify-ai.com/",
+  "githubUrl": "https://github.com/epavanello/avatarify-ai.com_old",
+  "githubStars": 24,
+  "companyName": "EmaDev",
+  "country": "Global",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Image",
+    "Text"
+  ],
+  "output_types": [
+    "Image"
+  ],
+  "noSignupRequired": false,
+  "requiresParentApp": false
+}

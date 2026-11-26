@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "rizzshots",
+  "name": "Rizzshots",
+  "url": "https://intelloro.com/tools/rizzshots",
+  "tagline": "AI Dating Photos That Actually Get You Matches",
+  "category_id": "image-generation",
+  "taskCategories": [
+    "image-generation"
+  ],
+  "capabilities": [
+    "image-gen",
+    "image-edit"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://rizzshots.com/",
+  "companyName": "Rizzshots",
+  "country": "United States",
+  "founding_year": 2026,
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Image"
+  ],
+  "output_types": [
+    "Image"
+  ],
+  "responseTime": "SLOW",
+  "support_channels": [
+    "EMAIL"
+  ],
+  "hasDemo": true,
+  "demoUrl": "https://rizzshots.com/create",
+  "noSignupRequired": true,
+  "worksOffline": false,
+  "requiresParentApp": false
+}

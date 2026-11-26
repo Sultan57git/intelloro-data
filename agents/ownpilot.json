@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "ownpilot",
+  "name": "OwnPilot",
+  "url": "https://intelloro.com/agents/ownpilot",
+  "tagline": "Privacy-first personal AI assistant platform. Self-hosted. Your data stays yours.",
+  "category_id": "assistant",
+  "taskCategories": [
+    "personal-assistant",
+    "automation-agents",
+    "multi-agent-systems",
+    "code-assistant",
+    "developer-platform"
+  ],
+  "capabilities": [
+    "automation",
+    "memory",
+    "file-upload",
+    "data-analysis",
+    "agent",
+    "rag",
+    "code",
+    "voice",
+    "speech-to-text",
+    "text-to-speech",
+    "browsing",
+    "search",
+    "extraction",
+    "chat"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "AUTONOMOUS",
+  "website_url": "https://ownpilot.dev",
+  "documentationUrl": "https://ownpilot.dev/docs/getting-started",
+  "changelogUrl": "https://ownpilot.dev/changelog",
+  "githubUrl": "https://github.com/ownpilot/ownpilot",
+  "githubStars": 426,
+  "openSource": true,
+  "license": [
+    "MIT"
+  ],
+  "companyName": "OwnPilot",
+  "country": "Global",
+  "launch_date": "2026-02-22",
+  "pricing_type": "OPEN_SOURCE",
+  "platforms": [
+    "WEB",
+    "CLI",
+    "API"
+  ],
+  "deployment_type": "SELF_HOSTED",
+  "input_types": [
+    "Text",
+    "Code",
+    "URL",
+    "API",
+    "Audio"
+  ],
+  "output_types": [
+    "Text",
+    "Code",
+    "Audio"
+  ],
+  "data_export_formats": [
+    "JSON",
+    "HTML",
+    "CSV",
+    "SVG",
+    "MD"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "GITHUB",
+    "COMMUNITY_FORUM",
+    "DOCUMENTATION"
+  ],
+  "mcp_compatible": true,
+  "mcpServerType": "STREAMABLE_HTTP",
+  "functionCallingSupport": true,
+  "supportsBYOModel": true,
+  "worksOffline": true,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://github.com/ownpilot/ownpilot/blob/main/docs/API_ROUTES.md"
+    }
+  }
+}

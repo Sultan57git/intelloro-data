@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "writio",
+  "name": "Writio",
+  "url": "https://intelloro.com/tools/writio",
+  "tagline": "A.I Writing. Editing. Topic Research.",
+  "category_id": "writing",
+  "taskCategories": [
+    "general-writing",
+    "seo-content"
+  ],
+  "capabilities": [
+    "writing",
+    "image-gen",
+    "seo-opt"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://writio.com",
+  "companyName": "Ezoic Inc.",
+  "country": "United States",
+  "founding_year": 2010,
+  "launch_date": "2023-01-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "input_types": [
+    "Text"
+  ],
+  "output_types": [
+    "Text",
+    "Image"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL"
+  ],
+  "requiresParentApp": false
+}

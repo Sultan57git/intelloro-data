@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "lilt",
+  "name": "Lilt",
+  "url": "https://intelloro.com/tools/lilt",
+  "tagline": "Enterprise AI Translation Platform",
+  "category_id": "translation",
+  "taskCategories": [
+    "text-processing",
+    "general-writing",
+    "automation-agents",
+    "ai-governance",
+    "ai-evaluation"
+  ],
+  "capabilities": [
+    "translation",
+    "agent",
+    "fine-tuning",
+    "model-eval"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://lilt.com",
+  "documentationUrl": "https://lilt.com/developers",
+  "changelogUrl": "https://lilt.com/blog/september-2026-monthly-product-release",
+  "status_page_url": "https://status.lilt.com",
+  "githubUrl": "https://github.com/lilt",
+  "companyName": "LILT, Inc.",
+  "country": "United States",
+  "founding_year": 2015,
+  "launch_date": "2015-03-01",
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "HYBRID",
+  "input_types": [
+    "Text",
+    "Document",
+    "URL",
+    "API"
+  ],
+  "output_types": [
+    "Text",
+    "Document"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "SUPPORT_PORTAL",
+    "KNOWLEDGE_BASE",
+    "HELP_CENTER"
+  ],
+  "mcpServerType": "STREAMABLE_HTTP",
+  "supportsBYOModel": true,
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "worksOffline": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "ENTERPRISE",
+      "type": "REST",
+      "docsUrl": "https://support.lilt.com/api-reference/translate/translate-a-segment"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "Python",
+        "JavaScript",
+        "Java"
+      ],
+      "name": "lilt-python",
+      "url": "https://github.com/lilt/lilt-python"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta",
+        "Microsoft Entra ID"
+      ],
+      "protocol": "SAML"
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "Microsoft"
+      ]
+    }
+  }
+}

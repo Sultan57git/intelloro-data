@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "fliki",
+  "name": "Fliki",
+  "url": "https://intelloro.com/tools/fliki",
+  "tagline": "Turn Any Idea Into Video With 2,000+ AI Voices",
+  "category_id": "video-generation",
+  "productType": "STANDALONE",
+  "website_url": "https://fliki.ai",
+  "documentationUrl": "https://developer.fliki.ai",
+  "changelogUrl": "https://fliki.ai/whats-new",
+  "companyName": "Nine Thirty Five LLC",
+  "country": "United States",
+  "founding_year": 2022,
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "MOBILE"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "Arabic",
+    "German",
+    "Spanish",
+    "French",
+    "Indonesian",
+    "Italian",
+    "Japanese",
+    "Korean",
+    "Portuguese",
+    "Vietnamese"
+  ],
+  "data_export_formats": [
+    "PPTX",
+    "PDF"
+  ],
+  "responseTime": "SLOW",
+  "support_channels": [
+    "EMAIL",
+    "CHAT"
+  ],
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "worksOffline": false,
+  "requiresParentApp": false,
+  "app_store_url": "https://apps.apple.com/us/app/fliki-ai-video-generator/id6739616839",
+  "play_store_url": "https://play.google.com/store/apps/details?id=ai.fliki.app",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://developer.fliki.ai"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "Apple"
+      ]
+    }
+  }
+}

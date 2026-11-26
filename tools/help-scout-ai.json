@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "help-scout-ai",
+  "name": "Help Scout AI",
+  "url": "https://intelloro.com/tools/help-scout-ai",
+  "tagline": "Intuitive & Affordable Customer Service Software",
+  "category_id": "customer-support",
+  "taskCategories": [
+    "customer-support",
+    "ai-chatbot",
+    "automation-agents",
+    "data-analytics",
+    "search-discovery"
+  ],
+  "capabilities": [
+    "chat",
+    "writing",
+    "summarization",
+    "translation",
+    "automation",
+    "agent",
+    "data-analysis"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://helpscout.com",
+  "documentationUrl": "https://docs.helpscout.com/",
+  "changelogUrl": "https://updates.helpscout.com/",
+  "status_page_url": "https://status.helpscout.com/",
+  "companyName": "Help Scout PBC",
+  "country": "United States",
+  "founding_year": 2011,
+  "launch_date": "2023-09-20",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "MOBILE",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "URL",
+    "Document"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "data_export_formats": [
+    "CSV",
+    "XLSX"
+  ],
+  "maxFileUploadSize": "10MB",
+  "support_channels": [
+    "EMAIL",
+    "HELP_CENTER",
+    "DOCUMENTATION"
+  ],
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "app_store_url": "https://apps.apple.com/us/app/help-scout/id966327660",
+  "play_store_url": "https://play.google.com/store/apps/details?id=net.helpscout.android",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "docsUrl": "https://developer.helpscout.com/mailbox-api/"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "PHP"
+      ],
+      "name": "Help Scout PHP Client",
+      "url": "https://github.com/helpscout/helpscout-api-php"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta",
+        "OneLogin",
+        "Microsoft Entra ID"
+      ],
+      "protocol": "SAML"
+    }
+  }
+}

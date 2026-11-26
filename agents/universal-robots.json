@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "universal-robots",
+  "name": "Universal Robots",
+  "url": "https://intelloro.com/agents/universal-robots",
+  "tagline": "Industrial Automation. Built For AI.",
+  "category_id": "physical-agents",
+  "taskCategories": [
+    "physical-agents",
+    "automation-agents"
+  ],
+  "capabilities": [
+    "automation",
+    "robotics"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://universal-robots.com",
+  "documentationUrl": "https://docs.universal-robots.com/",
+  "githubUrl": "https://github.com/UniversalRobots/urinterfaces",
+  "githubStars": 0,
+  "license": [
+    "BSD-3-Clause"
+  ],
+  "companyName": "Universal Robots A/S",
+  "country": "Denmark",
+  "founding_year": 2005,
+  "launch_date": "2008-01-01",
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "ON_PREMISE",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "API"
+  ],
+  "data_export_formats": [
+    "ZIP",
+    "CSV",
+    "TXT"
+  ],
+  "support_channels": [
+    "EMAIL",
+    "PHONE",
+    "SUPPORT_TICKET",
+    "HELP_CENTER",
+    "KNOWLEDGE_BASE",
+    "DOCUMENTATION",
+    "COMMUNITY_FORUM",
+    "DISCORD",
+    "GITHUB"
+  ],
+  "worksOffline": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC"
+    }
+  }
+}

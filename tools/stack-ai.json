@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "stack-ai",
+  "name": "StackAI",
+  "url": "https://intelloro.com/tools/stack-ai",
+  "tagline": "AI Agents for the Enterprise",
+  "category_id": "agent-builders",
+  "taskCategories": [
+    "multi-agent-systems",
+    "automation-agents",
+    "data-analytics",
+    "productivity",
+    "customer-support"
+  ],
+  "capabilities": [
+    "chat",
+    "agent",
+    "rag",
+    "automation",
+    "code",
+    "data-analysis",
+    "file-upload",
+    "memory",
+    "search",
+    "vision",
+    "text-to-speech",
+    "speech-to-text"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://www.stackai.com",
+  "documentationUrl": "https://docs.stackai.com",
+  "changelogUrl": "https://www.stackai.com/changelog",
+  "status_page_url": "https://stack-ai.instatus.com/",
+  "companyName": "Stack AI (Eigen Inc.)",
+  "country": "United States",
+  "founding_year": 2023,
+  "launch_date": "2023-01-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Image",
+    "Audio",
+    "Video",
+    "PDF",
+    "Document",
+    "URL"
+  ],
+  "output_types": [
+    "Text",
+    "Image",
+    "Audio"
+  ],
+  "support_channels": [
+    "EMAIL",
+    "COMMUNITY_FORUM",
+    "SUPPORT_TICKET",
+    "ACCOUNT_MANAGER",
+    "DOCUMENTATION"
+  ],
+  "mcp_compatible": true,
+  "mcpServerType": "STREAMABLE_HTTP",
+  "functionCallingSupport": true,
+  "hasTeamFeatures": true,
+  "worksOffline": true,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://docs.stackai.com/technical-reference/apis-and-mcp/rest-endpoint-reference"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "JumpCloud",
+        "Okta",
+        "Microsoft Entra ID"
+      ],
+      "protocol": "SAML",
+      "scim": true
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google"
+      ]
+    }
+  }
+}

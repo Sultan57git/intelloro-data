@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "factory-ai",
+  "name": "Factory AI",
+  "url": "https://intelloro.com/agents/factory-ai",
+  "tagline": "Agent-native software development",
+  "category_id": "coding",
+  "taskCategories": [
+    "code-assistant",
+    "productivity",
+    "developer-platform",
+    "it-ops-agents",
+    "automation-agents"
+  ],
+  "capabilities": [
+    "code",
+    "code-review",
+    "automation",
+    "memory",
+    "data-analysis",
+    "search",
+    "browsing"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "AUTONOMOUS",
+  "website_url": "https://factory.com",
+  "documentationUrl": "https://docs.factory.com",
+  "changelogUrl": "https://docs.factory.com/changelog/release-notes",
+  "status_page_url": "https://status.factory.ai",
+  "companyName": "The San Francisco AI Factory Inc.",
+  "country": "United States",
+  "founding_year": 2023,
+  "launch_date": "2023-01-01",
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB",
+    "DESKTOP",
+    "CLI",
+    "API"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Code",
+    "API",
+    "URL"
+  ],
+  "output_types": [
+    "Code",
+    "Text",
+    "API"
+  ],
+  "data_export_formats": [
+    "CSV",
+    "JSON"
+  ],
+  "support_channels": [
+    "CHAT",
+    "EMAIL",
+    "DOCUMENTATION",
+    "ACCOUNT_MANAGER"
+  ],
+  "mcp_compatible": true,
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "worksOffline": true,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "vscodeMarketplaceUrl": "https://marketplace.visualstudio.com/items?itemName=Factory.factory-vscode-extension",
+  "jetbrainsMarketplaceUrl": "https://plugins.jetbrains.com/plugin/28649-factory-droid",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://docs.factory.com/api-reference"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "Python",
+        "TypeScript"
+      ],
+      "name": "droid-sdk",
+      "url": "https://pypi.org/project/droid-sdk/"
+    },
+    "webhook": {
+      "enabled": false
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "WorkOS",
+        "Okta",
+        "Microsoft Entra ID",
+        "Google Workspace",
+        "OneLogin",
+        "Ping Identity",
+        "JumpCloud"
+      ],
+      "protocol": "SAML",
+      "scim": true
+    }
+  }
+}

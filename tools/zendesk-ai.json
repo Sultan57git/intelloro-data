@@ -1,0 +1,124 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "zendesk-ai",
+  "name": "Zendesk AI",
+  "url": "https://intelloro.com/tools/zendesk-ai",
+  "tagline": "AI for customer service and support",
+  "category_id": "customer-support",
+  "taskCategories": [
+    "customer-support",
+    "ai-chatbot",
+    "automation-agents",
+    "data-analytics",
+    "search-discovery"
+  ],
+  "capabilities": [
+    "chat",
+    "writing",
+    "summarization",
+    "translation",
+    "voice",
+    "vision",
+    "search",
+    "file-upload",
+    "data-analysis",
+    "automation",
+    "agent",
+    "rag",
+    "ocr",
+    "classification",
+    "extraction",
+    "moderation"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://www.zendesk.com/service/ai",
+  "documentationUrl": "https://support.zendesk.com/hc/en-us/",
+  "changelogUrl": "https://support.zendesk.com/hc/en-us/sections/4405298877338-What-s-New-in-Zendesk/",
+  "status_page_url": "https://status.zendesk.com/",
+  "companyName": "Zendesk",
+  "country": "United States",
+  "founding_year": 2007,
+  "launch_date": "2023-01-01",
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "Spanish",
+    "Portuguese",
+    "French",
+    "German",
+    "Italian",
+    "Dutch",
+    "Japanese",
+    "Korean",
+    "Chinese"
+  ],
+  "input_types": [
+    "Text",
+    "Audio",
+    "URL"
+  ],
+  "output_types": [
+    "Text",
+    "Audio"
+  ],
+  "data_export_formats": [
+    "CSV",
+    "XLSX",
+    "PDF"
+  ],
+  "maxFileUploadSize": "50MB",
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL",
+    "CHAT",
+    "PHONE",
+    "SUPPORT_TICKET",
+    "SUPPORT_PORTAL",
+    "COMMUNITY_FORUM",
+    "HELP_CENTER",
+    "DOCUMENTATION"
+  ],
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://www.zendesk.com/demo/",
+  "noSignupRequired": false,
+  "worksOffline": false,
+  "auditLogs": true,
+  "requiresParentApp": true,
+  "parentPlatform": "Zendesk",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "docsUrl": "https://developer.zendesk.com/api-reference/"
+    },
+    "webhook": {
+      "enabled": true
+    },
+    "sandbox": {
+      "access": "LOGIN_REQUIRED"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta",
+        "OneLogin"
+      ],
+      "protocol": "SAML"
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Facebook",
+        "Google"
+      ]
+    }
+  }
+}

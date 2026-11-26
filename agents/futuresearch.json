@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "futuresearch",
+  "name": "FutureSearch",
+  "url": "https://intelloro.com/agents/futuresearch",
+  "tagline": "Search the Future",
+  "category_id": "research",
+  "taskCategories": [
+    "research-science",
+    "orchestration-agents",
+    "data-analytics",
+    "sales-crm"
+  ],
+  "capabilities": [
+    "search",
+    "data-analysis",
+    "automation",
+    "agent",
+    "forecasting",
+    "extraction"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "AUTONOMOUS",
+  "website_url": "https://futuresearch.ai",
+  "documentationUrl": "https://futuresearch.ai/docs/",
+  "githubUrl": "https://github.com/futuresearch",
+  "companyName": "Varuna AI, Inc.",
+  "country": "United States",
+  "founding_year": 2023,
+  "launch_date": "2026-01-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "URL",
+    "CSV",
+    "JSON",
+    "Spreadsheet",
+    "API"
+  ],
+  "output_types": [
+    "Text",
+    "CSV",
+    "JSON",
+    "Spreadsheet"
+  ],
+  "data_export_formats": [
+    "CSV"
+  ],
+  "maxFileUploadSize": "50MB",
+  "responseTime": "SLOW",
+  "support_channels": [
+    "EMAIL",
+    "GITHUB",
+    "DOCUMENTATION"
+  ],
+  "mcpServerType": "STREAMABLE_HTTP",
+  "supportsBYOModel": true,
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "Python"
+      ],
+      "name": "futuresearch",
+      "url": "https://github.com/futuresearch/futuresearch-python"
+    }
+  },
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google"
+      ]
+    }
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "tencent-yuanbao",
+  "name": "Tencent Yuanbao",
+  "url": "https://intelloro.com/tools/tencent-yuanbao",
+  "tagline": "Tencent's All-in-One AI Assistant",
+  "category_id": "chatbots",
+  "taskCategories": [
+    "ai-chatbot",
+    "general-writing",
+    "search-discovery"
+  ],
+  "capabilities": [
+    "chat",
+    "writing",
+    "search",
+    "file-upload"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://yuanbao.tencent.com",
+  "companyName": "Tencent",
+  "country": "China",
+  "founding_year": 1998,
+  "launch_date": "2024-05-30",
+  "pricing_type": "FREE",
+  "platforms": [
+    "WEB",
+    "DESKTOP",
+    "MOBILE"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "Chinese",
+    "English"
+  ],
+  "input_types": [
+    "Image",
+    "PDF",
+    "CSV",
+    "Spreadsheet",
+    "Document",
+    "Text"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "data_export_formats": [
+    "JPG",
+    "PNG",
+    "WEBP",
+    "GIF",
+    "XLSX",
+    "PPTX",
+    "DOCX",
+    "PDF",
+    "TXT",
+    "CSV"
+  ],
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "worksOffline": false,
+  "requiresParentApp": false,
+  "app_store_url": "https://apps.apple.com/cn/app/%E5%85%83%E5%AE%9D-%E8%85%BE%E8%AE%AF%E5%85%A8%E8%83%BDai%E5%8A%A9%E6%89%8B/id6480446430",
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Apple"
+      ]
+    }
+  }
+}

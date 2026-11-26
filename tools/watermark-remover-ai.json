@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "watermark-remover-ai",
+  "name": "Watermark Remover AI",
+  "url": "https://intelloro.com/tools/watermark-remover-ai",
+  "tagline": "Remove watermarks from any image instantly using AI.",
+  "category_id": "image-editing",
+  "taskCategories": [
+    "image-editing"
+  ],
+  "capabilities": [
+    "image-edit",
+    "video-edit",
+    "automation"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://watermarkremoverai.com/",
+  "documentationUrl": "https://watermarkremoverai.com/api/",
+  "companyName": "Muddy Holdings LLC",
+  "country": "United States",
+  "launch_date": "2026-01-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "Arabic",
+    "Azerbaijani",
+    "Irish",
+    "Scottish Gaelic",
+    "Galician",
+    "Gujarati",
+    "Hindi",
+    "Croatian",
+    "Haitian Creole",
+    "Hungarian",
+    "Armenian",
+    "Indonesian",
+    "Igbo",
+    "Icelandic"
+  ],
+  "input_types": [
+    "Image",
+    "Video",
+    "PDF"
+  ],
+  "output_types": [
+    "Image",
+    "Video"
+  ],
+  "data_export_formats": [
+    "JPG",
+    "PNG"
+  ],
+  "maxFileUploadSize": "10MB",
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "EMAIL"
+  ],
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://watermarkremoverai.com/watermark/",
+  "noSignupRequired": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://watermarkremoverai.com/api/"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  }
+}

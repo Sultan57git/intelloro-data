@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "ideogram",
+  "name": "Ideogram",
+  "url": "https://intelloro.com/tools/ideogram",
+  "tagline": "AI apps and models in one platform",
+  "category_id": "image-generation",
+  "capabilities": [
+    "image-gen"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://ideogram.ai",
+  "documentationUrl": "https://developer.ideogram.ai/ideogram-api/api-overview",
+  "status_page_url": "https://status.ideogram.ai/",
+  "openSource": true,
+  "companyName": "Ideogram, Inc.",
+  "country": "United States",
+  "founding_year": 2022,
+  "launch_date": "2023-08-22",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "API",
+    "MOBILE"
+  ],
+  "deployment_type": "CLOUD",
+  "runtimeType": [
+    "cuda",
+    "metal"
+  ],
+  "support_channels": [
+    "EMAIL",
+    "CHAT",
+    "HELP_CENTER"
+  ],
+  "mcpServerType": "STREAMABLE_HTTP",
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://ideogram.ai/t/explore",
+  "noSignupRequired": false,
+  "worksOffline": true,
+  "requiresParentApp": false,
+  "app_store_url": "https://apps.apple.com/us/app/ideogram-ai-image-generator/id6476790495",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://developer.ideogram.ai/ideogram-api/api-overview"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true
+    }
+  }
+}

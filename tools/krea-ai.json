@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "krea-ai",
+  "name": "Krea AI",
+  "url": "https://intelloro.com/tools/krea-ai",
+  "tagline": "AI Creative Suite for Images, Video & 3D",
+  "category_id": "image-generation",
+  "taskCategories": [
+    "image-generation",
+    "video-generation",
+    "3d-spatial",
+    "image-editing",
+    "video-editing"
+  ],
+  "capabilities": [
+    "image-gen",
+    "video-gen",
+    "3d-gen",
+    "image-edit",
+    "video-edit",
+    "fine-tuning"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://krea.ai",
+  "documentationUrl": "https://docs.krea.ai",
+  "changelogUrl": "https://www.krea.ai/docs/changelog",
+  "githubUrl": "https://github.com/krea-ai/realtime-video",
+  "githubStars": 586,
+  "license": [
+    "NOASSERTION"
+  ],
+  "companyName": "Krea AI",
+  "country": "United States",
+  "founding_year": 2022,
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "API",
+    "MOBILE"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Image",
+    "Video"
+  ],
+  "output_types": [
+    "Image",
+    "Video",
+    "3D"
+  ],
+  "maxFileUploadSize": "75 MB",
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "EMAIL",
+    "DISCORD"
+  ],
+  "mcpServerType": "STREAMABLE_HTTP",
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "app_store_url": "https://apps.apple.com/us/app/krea-ai-images-and-videos/id6742134132",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://www.krea.ai/docs/api-reference/introduction"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "JavaScript"
+      ],
+      "name": "@krea-ai/sdk",
+      "url": "https://www.npmjs.com/package/@krea-ai/sdk"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Google Workspace",
+        "Microsoft Entra ID",
+        "Okta"
+      ],
+      "protocol": "SAML"
+    }
+  }
+}

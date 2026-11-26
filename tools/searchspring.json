@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "searchspring",
+  "name": "Searchspring",
+  "url": "https://intelloro.com/tools/searchspring",
+  "tagline": "Ecommerce search, merchandising & personalization",
+  "category_id": "e-commerce",
+  "taskCategories": [
+    "ecommerce",
+    "data-analytics",
+    "marketing-general",
+    "search-discovery"
+  ],
+  "capabilities": [
+    "search",
+    "data-analysis",
+    "recommendation",
+    "automation",
+    "agent",
+    "embedding"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://searchspring.com",
+  "documentationUrl": "https://docs.searchspring.com/",
+  "status_page_url": "https://status.searchspring.com/",
+  "companyName": "Athos Commerce",
+  "country": "United States",
+  "founding_year": 2007,
+  "launch_date": "2007-01-01",
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "input_types": [
+    "Text",
+    "URL"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "SUPPORT_TICKET",
+    "HELP_CENTER",
+    "PHONE"
+  ],
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://docs.searchspring.com/"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "TypeScript",
+        "JavaScript"
+      ],
+      "name": "Snap",
+      "url": "https://github.com/searchspring/snap"
+    }
+  }
+}

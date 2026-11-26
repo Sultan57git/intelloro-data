@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "kittl-ai",
+  "name": "Kittl AI",
+  "url": "https://intelloro.com/tools/kittl-ai",
+  "tagline": "The AI-First Design Platform for Creators.",
+  "category_id": "design",
+  "taskCategories": [
+    "design-graphics",
+    "image-generation",
+    "video-generation"
+  ],
+  "capabilities": [
+    "image-gen",
+    "video-gen",
+    "image-edit",
+    "text-to-speech",
+    "3d-gen"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://kittl.com",
+  "documentationUrl": "https://help.kittl.com",
+  "changelogUrl": "https://www.kittl.com/blogs/product-updates/",
+  "companyName": "Kittl",
+  "country": "Germany",
+  "founding_year": 2020,
+  "launch_date": "2022-01-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Image",
+    "Text"
+  ],
+  "output_types": [
+    "Image",
+    "Video",
+    "PDF",
+    "Document"
+  ],
+  "data_export_formats": [
+    "PNG",
+    "JPG",
+    "PDF",
+    "SVG"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "HELP_CENTER"
+  ],
+  "mcpServerType": "STREAMABLE_HTTP",
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Facebook",
+        "Google"
+      ]
+    }
+  }
+}

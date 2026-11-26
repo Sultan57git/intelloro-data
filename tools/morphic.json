@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "morphic",
+  "name": "Morphic",
+  "url": "https://intelloro.com/tools/morphic",
+  "tagline": "Search that thinks deeper",
+  "category_id": "search",
+  "taskCategories": [
+    "search-discovery"
+  ],
+  "capabilities": [
+    "chat",
+    "search",
+    "browsing",
+    "rag"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://morphic.sh",
+  "documentationUrl": "https://github.com/miurla/morphic/blob/main/docs/CONFIGURATION.md",
+  "githubUrl": "https://github.com/miurla/morphic",
+  "githubStars": 9157,
+  "openSource": true,
+  "license": [
+    "Apache-2.0"
+  ],
+  "companyName": "Morphic",
+  "country": "Global",
+  "pricing_type": "OPEN_SOURCE",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "SELF_HOSTED",
+  "input_types": [
+    "Text",
+    "URL"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "support_channels": [
+    "DOCUMENTATION"
+  ],
+  "hasTeamFeatures": true,
+  "hasDemo": true,
+  "demoUrl": "https://chat.morphic.sh/?utm_source=direct&utm_medium=referral&utm_campaign=lp_handoff",
+  "noSignupRequired": true,
+  "requiresParentApp": false,
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google"
+      ]
+    }
+  }
+}

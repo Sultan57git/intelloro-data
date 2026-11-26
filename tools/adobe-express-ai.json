@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "adobe-express-ai",
+  "name": "Adobe Express AI",
+  "url": "https://intelloro.com/tools/adobe-express-ai",
+  "tagline": "Quick and easy create-anything app — design, photo & video",
+  "category_id": "design",
+  "taskCategories": [
+    "design-graphics",
+    "image-generation",
+    "video-editing",
+    "social-media"
+  ],
+  "capabilities": [
+    "image-gen",
+    "video-gen",
+    "audio-gen",
+    "image-edit",
+    "video-edit",
+    "text-to-speech"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://adobe.com/express",
+  "documentationUrl": "https://helpx.adobe.com/support.html",
+  "companyName": "Adobe",
+  "country": "United States",
+  "founding_year": 1982,
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "MOBILE"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "Arabic",
+    "Indonesian",
+    "Bangla",
+    "Portuguese",
+    "Chinese",
+    "Danish",
+    "Dutch",
+    "English",
+    "Filipino",
+    "Finnish",
+    "French",
+    "German",
+    "Greek",
+    "Hindi",
+    "Italian",
+    "Japanese",
+    "Korean",
+    "Malay",
+    "Norwegian",
+    "Polish",
+    "Romanian",
+    "Spanish",
+    "Swedish",
+    "Tamil",
+    "Thai",
+    "Turkish",
+    "Welsh"
+  ],
+  "input_types": [
+    "Image",
+    "Video",
+    "Audio",
+    "PDF"
+  ],
+  "output_types": [
+    "Image",
+    "Video",
+    "Audio",
+    "PDF"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "HELP_CENTER"
+  ],
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "app_store_url": "https://apps.apple.com/us/app/adobe-express-create-anything/id1051937863",
+  "play_store_url": "https://play.google.com/store/apps/details?id=com.adobe.spark.post",
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "providers": [
+        "Okta",
+        "Microsoft Entra ID",
+        "Google Workspace"
+      ],
+      "protocol": "SAML"
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "compose-ai",
+  "name": "Compose AI",
+  "url": "https://intelloro.com/tools/compose-ai",
+  "tagline": "Automate your writing and save time with AI.",
+  "category_id": "writing",
+  "taskCategories": [
+    "general-writing",
+    "email-communication",
+    "social-media"
+  ],
+  "capabilities": [
+    "writing",
+    "summarization"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://www.compose.ai",
+  "documentationUrl": "https://welcome.compose.ai/",
+  "companyName": "Compose AI, INC.",
+  "country": "United States",
+  "founding_year": 2020,
+  "launch_date": "2021-05-05",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "BROWSER_EXTENSION"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL"
+  ],
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "requiresParentApp": true,
+  "parentPlatform": "Chrome",
+  "chromeStoreUrl": "https://chromewebstore.google.com/detail/compose-ai-ai-powered-wri/ddlbpiadoechcolndfeaonajmngmhblj"
+}

@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "presentation-agent",
+  "name": "presentation_agent",
+  "url": "https://intelloro.com/tools/presentation-agent",
+  "tagline": "智能演示 新时代",
+  "category_id": "presentations",
+  "taskCategories": [
+    "design-graphics"
+  ],
+  "capabilities": [
+    "writing"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://presentation.followllm.online/",
+  "githubUrl": "https://github.com/xueyouluo/presentation_agent",
+  "githubStars": 16,
+  "companyName": "Presentation Agent",
+  "founding_year": 2025,
+  "launch_date": "2025-01-01",
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "Chinese"
+  ],
+  "input_types": [
+    "Text"
+  ],
+  "output_types": [
+    "PDF"
+  ],
+  "data_export_formats": [
+    "PDF"
+  ],
+  "mcp_compatible": true,
+  "noSignupRequired": false,
+  "requiresParentApp": false
+}

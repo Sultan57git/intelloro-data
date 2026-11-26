@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "yuktaai",
+  "name": "YUKTAAI",
+  "url": "https://intelloro.com/agents/yuktaai",
+  "tagline": "AI Commerce Agents that Sell, Support & Scale Your Business 24/7",
+  "category_id": "sales",
+  "taskCategories": [
+    "sales-crm",
+    "customer-support",
+    "automation-agents"
+  ],
+  "capabilities": [
+    "automation",
+    "chat",
+    "recommendation",
+    "data-analysis"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "AUTONOMOUS",
+  "website_url": "https://yuktaai.com",
+  "companyName": "RockPaper Runway",
+  "country": "India",
+  "founding_year": 2026,
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB",
+    "MOBILE",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Document",
+    "API"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "EMAIL",
+    "PHONE"
+  ],
+  "auditLogs": true,
+  "requiresParentApp": false
+}

@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "content-flow",
+  "name": "content-flow",
+  "url": "https://intelloro.com/tools/content-flow",
+  "tagline": "让好内容在每个平台都能发光",
+  "category_id": "writing",
+  "taskCategories": [
+    "general-writing"
+  ],
+  "capabilities": [
+    "writing",
+    "summarization",
+    "text-to-speech"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://content-flow.me",
+  "githubUrl": "https://github.com/ivvvan2261/content-flow",
+  "githubStars": 2,
+  "companyName": "ContentFlow",
+  "country": "Global",
+  "founding_year": 2026,
+  "launch_date": "2026-01-01",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "Chinese"
+  ],
+  "input_types": [
+    "Text",
+    "URL",
+    "Video"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "noSignupRequired": true,
+  "requiresParentApp": false
+}

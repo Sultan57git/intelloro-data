@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "forgecode",
+  "name": "ForgeCode",
+  "url": "https://intelloro.com/tools/forgecode",
+  "tagline": "Your software factory. It never clocks out",
+  "category_id": "coding",
+  "taskCategories": [
+    "code-assistant",
+    "developer-platform",
+    "automation-agents",
+    "multi-agent-systems"
+  ],
+  "capabilities": [
+    "code",
+    "writing",
+    "agent",
+    "rag",
+    "prompt-opt"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://forgecode.dev",
+  "documentationUrl": "https://github.com/tailcallhq/forgecode/tree/main/docs",
+  "changelogUrl": "https://github.com/tailcallhq/forgecode/releases",
+  "githubUrl": "https://github.com/tailcallhq/forgecode",
+  "githubStars": 7641,
+  "openSource": true,
+  "license": [
+    "Apache-2.0"
+  ],
+  "companyName": "Tailcall, Inc.",
+  "country": "Global",
+  "founding_year": 2022,
+  "launch_date": "2025-01-30",
+  "pricing_type": "OPEN_SOURCE",
+  "platforms": [
+    "CLI"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Code",
+    "Text",
+    "URL"
+  ],
+  "output_types": [
+    "Code",
+    "Text"
+  ],
+  "support_channels": [
+    "DISCORD",
+    "EMAIL",
+    "GITHUB"
+  ],
+  "mcp_compatible": true,
+  "supportsBYOModel": true,
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "vscodeMarketplaceUrl": "https://marketplace.visualstudio.com/items?itemName=ForgeCode.forge-vscode"
+}

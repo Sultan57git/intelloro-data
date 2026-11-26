@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "system-prompt",
+  "name": "system-prompt",
+  "url": "https://intelloro.com/tools/system-prompt",
+  "tagline": "Create reusable AI workflows with drag-and-drop nodes, using any model with your API keys.",
+  "category_id": "automation",
+  "taskCategories": [
+    "automation-agents",
+    "general-writing"
+  ],
+  "capabilities": [
+    "writing",
+    "data-analysis",
+    "automation"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://systemprompt.app",
+  "githubUrl": "https://github.com/codyadam/system-prompt",
+  "githubStars": 32,
+  "openSource": true,
+  "license": [
+    "MIT"
+  ],
+  "companyName": "system-prompt",
+  "country": "Global",
+  "launch_date": "2025-07-10",
+  "pricing_type": "FREE",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "supportsBYOModel": true,
+  "hasDemo": true,
+  "demoUrl": "https://systemprompt.app",
+  "noSignupRequired": true,
+  "requiresParentApp": false
+}

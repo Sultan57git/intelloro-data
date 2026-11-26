@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "keenious",
+  "name": "Keenious",
+  "url": "https://intelloro.com/agents/keenious",
+  "tagline": "Explore and understand academic research with AI-guided comprehension.",
+  "category_id": "research",
+  "taskCategories": [
+    "research-science",
+    "text-processing"
+  ],
+  "capabilities": [
+    "search",
+    "browsing",
+    "summarization",
+    "translation",
+    "file-upload"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://keenious.com",
+  "documentationUrl": "https://help.keenious.com",
+  "companyName": "Keenious AS",
+  "country": "Norway",
+  "founding_year": 2017,
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "PDF"
+  ],
+  "output_types": [
+    "Text",
+    "CSV",
+    "JSON"
+  ],
+  "data_export_formats": [
+    "CSV",
+    "RIS",
+    "BIBTEX",
+    "JSON"
+  ],
+  "maxFileUploadSize": "20MB",
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "EMAIL",
+    "HELP_CENTER"
+  ],
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "protocol": "SAML"
+    },
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "Microsoft"
+      ]
+    }
+  }
+}

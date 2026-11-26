@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "wayve-av20",
+  "name": "Wayve AI Driver",
+  "url": "https://intelloro.com/agents/wayve-av20",
+  "tagline": "Building Embodied AI For Any Vehicle, Anywhere.",
+  "category_id": "physical-agents",
+  "taskCategories": [
+    "automation-agents",
+    "physical-agents",
+    "computer-vision"
+  ],
+  "capabilities": [
+    "automation",
+    "vision",
+    "robotics"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "AUTONOMOUS",
+  "website_url": "https://wayve.ai/product/wayve-ai-driver/",
+  "companyName": "Wayve Technologies Ltd.",
+  "country": "United Kingdom",
+  "founding_year": 2017,
+  "launch_date": "2017-01-01",
+  "pricing_type": "ENTERPRISE",
+  "languages_supported": [
+    "English",
+    "Japanese"
+  ],
+  "input_types": [
+    "Image",
+    "Video"
+  ],
+  "output_types": [
+    "Video"
+  ],
+  "support_channels": [
+    "EMAIL"
+  ],
+  "worksOffline": true,
+  "developerAccess": {
+    "api": {
+      "access": "ENTERPRISE"
+    }
+  }
+}

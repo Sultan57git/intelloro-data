@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "faro",
+  "name": "Faro",
+  "url": "https://intelloro.com/agents/faro",
+  "tagline": "The AI Platform for Clinical Development",
+  "category_id": "research",
+  "taskCategories": [
+    "healthcare",
+    "automation-agents",
+    "productivity",
+    "data-analytics"
+  ],
+  "capabilities": [
+    "data-analysis",
+    "writing",
+    "automation"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://faro.ai",
+  "status_page_url": "https://status.faro.ai",
+  "companyName": "Faro AI, Inc.",
+  "country": "United States",
+  "founding_year": 2019,
+  "launch_date": "2019-01-01",
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "output_types": [
+    "Document",
+    "Text"
+  ],
+  "responseTime": "SLOW",
+  "support_channels": [
+    "EMAIL"
+  ],
+  "hasTeamFeatures": true,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "ENTERPRISE"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true
+    }
+  }
+}

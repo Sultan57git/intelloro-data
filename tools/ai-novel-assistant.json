@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "ai-novel-assistant",
+  "name": "ai-novel-assistant",
+  "url": "https://intelloro.com/tools/ai-novel-assistant",
+  "tagline": "AI驱动的智能小说创作协作平台",
+  "category_id": "writing",
+  "taskCategories": [
+    "general-writing",
+    "personal-assistant"
+  ],
+  "capabilities": [
+    "writing",
+    "summarization",
+    "data-analysis",
+    "automation"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://writer.myaichatbox.com",
+  "githubUrl": "https://github.com/stevendong/ai-novel-assistant",
+  "githubStars": 5,
+  "companyName": "ai-novel-assistant",
+  "country": "Global",
+  "platforms": [
+    "WEB",
+    "CLI"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English",
+    "Chinese"
+  ],
+  "input_types": [
+    "Text"
+  ],
+  "output_types": [
+    "Text",
+    "PDF",
+    "Document"
+  ],
+  "data_export_formats": [
+    "TXT",
+    "MD",
+    "HTML"
+  ],
+  "support_channels": [
+    "DOCUMENTATION"
+  ],
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC"
+    }
+  }
+}

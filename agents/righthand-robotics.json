@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "righthand-robotics",
+  "name": "RightHand Robotics",
+  "url": "https://intelloro.com/agents/righthand-robotics",
+  "tagline": "AI Powered Piece-Picking",
+  "category_id": "physical-agents",
+  "taskCategories": [
+    "physical-agents",
+    "automation-agents",
+    "ecommerce"
+  ],
+  "capabilities": [
+    "automation",
+    "vision",
+    "robotics"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "AUTONOMOUS",
+  "website_url": "https://righthandrobotics.com",
+  "documentationUrl": "https://www.rhrdocs.com",
+  "companyName": "RightHand Robotics, Inc.",
+  "country": "United States",
+  "founding_year": 2015,
+  "launch_date": "2017-01-01",
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "ON_PREMISE",
+  "languages_supported": [
+    "English",
+    "Japanese"
+  ],
+  "responseTime": "MODERATE",
+  "support_channels": [
+    "PHONE"
+  ],
+  "noSignupRequired": false,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "ENTERPRISE"
+    }
+  }
+}

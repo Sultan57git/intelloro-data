@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "crescendo-ai",
+  "name": "Crescendo AI",
+  "url": "https://intelloro.com/agents/crescendo-ai",
+  "tagline": "Make your CX AI-native",
+  "category_id": "customer-support",
+  "taskCategories": [
+    "customer-support",
+    "automation-agents",
+    "multi-agent-systems",
+    "search-discovery",
+    "data-analytics"
+  ],
+  "capabilities": [
+    "chat",
+    "voice",
+    "writing",
+    "automation",
+    "data-analysis",
+    "search",
+    "browsing",
+    "memory",
+    "file-upload",
+    "classification",
+    "extraction",
+    "model-eval",
+    "observability"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "AUTONOMOUS",
+  "website_url": "https://crescendo.ai",
+  "documentationUrl": "https://docs.crescendo.ai",
+  "changelogUrl": "https://www.crescendo.ai/subprocessors#change-log",
+  "status_page_url": "https://status.crescendo.ai/",
+  "companyName": "CrescendoAI Inc.",
+  "country": "United States",
+  "founding_year": 2024,
+  "launch_date": "2023-01-01",
+  "pricing_type": "ENTERPRISE",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Audio",
+    "URL"
+  ],
+  "output_types": [
+    "Text",
+    "Audio",
+    "CSV",
+    "Spreadsheet",
+    "Image",
+    "PDF"
+  ],
+  "data_export_formats": [
+    "CSV",
+    "XLSX",
+    "PDF"
+  ],
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL",
+    "PHONE",
+    "CHAT",
+    "SUPPORT_TICKET",
+    "ACCOUNT_MANAGER",
+    "HELP_CENTER",
+    "KNOWLEDGE_BASE",
+    "DOCUMENTATION"
+  ],
+  "mcpServerType": "STREAMABLE_HTTP",
+  "noSignupRequired": false,
+  "worksOffline": false,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://docs.crescendo.ai/api-reference/introduction.md"
+    }
+  },
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "Microsoft"
+      ]
+    }
+  }
+}

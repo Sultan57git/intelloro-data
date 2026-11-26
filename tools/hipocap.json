@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "hipocap",
+  "name": "hipocap",
+  "url": "https://intelloro.com/tools/hipocap",
+  "tagline": "Trust Your Agents. Verify Their Actions.",
+  "category_id": "cybersecurity",
+  "taskCategories": [
+    "ai-governance",
+    "cybersecurity",
+    "developer-platform",
+    "prompt-engineering",
+    "ai-observability"
+  ],
+  "capabilities": [
+    "chat",
+    "code",
+    "observability",
+    "rag",
+    "fine-tuning",
+    "data-analysis",
+    "automation",
+    "agent",
+    "prompt-opt",
+    "moderation"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://hipocap.com",
+  "documentationUrl": "https://docs.hipocap.com/introduction",
+  "githubUrl": "https://github.com/hipocap/hipocap",
+  "githubStars": 21,
+  "openSource": true,
+  "license": [
+    "Apache-2.0"
+  ],
+  "companyName": "Temprl Labs",
+  "country": "Global",
+  "founding_year": 2026,
+  "pricing_type": "OPEN_SOURCE",
+  "platforms": [
+    "WEB",
+    "API",
+    "CLI"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Code",
+    "API"
+  ],
+  "output_types": [
+    "Text",
+    "Code"
+  ],
+  "responseTime": "INSTANT",
+  "support_channels": [
+    "EMAIL",
+    "DISCORD",
+    "GITHUB",
+    "DOCUMENTATION"
+  ],
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "worksOffline": true,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "Python"
+      ],
+      "name": "hipocap",
+      "url": "https://pypi.org/project/hipocap/"
+    },
+    "sandbox": {
+      "access": "LOGIN_REQUIRED"
+    }
+  }
+}

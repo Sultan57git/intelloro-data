@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "mem",
+  "name": "Mem",
+  "url": "https://intelloro.com/tools/mem",
+  "tagline": "Your AI chief of staff",
+  "category_id": "productivity",
+  "taskCategories": [
+    "productivity",
+    "search-discovery",
+    "personal-assistant",
+    "research-science",
+    "general-writing"
+  ],
+  "capabilities": [
+    "chat",
+    "writing",
+    "summarization",
+    "voice",
+    "vision",
+    "search",
+    "memory",
+    "file-upload",
+    "agent"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://mem.ai",
+  "documentationUrl": "https://help.mem.ai",
+  "changelogUrl": "https://mem.ai/changelog",
+  "status_page_url": "https://status.mem.ai/",
+  "companyName": "Mem Labs",
+  "country": "United States",
+  "founding_year": 2019,
+  "launch_date": "2025-10-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "MOBILE",
+    "DESKTOP",
+    "BROWSER_EXTENSION"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "Audio",
+    "URL",
+    "PDF",
+    "Image"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "data_export_formats": [
+    "MD",
+    "JSON"
+  ],
+  "support_channels": [
+    "HELP_CENTER"
+  ],
+  "mcp_compatible": true,
+  "mcpServerType": "STREAMABLE_HTTP",
+  "hasTeamFeatures": true,
+  "noSignupRequired": false,
+  "worksOffline": true,
+  "requiresParentApp": false,
+  "chromeStoreUrl": "https://chromewebstore.google.com/detail/mem-web-clipper/kgfnifoledgeaphonbpbpfaepckpdgkg",
+  "app_store_url": "https://apps.apple.com/us/app/mem-your-personal-ai-agent/id1578757028",
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://docs.mem.ai/api-reference/overview/introduction"
+    }
+  },
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "Google",
+        "Apple"
+      ]
+    }
+  }
+}

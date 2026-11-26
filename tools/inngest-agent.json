@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "inngest-agent",
+  "name": "Inngest Agent",
+  "url": "https://intelloro.com/tools/inngest-agent",
+  "tagline": "Durable Execution for Workflows & AI — unbreakable agents, invisible infra",
+  "category_id": "agent-builders",
+  "taskCategories": [
+    "automation-agents",
+    "multi-agent-systems",
+    "orchestration-agents",
+    "ai-observability"
+  ],
+  "capabilities": [
+    "automation",
+    "observability",
+    "agent"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://inngest.com",
+  "documentationUrl": "https://www.inngest.com/docs",
+  "changelogUrl": "https://www.inngest.com/changelog",
+  "status_page_url": "https://status.inngest.com",
+  "githubUrl": "https://github.com/inngest/inngest",
+  "githubStars": 5746,
+  "license": [
+    "NOASSERTION"
+  ],
+  "companyName": "Inngest",
+  "country": "United States",
+  "founding_year": 2021,
+  "launch_date": "2022-01-01",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Code",
+    "Text",
+    "API"
+  ],
+  "output_types": [
+    "Code",
+    "Text",
+    "API"
+  ],
+  "data_export_formats": [
+    "JSON"
+  ],
+  "maxFileUploadSize": "3MiB (Pro plan), custom limits for Enterprise",
+  "responseTime": "FAST",
+  "support_channels": [
+    "EMAIL",
+    "DISCORD",
+    "SUPPORT_TICKET",
+    "SLACK"
+  ],
+  "mcp_compatible": true,
+  "mcpServerType": "STREAMABLE_HTTP",
+  "functionCallingSupport": true,
+  "hasTeamFeatures": true,
+  "noSignupRequired": true,
+  "worksOffline": true,
+  "auditLogs": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://api-docs.inngest.com/"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "TypeScript",
+        "Python",
+        "Go"
+      ],
+      "name": "inngest",
+      "url": "https://github.com/inngest/inngest-js"
+    },
+    "webhook": {
+      "enabled": true
+    },
+    "sandbox": {
+      "access": "PUBLIC"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true,
+      "protocol": "SAML",
+      "scim": false
+    },
+    "oauth": {
+      "enabled": false
+    }
+  }
+}

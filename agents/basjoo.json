@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "basjoo",
+  "name": "basjoo",
+  "url": "https://intelloro.com/agents/basjoo",
+  "tagline": "Controllable AI customer support for modern product teams",
+  "category_id": "customer-support",
+  "taskCategories": [
+    "customer-support",
+    "ai-chatbot"
+  ],
+  "capabilities": [
+    "rag",
+    "chat",
+    "automation",
+    "memory",
+    "search",
+    "data-analysis"
+  ],
+  "productType": "STANDALONE",
+  "agent_type": "ASSISTANT",
+  "website_url": "https://basjoo.de",
+  "githubUrl": "https://github.com/haoyiyin/basjoo",
+  "githubStars": 160,
+  "openSource": true,
+  "license": [
+    "MIT"
+  ],
+  "companyName": "Basjoo",
+  "country": "Global",
+  "pricing_type": "OPEN_SOURCE",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "SELF_HOSTED",
+  "languages_supported": [
+    "English",
+    "Chinese"
+  ],
+  "input_types": [
+    "URL",
+    "PDF",
+    "Text",
+    "CSV",
+    "Document"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "maxFileUploadSize": "10MB",
+  "responseTime": "FAST",
+  "support_channels": [
+    "GITHUB"
+  ],
+  "supportsBYOModel": true,
+  "hasTeamFeatures": true,
+  "worksOffline": false,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST"
+    }
+  }
+}

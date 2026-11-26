@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "khroma",
+  "name": "Khroma",
+  "url": "https://intelloro.com/tools/khroma",
+  "tagline": "AI Color Tool for Designers — discover and save color palettes",
+  "category_id": "design",
+  "taskCategories": [
+    "design-graphics"
+  ],
+  "capabilities": [
+    "recommendation"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://khroma.co",
+  "companyName": "Khroma",
+  "country": "United States",
+  "founding_year": 2017,
+  "launch_date": "2017-09-26",
+  "pricing_type": "FREE",
+  "platforms": [
+    "WEB"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "hasDemo": true,
+  "demoUrl": "https://khroma.co/generator",
+  "noSignupRequired": true,
+  "requiresParentApp": false
+}

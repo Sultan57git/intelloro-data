@@ -1,0 +1,94 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "electric",
+  "name": "electric",
+  "url": "https://intelloro.com/tools/electric",
+  "tagline": "The agent platform built on sync.",
+  "category_id": "agent-builders",
+  "taskCategories": [
+    "multi-agent-systems",
+    "automation-agents",
+    "developer-platform"
+  ],
+  "capabilities": [
+    "automation",
+    "data-analysis",
+    "agent",
+    "rag",
+    "embedding"
+  ],
+  "productType": "FRAMEWORK",
+  "website_url": "https://electric.ax",
+  "documentationUrl": "https://electric.ax/docs/sync/",
+  "changelogUrl": "https://electric.ax/CHANGELOG",
+  "githubUrl": "https://github.com/electric-sql/electric",
+  "githubStars": 10428,
+  "openSource": true,
+  "license": [
+    "Apache-2.0"
+  ],
+  "companyName": "Electric DB Inc.",
+  "country": "United States",
+  "founding_year": 2021,
+  "launch_date": "2025-03-17",
+  "pricing_type": "FREEMIUM",
+  "platforms": [
+    "WEB",
+    "API",
+    "CLI"
+  ],
+  "deployment_type": "HYBRID",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Code",
+    "JSON",
+    "API"
+  ],
+  "output_types": [
+    "Code",
+    "JSON"
+  ],
+  "support_channels": [
+    "EMAIL",
+    "DISCORD"
+  ],
+  "mcp_compatible": true,
+  "functionCallingSupport": true,
+  "hasTeamFeatures": true,
+  "maxTeamMembers": 50,
+  "hasDemo": true,
+  "demoUrl": "https://electric.ax/sync/demos/",
+  "noSignupRequired": false,
+  "worksOffline": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://electric.ax/docs/sync/api/http"
+    },
+    "sdk": {
+      "available": true,
+      "languages": [
+        "TypeScript",
+        "Python"
+      ],
+      "url": "https://github.com/electric-sql/electric"
+    },
+    "webhook": {
+      "enabled": true
+    }
+  },
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true,
+      "providers": [
+        "GitHub",
+        "Google"
+      ]
+    }
+  }
+}

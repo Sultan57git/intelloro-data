@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "type": "agent",
+  "slug": "opengpa",
+  "name": "OpenGPA",
+  "url": "https://intelloro.com/agents/opengpa",
+  "tagline": "Develop scalable agentic applications that automate your business.",
+  "category_id": "autonomous",
+  "taskCategories": [
+    "automation-agents",
+    "search-discovery"
+  ],
+  "capabilities": [
+    "automation",
+    "memory",
+    "rag",
+    "data-analysis"
+  ],
+  "productType": "FRAMEWORK",
+  "agent_type": "AUTONOMOUS",
+  "website_url": "https://opengpa.org",
+  "documentationUrl": "https://github.com/eschnou/OpenGPA",
+  "changelogUrl": "https://github.com/eschnou/OpenGPA/releases",
+  "githubUrl": "https://github.com/eschnou/opengpa",
+  "githubStars": 69,
+  "openSource": true,
+  "license": [
+    "MIT"
+  ],
+  "companyName": "openGPA",
+  "country": "Global",
+  "launch_date": "2024-06-27",
+  "pricing_type": "OPEN_SOURCE",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "SELF_HOSTED",
+  "languages_supported": [
+    "English"
+  ],
+  "input_types": [
+    "Text",
+    "API"
+  ],
+  "output_types": [
+    "Text"
+  ],
+  "support_channels": [
+    "GITHUB",
+    "DISCORD"
+  ],
+  "mcp_compatible": true,
+  "noSignupRequired": false,
+  "worksOffline": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "type": "REST",
+      "docsUrl": "https://github.com/eschnou/OpenGPA/blob/main/documentation/api.md"
+    }
+  },
+  "authCapabilities": {
+    "sso": {
+      "enabled": true
+    }
+  }
+}

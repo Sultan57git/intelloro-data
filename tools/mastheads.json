@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "type": "tool",
+  "slug": "mastheads",
+  "name": "Mastheads",
+  "url": "https://intelloro.com/tools/mastheads",
+  "tagline": "AI articles you can put your name on.",
+  "category_id": "writing",
+  "taskCategories": [
+    "general-writing",
+    "seo-content",
+    "automation-agents"
+  ],
+  "capabilities": [
+    "writing",
+    "image-gen",
+    "seo-opt",
+    "data-analysis",
+    "browsing",
+    "extraction"
+  ],
+  "productType": "STANDALONE",
+  "website_url": "https://mastheads.app",
+  "documentationUrl": "https://mastheads.app/docs",
+  "changelogUrl": "https://mastheads.app/changelog",
+  "status_page_url": "https://mastheads.app/status",
+  "companyName": "Mastheads",
+  "country": "India",
+  "founding_year": 2026,
+  "launch_date": "2026-07-21",
+  "pricing_type": "PAID",
+  "platforms": [
+    "WEB",
+    "API"
+  ],
+  "deployment_type": "CLOUD",
+  "languages_supported": [
+    "English",
+    "German",
+    "Swedish",
+    "Dutch",
+    "Norwegian"
+  ],
+  "input_types": [
+    "Text",
+    "URL",
+    "CSV",
+    "JSON",
+    "Spreadsheet",
+    "Document",
+    "PDF"
+  ],
+  "output_types": [
+    "Text",
+    "Image",
+    "URL",
+    "JSON",
+    "Document"
+  ],
+  "data_export_formats": [
+    "MD",
+    "HTML"
+  ],
+  "support_channels": [
+    "EMAIL",
+    "PHONE"
+  ],
+  "mcpServerType": "STREAMABLE_HTTP",
+  "supportsBYOModel": true,
+  "hasTeamFeatures": true,
+  "maxTeamMembers": 20,
+  "hasDemo": true,
+  "demoUrl": "https://mastheads.app/demo",
+  "noSignupRequired": true,
+  "requiresParentApp": false,
+  "developerAccess": {
+    "api": {
+      "access": "PUBLIC",
+      "docsUrl": "https://mastheads.app/docs/api"
+    }
+  },
+  "authCapabilities": {
+    "oauth": {
+      "enabled": true
+    }
+  }
+}
