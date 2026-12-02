@@ -23,7 +23,7 @@
     "API",
     "MOBILE"
   ],
-  "deployment_type": "CLOUD",
+  "deployment_type": "HYBRID",
   "runtimeType": [
     "cuda",
     "metal"

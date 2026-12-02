@@ -1,0 +1,302 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Intelloro item (tool or agent)",
+  "description": "Describes the types of the fields in tools/*.json and agents/*.json. Built from the item files; it only ever loosens, so data that is valid today stays valid.",
+  "type": "object",
+  "properties": {
+    "agent_type": {
+      "type": "string"
+    },
+    "app_store_url": {
+      "type": "string"
+    },
+    "auditLogs": {
+      "type": "boolean"
+    },
+    "authCapabilities": {
+      "type": "object",
+      "properties": {
+        "oauth": {
+          "type": "object",
+          "properties": {
+            "enabled": {
+              "type": "boolean"
+            },
+            "providers": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        "sso": {
+          "type": "object",
+          "properties": {
+            "enabled": {
+              "type": "boolean"
+            },
+            "protocol": {
+              "type": "string"
+            },
+            "providers": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "scim": {
+              "type": "boolean"
+            }
+          }
+        }
+      }
+    },
+    "capabilities": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "category_id": {
+      "type": "string"
+    },
+    "changelogUrl": {
+      "type": "string"
+    },
+    "chromeStoreUrl": {
+      "type": "string"
+    },
+    "companyName": {
+      "type": "string"
+    },
+    "country": {
+      "type": "string"
+    },
+    "data_export_formats": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "demoUrl": {
+      "type": "string"
+    },
+    "deployment_type": {
+      "type": "string"
+    },
+    "developerAccess": {
+      "type": "object",
+      "properties": {
+        "api": {
+          "type": "object",
+          "properties": {
+            "access": {
+              "type": "string"
+            },
+            "docsUrl": {
+              "type": "string"
+            },
+            "type": {
+              "type": "string"
+            }
+          }
+        },
+        "sandbox": {
+          "type": "object",
+          "properties": {
+            "access": {
+              "type": "string"
+            }
+          }
+        },
+        "sdk": {
+          "type": "object",
+          "properties": {
+            "available": {
+              "type": "boolean"
+            },
+            "languages": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "name": {
+              "type": "string"
+            },
+            "url": {
+              "type": "string"
+            }
+          }
+        },
+        "webhook": {
+          "type": "object",
+          "properties": {
+            "enabled": {
+              "type": "boolean"
+            }
+          }
+        }
+      }
+    },
+    "documentationUrl": {
+      "type": "string"
+    },
+    "edgeStoreUrl": {
+      "type": "string"
+    },
+    "firefoxUrl": {
+      "type": "string"
+    },
+    "founding_year": {
+      "type": "integer"
+    },
+    "functionCallingSupport": {
+      "type": "boolean"
+    },
+    "githubStars": {
+      "type": "integer"
+    },
+    "githubUrl": {
+      "type": "string"
+    },
+    "hasDemo": {
+      "type": "boolean"
+    },
+    "hasTeamFeatures": {
+      "type": "boolean"
+    },
+    "input_types": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "jetbrainsMarketplaceUrl": {
+      "type": "string"
+    },
+    "languages_supported": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "launch_date": {
+      "type": "string"
+    },
+    "license": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "maxFileUploadSize": {
+      "type": "string"
+    },
+    "maxTeamMembers": {
+      "type": "integer"
+    },
+    "mcpServerType": {
+      "type": "string"
+    },
+    "mcp_compatible": {
+      "type": "boolean"
+    },
+    "name": {
+      "type": "string"
+    },
+    "noSignupRequired": {
+      "type": "boolean"
+    },
+    "openSource": {
+      "type": "boolean"
+    },
+    "output_types": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "parentPlatform": {
+      "type": "string"
+    },
+    "platforms": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "play_store_url": {
+      "type": "string"
+    },
+    "pricing_type": {
+      "type": "string"
+    },
+    "productType": {
+      "type": "string"
+    },
+    "requiresParentApp": {
+      "type": "boolean"
+    },
+    "responseTime": {
+      "type": "string"
+    },
+    "runtimeType": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "schemaVersion": {
+      "type": "integer",
+      "const": 1
+    },
+    "slug": {
+      "type": "string"
+    },
+    "support_channels": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "tagline": {
+      "type": "string"
+    },
+    "taskCategories": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "type": {
+      "type": "string",
+      "enum": [
+        "tool",
+        "agent"
+      ]
+    },
+    "url": {
+      "type": "string"
+    },
+    "vscodeMarketplaceUrl": {
+      "type": "string"
+    },
+    "website_url": {
+      "type": "string"
+    },
+    "worksOffline": {
+      "type": "boolean"
+    }
+  },
+  "required": [
+    "category_id",
+    "name",
+    "schemaVersion",
+    "slug",
+    "type",
+    "url",
+    "website_url"
+  ]
+}
