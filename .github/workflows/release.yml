@@ -1,0 +1,56 @@
+# Release — publishes ONE snapshot file of every item as a GitHub release (2026-12-01). Manual only: press "Run workflow".
+#
+# Safety rules:
+#  - No third-party action: only git, Node and the `gh` tool that the runner already has.
+#  - The snapshot is built ONLY from the item files in this repo (scripts/build-snapshot.mjs), so it holds nothing
+#    that the repo does not already show. It stops if any file looks wrong.
+#  - The tag you type is checked (YYYY-MM-DD or YYYY-MM-DD-N), is passed as data (never pasted into a command), and an
+#    existing tag is refused, so a release is never overwritten.
+#  - Zenodo (a DOI for each release) starts from the release event once the repo is switched On in your Zenodo account.
+#    NOT verified: whether a release made by this workflow's token starts Zenodo; check after the first run.
+name: Release snapshot
+
+on:
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: "Release tag, for example 2026-12-01"
+        required: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: release
+  cancel-in-progress: false
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Get the repo
+        env:
+          TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+        run: git clone --depth 1 "https://x-access-token:${TOKEN}@github.com/${REPO}.git" repo
+
+      - name: Build the snapshot
+        env:
+          TAG: ${{ inputs.tag }}
+        run: node repo/scripts/build-snapshot.mjs repo out "$TAG"
+
+      - name: Create the release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          TAG: ${{ inputs.tag }}
+        working-directory: out
+        run: |
+          if gh release view "$TAG" --repo "$REPO" >/dev/null 2>&1; then echo "Release $TAG already exists"; exit 1; fi
+          assets=("intelloro-data-${TAG}.json" intelloro-data.json intelloro-data.jsonl SHA256SUMS.txt)
+          if [ -f ../repo/schema/item.schema.json ]; then cp ../repo/schema/item.schema.json item.schema.json; assets+=(item.schema.json); fi
+          gh release create "$TAG" "${assets[@]}" \
+            --repo "$REPO" --target "$(git -C ../repo rev-parse HEAD)" \
+            --title "Intelloro data $TAG" \
+            --notes "Every tool and agent in this repo on this date in one file (CC BY 4.0, credit Intelloro, intelloro.com). intelloro-data.json always holds the latest; .jsonl is one item per line; item.schema.json describes the fields. Check the files against SHA256SUMS.txt."

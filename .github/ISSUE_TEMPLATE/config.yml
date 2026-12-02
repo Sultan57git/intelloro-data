@@ -1,0 +1,12 @@
+# Issues are for data corrections only (the "Data correction" form). Everything else has its own place below.
+blank_issues_enabled: false
+contact_links:
+  - name: Questions, ideas and data requests
+    url: https://github.com/ai-tools-and-agents/data/discussions
+    about: Ask a question or tell us which data you would like to see. Please use Discussions, not an issue.
+  - name: Suggest a correction on intelloro.com
+    url: https://intelloro.com/open-data
+    about: You can also send a correction from any tool or agent page on intelloro.com ("Suggest a correction").
+  - name: Security problem
+    url: https://github.com/ai-tools-and-agents/data/blob/main/SECURITY.md
+    about: Please do not open a public issue for a security problem. Email info@intelloro.com instead.

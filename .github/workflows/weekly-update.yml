@@ -1,0 +1,107 @@
+# Weekly update (2026-12-01) — copies the items that CHANGED on intelloro.com into this repo.
+#
+# Safety rules:
+#  - Uses no third-party action: only git and Node, which the runner already has.
+#  - Reads intelloro.com's read-only export (/api/data-repo/export), which only lists the open fields.
+#  - scripts/apply-export.mjs writes ONLY files whose text changed or that are new, never deletes a file, and
+#    refuses the whole run (nothing written, nothing pushed, the run turns red) if the export looks wrong:
+#    bad shape, far fewer items than the repo, or more than 100 changed files.
+#  - Set the repository secret DATA_REPO_EXPORT_SECRET to the same value as DATA_REPO_EXPORT_SECRET on Vercel.
+#  - The default GITHUB_TOKEN is enough to push and to publish the release; no personal access token is stored anywhere.
+#  - In a week where data changed, it also publishes the one-file snapshot as a dated release (Zenodo makes a DOI from each release once the repo is switched On there).
+name: Weekly update
+
+on:
+  # FIRST: only the manual "Run workflow" button. After one manual run has been checked by the owner, remove the
+  # leading "#" from the three schedule lines below to switch on the weekly run.
+  # schedule:
+  #   - cron: "17 3 * * 1"   # Monday 03:17 UTC
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: weekly-update
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Get the repo
+        env:
+          TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+        run: git clone --depth 1 "https://x-access-token:${TOKEN}@github.com/${REPO}.git" repo
+
+      - name: Get today's export
+        env:
+          SECRET: ${{ secrets.DATA_REPO_EXPORT_SECRET }}
+        run: |
+          test -n "$SECRET" || { echo "DATA_REPO_EXPORT_SECRET is not set"; exit 1; }
+          curl --fail --silent --show-error --max-time 100 -H "Authorization: Bearer ${SECRET}" \
+            https://intelloro.com/api/data-repo/export -o export.json
+
+      - name: Apply only what changed
+        run: node repo/scripts/apply-export.mjs export.json repo
+
+      # The schema describes field TYPES and only ever loosens (see scripts/build-schema.mjs). If the builder refuses (data
+      # looks wrong, too many changes), this step turns yellow and the data is still updated; the old schema stays.
+      - name: Update the schema
+        continue-on-error: true
+        run: node repo/scripts/build-schema.mjs repo
+
+      - name: Commit and push if something changed
+        id: commit
+        working-directory: repo
+        run: |
+          git add tools agents schema
+          if git diff --cached --quiet; then echo "Nothing changed this week."; echo "changed=false" >> "$GITHUB_OUTPUT"; exit 0; fi
+          git -c user.name="intelloro-bot" -c user.email="noreply@intelloro.com" commit -m "Weekly update: $(git diff --cached --name-only -- tools agents | wc -l) item file(s) changed on intelloro.com"
+          git push
+          echo "changed=true" >> "$GITHUB_OUTPUT"
+
+      # Only in a week where data changed: publish the snapshot as a dated release (same builder and checks as release.yml).
+      # A date tag that already exists gets -2, -3 ... so no release is ever overwritten.
+      - name: Publish the snapshot release
+        id: release
+        if: steps.commit.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+        run: |
+          tag="$(date -u +%F)"; base="$tag"; n=1
+          while gh release view "$tag" --repo "$REPO" >/dev/null 2>&1; do n=$((n+1)); tag="$base-$n"; done
+          node repo/scripts/build-snapshot.mjs repo out "$tag"
+          assets=("intelloro-data-$tag.json" intelloro-data.json intelloro-data.jsonl SHA256SUMS.txt)
+          if [ -f repo/schema/item.schema.json ]; then cp repo/schema/item.schema.json out/item.schema.json; assets+=(item.schema.json); fi
+          cd out
+          gh release create "$tag" "${assets[@]}" \
+            --repo "$REPO" --target "$(git -C ../repo rev-parse HEAD)" \
+            --title "Intelloro data $tag" \
+            --notes "Every tool and agent in this repo on this date in one file (CC BY 4.0, credit Intelloro, intelloro.com). intelloro-data.json always holds the latest; .jsonl is one item per line; item.schema.json describes the fields. Check the files against SHA256SUMS.txt."
+          echo "tag=$tag" >> "$GITHUB_OUTPUT"
+
+      # Optional: send the same data to a Hugging Face dataset. Does nothing until the repository variables HF_USER and
+      # HF_DATASET and the secret HF_TOKEN are all set. A failure here never undoes the update or the release.
+      - name: Send to Hugging Face
+        if: steps.commit.outputs.changed == 'true'
+        continue-on-error: true
+        env:
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
+          HF_USER: ${{ vars.HF_USER }}
+          HF_DATASET: ${{ vars.HF_DATASET }}
+          TAG: ${{ steps.release.outputs.tag }}
+        run: |
+          if [ -z "$HF_TOKEN" ] || [ -z "$HF_USER" ] || [ -z "$HF_DATASET" ]; then echo "Hugging Face is not set up: skipped"; exit 0; fi
+          git clone --depth 1 "https://${HF_USER}:${HF_TOKEN}@huggingface.co/datasets/${HF_DATASET}" hf
+          cp out/intelloro-data.jsonl hf/intelloro-data.jsonl
+          if [ -f repo/schema/item.schema.json ]; then cp repo/schema/item.schema.json hf/item.schema.json; fi
+          cp repo/huggingface/README.md hf/README.md
+          cd hf
+          git add -A
+          if git diff --cached --quiet; then echo "Hugging Face already up to date"; exit 0; fi
+          git -c user.name="intelloro-bot" -c user.email="noreply@intelloro.com" commit -m "Update from release $TAG"
+          git push

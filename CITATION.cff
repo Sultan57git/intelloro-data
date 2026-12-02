@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this data, please cite it as below."
+type: dataset
+title: "Intelloro data: open facts about AI tools and AI agents"
+abstract: "One JSON file per AI tool or AI agent listed on intelloro.com, with the facts each vendor publishes about it (category, pricing type, platforms, deployment, API and SDK access, sign-in options, links)."
+authors:
+  - name: "Intelloro"
+    website: "https://intelloro.com"
+license: CC-BY-4.0
+url: "https://intelloro.com"
+repository: "https://github.com/ai-tools-and-agents/data"
+keywords:
+  - AI tools
+  - AI agents
+  - directory
+  - open data
