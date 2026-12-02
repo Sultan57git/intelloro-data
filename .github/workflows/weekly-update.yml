@@ -12,10 +12,9 @@
 name: Weekly update
 
 on:
-  # FIRST: only the manual "Run workflow" button. After one manual run has been checked by the owner, remove the
-  # leading "#" from the three schedule lines below to switch on the weekly run.
-  # schedule:
-  #   - cron: "17 3 * * 1"   # Monday 03:17 UTC
+  # Weekly on Monday (switched on 2026-12-02 after the first manual run was checked); the button still works.
+  schedule:
+    - cron: "17 3 * * 1"   # Monday 03:17 UTC
   workflow_dispatch: {}
 
 permissions:
