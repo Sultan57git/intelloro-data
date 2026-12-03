@@ -12,6 +12,21 @@ import path from "node:path"
 import { pathToFileURL } from "node:url"
 
 export const MAX_CHANGED = 100        // a bigger change is not "a week of updates": a person must look at it
+// Fields that a weekly job on intelloro.com refreshes for many items at once (2026-12-03: GitHub star counts are
+// re-read from GitHub every week, 171 items changed on one day). A file whose ONLY change is one of these does not
+// count toward MAX_CHANGED, so routine refreshes never stop the run. Every other check stays as it was.
+export const ROUTINE_FIELDS = new Set(["githubStars"])
+
+/** True when the two file texts differ only in ROUTINE_FIELDS. */
+export function onlyRoutineChange(oldText, newText) {
+  let a, b
+  try { a = JSON.parse(oldText); b = JSON.parse(newText) } catch { return false }
+  for (const k of new Set([...Object.keys(a), ...Object.keys(b)])) {
+    if (ROUTINE_FIELDS.has(k)) continue
+    if (JSON.stringify(a[k]) !== JSON.stringify(b[k])) return false
+  }
+  return true
+}
 export const MIN_SHARE_OF_REPO = 0.9  // an export with far fewer items than the repo is a database problem, not news
 const PATH_RE = /^(tools|agents)\/([a-z0-9][a-z0-9-]*)\.json$/
 
@@ -41,7 +56,8 @@ export function plan(payload, existing) {
   if (inRepo.length && incoming.size < inRepo.length * MIN_SHARE_OF_REPO) refuse(`export has ${incoming.size} items but the repo has ${inRepo.length}`)
   const write = []
   for (const [p, json] of incoming) if (existing.get(p) !== json) write.push({ path: p, isNew: !existing.has(p), json })
-  if (write.length > MAX_CHANGED) refuse(`${write.length} files would change (limit ${MAX_CHANGED}); needs a person to look`)
+  const counted = write.filter((w) => w.isNew || !onlyRoutineChange(existing.get(w.path), w.json)).length
+  if (counted > MAX_CHANGED) refuse(`${counted} files would change beyond routine star counts (${write.length} in all, limit ${MAX_CHANGED}); needs a person to look`)
   const notInExport = inRepo.filter((p) => !incoming.has(p))
   return { write, notInExport }
 }
