@@ -21,7 +21,7 @@
   "documentationUrl": "https://docs.aws.amazon.com/?nc2=h_rsc_lrn_docs",
   "changelogUrl": "https://docs.aws.amazon.com/amazonq/latest/qdeveloper-ug/doc-history.html",
   "githubUrl": "https://github.com/aws/amazon-q-developer-cli",
-  "githubStars": 1980,
+  "githubStars": 1986,
   "openSource": true,
   "license": [
     "Apache-2.0"

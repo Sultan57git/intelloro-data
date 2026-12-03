@@ -23,7 +23,7 @@
   "documentationUrl": "https://docs.semgrep.dev",
   "changelogUrl": "https://semgrep.dev/products/product-updates",
   "githubUrl": "https://github.com/semgrep/semgrep",
-  "githubStars": 17110,
+  "githubStars": 18147,
   "openSource": true,
   "license": [
     "LGPL-2.1"

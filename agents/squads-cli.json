@@ -28,7 +28,7 @@
   "documentationUrl": "https://docs.agents-squads.com",
   "changelogUrl": "https://docs.agents-squads.com/changelog",
   "githubUrl": "https://github.com/agents-squads/squads-cli",
-  "githubStars": 55,
+  "githubStars": 56,
   "openSource": true,
   "license": [
     "MIT"

@@ -18,7 +18,7 @@
   "website_url": "https://nova.amazon.com/act",
   "documentationUrl": "https://aws.amazon.com/ai/generative-ai/nova/building-apps/",
   "githubUrl": "https://github.com/aws/nova-act",
-  "githubStars": 918,
+  "githubStars": 920,
   "openSource": true,
   "license": [
     "Apache-2.0"

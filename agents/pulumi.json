@@ -23,7 +23,7 @@
   "documentationUrl": "https://www.pulumi.com/docs/",
   "changelogUrl": "https://www.pulumi.com/releases/",
   "githubUrl": "https://github.com/pulumi/pulumi",
-  "githubStars": 25905,
+  "githubStars": 25974,
   "openSource": true,
   "license": [
     "Apache-2.0"

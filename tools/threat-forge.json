@@ -17,7 +17,7 @@
   "productType": "STANDALONE",
   "website_url": "https://www.threatforge.dev",
   "githubUrl": "https://github.com/exit-zero-labs/threat-forge",
-  "githubStars": 17,
+  "githubStars": 18,
   "openSource": true,
   "license": [
     "Apache-2.0"
