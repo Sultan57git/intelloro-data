@@ -83,10 +83,11 @@ jobs:
             --notes "Every tool and agent in this repo on this date in one file (CC BY 4.0, credit Intelloro, intelloro.com). intelloro-data.json always holds the latest; .jsonl is one item per line; item.schema.json describes the fields. Check the files against SHA256SUMS.txt."
           echo "tag=$tag" >> "$GITHUB_OUTPUT"
 
-      # Optional: send the same data to a Hugging Face dataset. Does nothing until the repository variables HF_USER and
-      # HF_DATASET and the secret HF_TOKEN are all set. A failure here never undoes the update or the release.
+      # Send the same data to the Hugging Face dataset EVERY week (2026-12-03: also in a week with no change, so a new or
+      # emptied dataset fills itself; nothing manual). Only the public files of this repo go: the snapshot is built from
+      # tools/ and agents/ here, which never hold sign-in-only fields or Proof Ledger data. Does nothing until HF_USER,
+      # HF_DATASET and the secret HF_TOKEN are set. Pushes only when a file differs. A failure never undoes the update.
       - name: Send to Hugging Face
-        if: steps.commit.outputs.changed == 'true'
         continue-on-error: true
         env:
           HF_TOKEN: ${{ secrets.HF_TOKEN }}
@@ -95,6 +96,7 @@ jobs:
           TAG: ${{ steps.release.outputs.tag }}
         run: |
           if [ -z "$HF_TOKEN" ] || [ -z "$HF_USER" ] || [ -z "$HF_DATASET" ]; then echo "Hugging Face is not set up: skipped"; exit 0; fi
+          if [ ! -f out/intelloro-data.jsonl ]; then node repo/scripts/build-snapshot.mjs repo out "$(date -u +%F)"; TAG="${TAG:-weekly sync $(date -u +%F)}"; fi
           git clone --depth 1 "https://${HF_USER}:${HF_TOKEN}@huggingface.co/datasets/${HF_DATASET}" hf
           cp out/intelloro-data.jsonl hf/intelloro-data.jsonl
           if [ -f repo/schema/item.schema.json ]; then cp repo/schema/item.schema.json hf/item.schema.json; fi
