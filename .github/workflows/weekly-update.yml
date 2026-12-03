@@ -106,3 +106,37 @@ jobs:
           if git diff --cached --quiet; then echo "Hugging Face already up to date"; exit 0; fi
           git -c user.name="intelloro-bot" -c user.email="noreply@intelloro.com" commit -m "Update from release $TAG"
           git push
+
+      # Zenodo (2026-12-03): each new release becomes a new version of the one Intelloro record, so it gets a DOI
+      # (all versions: 10.5281/zenodo.24768362). Only the release's public snapshot files go (scripts/zenodo-publish.mjs
+      # refuses any other file and never touches the account's other records). Runs only when a release was made.
+      - name: Send to Zenodo
+        if: steps.release.outputs.tag != ''
+        continue-on-error: true
+        env:
+          ZENODO_TOKEN: ${{ secrets.ZENODO_TOKEN }}
+          TAG: ${{ steps.release.outputs.tag }}
+        run: node repo/scripts/zenodo-publish.mjs out "$TAG"
+
+      # Kaggle (2026-12-03): the same public snapshot files as a Kaggle dataset. Creates it the first time, then adds a
+      # new version only in a week where the data changed. Does nothing until KAGGLE_API_TOKEN and KAGGLE_DATASET are set.
+      - name: Send to Kaggle
+        continue-on-error: true
+        env:
+          KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN }}
+          KAGGLE_DATASET: ${{ vars.KAGGLE_DATASET }}
+          CHANGED: ${{ steps.commit.outputs.changed }}
+        run: |
+          if [ -z "$KAGGLE_API_TOKEN" ] || [ -z "$KAGGLE_DATASET" ]; then echo "Kaggle is not set up: skipped"; exit 0; fi
+          pip install --quiet "kaggle>=1.7.4.5"
+          if [ ! -f out/intelloro-data.jsonl ]; then node repo/scripts/build-snapshot.mjs repo out "$(date -u +%F)"; fi
+          mkdir -p kg
+          cp out/intelloro-data.jsonl out/intelloro-data.json kg/
+          if [ -f repo/schema/item.schema.json ]; then cp repo/schema/item.schema.json kg/; fi
+          sed "s#__DATASET__#${KAGGLE_DATASET}#" repo/kaggle/dataset-metadata.json > kg/dataset-metadata.json
+          if kaggle datasets status "$KAGGLE_DATASET" >/dev/null 2>&1; then
+            if [ "$CHANGED" != "true" ]; then echo "Kaggle already up to date (no change this week)"; exit 0; fi
+            kaggle datasets version -p kg -m "Weekly update $(date -u +%F)"
+          else
+            kaggle datasets create -p kg --public
+          fi
