@@ -3,6 +3,8 @@ license: cc-by-4.0
 language:
   - en
 pretty_name: Intelloro data - AI tools and AI agents
+size_categories:
+  - 1K<n<10K
 tags:
   - ai-tools
   - ai-agents
@@ -42,6 +44,19 @@ Every fact and every score, from the data to the scoring, follows the same publi
 
 If you think something is wrong, please don't just say we are wrong: show us. Send the vendor's own page and the exact sentence, and we will check it and fix it. We are grateful to everyone who helps make this data more accurate.
 
+## Load it
+
+```python
+from datasets import load_dataset
+
+ds = load_dataset("sultan57/ai-tools-and-agents", split="train")
+free = ds.filter(lambda row: row["pricing_type"] == "FREE")
+print(free["name"][:10])
+```
+
+The same file on GitHub, always the newest:
+`https://github.com/ai-tools-and-agents/data/releases/latest/download/intelloro-data.jsonl`
+
 ## Files
 
 - `intelloro-data.jsonl`: one item per line.
@@ -49,9 +64,29 @@ If you think something is wrong, please don't just say we are wrong: show us. Se
 
 ## Reading it
 
-A field that is missing means the vendor's pages did not state it. It is not a "no".
-Not included: privacy and compliance details, scores, model details, integrations, and the source sentence behind each
-fact. Those are on the item's page on intelloro.com.
+- One row per item. `type` is `tool` or `agent`; `url` is the item's page on intelloro.com.
+- A field that is missing means the vendor's pages did not state it. It is not a "no".
+- `auditLogs` and `hasTeamFeatures` are given only when they are `true` (the vendor states it); missing means not stated.
+- Not included: privacy and compliance details, scores, model details, integrations, and the source sentence behind each
+  fact. Those are on the item's page on intelloro.com.
+
+## Found a mistake?
+
+Please report it on GitHub, not here: open an issue in
+[ai-tools-and-agents/data](https://github.com/ai-tools-and-agents/data/issues/new/choose) and choose **Data correction**,
+with a link to the vendor's own page and the exact sentence. A person reviews every correction before anything changes,
+and this dataset is updated from GitHub.
+
+## Citation
+
+```bibtex
+@misc{intelloro_data,
+  title        = {Intelloro data: open facts about AI tools and AI agents},
+  author       = {{Intelloro}},
+  howpublished = {\url{https://github.com/ai-tools-and-agents/data}},
+  note         = {CC BY 4.0}
+}
+```
 
 ## License and credit
 
