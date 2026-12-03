@@ -1,0 +1,8 @@
+{
+  "title": "Intelloro: AI Tools and AI Agents Open Data",
+  "subtitle": "Vendor-published facts on 1,300+ AI tools and agents, updated weekly",
+  "id": "__DATASET__",
+  "licenses": [{ "name": "CC-BY-4.0" }],
+  "keywords": ["artificial intelligence", "software", "tabular"],
+  "description": "One record per AI tool or AI agent listed on [intelloro.com](https://intelloro.com), with the facts each vendor publishes about it: category, pricing type, platforms, deployment, API and SDK access, sign-in options and links.\n\n**Files**\n- `intelloro-data.jsonl`: one item per line\n- `intelloro-data.json`: all items in one file\n- `item.schema.json`: the type of every field (JSON Schema)\n\n**Reading it.** A field that is missing means the vendor's pages did not state it; it is not a \"no\". `auditLogs` and `hasTeamFeatures` are given only when true.\n\n**Source and corrections.** This is a copy of the public GitHub repository [ai-tools-and-agents/data](https://github.com/ai-tools-and-agents/data), updated from it every week. Corrections are made there (open an issue, choose Data correction, link the vendor's own page and the exact sentence), never here. Every weekly release also gets a DOI on Zenodo; this DOI always points to the newest: [10.5281/zenodo.24768362](https://doi.org/10.5281/zenodo.24768362).\n\n**License.** CC BY 4.0. Credit \"Intelloro (intelloro.com)\" with a link to the item page."
+}
